@@ -1,0 +1,6 @@
+[submodule "archify"]
+	path = archify
+	url = git@github.com:tt-a1i/archify.git
+[submodule "hardware-datasheet-skill"]
+	path = hardware-datasheet-skill
+	url = ./hardware-datasheet-skill

@@ -1,7 +1,3 @@
-# Nested Git repositories
-/archify/
-/hardware-datasheet-skill/
-
 # Python environments, caches, and build output
 .venv/
 venv/
