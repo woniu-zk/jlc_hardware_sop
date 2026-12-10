@@ -1,0 +1,125 @@
+{
+  "records": [
+    {
+      "available": 5164200,
+      "captured_at": "2026-12-10T12:03:56.338866Z",
+      "channel": "lcsc",
+      "environment": "production",
+      "lcsc_id": "C21189",
+      "library": null,
+      "manufacturer": null,
+      "mpn": "0603WAF0000T5E",
+      "package": null,
+      "source": "https://wmsc.lcsc.com/ftps/wm/product/detail?productCode=C21189"
+    },
+    {
+      "available": 6859600,
+      "captured_at": "2026-12-10T12:03:56.340782Z",
+      "channel": "lcsc",
+      "environment": "production",
+      "lcsc_id": "C23162",
+      "library": null,
+      "manufacturer": null,
+      "mpn": "0603WAF4701T5E",
+      "package": null,
+      "source": "https://wmsc.lcsc.com/ftps/wm/product/detail?productCode=C23162"
+    },
+    {
+      "available": 6760,
+      "captured_at": "2026-12-10T12:03:56.341220Z",
+      "channel": "lcsc",
+      "environment": "production",
+      "lcsc_id": "C346189",
+      "library": null,
+      "manufacturer": null,
+      "mpn": "CL10B104KA8NFNC",
+      "package": null,
+      "source": "https://wmsc.lcsc.com/ftps/wm/product/detail?productCode=C346189"
+    },
+    {
+      "available": 27361,
+      "captured_at": "2026-12-10T12:03:56.341547Z",
+      "channel": "lcsc",
+      "environment": "production",
+      "lcsc_id": "C365743",
+      "library": null,
+      "manufacturer": null,
+      "mpn": "ES7210",
+      "package": null,
+      "source": "https://wmsc.lcsc.com/ftps/wm/product/detail?productCode=C365743"
+    },
+    {
+      "available": 1200450,
+      "captured_at": "2026-12-10T12:03:56.341953Z",
+      "channel": "lcsc",
+      "environment": "production",
+      "lcsc_id": "C59782",
+      "library": null,
+      "manufacturer": null,
+      "mpn": "CL10B105KO8NNNC",
+      "package": null,
+      "source": "https://wmsc.lcsc.com/ftps/wm/product/detail?productCode=C59782"
+    },
+    {
+      "available": 13652703,
+      "captured_at": "2026-12-10T12:04:06.311351Z",
+      "channel": "jlc_cn",
+      "environment": "production",
+      "lcsc_id": "C21189",
+      "library": "basic",
+      "manufacturer": null,
+      "mpn": "0603WAF0000T5E",
+      "package": null,
+      "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/shoppingCart/smtGood/selectSmtComponentList#C21189"
+    },
+    {
+      "available": 19004188,
+      "captured_at": "2026-12-10T12:04:06.312192Z",
+      "channel": "jlc_cn",
+      "environment": "production",
+      "lcsc_id": "C23162",
+      "library": "basic",
+      "manufacturer": null,
+      "mpn": "0603WAF4701T5E",
+      "package": null,
+      "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/shoppingCart/smtGood/selectSmtComponentList#C23162"
+    },
+    {
+      "available": 6763,
+      "captured_at": "2026-12-10T12:04:06.312640Z",
+      "channel": "jlc_cn",
+      "environment": "production",
+      "lcsc_id": "C346189",
+      "library": "extended",
+      "manufacturer": null,
+      "mpn": "CL10B104KA8NFNC",
+      "package": null,
+      "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/shoppingCart/smtGood/selectSmtComponentList#C346189"
+    },
+    {
+      "available": 27811,
+      "captured_at": "2026-12-10T12:04:06.312991Z",
+      "channel": "jlc_cn",
+      "environment": "production",
+      "lcsc_id": "C365743",
+      "library": "extended",
+      "manufacturer": null,
+      "mpn": "ES7210",
+      "package": null,
+      "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/shoppingCart/smtGood/selectSmtComponentList#C365743"
+    },
+    {
+      "available": 1247670,
+      "captured_at": "2026-12-10T12:04:06.313292Z",
+      "channel": "jlc_cn",
+      "environment": "production",
+      "lcsc_id": "C59782",
+      "library": "extended",
+      "manufacturer": null,
+      "mpn": "CL10B105KO8NNNC",
+      "package": null,
+      "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/shoppingCart/smtGood/selectSmtComponentList#C59782"
+    }
+  ],
+  "schema_version": "1.0"
+}

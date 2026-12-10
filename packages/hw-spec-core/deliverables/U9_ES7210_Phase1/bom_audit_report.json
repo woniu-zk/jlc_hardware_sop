@@ -1,0 +1,256 @@
+{
+  "as_of": "2026-12-10T12:06:06.411402Z",
+  "boards": 10,
+  "counts": {
+    "error": 0,
+    "incomplete": 0,
+    "warning": 0
+  },
+  "diagnostics": [],
+  "dnp_refs": [],
+  "fees": {
+    "complete": true,
+    "currency": "CNY",
+    "effective_date": "2022-10-10",
+    "known_subtotal": "60",
+    "mode": "economic",
+    "pending_lcsc_ids": [],
+    "source": "https://m.jlc.com/portal/q1i38538.html",
+    "unidentified_smt_refs": []
+  },
+  "inputs_sha256": {
+    "extracted/U9_ES7210/manifest.json": "6f0d175b087bac55be5feb3e8896bfdfb44066a6fd7d7bcfb8206714875d6f16",
+    "extracted/U9_ES7210/spec/pcb_spec.json": "ebcfe11723acca0e2184bfb5fa134f583092624104d237fa9357235d770e247b",
+    "extracted/U9_ES7210/spec/pins.json": "27416c678bd88ff87ec7a1408ae32aadb72d959b6225290304022555761d493d",
+    "extracted/U9_ES7210/spec/schematic_spec.json": "c37c0ca0137367b07b225dfa19277432d8d43fa096e207b78f89a923c9f1d6aa",
+    "extracted/project_index.json": "e784bcee3498a438681140fbce35fad9b2e1d8e3e20daed95af03cb764acd61b",
+    "fee_policy.json": "03de3041b934a3fee265c38d1ce7f6fa019b94237eb018521e1aa473a31238fe",
+    "netlist_spec.json": "853a1b72957ea828f010b25ac40403c63a03badb0d242a5adb8e492a99f077d4",
+    "procurement.json": "819c372e6c4c37e890e7807041ad709b7c5c01d1c12c8b1972d15d40a83bc119",
+    "stock_snapshot.json": "f1de07fa1b15d059c0153cb468fe28459a81308ec59554181821c5288c0527c2"
+  },
+  "inventory_environment": "production",
+  "rows": [
+    {
+      "channels": {
+        "jlc_cn": {
+          "available": 13652703,
+          "captured_at": "2026-12-10T12:04:06.311351Z",
+          "demand": 10,
+          "expires_at": "2026-12-11T12:04:06.311351Z",
+          "library": "basic",
+          "mpn": "0603WAF0000T5E",
+          "required": true,
+          "shortfall": 0,
+          "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/shoppingCart/smtGood/selectSmtComponentList#C21189",
+          "status": "ok"
+        },
+        "lcsc": {
+          "available": 5164200,
+          "captured_at": "2026-12-10T12:03:56.338866Z",
+          "demand": 10,
+          "expires_at": "2026-12-11T12:03:56.338866Z",
+          "library": null,
+          "mpn": "0603WAF0000T5E",
+          "required": false,
+          "shortfall": 0,
+          "source": "https://wmsc.lcsc.com/ftps/wm/product/detail?productCode=C21189",
+          "status": "ok"
+        }
+      },
+      "feeder_fee": "0",
+      "lcsc_id": "C21189",
+      "refs": [
+        "R903"
+      ],
+      "smt_refs": [
+        "R903"
+      ]
+    },
+    {
+      "channels": {
+        "jlc_cn": {
+          "available": 19004188,
+          "captured_at": "2026-12-10T12:04:06.312192Z",
+          "demand": 20,
+          "expires_at": "2026-12-11T12:04:06.312192Z",
+          "library": "basic",
+          "mpn": "0603WAF4701T5E",
+          "required": true,
+          "shortfall": 0,
+          "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/shoppingCart/smtGood/selectSmtComponentList#C23162",
+          "status": "ok"
+        },
+        "lcsc": {
+          "available": 6859600,
+          "captured_at": "2026-12-10T12:03:56.340782Z",
+          "demand": 20,
+          "expires_at": "2026-12-11T12:03:56.340782Z",
+          "library": null,
+          "mpn": "0603WAF4701T5E",
+          "required": false,
+          "shortfall": 0,
+          "source": "https://wmsc.lcsc.com/ftps/wm/product/detail?productCode=C23162",
+          "status": "ok"
+        }
+      },
+      "feeder_fee": "0",
+      "lcsc_id": "C23162",
+      "refs": [
+        "R901",
+        "R902"
+      ],
+      "smt_refs": [
+        "R901",
+        "R902"
+      ]
+    },
+    {
+      "channels": {
+        "jlc_cn": {
+          "available": 6763,
+          "captured_at": "2026-12-10T12:04:06.312640Z",
+          "demand": 20,
+          "expires_at": "2026-12-11T12:04:06.312640Z",
+          "library": "extended",
+          "mpn": "CL10B104KA8NFNC",
+          "required": true,
+          "shortfall": 0,
+          "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/shoppingCart/smtGood/selectSmtComponentList#C346189",
+          "status": "ok"
+        },
+        "lcsc": {
+          "available": 6760,
+          "captured_at": "2026-12-10T12:03:56.341220Z",
+          "demand": 20,
+          "expires_at": "2026-12-11T12:03:56.341220Z",
+          "library": null,
+          "mpn": "CL10B104KA8NFNC",
+          "required": false,
+          "shortfall": 0,
+          "source": "https://wmsc.lcsc.com/ftps/wm/product/detail?productCode=C346189",
+          "status": "ok"
+        }
+      },
+      "feeder_fee": "20",
+      "lcsc_id": "C346189",
+      "refs": [
+        "C901",
+        "C902"
+      ],
+      "smt_refs": [
+        "C901",
+        "C902"
+      ]
+    },
+    {
+      "channels": {
+        "jlc_cn": {
+          "available": 27811,
+          "captured_at": "2026-12-10T12:04:06.312991Z",
+          "demand": 10,
+          "expires_at": "2026-12-11T12:04:06.312991Z",
+          "library": "extended",
+          "mpn": "ES7210",
+          "required": true,
+          "shortfall": 0,
+          "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/shoppingCart/smtGood/selectSmtComponentList#C365743",
+          "status": "ok"
+        },
+        "lcsc": {
+          "available": 27361,
+          "captured_at": "2026-12-10T12:03:56.341547Z",
+          "demand": 10,
+          "expires_at": "2026-12-11T12:03:56.341547Z",
+          "library": null,
+          "mpn": "ES7210",
+          "required": false,
+          "shortfall": 0,
+          "source": "https://wmsc.lcsc.com/ftps/wm/product/detail?productCode=C365743",
+          "status": "ok"
+        }
+      },
+      "feeder_fee": "20",
+      "lcsc_id": "C365743",
+      "refs": [
+        "U9"
+      ],
+      "smt_refs": [
+        "U9"
+      ]
+    },
+    {
+      "channels": {
+        "jlc_cn": {
+          "available": 1247670,
+          "captured_at": "2026-12-10T12:04:06.313292Z",
+          "demand": 170,
+          "expires_at": "2026-12-11T12:04:06.313292Z",
+          "library": "extended",
+          "mpn": "CL10B105KO8NNNC",
+          "required": true,
+          "shortfall": 0,
+          "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/shoppingCart/smtGood/selectSmtComponentList#C59782",
+          "status": "ok"
+        },
+        "lcsc": {
+          "available": 1200450,
+          "captured_at": "2026-12-10T12:03:56.341953Z",
+          "demand": 170,
+          "expires_at": "2026-12-11T12:03:56.341953Z",
+          "library": null,
+          "mpn": "CL10B105KO8NNNC",
+          "required": false,
+          "shortfall": 0,
+          "source": "https://wmsc.lcsc.com/ftps/wm/product/detail?productCode=C59782",
+          "status": "ok"
+        }
+      },
+      "feeder_fee": "20",
+      "lcsc_id": "C59782",
+      "refs": [
+        "C903",
+        "C904",
+        "C905",
+        "C906",
+        "C907",
+        "C908",
+        "C909",
+        "C910",
+        "C911",
+        "C912",
+        "C913",
+        "C914",
+        "C915",
+        "C916",
+        "C917",
+        "C918",
+        "C919"
+      ],
+      "smt_refs": [
+        "C903",
+        "C904",
+        "C905",
+        "C906",
+        "C907",
+        "C908",
+        "C909",
+        "C910",
+        "C911",
+        "C912",
+        "C913",
+        "C914",
+        "C915",
+        "C916",
+        "C917",
+        "C918",
+        "C919"
+      ]
+    }
+  ],
+  "schema_version": "1.0",
+  "status": "ready",
+  "tool": "lcsc-bom-audit",
+  "tool_version": "0.1.0",
+  "valid_until": "2026-12-11T12:04:06.311351Z"
+}

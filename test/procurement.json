@@ -1,6 +1,0 @@
-{
-  "schema_version": "1.0",
-  "boards": 5,
-  "smt_mode": "economic",
-  "max_stock_age_hours": 24
-}

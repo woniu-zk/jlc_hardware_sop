@@ -1,0 +1,26 @@
+[project]
+name = "hw-intake"
+version = "0.1.0"
+description = "Phase 0 datasheet acquisition: resolve, download, verify and record manufacturer sources into datasheets_manifest.json"
+requires-python = ">=3.11"
+dependencies = [
+    "pymupdf>=1.24.0",
+    "pydantic>=2.7.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0.0"]
+
+[project.scripts]
+hw-intake = "hw_intake.cli:main"
+
+[build-system]
+requires = ["hatchling>=1.24.0"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/hw_intake"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "tests"]

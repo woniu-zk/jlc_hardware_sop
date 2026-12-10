@@ -10,3 +10,6 @@ __pycache__/
 *.egg-info/
 build/
 dist/
+
+# Local checkouts and migration backups
+/.local/

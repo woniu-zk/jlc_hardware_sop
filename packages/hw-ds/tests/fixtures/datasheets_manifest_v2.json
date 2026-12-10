@@ -1,0 +1,69 @@
+{
+  "schema_version": "2",
+  "items": [
+    {
+      "designator": "U9",
+      "model": "ES7210",
+      "manufacturer": "Everest Semiconductor",
+      "lcsc_id": "C365743",
+      "role": "audio codec",
+      "package": "QFN-32",
+      "category": "ic",
+      "filename": "U9_ES7210_C365743.pdf",
+      "ok": true,
+      "error": "",
+      "source": {
+        "provider": "lcsc",
+        "url": "https://cdn.example.test/ES7210.pdf",
+        "retrieved_at": "2026-12-10T10:00:00Z",
+        "sha256": "909a13dcd8770835914ef0de0cb5a44aba6d4312daf1d99768e0dab65f0e87e6",
+        "size_bytes": 1234567,
+        "content_type": "application/pdf",
+        "doc_rev": "Rev 1.2",
+        "page_count": 47,
+        "is_manufacturer_host": false
+      },
+      "identity": {
+        "match": "exact",
+        "mpn": "ES7210",
+        "package": "QFN-32",
+        "doc_rev": "Rev 1.2",
+        "evidence": [
+          "mpn: ES7210",
+          "package: QFN-32",
+          "revision: Rev 1.2"
+        ]
+      },
+      "attempts": [
+        {
+          "provider": "lcsc",
+          "status": "available",
+          "detail": "partner API credentials present (production)"
+        }
+      ]
+    },
+    {
+      "designator": "U6",
+      "model": "PN532",
+      "manufacturer": "NXP",
+      "lcsc_id": "C28925",
+      "role": "NFC",
+      "package": "QFN-40",
+      "filename": "U6_PN532_C28925.pdf",
+      "ok": false,
+      "error": "not_found: no provider produced a downloadable candidate",
+      "attempts": [
+        {
+          "provider": "lcsc",
+          "status": "unavailable",
+          "detail": "set LCSC_API_KEY and LCSC_API_SECRET to query the LCSC partner API"
+        },
+        {
+          "provider": "repo",
+          "status": "available",
+          "detail": "scan existing datasheet directories for a matching file"
+        }
+      ]
+    }
+  ]
+}

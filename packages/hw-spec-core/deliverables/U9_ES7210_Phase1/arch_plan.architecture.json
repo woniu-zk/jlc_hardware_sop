@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "meta": {
+    "title": "U9 ES7210 · Phase 1 硬件架构草案",
+    "output": "arch_plan.html",
+    "locale": "zh-CN",
+    "quality_profile": "showcase",
+    "feedback_links": false,
+    "legend": {
+      "entries": {
+        "backend": { "label": "AUDIO_ADC 模块内" },
+        "external": { "label": "整板连接端" }
+      }
+    }
+  },
+  "layout": { "mode": "auto" },
+  "components": [
+    {
+      "id": "microphones",
+      "type": "external",
+      "label": "四路差分麦克风",
+      "sublabel": "型号与偏置拓扑待定",
+      "explanation": "整板 MIC 页接入 IN_MIC1P/N 至 IN_MIC4P/N。U9_MICBIAS12 和 U9_MICBIAS34 保留为模块端偏置接口，实际外接方式随麦克风选型确认。"
+    },
+    {
+      "id": "ac-coupling",
+      "type": "backend",
+      "label": "AC 耦合",
+      "sublabel": "C912–C919 · 各 1 µF",
+      "explanation": "八颗电容分别串接于四对差分麦克风输入。源阻抗、满量程和电容在实际偏压下的有效值仍待核验。"
+    },
+    {
+      "id": "u9",
+      "type": "backend",
+      "label": "U9 · ES7210",
+      "sublabel": "四通道 ADC · TDM 从模式",
+      "explanation": "位于 AUDIO_ADC 页。I²C 的 CDATA 和 CCLK 分别接 3、4 脚，R901/R902 初选 4.7 kΩ 上拉至 VDDP。AD0 和 AD1 接低，7 位地址 0x40。音频时钟接 5、9、10 脚，11 脚输出 U9_TDM_DOUT。"
+    },
+    {
+      "id": "host",
+      "type": "external",
+      "label": "整板主控",
+      "sublabel": "型号、引脚及 IO 电平待定",
+      "explanation": "I²C 的 U9_I2C_SDA 双向传输，U9_I2C_SCL 由主控提供。主控同步提供 U9_MCLK、U9_BCLK 和 U9_FSYNC，并接收 U9_TDM_DOUT。联调目标为 48 kHz、每帧 4 × 32 位时隙、BCLK 6.144 MHz、MCLK 12.288 MHz，配置及时序待核验。"
+    },
+    {
+      "id": "power",
+      "type": "external",
+      "label": "四路 3.3 V 电源",
+      "sublabel": "整板供电来源待定",
+      "explanation": "U9_VDDP_3V3、U9_VDDD_3V3、U9_VDDA_3V3、U9_VDDM_3V3 分网，草案工作窗口为 3.2–3.4 V，分别由 C901–C904 就近去耦。供电来源、分轨方式、持续及峰值电流与上电顺序待核实。"
+    },
+    {
+      "id": "ground",
+      "type": "external",
+      "label": "整板地 · GND_SYS",
+      "sublabel": "R903 · 0 Ω 单点连接",
+      "explanation": "U9 的 GNDD（8）、GNDA（21）和裸焊盘 PGND（33）接 U9_AGND，经 R903 单点接入 GND_SYS。"
+    }
+  ],
+  "connections": [
+    { "id": "mic-input", "from": "microphones", "to": "ac-coupling", "label": "四对差分输入", "variant": "dashed" },
+    { "id": "adc-input", "from": "ac-coupling", "to": "u9", "label": "AC 耦合差分信号", "variant": "emphasis" },
+    { "id": "host-control", "from": "host", "to": "u9", "label": "I²C 配置（SDA 双向）", "variant": "dashed" },
+    { "id": "host-clock", "from": "host", "to": "u9", "label": "MCLK / BCLK / FSYNC", "variant": "dashed" },
+    { "id": "tdm-output", "from": "u9", "to": "host", "label": "TDM 音频输出", "variant": "emphasis" },
+    { "id": "power-feed", "from": "power", "to": "u9", "label": "VDDP / VDDD / VDDA / VDDM", "variant": "dashed" },
+    { "id": "ground-return", "from": "u9", "to": "ground", "label": "U9_AGND 经 R903" }
+  ]
+}

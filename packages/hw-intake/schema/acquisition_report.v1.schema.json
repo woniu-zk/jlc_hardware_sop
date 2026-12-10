@@ -1,0 +1,239 @@
+{
+  "$defs": {
+    "Attempt": {
+      "additionalProperties": true,
+      "properties": {
+        "provider": {
+          "default": "",
+          "title": "Provider",
+          "type": "string"
+        },
+        "status": {
+          "default": "",
+          "title": "Status",
+          "type": "string"
+        },
+        "detail": {
+          "default": "",
+          "title": "Detail",
+          "type": "string"
+        }
+      },
+      "title": "Attempt",
+      "type": "object"
+    },
+    "CandidateRecord": {
+      "additionalProperties": true,
+      "properties": {
+        "provider": {
+          "default": "",
+          "title": "Provider",
+          "type": "string"
+        },
+        "url": {
+          "default": "",
+          "title": "Url",
+          "type": "string"
+        },
+        "kind": {
+          "default": "file",
+          "enum": [
+            "file",
+            "page",
+            "metadata"
+          ],
+          "title": "Kind",
+          "type": "string"
+        },
+        "status": {
+          "default": "candidate",
+          "title": "Status",
+          "type": "string"
+        },
+        "reason": {
+          "default": "",
+          "title": "Reason",
+          "type": "string"
+        },
+        "http_status": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Http Status"
+        },
+        "identity": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Identity"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        }
+      },
+      "title": "CandidateRecord",
+      "type": "object"
+    },
+    "Identity": {
+      "additionalProperties": false,
+      "properties": {
+        "match": {
+          "default": "unknown",
+          "enum": [
+            "exact",
+            "partial",
+            "mismatch",
+            "unknown"
+          ],
+          "title": "Match",
+          "type": "string"
+        },
+        "mpn": {
+          "default": "",
+          "title": "Mpn",
+          "type": "string"
+        },
+        "package": {
+          "default": "",
+          "title": "Package",
+          "type": "string"
+        },
+        "doc_rev": {
+          "default": "",
+          "title": "Doc Rev",
+          "type": "string"
+        },
+        "evidence": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Evidence",
+          "type": "array"
+        }
+      },
+      "title": "Identity",
+      "type": "object"
+    },
+    "ReportItem": {
+      "additionalProperties": true,
+      "properties": {
+        "designator": {
+          "default": "",
+          "title": "Designator",
+          "type": "string"
+        },
+        "model": {
+          "default": "",
+          "title": "Model",
+          "type": "string"
+        },
+        "lcsc_id": {
+          "default": "",
+          "title": "Lcsc Id",
+          "type": "string"
+        },
+        "decision": {
+          "default": "failed",
+          "enum": [
+            "resolved",
+            "cached",
+            "planned",
+            "needs_human",
+            "failed",
+            "conflict"
+          ],
+          "title": "Decision",
+          "type": "string"
+        },
+        "filename": {
+          "default": "",
+          "title": "Filename",
+          "type": "string"
+        },
+        "sha256": {
+          "default": "",
+          "title": "Sha256",
+          "type": "string"
+        },
+        "identity": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Identity"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "candidates": {
+          "items": {
+            "$ref": "#/$defs/CandidateRecord"
+          },
+          "title": "Candidates",
+          "type": "array"
+        },
+        "attempts": {
+          "items": {
+            "$ref": "#/$defs/Attempt"
+          },
+          "title": "Attempts",
+          "type": "array"
+        },
+        "error": {
+          "default": "",
+          "title": "Error",
+          "type": "string"
+        }
+      },
+      "title": "ReportItem",
+      "type": "object"
+    }
+  },
+  "additionalProperties": true,
+  "properties": {
+    "schema_version": {
+      "const": "1",
+      "default": "1",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "src_dir": {
+      "default": "",
+      "title": "Src Dir",
+      "type": "string"
+    },
+    "mode": {
+      "default": "",
+      "title": "Mode",
+      "type": "string"
+    },
+    "started_at": {
+      "default": "",
+      "title": "Started At",
+      "type": "string"
+    },
+    "finished_at": {
+      "default": "",
+      "title": "Finished At",
+      "type": "string"
+    },
+    "items": {
+      "items": {
+        "$ref": "#/$defs/ReportItem"
+      },
+      "title": "Items",
+      "type": "array"
+    }
+  },
+  "title": "RunReport",
+  "type": "object"
+}
