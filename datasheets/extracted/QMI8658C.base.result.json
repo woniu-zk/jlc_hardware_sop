@@ -1,0 +1,226 @@
+{
+  "task_id": "base",
+  "pdf_sha256": "sha256:9887d8827b1769dff31ad5d5c0c4672458d593af5309aa0ed183d38440f7defd",
+  "schema_version": "1.0",
+  "status": "complete",
+  "extracted_at": "2026-12-08T09:40:24.266673+00:00",
+  "model_tier": "B",
+  "model_id": "gpt-6-codex",
+  "data": {
+    "family": "MEMS 6-axis inertial measurement unit",
+    "description": "QMI8658C integrates a 3-axis gyro, 3-axis accelerometer and motion co-processor (PDF p.2).",
+    "package": {
+      "code": "LGA14",
+      "pin_count": 14,
+      "pitch_mm": 0.5,
+      "body_mm": {
+        "length": 3.0,
+        "width": 2.5,
+        "height": 0.86
+      },
+      "thermal_pad": false,
+      "evidence": {
+        "page": 86,
+        "section": "§17.1 Fig. 38 Package Drawing (printed p.85)",
+        "confidence": "high",
+        "method": "curve"
+      }
+    },
+    "thermal": null,
+    "absolute_max": {
+      "VDD_max": [
+        {
+          "unit": "V",
+          "evidence": {
+            "page": 15,
+            "section": "§3.1 Table 5 Absolute Maximum Ratings (printed p.14)",
+            "confidence": "high",
+            "method": "table"
+          },
+          "min": -0.3,
+          "typ": null,
+          "max": 3.6,
+          "condition": null,
+          "notes": null
+        }
+      ],
+      "VDDIO_max": [
+        {
+          "unit": "V",
+          "evidence": {
+            "page": 15,
+            "section": "§3.1 Table 5 Absolute Maximum Ratings (printed p.14)",
+            "confidence": "high",
+            "method": "table"
+          },
+          "min": -0.3,
+          "typ": null,
+          "max": 3.6,
+          "condition": null,
+          "notes": null
+        }
+      ],
+      "TSTG": [
+        {
+          "unit": "°C",
+          "evidence": {
+            "page": 15,
+            "section": "§3.1 Table 5 Absolute Maximum Ratings (printed p.14)",
+            "confidence": "high",
+            "method": "table"
+          },
+          "min": -40,
+          "typ": null,
+          "max": 125,
+          "condition": null,
+          "notes": null
+        }
+      ],
+      "TPmax": [
+        {
+          "unit": "°C",
+          "evidence": {
+            "page": 15,
+            "section": "§3.1 Table 5 Absolute Maximum Ratings (printed p.14)",
+            "confidence": "high",
+            "method": "table"
+          },
+          "min": null,
+          "typ": null,
+          "max": 260,
+          "condition": "Lead soldering for 10 seconds",
+          "notes": null
+        }
+      ]
+    },
+    "recommended_operating": {
+      "VDD": [
+        {
+          "unit": "V",
+          "evidence": {
+            "page": 15,
+            "section": "§3.2 Table 6 Recommended Operating Conditions (printed p.14)",
+            "confidence": "high",
+            "method": "table"
+          },
+          "min": 1.71,
+          "typ": 1.8,
+          "max": 3.6,
+          "condition": null,
+          "notes": null
+        }
+      ],
+      "VDDIO": [
+        {
+          "unit": "V",
+          "evidence": {
+            "page": 15,
+            "section": "§3.2 Table 6 Recommended Operating Conditions (printed p.14)",
+            "confidence": "high",
+            "method": "table"
+          },
+          "min": 1.71,
+          "typ": 1.8,
+          "max": 3.6,
+          "condition": null,
+          "notes": null
+        }
+      ],
+      "TA": [
+        {
+          "unit": "°C",
+          "evidence": {
+            "page": 2,
+            "section": "Features (printed p.1)",
+            "confidence": "high",
+            "method": "prose"
+          },
+          "min": -40,
+          "typ": null,
+          "max": 85,
+          "condition": null,
+          "notes": null
+        }
+      ],
+      "VPOR_RLS": [
+        {
+          "unit": "V",
+          "evidence": {
+            "page": 15,
+            "section": "§3.2 Table 6 Recommended Operating Conditions (printed p.14)",
+            "confidence": "high",
+            "method": "table"
+          },
+          "min": null,
+          "typ": 1.1,
+          "max": null,
+          "condition": null,
+          "notes": null
+        }
+      ],
+      "VDD_VDDIO_slew_rate": [
+        {
+          "unit": "V/s",
+          "evidence": {
+            "page": 16,
+            "section": "§3.3.2 and Fig. 11; §3.3.3 and Fig. 12 continued on PDF p.17 (printed p.16)",
+            "confidence": "high",
+            "method": "prose"
+          },
+          "min": 95,
+          "typ": null,
+          "max": null,
+          "condition": "Ramp from POR threshold (~1.1 V) to minimum operating voltage (1.71 V)",
+          "notes": "Source specifies slew rate strictly greater than 95 V/s, for a single line or separately driven supplies. With separate supplies VDDIO must cross POR threshold no later than VDD."
+        }
+      ]
+    },
+    "esd": {
+      "HBM": [
+        {
+          "unit": "V",
+          "evidence": {
+            "page": 15,
+            "section": "§3.1 Table 5 Absolute Maximum Ratings (printed p.14)",
+            "confidence": "high",
+            "method": "table"
+          },
+          "min": -2000,
+          "typ": null,
+          "max": 2000,
+          "condition": "JES001-2014",
+          "notes": null
+        }
+      ],
+      "CDM": [
+        {
+          "unit": "V",
+          "evidence": {
+            "page": 15,
+            "section": "§3.1 Table 5 Absolute Maximum Ratings (printed p.14)",
+            "confidence": "high",
+            "method": "table"
+          },
+          "min": -500,
+          "typ": null,
+          "max": 500,
+          "condition": "JESD22-C101",
+          "notes": null
+        }
+      ]
+    },
+    "moisture_sensitivity": {
+      "msl": 3,
+      "peak_reflow_c": 260,
+      "evidence": {
+        "page": 87,
+        "section": "§17.2 Fig. 39 and §17.3 Storage Specifications (printed p.86)",
+        "confidence": "high",
+        "method": "table"
+      }
+    },
+    "compliance": [],
+    "pinout": [],
+    "pin_relationships": []
+  }
+}

@@ -1,0 +1,655 @@
+{
+  "schema_version": "3.0",
+  "part_number": "ES8311",
+  "absolute_maximum_ratings": [
+    {
+      "source_page": 8,
+      "source_location": "p.8 §7 Absolute Maximum Ratings",
+      "parameter": "Analog Supply Voltage Level",
+      "symbol": "AVDD",
+      "min_val": "-0.3",
+      "max_val": "+3.6",
+      "unit": "V",
+      "condition": "Continuous operation at or beyond these conditions may permanently damage the device"
+    },
+    {
+      "source_page": 8,
+      "source_location": "p.8 §7 Absolute Maximum Ratings",
+      "parameter": "Digital Supply Voltage Level",
+      "symbol": "DVDD, PVDD",
+      "min_val": "-0.3",
+      "max_val": "+3.6",
+      "unit": "V",
+      "condition": ""
+    },
+    {
+      "source_page": 8,
+      "source_location": "p.8 §7 Absolute Maximum Ratings",
+      "parameter": "Analog Input Voltage Range",
+      "symbol": "VIN_A",
+      "min_val": "AGND-0.3",
+      "max_val": "AVDD+0.3",
+      "unit": "V",
+      "condition": ""
+    },
+    {
+      "source_page": 8,
+      "source_location": "p.8 §7 Absolute Maximum Ratings",
+      "parameter": "Digital Input Voltage Range",
+      "symbol": "VIN_D",
+      "min_val": "DGND-0.3",
+      "max_val": "PVDD+0.3",
+      "unit": "V",
+      "condition": ""
+    },
+    {
+      "source_page": 8,
+      "source_location": "p.8 §7 Absolute Maximum Ratings",
+      "parameter": "Operating Temperature Range",
+      "symbol": "TA",
+      "min_val": "-40",
+      "max_val": "+105",
+      "unit": "°C",
+      "condition": ""
+    },
+    {
+      "source_page": 8,
+      "source_location": "p.8 §7 Absolute Maximum Ratings",
+      "parameter": "Storage Temperature",
+      "symbol": "TSTG",
+      "min_val": "-65",
+      "max_val": "+150",
+      "unit": "°C",
+      "condition": ""
+    }
+  ],
+  "power_rails": [
+    {
+      "source_page": 8,
+      "source_location": "p.8 §7 Recommended Operating Conditions",
+      "rail_name": "AVDD",
+      "voltage_min": "1.7 V",
+      "voltage_typ": "3.3 V",
+      "voltage_max": "3.6 V",
+      "abs_max": "-0.3V to +3.6V",
+      "max_current": "",
+      "decoupling_requirement": "1 µF ceramic capacitor to AGND close to Pin 11 (p.4); optional parallel 0.1 µF and larger 10 µF bulk cap improve SNR/PSRR. Use a clean LDO or LC-filtered rail; note recommended max (3.6 V) equals abs max (+3.6 V), so regulate at 3.3 V typ."
+    },
+    {
+      "source_page": 8,
+      "source_location": "p.8 §7 Recommended Operating Conditions",
+      "rail_name": "DVDD",
+      "voltage_min": "1.6 V",
+      "voltage_typ": "3.3 V",
+      "voltage_max": "3.6 V",
+      "abs_max": "-0.3V to +3.6V",
+      "max_current": "",
+      "decoupling_requirement": "0.1 µF ceramic capacitor to AGND close to Pin 4 (p.4); optional parallel 0.1 µF / 10 µF cap helps."
+    },
+    {
+      "source_page": 8,
+      "source_location": "p.8 §7 Recommended Operating Conditions",
+      "rail_name": "PVDD",
+      "voltage_min": "1.6 V",
+      "voltage_typ": "3.3 V",
+      "voltage_max": "3.6 V",
+      "abs_max": "-0.3V to +3.6V",
+      "max_current": "",
+      "decoupling_requirement": "0.1 µF ceramic capacitor to AGND close to Pin 3 (p.4); match MCU/DSP I2C & I2S I/O voltage (e.g. 3.3 V for ESP32-S3)."
+    }
+  ],
+  "key_electrical_characteristics": [
+    {
+      "source_page": 8,
+      "source_location": "p.8 §7 ADC Analog and Filter Characteristics",
+      "parameter": "ADC Signal to Noise Ratio (A-weighted)",
+      "symbol": "SNR_ADC",
+      "condition": "AVDD=3.3V, DVDD=3.3V, TA=25°C, Fs=48 kHz, MCLK/LRCK=256",
+      "min_val": "95",
+      "typ_val": "100",
+      "max_val": "102",
+      "unit": "dB",
+      "notes": ""
+    },
+    {
+      "source_page": 8,
+      "source_location": "p.8 §7 ADC Analog and Filter Characteristics",
+      "parameter": "ADC THD+N",
+      "symbol": "THD+N_ADC",
+      "condition": "AVDD=3.3V, DVDD=3.3V, TA=25°C, Fs=48 kHz, MCLK/LRCK=256",
+      "min_val": "-95",
+      "typ_val": "-93",
+      "max_val": "-85",
+      "unit": "dB",
+      "notes": ""
+    },
+    {
+      "source_page": 8,
+      "source_location": "p.8 §7 ADC Analog and Filter Characteristics",
+      "parameter": "ADC Gain Error",
+      "symbol": "",
+      "condition": "AVDD=3.3V, DVDD=3.3V, TA=25°C, Fs=48 kHz",
+      "min_val": "",
+      "typ_val": "",
+      "max_val": "±5",
+      "unit": "%",
+      "notes": ""
+    },
+    {
+      "source_page": 8,
+      "source_location": "p.8 §7 ADC Analog and Filter Characteristics",
+      "parameter": "ADC Full Scale Input Level",
+      "symbol": "VFS_IN",
+      "condition": "AVDD=3.3V, Fs=48 kHz",
+      "min_val": "",
+      "typ_val": "AVDD/3.3",
+      "max_val": "",
+      "unit": "Vrms",
+      "notes": "1.0 Vrms at AVDD=3.3V"
+    },
+    {
+      "source_page": 8,
+      "source_location": "p.8 §7 ADC Analog and Filter Characteristics",
+      "parameter": "ADC Analog Input Impedance",
+      "symbol": "RIN",
+      "condition": "AVDD=3.3V, TA=25°C",
+      "min_val": "",
+      "typ_val": "6",
+      "max_val": "",
+      "unit": "KΩ",
+      "notes": "Forms HPF with external 1 µF AC coupling capacitor (fc ≈ 26.5 Hz)"
+    },
+    {
+      "source_page": 8,
+      "source_location": "p.8 §7 ADC Analog and Filter Characteristics",
+      "parameter": "ADC Single Speed Passband",
+      "symbol": "",
+      "condition": "Single speed mode (Fs 8–48 kHz)",
+      "min_val": "0",
+      "typ_val": "",
+      "max_val": "0.4535",
+      "unit": "Fs",
+      "notes": "Passband ripple ±0.05 dB max; stopband ≥ 0.5465 Fs with 70 dB min attenuation"
+    },
+    {
+      "source_page": 9,
+      "source_location": "p.9 §7 DAC Analog and Filter Characteristics",
+      "parameter": "DAC Signal to Noise Ratio (A-weighted)",
+      "symbol": "SNR_DAC",
+      "condition": "AVDD=3.3V, DVDD=3.3V, TA=25°C, Fs=48 kHz, MCLK/LRCK=256",
+      "min_val": "100",
+      "typ_val": "110",
+      "max_val": "115",
+      "unit": "dB",
+      "notes": ""
+    },
+    {
+      "source_page": 9,
+      "source_location": "p.9 §7 DAC Analog and Filter Characteristics",
+      "parameter": "DAC THD+N",
+      "symbol": "THD+N_DAC",
+      "condition": "AVDD=3.3V, DVDD=3.3V, TA=25°C, Fs=48 kHz, MCLK/LRCK=256",
+      "min_val": "-85",
+      "typ_val": "-80",
+      "max_val": "-75",
+      "unit": "dB",
+      "notes": ""
+    },
+    {
+      "source_page": 9,
+      "source_location": "p.9 §7 DAC Analog and Filter Characteristics",
+      "parameter": "DAC Full Scale Output Level",
+      "symbol": "VFS_OUT",
+      "condition": "AVDD=3.3V, Fs=48 kHz",
+      "min_val": "",
+      "typ_val": "AVDD/3.3",
+      "max_val": "",
+      "unit": "Vrms",
+      "notes": "1.0 Vrms at AVDD=3.3V"
+    },
+    {
+      "source_page": 9,
+      "source_location": "p.9 §7 DAC Analog and Filter Characteristics",
+      "parameter": "DAC Single Speed Stopband Attenuation",
+      "symbol": "",
+      "condition": "Single speed mode, stopband ≥ 0.5465 Fs",
+      "min_val": "53",
+      "typ_val": "",
+      "max_val": "",
+      "unit": "dB",
+      "notes": "Double speed stopband attenuation 56 dB min at ≥ 0.5833 Fs"
+    },
+    {
+      "source_page": 9,
+      "source_location": "p.9 §7 DC Characteristics",
+      "parameter": "Normal Operation Supply Current",
+      "symbol": "IDD_NORM",
+      "condition": "DVDD=1.8V, PVDD=1.8V, AVDD=3.3V",
+      "min_val": "",
+      "typ_val": "8",
+      "max_val": "",
+      "unit": "mA",
+      "notes": "p.1 notes 14 mW playback and record power consumption"
+    },
+    {
+      "source_page": 9,
+      "source_location": "p.9 §7 DC Characteristics",
+      "parameter": "Power Down Supply Current",
+      "symbol": "IDD_PD",
+      "condition": "DVDD=1.8V, PVDD=1.8V, AVDD=3.3V",
+      "min_val": "",
+      "typ_val": "0",
+      "max_val": "",
+      "unit": "uA",
+      "notes": ""
+    },
+    {
+      "source_page": 9,
+      "source_location": "p.9 §7 DC Characteristics",
+      "parameter": "Digital Input High-level Voltage",
+      "symbol": "VIH",
+      "condition": "Digital I/O pins referenced to PVDD",
+      "min_val": "0.7*PVDD",
+      "typ_val": "",
+      "max_val": "",
+      "unit": "V",
+      "notes": ""
+    },
+    {
+      "source_page": 9,
+      "source_location": "p.9 §7 DC Characteristics",
+      "parameter": "Digital Input Low-level Voltage",
+      "symbol": "VIL",
+      "condition": "Digital I/O pins referenced to PVDD",
+      "min_val": "",
+      "typ_val": "",
+      "max_val": "0.5",
+      "unit": "V",
+      "notes": ""
+    },
+    {
+      "source_page": 9,
+      "source_location": "p.9 §7 DC Characteristics",
+      "parameter": "Digital Output High-level Voltage",
+      "symbol": "VOH",
+      "condition": "",
+      "min_val": "",
+      "typ_val": "PVDD",
+      "max_val": "",
+      "unit": "V",
+      "notes": ""
+    },
+    {
+      "source_page": 9,
+      "source_location": "p.9 §7 DC Characteristics",
+      "parameter": "Digital Output Low-level Voltage",
+      "symbol": "VOL",
+      "condition": "",
+      "min_val": "",
+      "typ_val": "0",
+      "max_val": "",
+      "unit": "V",
+      "notes": ""
+    },
+    {
+      "source_page": 9,
+      "source_location": "p.9 §7 Serial Audio Port Switching Specifications",
+      "parameter": "MCLK Frequency",
+      "symbol": "FMCLK",
+      "condition": "Duty cycle 40%–60%",
+      "min_val": "",
+      "typ_val": "",
+      "max_val": "51.2",
+      "unit": "MHz",
+      "notes": ""
+    },
+    {
+      "source_page": 9,
+      "source_location": "p.9 §7 Serial Audio Port Switching Specifications",
+      "parameter": "LRCK Frequency",
+      "symbol": "FLRCK",
+      "condition": "Duty cycle 40%–60%",
+      "min_val": "",
+      "typ_val": "",
+      "max_val": "200",
+      "unit": "KHz",
+      "notes": ""
+    },
+    {
+      "source_page": 9,
+      "source_location": "p.9 §7 Serial Audio Port Switching Specifications",
+      "parameter": "SCLK Frequency",
+      "symbol": "FSCLK",
+      "condition": "TSCLKL ≥ 15 ns, TSCLKH ≥ 15 ns",
+      "min_val": "",
+      "typ_val": "",
+      "max_val": "26",
+      "unit": "MHz",
+      "notes": ""
+    },
+    {
+      "source_page": 9,
+      "source_location": "p.9 §7 Serial Audio Port Switching Specifications",
+      "parameter": "SCLK Falling to LRCK Edge",
+      "symbol": "TSLR",
+      "condition": "",
+      "min_val": "-10",
+      "typ_val": "",
+      "max_val": "10",
+      "unit": "ns",
+      "notes": ""
+    },
+    {
+      "source_page": 9,
+      "source_location": "p.9 §7 Serial Audio Port Switching Specifications",
+      "parameter": "SCLK Falling to SDOUT Valid",
+      "symbol": "TSDO",
+      "condition": "",
+      "min_val": "11",
+      "typ_val": "",
+      "max_val": "",
+      "unit": "ns",
+      "notes": ""
+    },
+    {
+      "source_page": 10,
+      "source_location": "p.10 §7 I2C Switching Specifications",
+      "parameter": "I2C CCLK Clock Frequency",
+      "symbol": "FCCLK",
+      "condition": "Standard & Fast-mode I2C",
+      "min_val": "",
+      "typ_val": "",
+      "max_val": "400",
+      "unit": "KHz",
+      "notes": "TTWID ≥ 1.3 µs, TTWCL ≥ 1.3 µs, TTWCH ≥ 0.4 µs, TTWDS ≥ 100 ns, TTWDH ≤ 900 ns"
+    }
+  ],
+  "thermal_parameters": [],
+  "design_formulas": [
+    {
+      "source_page": 8,
+      "source_location": "p.8–p.9 §7 ADC & DAC Characteristics",
+      "name": "Full Scale Analog Input / Output RMS Voltage",
+      "formula": "V_FS (Vrms) = AVDD / 3.3",
+      "variables_and_constraints": "AVDD in Volts (1.7 V to 3.6 V recommended); applies to both ADC full-scale input level (p.8) and DAC full-scale output level (p.9).",
+      "example": "At AVDD = 3.3 V: V_FS = 1.0 Vrms; at AVDD = 1.8 V: V_FS ≈ 0.545 Vrms."
+    },
+    {
+      "source_page": 5,
+      "source_location": "p.5 §5 Micro-controller Configuration Interface",
+      "name": "I2C 7-bit Slave Address Selection",
+      "formula": "Addr_7bit = 0b001100x (where x = CE pin logic state)",
+      "variables_and_constraints": "CE = 0 (GND) -> 7-bit 0x18 (8-bit Write 0x30 / Read 0x31); CE = 1 (PVDD) -> 7-bit 0x19 (8-bit Write 0x32 / Read 0x33).",
+      "example": "With CE tied to GND, send 0x30 for register write and 0x31 for register read."
+    },
+    {
+      "source_page": 8,
+      "source_location": "p.8 §7 ADC Input Impedance & p.4 Typical Application Circuit",
+      "name": "Analog Mic Input High-Pass Cutoff Frequency",
+      "formula": "f_c = 1 / (2 * π * R_IN * C_AC)",
+      "variables_and_constraints": "R_IN = 6 kΩ typ (p.8); C_AC = 1 µF recommended AC-coupling capacitor on MIC1P/MIC1N (p.4).",
+      "example": "With R_IN = 6 kΩ and C_AC = 1 µF: f_c ≈ 26.5 Hz."
+    }
+  ],
+  "power_sequence": [
+    {
+      "source_page": 8,
+      "source_location": "p.8 §7 Absolute Maximum Ratings",
+      "text": "Datasheet specifies no strict power-on ramp order between AVDD, DVDD, and PVDD, but keep digital inputs within DGND-0.3V to PVDD+0.3V and analog inputs within AGND-0.3V to AVDD+0.3V at all times to prevent ESD clamp conduction."
+    }
+  ],
+  "external_components": [
+    {
+      "source_page": 4,
+      "source_location": "p.4 §3 Typical Application Circuit",
+      "ref_or_role": "C_AVDD (AVDD decoupling)",
+      "value_spec": "1 µF (optional parallel 0.1 µF and/or 10 µF)",
+      "package_and_rating_hint": "0402/0603 X5R/X7R, ≥ 6.3 V",
+      "connected_pins": ["AVDD", "AGND"],
+      "purpose": "Analog supply local decoupling",
+      "formula_or_selection_rule": "Place as close to Pin 11 (AVDD) as possible; asterisk (*) note on p.4 states parallel 0.1 µF and larger 10 µF capacitors further improve performance."
+    },
+    {
+      "source_page": 4,
+      "source_location": "p.4 §3 Typical Application Circuit",
+      "ref_or_role": "C_DVDD (DVDD decoupling)",
+      "value_spec": "0.1 µF (optional parallel 10 µF bulk)",
+      "package_and_rating_hint": "0402/0603 X5R/X7R, ≥ 6.3 V",
+      "connected_pins": ["DVDD", "AGND"],
+      "purpose": "Digital core supply decoupling",
+      "formula_or_selection_rule": "Place as close to Pin 4 (DVDD) as possible; asterisk (*) note on p.4 allows larger 10 µF bulk capacitor."
+    },
+    {
+      "source_page": 4,
+      "source_location": "p.4 §3 Typical Application Circuit",
+      "ref_or_role": "C_PVDD (PVDD decoupling)",
+      "value_spec": "0.1 µF (optional parallel 10 µF bulk)",
+      "package_and_rating_hint": "0402/0603 X5R/X7R, ≥ 6.3 V",
+      "connected_pins": ["PVDD", "AGND"],
+      "purpose": "Digital I/O supply decoupling",
+      "formula_or_selection_rule": "Place as close to Pin 3 (PVDD) as possible."
+    },
+    {
+      "source_page": 4,
+      "source_location": "p.4 §3 Typical Application Circuit",
+      "ref_or_role": "C_DACVREF (DAC reference filter)",
+      "value_spec": "1 µF (optional parallel 0.1 µF / 10 µF)",
+      "package_and_rating_hint": "0402/0603 X5R/X7R, ≥ 6.3 V",
+      "connected_pins": ["DACVREF", "AGND"],
+      "purpose": "Internal DAC voltage reference noise filtering",
+      "formula_or_selection_rule": "Mandatory close to Pin 14; return directly to AGND star reference."
+    },
+    {
+      "source_page": 4,
+      "source_location": "p.4 §3 Typical Application Circuit",
+      "ref_or_role": "C_ADCVREF (ADC reference filter)",
+      "value_spec": "1 µF (optional parallel 0.1 µF / 10 µF)",
+      "package_and_rating_hint": "0402/0603 X5R/X7R, ≥ 6.3 V",
+      "connected_pins": ["ADCVREF", "AGND"],
+      "purpose": "Internal ADC voltage reference noise filtering",
+      "formula_or_selection_rule": "Mandatory close to Pin 15; return directly to AGND star reference."
+    },
+    {
+      "source_page": 4,
+      "source_location": "p.4 §3 Typical Application Circuit",
+      "ref_or_role": "C_VMID (VMID mid-rail bias filter)",
+      "value_spec": "1 µF (optional parallel 0.1 µF / 10 µF)",
+      "package_and_rating_hint": "0402/0603 X5R/X7R, ≥ 6.3 V",
+      "connected_pins": ["VMID", "AGND"],
+      "purpose": "Internal mid-rail analog bias filtering and pop/click suppression",
+      "formula_or_selection_rule": "Mandatory close to Pin 16; larger capacitance (up to 10 µF) improves low-frequency PSRR at the cost of slower startup charging."
+    },
+    {
+      "source_page": 4,
+      "source_location": "p.4 §3 Typical Application Circuit",
+      "ref_or_role": "C_MIC1P (MIC1P AC coupling)",
+      "value_spec": "1 µF",
+      "package_and_rating_hint": "0402/0603 X5R/X7R or C0G/NP0, ≥ 6.3 V",
+      "connected_pins": ["MIC1P/DMIC_SDA"],
+      "purpose": "DC blocking / AC coupling for analog microphone positive input",
+      "formula_or_selection_rule": "Omit or bypass with 0 Ω only if Pin 18 is configured as digital microphone data input (DMIC_SDA)."
+    },
+    {
+      "source_page": 4,
+      "source_location": "p.4 §3 Typical Application Circuit",
+      "ref_or_role": "C_MIC1N (MIC1N AC coupling)",
+      "value_spec": "1 µF",
+      "package_and_rating_hint": "0402/0603 X5R/X7R or C0G/NP0, ≥ 6.3 V",
+      "connected_pins": ["MIC1N"],
+      "purpose": "DC blocking / AC coupling for analog microphone negative input",
+      "formula_or_selection_rule": "Match C_MIC1P value for balanced differential common-mode rejection."
+    },
+    {
+      "source_page": 4,
+      "source_location": "p.4 §3 Typical Application Circuit",
+      "ref_or_role": "C_OUTP (OUTP AC coupling)",
+      "value_spec": "1 µF",
+      "package_and_rating_hint": "0402/0603 X5R/X7R, ≥ 6.3 V",
+      "connected_pins": ["OUTP"],
+      "purpose": "DC blocking for positive differential analog output",
+      "formula_or_selection_rule": "1 µF is suited for feeding a high-impedance external audio power amplifier (≥ 10 kΩ); increase value if directly driving 16–32 Ω headphones."
+    },
+    {
+      "source_page": 4,
+      "source_location": "p.4 §3 Typical Application Circuit",
+      "ref_or_role": "C_OUTN (OUTN AC coupling)",
+      "value_spec": "1 µF",
+      "package_and_rating_hint": "0402/0603 X5R/X7R, ≥ 6.3 V",
+      "connected_pins": ["OUTN"],
+      "purpose": "DC blocking for negative differential analog output",
+      "formula_or_selection_rule": "Match C_OUTP for balanced differential audio output."
+    },
+    {
+      "source_page": 4,
+      "source_location": "p.4 §3 Typical Application Circuit",
+      "ref_or_role": "R_AGND_BRIDGE (AGND to GND(SYS) star tie)",
+      "value_spec": "0 Ω",
+      "package_and_rating_hint": "0603/0805 0 Ω jumper resistor",
+      "connected_pins": ["AGND", "DGND", "PGND"],
+      "purpose": "Single-point ground connection between codec local AGND island and system GND(SYS)",
+      "formula_or_selection_rule": "Datasheet p.4 explicitly states: 'In the layout, chip is treated as a analog device' with DGND, AGND, and PGND joined locally to AGND and tied via 0 Ω to GND(SYS)."
+    },
+    {
+      "source_page": 5,
+      "source_location": "p.5 §5 & p.10 §7 I2C Switching Specifications",
+      "ref_or_role": "R_I2C_PU (I2C pull-up resistors)",
+      "value_spec": "2.2 kΩ – 4.7 kΩ (per I2C bus capacitance & 400 kHz rise time ≤ 300 ns)",
+      "package_and_rating_hint": "0402/0603 ±5% 1/16W",
+      "connected_pins": ["CCLK", "CDATA", "PVDD"],
+      "purpose": "Open-drain I2C bus pull-up to PVDD rail",
+      "formula_or_selection_rule": "Ensure CCLK/CDATA rise time TTWR ≤ 300 ns (p.10) at target bus capacitance; share once per I2C bus segment."
+    }
+  ],
+  "interfaces": [
+    {
+      "source_page": 5,
+      "source_location": "p.5 §5, p.6 Fig. 1a/1b & Table 2, p.10 I2C Switching Specs",
+      "interface_name": "I2C Configuration Interface",
+      "signals": ["CCLK", "CDATA", "CE"],
+      "logic_voltage": "PVDD (1.6 V – 3.6 V, typ 3.3 V; VIH ≥ 0.7*PVDD, VIL ≤ 0.5 V)",
+      "max_frequency_or_rate": "400 kHz (400 kbps)",
+      "address_or_id_config": "7-bit chip address = 0011 00x (x = CE): CE=0 -> 0x18 (8-bit Write 0x30 / Read 0x31); CE=1 -> 0x19 (8-bit Write 0x32 / Read 0x33). Register read requires Write of register address (R/W=0) followed by Repeated Start + Read (R/W=1).",
+      "pull_up_down_or_termination": "External pull-up resistors to PVDD required on CCLK and CDATA; CE must be hard-tied to GND or PVDD (or driven by MCU GPIO).",
+      "timing_constraints": [
+        "FCCLK ≤ 400 kHz",
+        "TTWID (bus free time) ≥ 1.3 µs",
+        "TTWSTH (START hold) ≥ 0.6 µs, TTWSTS (Repeated START setup) ≥ 0.6 µs",
+        "TTWCL (clock low) ≥ 1.3 µs, TTWCH (clock high) ≥ 0.4 µs",
+        "TTWDS (CDATA setup) ≥ 100 ns, TTWDH (CDATA hold) ≤ 900 ns",
+        "TTWR / TTWF (CCLK rise / fall) ≤ 300 ns"
+      ]
+    },
+    {
+      "source_page": 7,
+      "source_location": "p.5 §4, p.7 §6 Fig. 2a–2d, p.9 Serial Audio Port Switching Specs, p.10 Fig. 3",
+      "interface_name": "I2S / PCM Digital Audio Interface",
+      "signals": ["MCLK", "SCLK/DMIC_SCL", "LRCK", "ASDOUT", "DSDIN"],
+      "logic_voltage": "PVDD (1.6 V – 3.6 V, typ 3.3 V; VIH ≥ 0.7*PVDD, VIL ≤ 0.5 V)",
+      "max_frequency_or_rate": "Fs = 8–48 kHz (Single Speed), 64–96 kHz (Double Speed); MCLK ≤ 51.2 MHz, SCLK ≤ 26 MHz, LRCK ≤ 200 kHz",
+      "address_or_id_config": "Supports Master or Slave clock mode; formats: I2S, Left Justified, Right Justified, DSP/PCM Mode A and Mode B. Supports standard 64Fs/128Fs/256Fs/384Fs/512Fs, USB 12/24 MHz, and non-standard 16/25/26 MHz clocks.",
+      "pull_up_down_or_termination": "Optional 22–33 Ω series damping resistors on MCLK, SCLK, LRCK, ASDOUT for SI/EMI control.",
+      "timing_constraints": [
+        "DSDIN sampled on rising edge of SCLK; ASDOUT driven on falling edge of SCLK (p.7 §6)",
+        "MCLK & LRCK duty cycle: 40% to 60%",
+        "TSCLKL ≥ 15 ns, TSCLKH ≥ 15 ns",
+        "TSLR (SCLK falling to LRCK edge): -10 ns to +10 ns",
+        "TSDO (SCLK falling to SDOUT valid): ≥ 11 ns"
+      ]
+    },
+    {
+      "source_page": 3,
+      "source_location": "p.1 Features & p.3 §2 Pin Out",
+      "interface_name": "Digital Microphone (DMIC) Interface (Multiplexed)",
+      "signals": ["SCLK/DMIC_SCL", "MIC1P/DMIC_SDA"],
+      "logic_voltage": "PVDD",
+      "max_frequency_or_rate": "Clocked via DMIC_SCL (multiplexed on Pin 6)",
+      "address_or_id_config": "Software-selectable via I2C registers; shares Pin 6 (SCLK/DMIC_SCL) and Pin 18 (MIC1P/DMIC_SDA).",
+      "pull_up_down_or_termination": "Do not place 1 µF series AC-coupling capacitor on Pin 18 if used in digital microphone mode.",
+      "timing_constraints": []
+    }
+  ],
+  "strapping_and_boot_pins": [
+    {
+      "source_page": 5,
+      "source_location": "p.5 §5 Micro-controller Configuration Interface",
+      "text": "CE (Pin 20) selects the LSB of the 7-bit I2C slave address (0011 00x): tie CE to GND for 0x18 (8-bit W=0x30/R=0x31) or to PVDD for 0x19 (8-bit W=0x32/R=0x33). Never leave CE floating."
+    }
+  ],
+  "unused_pin_handling": [
+    {
+      "source_page": 3,
+      "source_location": "p.3 §2 Pin Out & p.4 §3 Typical Application Circuit",
+      "text": "If DAC playback is unused, tie DSDIN (Pin 9) to GND and mark OUTP/OUTN (Pins 12, 13) as No Connect (X). If ADC recording is unused, mark ASDOUT (Pin 7) as No Connect (X) and AC-couple MIC1P/MIC1N to AGND. Always populate VMID, ADCVREF, and DACVREF 1 µF filtering capacitors even when only one audio direction is active."
+    }
+  ],
+  "schematic_rules": [
+    {
+      "source_page": 8,
+      "source_location": "p.8 §7 Absolute Maximum Ratings & Recommended Operating Conditions",
+      "severity": "MUST",
+      "topic": "Supply Voltage Upper Limit Margin",
+      "rule": "AVDD, DVDD, and PVDD absolute maximum rating is +3.6 V (which equals the recommended max 3.6 V). Power all rails from a regulated 3.3 V (or 1.8 V) supply with tight tolerance and never allow 5 V signals on any digital or analog pin."
+    },
+    {
+      "source_page": 4,
+      "source_location": "p.4 §3 Typical Application Circuit",
+      "severity": "MUST",
+      "topic": "Mandatory Reference & Supply Decoupling Capacitors",
+      "rule": "Connect 1 µF capacitors to AGND on DACVREF (Pin 14), ADCVREF (Pin 15), VMID (Pin 16), and AVDD (Pin 11), plus 0.1 µF capacitors to AGND on DVDD (Pin 4) and PVDD (Pin 3), placed as close to the IC package as possible. Optional parallel 0.1 µF and 10 µF capacitors further improve audio noise floor."
+    },
+    {
+      "source_page": 4,
+      "source_location": "p.4 §3 Typical Application Circuit",
+      "severity": "MUST",
+      "topic": "Ground Strategy (Chip Treated as Analog Device)",
+      "rule": "Connect DGND (Pin 5), AGND (Pin 10), and Exposed Pad PGND (Pin 21) to the local AGND plane, and bridge AGND to system GND(SYS) at a single point via a 0 Ω resistor (or star net-tie)."
+    },
+    {
+      "source_page": 5,
+      "source_location": "p.5 §5 Micro-controller Configuration Interface",
+      "severity": "MUST",
+      "topic": "I2C Address Pin CE & Pull-Ups",
+      "rule": "Define CE (Pin 20) explicitly (GND -> 0x18 or PVDD -> 0x19) and provide external pull-up resistors to PVDD on CCLK (Pin 1) and CDATA (Pin 19)."
+    },
+    {
+      "source_page": 4,
+      "source_location": "p.4 §3 Typical Application Circuit & p.3 §2 Pin Out",
+      "severity": "WARNING",
+      "topic": "No Internal MICBIAS Pin",
+      "rule": "ES8311 does not provide an internal MICBIAS output pin. For analog electret or MEMS microphones, supply clean filtered microphone power/bias externally and AC-couple the signal into MIC1P/MIC1N through 1 µF capacitors."
+    },
+    {
+      "source_page": 8,
+      "source_location": "p.8 §7 Recommended Operating Conditions",
+      "severity": "RECOMMENDED",
+      "topic": "Analog Supply Filtering",
+      "rule": "When sharing a 3.3 V system rail with switching loads (Wi-Fi/BLE MCU or buck-boost converter), isolate AVDD (Pin 11) via a dedicated low-noise LDO or ferrite-bead + 10 µF/1 µF/0.1 µF RC/LC filter to preserve the 100 dB ADC / 110 dB DAC SNR."
+    }
+  ],
+  "missing_source_data": [
+    {
+      "field": "thermal_parameters",
+      "reason": "Datasheet does not publish thermal resistance values (RθJA, RθJC, RθJB) or maximum junction temperature TJ(max).",
+      "checked_pages": [1, 8, 9, 10, 11]
+    },
+    {
+      "field": "power_sequencing_timing",
+      "reason": "Datasheet does not specify explicit power-on or power-off ramp order/delay requirements between AVDD, DVDD, and PVDD.",
+      "checked_pages": [4, 8, 9]
+    },
+    {
+      "field": "register_map",
+      "reason": "This 12-page datasheet omits the detailed I2C register map (documented in a separate Everest Semiconductor ES8311 User Guide).",
+      "checked_pages": [5, 6, 7, 12]
+    }
+  ],
+  "source_conflicts": [],
+  "cross_check": {
+    "pinout_vs_schematic_status": "conflict_found",
+    "dimensions_vs_drawing_status": "passed",
+    "units_and_magnitude_status": "passed",
+    "na_reasons": {},
+    "pages_visually_inspected": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+    "notes": "All 12 pages visually inspected. Cross-checked p.3 pinout table/diagram against p.4 Typical Application Circuit and p.11 Package Bottom View: identified omission of Pin 21 PGND (exposed pad) in p.3 and CCLK/CDATA arrow swap on p.2 block diagram. Verified all 17 package dimensions on 300 DPI upright crop of p.11 (D=E=3.0 BSC, e=0.4 BSC, D2=E2=1.7 nom, L=0.3 nom -> K=(3.0-1.7)/2-0.3=0.35 REF exact geometric match). Verified all Abs Max, Recommended Operating Conditions, ADC/DAC, DC, Serial Audio, and I2C switching values verbatim against p.8–p.10."
+  }
+}

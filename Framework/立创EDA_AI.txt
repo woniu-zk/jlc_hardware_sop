@@ -1,0 +1,32 @@
+AI设计硬件
+	原理图设计流程
+		需求拆解
+			读手册（可工具）
+				datasheet精准抽取
+					自动按关键词检索目录，只抽取引脚定义表（CSV）+ 典型应用电路那 1～2 页的高清裁剪图 + 极限/推荐供电参数喂给 Agent。分支主题
+						PDF/DOC转md
+						文档提取
+							已实现datasheet_extractor
+								实测效果不好
+							skills+轻量脚本
+						结构化输出
+			确认功能（人工）
+			页面与分区（可skills）
+		建立连接与环境探查
+			LCEDA连接（可工具）
+探测 49620..49629/health → 未启动则后台拉起 bridge-server.mjs → edaConnected=false 自动激活窗口并点击 重新连接 → 按工程名选中 windowId → 串行拉取工程/文档/页面 UUID
+				lceda-connect：把文档里的启动 Bridge + 探测端口 + 自动重连 + 窗口选择封装成一个 .ps1 或 .mjs 脚本即可
+		目标门禁与备份
+			（可工具）
+自动备份当前工程 → 按 documentUuid 打开并激活目标页 → 校验工程/板卡/页 UUID 白名单 → 导出改前基线 .enet 网表快照
+				lceda-lock-target：封装：自动复制工程备份 + openDocument/activateDocument + 校验 UUID + 导基线网表
+		分模块、节流式写入循环
+			引脚探测与几何排版引擎分支主题（可工具）
+				sch-layout-compiler：把高层拓扑自动编译成精确坐标和布线。不建议一开始做大而全，建议先拆成几个刚需小工具：按引脚坐标自动引出短线 + 贴 Net Label、去耦电容组自动摆放、多通道阵列复制
+			节流幂等写入器分支主题（可工具）
+				lceda-tx-apply：封装：统一执行队列 + 每步 650–1000 ms 节流 + 拦截封装修改 + 遇 HTTP 500 停写/重连/回读防重 + 异常回滚
+		自动化电气校验分支主题
+			DRC
+				lceda-audit（增强版）：在 Invoke-LcedaBaselineCapture.ps1 基础上，补“期望网表 Spec vs 实际 .enet Diff”和“坐标包围盒压字/重叠检测”
+			导出网表
+		视觉验收

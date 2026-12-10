@@ -1,0 +1,42 @@
+{
+  "schema_version": "3.0",
+  "figures": [
+    {
+      "figure_id": "fig_01",
+      "file_name": "figures/fig_01_p01.png",
+      "source_page": 1,
+      "figure_type": "pinout_diagram",
+      "title": "SOT-23 Pin Configuration and P-MOSFET Circuit Diagram",
+      "summary": "Top-perspective 3D SOT-23 package pinout (bottom-left G, bottom-right S, top-center D) paired with the P-channel enhancement MOSFET schematic symbol showing intrinsic body diode orientation.",
+      "key_observations": [
+        "SOT-23 top-view terminal assignment: bottom-left = G (Pin 1), bottom-right = S (Pin 2), top-center = D (Pin 3); datasheet prints letter symbols only without numeric pin labels.",
+        "Circuit diagram confirms P-channel enhancement MOSFET symbol with intrinsic body diode Anode at Drain (D) and Cathode at Source (S)."
+      ]
+    },
+    {
+      "figure_id": "fig_02",
+      "file_name": "figures/fig_02_p06.png",
+      "source_page": 6,
+      "figure_type": "mechanical_outline",
+      "title": "SOT-23 Package Outline Dimensions",
+      "summary": "Top, side, and end mechanical outline drawings of the 3-lead SOT-23 package together with the complete millimeter dimension table (A, A1, A2, b, c, D, E, E1, e, e1, L, L1, θ).",
+      "key_observations": [
+        "Body D = 2.800–3.000 mm, E = 1.200–1.400 mm; overall lead tip-to-tip width E1 = 2.250–2.550 mm; max height A = 1.150 mm.",
+        "Lead pitch e = 0.950 mm TYP (half-pitch), e1 = 1.800–2.000 mm (Pin 1 to Pin 2), lead width b = 0.300–0.500 mm, foot length L1 = 0.300–0.500 mm.",
+        "No recommended PCB land pattern is provided on p.6 or elsewhere in the PDF; verify EasyEDA Pro SOT-23 footprint per IPC-7351."
+      ]
+    },
+    {
+      "figure_id": "fig_03",
+      "file_name": "figures/fig_03_p05.png",
+      "source_page": 5,
+      "figure_type": "other",
+      "title": "Safe Operation Area and Normalized Transient Thermal Impedance",
+      "summary": "Figure 13 (Safe Operation Area at TJ(Max)=150°C, TA=25°C for 10µs to DC) and Figure 14 (Normalized Maximum Transient Thermal Impedance r(t) vs square-wave pulse duration).",
+      "key_observations": [
+        "Figure 13 defines RDS(ON)-limited and thermal-limited operating boundaries across pulse widths from 10µs up to DC for inrush and surge validation.",
+        "Figure 14 legend annotates RθJA = 100 °C/W, conflicting with p.1 Thermal Characteristic table (RθJA = 104 °C/W); use conservative 104 °C/W."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "schema_version": "3.0",
+  "figures": [
+    {
+      "figure_id": "fig_01",
+      "file_name": "figures/fig_01_p11.png",
+      "source_page": 11,
+      "figure_type": "pinout_diagram",
+      "title": "QMI8658C LGA-14 Pinout (Figure 7 Top Through View & Figure 8 Bottom View)",
+      "summary": "Side-by-side Top Through View (Pins Face Down) and Bottom View (Pins Face Up) of the 14-pin LGA package showing Pin 1 identifier and all 14 pad positions.",
+      "key_observations": [
+        "Top Through View has Pin 1 at top-left, counter-clockwise numbering (1–4 left, 5–7 bottom, 8–11 right, 12–14 top); Bottom View has Pin 1 at top-right, clockwise numbering.",
+        "No center exposed thermal pad — 14 perimeter pads only.",
+        "Datasheet-internal mismatch: Figs. 7–8 still label Pin 10 as 'CS-AUX' and Pin 11 as 'SDO-AUX', whereas Rev 1.0 Table 3 and Figs. 4–6 rename them to 'RESV' and 'RESV-NC'."
+      ]
+    },
+    {
+      "figure_id": "fig_02",
+      "file_name": "figures/fig_02_p14.png",
+      "source_page": 14,
+      "figure_type": "other",
+      "title": "QMI8658C Chip Orientation Coordinate System (Figure 10)",
+      "summary": "Right-handed 3D sensing coordinate system showing positive acceleration (ax, ay, az) and counterclockwise positive angular rate (ωx, ωy, ωz) relative to the top-face Pin 1 dot.",
+      "key_observations": [
+        "With Pin 1 dot at the top-left corner on the package top face, +X points right (along 3.0 mm edge), +Y points backward/up (along 2.5 mm edge), and +Z points vertically up out of the top face.",
+        "Positive angular rates ωx, ωy, ωz follow the right-hand rule (counterclockwise around positive axes)."
+      ]
+    },
+    {
+      "figure_id": "fig_03",
+      "file_name": "figures/fig_03_p10.png",
+      "source_page": 10,
+      "figure_type": "typical_application",
+      "title": "Typical Application Circuit: I3C/I2C-UI Mode (Figure 6)",
+      "summary": "Complete I2C/I3C host interface schematic including external pull-ups, decoupling capacitors, CS strapping, SA0 address selection, and reserved pin terminations.",
+      "key_observations": [
+        "CS (Pin 12) and RESV (Pin 10) are tied directly to VDDIO; RESV-NC (Pin 11) is explicitly left Float.",
+        "SDO/SA0 (Pin 1) selects 7-bit I2C/I3C address: VDDIO -> 0x6A, GND -> 0x6B.",
+        "External 2 kΩ–10 kΩ pull-up resistors to VDDIO on SCL (Pin 13) and SDA (Pin 14) for I2C; 100 nF decoupling capacitors on both VDD (Pin 8) and VDDIO (Pin 5) to GND (Pins 6 & 7)."
+      ]
+    },
+    {
+      "figure_id": "fig_04",
+      "file_name": "figures/fig_04_p09.png",
+      "source_page": 9,
+      "figure_type": "typical_application",
+      "title": "Typical Application Circuits: 4-Wire & 3-Wire SPI-UI Modes (Figures 4 & 5)",
+      "summary": "Reference host connections for 4-wire SPI (MISO/MOSI/SCK/CS) and 3-wire SPI (bidirectional SISO/SCK/CS) modes.",
+      "key_observations": [
+        "In 3-wire SPI mode (Fig. 5), SDO/SA0 (Pin 1) is explicitly left Float and SDA (Pin 14) operates as bidirectional SDIO.",
+        "Both SPI modes tie RESV (Pin 10) to VDDIO, leave RESV-NC (Pin 11) Float, and use 100 nF decoupling on VDD (Pin 8) and VDDIO (Pin 5)."
+      ]
+    },
+    {
+      "figure_id": "fig_05",
+      "file_name": "figures/fig_05_p17.png",
+      "source_page": 17,
+      "figure_type": "timing_diagram",
+      "title": "Power-On Sequence When VDDIO and VDD Driven by Separate Power Lines (Figure 12)",
+      "summary": "Power-up timing diagram showing mandatory VDDIO-before-VDD sequencing, minimum slew rate, startup delay, and initialization duration.",
+      "key_observations": [
+        "VDDdelay >= 0: VDDIO must cross the 1.1 V POR threshold before or simultaneously with VDD.",
+        "Both rails must ramp from 1.1 V to 1.71 V with slew rate > 95 V/s.",
+        "After VDD crosses 1.1 V, ~200 µs Startup Delay is followed by ~15 ms Initialization during which rails must be spike-free and no host writes may occur."
+      ]
+    },
+    {
+      "figure_id": "fig_06",
+      "file_name": "figures/fig_06_p86.png",
+      "source_page": 86,
+      "figure_type": "mechanical_outline",
+      "title": "14-Pin LGA 2.5 x 3.0 x 0.86 mm Package Drawing (Figure 38)",
+      "summary": "Dimensioned mechanical drawing (Top View, Side View, Bottom View, and Detail 1 Pin 1 Identifier) of the 14-pin LGA package in millimeters.",
+      "key_observations": [
+        "Body: 3.0 × 2.5 × 0.86 mm (±0.1 mm general tolerance); mold cap 0.76 ±0.05 mm + substrate 0.1 ±0.05 mm.",
+        "14 perimeter LGA pads at 0.5 mm pitch: pad length 0.475 ±0.05 mm, pad width 0.25 ±0.05 mm, gap 0.25 ±0.05 mm, 0.1 mm pullback from all 4 package edges, no exposed thermal pad.",
+        "Detail 1 shows a 0.3 ±0.05 × 0.1 ±0.05 mm rectangular Pin 1 mark on the bottom surface inset 0.1 mm from the top-right corner above Pin 1."
+      ]
+    },
+    {
+      "figure_id": "fig_07",
+      "file_name": "figures/fig_07_p87.png",
+      "source_page": 87,
+      "figure_type": "reflow_profile",
+      "title": "JEDEC J-STD-020 Pb-Free Reflow Profile (Figure 39)",
+      "summary": "Standard JEDEC J-STD-020 Pb-free reflow soldering temperature profile curve and parameter table for QMI8658C assembly.",
+      "key_observations": [
+        "Preheat 150°C–200°C for 60–120 s; Liquidous 217°C for 60–150 s; Peak body temperature 260°C (+0°C/-5°C) for 30 s within 5°C of peak.",
+        "Max ramp-up rate 3°C/s, max ramp-down rate 6°C/s, total time 25°C to peak <= 8 minutes."
+      ]
+    }
+  ]
+}

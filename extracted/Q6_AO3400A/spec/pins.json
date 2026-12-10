@@ -1,0 +1,87 @@
+{
+  "schema_version": "3.0",
+  "part_number": "AO3400A",
+  "manufacturer": "Alpha & Omega Semiconductor",
+  "designator_hint": "Q6",
+  "lcsc_id": "C20917",
+  "selected_variant": "AO3400A (SOT23)",
+  "available_variants_in_source": [
+    "AO3400A"
+  ],
+  "device_class": "discrete",
+  "class_override_reason": "",
+  "package_or_connector": "SOT23",
+  "marking_code": "",
+  "summary": "30V, 5.7A (TA=25°C) N-Channel enhancement-mode trench MOSFET in SOT23 package with ultra-low RDS(ON) (<26.5mΩ @ VGS=10V, <32mΩ @ VGS=4.5V, <48mΩ @ VGS=2.5V), suitable for load switch or PWM/Boost switching applications.",
+  "pin_count": 3,
+  "has_exposed_pad": false,
+  "omitted_pins": [],
+  "pins": [
+    {
+      "source_page": 1,
+      "source_location": "p.1 SOT23 Top View / Bottom View & Schematic Symbol",
+      "pin_number": "1",
+      "pin_name": "G",
+      "io_type": "Input",
+      "driver_type": "MOSFET Gate (capacitive, Ciss typ 630pF, Rg typ 3Ω)",
+      "internal_pull": "None",
+      "max_voltage_or_5v_tolerant": "VGS ±12V abs max",
+      "unconnected_action": "see_note",
+      "power_domain": "",
+      "default_state": "High-Z capacitive input",
+      "function": "Gate terminal (control input). Located on the 2-lead edge (left lead in Top View, adjacent to the Pin 1 dot).",
+      "schematic_note": "Never leave Gate floating; add a pull-down resistor (e.g., 10kΩ–100kΩ to Source) if driven by a Hi-Z MCU GPIO during reset. Keep VGS strictly within ±12V; RDS(ON) is specified down to VGS=2.5V (max 48mΩ) and rises sharply below 2.5V (p.3 Fig. 5)."
+    },
+    {
+      "source_page": 1,
+      "source_location": "p.1 SOT23 Top View / Bottom View & Schematic Symbol",
+      "pin_number": "2",
+      "pin_name": "S",
+      "io_type": "Passive",
+      "driver_type": "",
+      "internal_pull": "",
+      "max_voltage_or_5v_tolerant": "Reference terminal (VDS max 30V, VGS ±12V)",
+      "unconnected_action": "",
+      "power_domain": "",
+      "default_state": "",
+      "function": "Source terminal. Located on the 2-lead edge (right lead in Top View). Internally tied to substrate and body diode Anode.",
+      "schematic_note": "For low-side Boost switching (e-paper Boost switch), connect Source to Power GND (or current-sense resistor to PGND). Internal body diode conducts from Source (Anode) to Drain (Cathode), VSD typ 0.7V / max 1V @ IS=1A, IS max 2A."
+    },
+    {
+      "source_page": 1,
+      "source_location": "p.1 SOT23 Top View / Bottom View & Schematic Symbol",
+      "pin_number": "3",
+      "pin_name": "D",
+      "io_type": "Passive",
+      "driver_type": "",
+      "internal_pull": "",
+      "max_voltage_or_5v_tolerant": "VDS max 30V",
+      "unconnected_action": "",
+      "power_domain": "",
+      "default_state": "",
+      "function": "Drain terminal. Single centered lead on the opposite edge in Top View. Internally tied to body diode Cathode.",
+      "schematic_note": "High-current switched node (ID max 5.7A @ TA=25°C, 4.7A @ TA=70°C, IDM 30A pulsed). Ensure inductive Boost switching overshoot/ringing on Drain stays strictly below 30V."
+    }
+  ],
+  "missing_source_data": [
+    {
+      "field": "marking_code",
+      "reason": "The 5-page AOS AO3400A Rev 3 (Dec 2011) datasheet does not specify an alphanumeric top-marking code (p.1 Top View 3D drawing shows only the AOS logo and Pin 1 index dot).",
+      "checked_pages": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    }
+  ],
+  "source_conflicts": [],
+  "notes": [
+    {
+      "source_page": 1,
+      "source_location": "p.1 SOT23 Top View / Bottom View",
+      "text": "The p.1 SOT23 3D drawing labels leads directly as G, S, D with a white Pin 1 dot adjacent to G rather than printing numerals 1/2/3; standard JEDEC SOT-23 numbering assigns Pin 1=G (dot side), Pin 2=S, Pin 3=D. Confirm pin mapping against EasyEDA Pro C20917 symbol and footprint."
+    }
+  ]
+}

@@ -1,0 +1,614 @@
+{
+  "base": {
+    "absolute_max": {
+      "TPmax": [
+        {
+          "condition": "Lead soldering for 10 seconds",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 15,
+            "section": "\u00a73.1 Table 5 Absolute Maximum Ratings (printed p.14)"
+          },
+          "max": 260,
+          "min": null,
+          "notes": null,
+          "typ": null,
+          "unit": "\u00b0C"
+        }
+      ],
+      "TSTG": [
+        {
+          "condition": null,
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 15,
+            "section": "\u00a73.1 Table 5 Absolute Maximum Ratings (printed p.14)"
+          },
+          "max": 125,
+          "min": -40,
+          "notes": null,
+          "typ": null,
+          "unit": "\u00b0C"
+        }
+      ],
+      "VDDIO_max": [
+        {
+          "condition": null,
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 15,
+            "section": "\u00a73.1 Table 5 Absolute Maximum Ratings (printed p.14)"
+          },
+          "max": 3.6,
+          "min": -0.3,
+          "notes": null,
+          "typ": null,
+          "unit": "V"
+        }
+      ],
+      "VDD_max": [
+        {
+          "condition": null,
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 15,
+            "section": "\u00a73.1 Table 5 Absolute Maximum Ratings (printed p.14)"
+          },
+          "max": 3.6,
+          "min": -0.3,
+          "notes": null,
+          "typ": null,
+          "unit": "V"
+        }
+      ]
+    },
+    "compliance": [],
+    "description": "QMI8658C integrates a 3-axis gyro, 3-axis accelerometer and motion co-processor (PDF p.2).",
+    "esd": {
+      "CDM": [
+        {
+          "condition": "JESD22-C101",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 15,
+            "section": "\u00a73.1 Table 5 Absolute Maximum Ratings (printed p.14)"
+          },
+          "max": 500,
+          "min": -500,
+          "notes": null,
+          "typ": null,
+          "unit": "V"
+        }
+      ],
+      "HBM": [
+        {
+          "condition": "JES001-2014",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 15,
+            "section": "\u00a73.1 Table 5 Absolute Maximum Ratings (printed p.14)"
+          },
+          "max": 2000,
+          "min": -2000,
+          "notes": null,
+          "typ": null,
+          "unit": "V"
+        }
+      ]
+    },
+    "family": "MEMS 6-axis inertial measurement unit",
+    "moisture_sensitivity": {
+      "evidence": {
+        "confidence": "high",
+        "method": "table",
+        "page": 87,
+        "section": "\u00a717.2 Fig. 39 and \u00a717.3 Storage Specifications (printed p.86)"
+      },
+      "msl": 3,
+      "peak_reflow_c": 260
+    },
+    "package": {
+      "body_mm": {
+        "height": 0.86,
+        "length": 3.0,
+        "width": 2.5
+      },
+      "code": "LGA14",
+      "evidence": {
+        "confidence": "high",
+        "method": "curve",
+        "page": 86,
+        "section": "\u00a717.1 Fig. 38 Package Drawing (printed p.85)"
+      },
+      "pin_count": 14,
+      "pitch_mm": 0.5,
+      "thermal_pad": false
+    },
+    "pin_relationships": [],
+    "pinout": [
+      {
+        "alt_functions": [
+          {
+            "name": "SDO",
+            "peripheral": "spi",
+            "role": "data output in 4-wire mode"
+          },
+          {
+            "name": "SA0",
+            "peripheral": "i2c/i3c",
+            "role": "address select"
+          }
+        ],
+        "description": "4-wire SPI output or I\u00b2C/I3C address select",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 12,
+          "section": "\u00a71.6 Table 3 Pin Definitions (printed p.11)"
+        },
+        "is_5v_tolerant": null,
+        "name": "SDO/SA0",
+        "notes": "SA0 low selects 7-bit address 0x6B; high or floating selects 0x6A. Internal 2 M\u03a9 pull-up active only during reset/address detection and then disabled. In 3-wire SPI leave floating. PDF pp.10, 12 and 84 \u00a716.3.1 (printed p.83).",
+        "numbers": [
+          "1"
+        ],
+        "power_domain": "VDDIO",
+        "recommended": [
+          {
+            "condition": "Digital inputs referenced to VDDIO",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 15,
+              "section": "\u00a73.2 Table 6 Recommended Operating Conditions (printed p.14)"
+            },
+            "max": null,
+            "min": null,
+            "notes": "VIL \u2264 0.3\u00d7VDDIO; 0.7\u00d7VDDIO \u2264 VIH \u2264 VDDIO+0.3 V.",
+            "typ": null,
+            "unit": "V"
+          }
+        ],
+        "subtype": "mode_dependent",
+        "type": "bidirectional"
+      },
+      {
+        "alt_functions": [],
+        "description": "Reserved signal",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 12,
+          "section": "\u00a71.6 Table 3 Pin Definitions (printed p.11)"
+        },
+        "is_5v_tolerant": null,
+        "name": "SDx",
+        "notes": "May use high, low, or float with enabled 2 M\u03a9 internal pull-up (default). PDF p.10 \u00a71.5.",
+        "numbers": [
+          "2"
+        ],
+        "power_domain": "VDDIO",
+        "recommended": null,
+        "subtype": "reserved",
+        "type": "bidirectional"
+      },
+      {
+        "alt_functions": [],
+        "description": "Reserved signal",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 12,
+          "section": "\u00a71.6 Table 3 Pin Definitions (printed p.11)"
+        },
+        "is_5v_tolerant": null,
+        "name": "SCx",
+        "notes": "May use high, low, or float with enabled 2 M\u03a9 internal pull-up (default). PDF p.10 \u00a71.5.",
+        "numbers": [
+          "3"
+        ],
+        "power_domain": "VDDIO",
+        "recommended": null,
+        "subtype": "reserved",
+        "type": "bidirectional"
+      },
+      {
+        "alt_functions": [],
+        "description": "Programmable interrupt 1",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 12,
+          "section": "\u00a71.6 Table 3 Pin Definitions (printed p.11)"
+        },
+        "is_5v_tolerant": null,
+        "name": "INT1",
+        "notes": null,
+        "numbers": [
+          "4"
+        ],
+        "power_domain": "VDDIO",
+        "recommended": null,
+        "subtype": "interrupt",
+        "type": "output"
+      },
+      {
+        "alt_functions": [],
+        "description": "I/O supply",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 12,
+          "section": "\u00a71.6 Table 3 Pin Definitions (printed p.11)"
+        },
+        "is_5v_tolerant": null,
+        "name": "VDDIO",
+        "notes": "100 nF Cp1 to GND per PDF p.13 \u00a71.7 Table 4, Fig. 9. If using separate supplies, bring VDDIO up no later than VDD (threshold timing in PDF p.17 \u00a73.3.3 Fig. 12).",
+        "numbers": [
+          "5"
+        ],
+        "power_domain": "VDDIO",
+        "recommended": null,
+        "subtype": null,
+        "type": "power_in"
+      },
+      {
+        "alt_functions": [],
+        "description": "0 V ground supply reference",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 12,
+          "section": "\u00a71.6 Table 3 Pin Definitions (printed p.11)"
+        },
+        "is_5v_tolerant": null,
+        "name": "GND",
+        "notes": null,
+        "numbers": [
+          "6",
+          "7"
+        ],
+        "power_domain": null,
+        "recommended": null,
+        "subtype": null,
+        "type": "power_in"
+      },
+      {
+        "alt_functions": [],
+        "description": "Core supply",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 12,
+          "section": "\u00a71.6 Table 3 Pin Definitions (printed p.11)"
+        },
+        "is_5v_tolerant": null,
+        "name": "VDD",
+        "notes": "100 nF Cp2 to GND per PDF p.13 \u00a71.7 Table 4, Fig. 9. POR ~1.1 V, startup delay ~200 \u00b5s, initialization ~15 ms without writes (PDF p.16 \u00a73.3.1).",
+        "numbers": [
+          "8"
+        ],
+        "power_domain": "VDD",
+        "recommended": null,
+        "subtype": null,
+        "type": "power_in"
+      },
+      {
+        "alt_functions": [
+          {
+            "name": "DRDY",
+            "peripheral": "sensor",
+            "role": "data ready"
+          }
+        ],
+        "description": "Programmable interrupt 2 or data ready",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 12,
+          "section": "\u00a71.6 Table 3 Pin Definitions (printed p.11)"
+        },
+        "is_5v_tolerant": null,
+        "name": "INT2",
+        "notes": null,
+        "numbers": [
+          "9"
+        ],
+        "power_domain": "VDDIO",
+        "recommended": null,
+        "subtype": "interrupt",
+        "type": "output"
+      },
+      {
+        "alt_functions": [],
+        "description": "Reserved pin",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 12,
+          "section": "\u00a71.6 Table 3 Pin Definitions (printed p.11)"
+        },
+        "is_5v_tolerant": null,
+        "name": "RESV",
+        "notes": "Prefer tie to VDDIO or logic high; never tie low. Floating with default 2 M\u03a9 pull-up enabled is allowed by Table 3 but may cause leakage per PDF p.10 \u00a71.5. A firm VDDIO tie disables pin 11 output.",
+        "numbers": [
+          "10"
+        ],
+        "power_domain": "VDDIO",
+        "recommended": null,
+        "subtype": "reserved",
+        "type": "bidirectional"
+      },
+      {
+        "alt_functions": [],
+        "description": "Reserved pin, default output per application section",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 12,
+          "section": "\u00a71.6 Table 3 Pin Definitions (printed p.11)"
+        },
+        "is_5v_tolerant": null,
+        "name": "RESV-NC",
+        "notes": "Leave floating by default. Only tie high or low if pin 10 is firmly driven high to disable pin 11 output. PDF p.10 \u00a71.5; Table 3 lists I and refers to \u00a71.5.",
+        "numbers": [
+          "11"
+        ],
+        "power_domain": "VDDIO",
+        "recommended": null,
+        "subtype": "reserved",
+        "type": "unspecified"
+      },
+      {
+        "alt_functions": [
+          {
+            "name": "CS",
+            "peripheral": "spi",
+            "role": "chip select"
+          }
+        ],
+        "description": "Host interface mode select / SPI chip select",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 12,
+          "section": "\u00a71.6 Table 3 Pin Definitions (printed p.11)"
+        },
+        "is_5v_tolerant": null,
+        "name": "CS",
+        "notes": "High enables I\u00b2C/I3C and idles SPI; low selects SPI. Default 2 M\u03a9 internal pull-up, configurable by CTRL9 (PDF pp.10, 12).",
+        "numbers": [
+          "12"
+        ],
+        "power_domain": "VDDIO",
+        "recommended": [
+          {
+            "condition": "Digital inputs referenced to VDDIO",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 15,
+              "section": "\u00a73.2 Table 6 Recommended Operating Conditions (printed p.14)"
+            },
+            "max": null,
+            "min": null,
+            "notes": "VIL \u2264 0.3\u00d7VDDIO; 0.7\u00d7VDDIO \u2264 VIH \u2264 VDDIO+0.3 V.",
+            "typ": null,
+            "unit": "V"
+          }
+        ],
+        "subtype": "chip_select",
+        "type": "input"
+      },
+      {
+        "alt_functions": [
+          {
+            "name": "SCL",
+            "peripheral": "i2c/i3c",
+            "role": "clock"
+          },
+          {
+            "name": "SPC",
+            "peripheral": "spi",
+            "role": "serial clock"
+          }
+        ],
+        "description": "I\u00b2C/I3C clock or SPI serial clock",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 10,
+          "section": "\u00a71.5 App Diagrams, Fig. 6 and Table 2 Pin Name Map (printed p.9)"
+        },
+        "is_5v_tolerant": null,
+        "name": "SCL",
+        "notes": "PDF p.10 Table 2 maps SCL to clock; p.12 Table 3 text incorrectly repeats SDA. For I\u00b2C only, external pull-up 2\u201310 k\u03a9 to VDDIO (PDF p.13 Table 4/Fig. 9). I\u00b2C SCL max 400 kHz per PDF p.84 Table 43.",
+        "numbers": [
+          "13"
+        ],
+        "power_domain": "VDDIO",
+        "recommended": [
+          {
+            "condition": "Digital inputs referenced to VDDIO",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 15,
+              "section": "\u00a73.2 Table 6 Recommended Operating Conditions (printed p.14)"
+            },
+            "max": null,
+            "min": null,
+            "notes": "VIL \u2264 0.3\u00d7VDDIO; 0.7\u00d7VDDIO \u2264 VIH \u2264 VDDIO+0.3 V.",
+            "typ": null,
+            "unit": "V"
+          }
+        ],
+        "subtype": "clock",
+        "type": "bidirectional"
+      },
+      {
+        "alt_functions": [
+          {
+            "name": "SDA",
+            "peripheral": "i2c/i3c",
+            "role": "data"
+          },
+          {
+            "name": "SDI",
+            "peripheral": "spi",
+            "role": "4-wire input"
+          },
+          {
+            "name": "SDIO",
+            "peripheral": "spi",
+            "role": "3-wire data I/O"
+          }
+        ],
+        "description": "I\u00b2C/I3C data, 4-wire SPI input, or 3-wire SPI data I/O",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 12,
+          "section": "\u00a71.6 Table 3 Pin Definitions (printed p.11)"
+        },
+        "is_5v_tolerant": null,
+        "name": "SDA",
+        "notes": "For I\u00b2C only, external pull-up 2\u201310 k\u03a9 to VDDIO (PDF p.13 Table 4/Fig. 9). Default 2 M\u03a9 configurable internal pull-up (PDF pp.10, 12).",
+        "numbers": [
+          "14"
+        ],
+        "power_domain": "VDDIO",
+        "recommended": [
+          {
+            "condition": "Digital inputs referenced to VDDIO",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 15,
+              "section": "\u00a73.2 Table 6 Recommended Operating Conditions (printed p.14)"
+            },
+            "max": null,
+            "min": null,
+            "notes": "VIL \u2264 0.3\u00d7VDDIO; 0.7\u00d7VDDIO \u2264 VIH \u2264 VDDIO+0.3 V.",
+            "typ": null,
+            "unit": "V"
+          }
+        ],
+        "subtype": "data",
+        "type": "bidirectional"
+      }
+    ],
+    "recommended_operating": {
+      "TA": [
+        {
+          "condition": null,
+          "evidence": {
+            "confidence": "high",
+            "method": "prose",
+            "page": 2,
+            "section": "Features (printed p.1)"
+          },
+          "max": 85,
+          "min": -40,
+          "notes": null,
+          "typ": null,
+          "unit": "\u00b0C"
+        }
+      ],
+      "VDD": [
+        {
+          "condition": null,
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 15,
+            "section": "\u00a73.2 Table 6 Recommended Operating Conditions (printed p.14)"
+          },
+          "max": 3.6,
+          "min": 1.71,
+          "notes": null,
+          "typ": 1.8,
+          "unit": "V"
+        }
+      ],
+      "VDDIO": [
+        {
+          "condition": null,
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 15,
+            "section": "\u00a73.2 Table 6 Recommended Operating Conditions (printed p.14)"
+          },
+          "max": 3.6,
+          "min": 1.71,
+          "notes": null,
+          "typ": 1.8,
+          "unit": "V"
+        }
+      ],
+      "VDD_VDDIO_slew_rate": [
+        {
+          "condition": "Ramp from POR threshold (~1.1 V) to minimum operating voltage (1.71 V)",
+          "evidence": {
+            "confidence": "high",
+            "method": "prose",
+            "page": 16,
+            "section": "\u00a73.3.2 and Fig. 11; \u00a73.3.3 and Fig. 12 continued on PDF p.17 (printed p.16)"
+          },
+          "max": null,
+          "min": 95,
+          "notes": "Source specifies slew rate strictly greater than 95 V/s, for a single line or separately driven supplies. With separate supplies VDDIO must cross POR threshold no later than VDD.",
+          "typ": null,
+          "unit": "V/s"
+        }
+      ],
+      "VPOR_RLS": [
+        {
+          "condition": null,
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 15,
+            "section": "\u00a73.2 Table 6 Recommended Operating Conditions (printed p.14)"
+          },
+          "max": null,
+          "min": null,
+          "notes": null,
+          "typ": 1.1,
+          "unit": "V"
+        }
+      ]
+    },
+    "thermal": null
+  },
+  "categories": [],
+  "extraction": {
+    "extracted_at": "2026-12-08T09:40:26Z",
+    "extractor_schema_version": "1.0",
+    "extractor_scout": null,
+    "plan_ref": "QMI8658C.plan.json",
+    "quality_score": 62
+  },
+  "schema_version": {
+    "base": "1.0",
+    "categories": {}
+  },
+  "source": {
+    "datasheet_date": "2022-06-20",
+    "datasheet_revision": "A",
+    "family_ref": null,
+    "local_path": "U5_QMI8658C_C2842151.pdf",
+    "manufacturer": "QST Corporation",
+    "mpn": "QMI8658C",
+    "page_count": 88,
+    "sha256": "sha256:9887d8827b1769dff31ad5d5c0c4672458d593af5309aa0ed183d38440f7defd",
+    "source_url": "https://www.qstcorp.com/"
+  }
+}

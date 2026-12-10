@@ -1,0 +1,85 @@
+{
+  "schema_version": "3.0",
+  "figures": [
+    {
+      "figure_id": "fig_01",
+      "file_name": "figures/fig_01_p03.png",
+      "source_page": 3,
+      "figure_type": "typical_application",
+      "title": "Typical Application Circuit (5V Li-Ion Charger with NTC & Dual LEDs)",
+      "summary": "Primary 5V single-cell Li-ion charger schematic showing VCC/CE connected to 5V (with optional dashed 0.4Ω series thermal resistor), 10µF input and BAT capacitors, R_PROG on Pin 2, R1/R2/NTC divider on TEMP Pin 1, and Red/Green status LEDs with 1kΩ resistors on /CHRG (Pin 7) and /STDBY (Pin 6).",
+      "key_observations": [
+        "Pin 4 (VCC) and Pin 8 (CE) tied together to 5V input after optional 0.4Ω power dissipation resistor.",
+        "10µF bypass capacitors on both VCC (Pin 4) and BAT (Pin 5) to GND.",
+        "Active-low open-drain /CHRG (Pin 7) drives Red LED via 1kΩ; /STDBY (Pin 6) drives Green LED via 1kΩ.",
+        "TEMP (Pin 1) connects to R1/R2/NTC resistor divider; PROG (Pin 2) connects to R_PROG to GND."
+      ]
+    },
+    {
+      "figure_id": "fig_02",
+      "file_name": "figures/fig_02_p03.png",
+      "source_page": 3,
+      "figure_type": "pinout_diagram",
+      "title": "ESOP-8 Pinout Diagram & Ordering Info (TP4056-42-ESOP8)",
+      "summary": "Top-view pinout diagram, top laser marking, physical bottom-pad photo, and ordering code TP4056-42-ESOP8 for the 8-pin ESOP package with bottom exposed thermal pad.",
+      "key_observations": [
+        "Top view with circular Pin 1 index dot at upper-left corner; laser marking 'TP4056' / 'XXXX' + Top Power logo.",
+        "Left side top-to-bottom: 1=TEMP, 2=PROG, 3=GND, 4=Vcc; Right side bottom-to-top: 5=BAT, 6=/STDBY, 7=/CHRG, 8=CE.",
+        "Physical photograph confirms large exposed metal thermal pad on package underside."
+      ]
+    },
+    {
+      "figure_id": "fig_03",
+      "file_name": "figures/fig_03_p07.png",
+      "source_page": 7,
+      "figure_type": "block_diagram",
+      "title": "TP4056 Internal Functional Block Diagram",
+      "summary": "Internal architecture showing 1200:1 current-mirror PMOSFET pass stage, 1.22V reference, voltage/current/thermal (145°C) regulation amplifiers, 45%/80% VIN TEMP window comparators, CE Schmitt trigger, 2.9V trickle comparator, and open-drain NMOS drivers for /CHRG and /STDBY.",
+      "key_observations": [
+        "Confirms ESOP-8 pin numbers: 1=TEMP, 2=PROG, 3=GND, 4=VCC, 5=BAT, 6=/STDBY, 7=/CHRG, 8=CE.",
+        "Internal 1V and 0.1V reference taps regulate PROG voltage in CC and trickle modes respectively.",
+        "CE Pin 8 enters an internal Schmitt trigger; /CHRG and /STDBY are open-drain N-MOSFETs."
+      ]
+    },
+    {
+      "figure_id": "fig_04",
+      "file_name": "figures/fig_04_p10.png",
+      "source_page": 10,
+      "figure_type": "other",
+      "title": "Typical Charge Cycle State Diagram (Fig. 1)",
+      "summary": "Finite-state transition diagram across Shutdown, Precharge (Trickle), Constant Current (CC), Constant Voltage (CV), and Charge Termination states with /CHRG and /STDBY output levels.",
+      "key_observations": [
+        "Shutdown (V_DD < V_UVLO or V_DD < V_BAT): /CHRG=Hi-Z, /STDBY=Hi-Z.",
+        "Precharge (V_BAT < 2.9V, I=1/10 I_BAT), CC (V_BAT > 2.9V, I=I_BAT), CV (V_BAT=4.2V): /CHRG=Strong Pull-Down, /STDBY=Hi-Z.",
+        "Charge Termination (I < 1/10 I_BAT): /CHRG=Hi-Z, /STDBY=Strong Pull-Down; re-enters CC when V_BAT < 4.05V."
+      ]
+    },
+    {
+      "figure_id": "fig_05",
+      "file_name": "figures/fig_05_p13.png",
+      "source_page": 13,
+      "figure_type": "mechanical_outline",
+      "title": "ESOP-8 Package Mechanical Outline & Dimensions (with Exposed Thermal Pad)",
+      "summary": "ESOP-8 multi-view mechanical package outline drawing and complete millimeter/inch dimension table including bottom exposed thermal pad dimensions D1 and E2.",
+      "key_observations": [
+        "Body D=4.700–5.100 mm, E=3.800–4.000 mm, overall lead span E1=5.800–6.200 mm, max height A=1.750 mm.",
+        "Lead pitch e=1.270 mm (BSC), lead width b=0.330–0.510 mm, foot length L=0.400–1.270 mm.",
+        "Exposed thermal pad shown in dashed lines: D1=3.202–3.402 mm × E2=2.313–2.513 mm."
+      ]
+    },
+    {
+      "figure_id": "fig_06",
+      "file_name": "figures/fig_06_p15.png",
+      "source_page": 15,
+      "figure_type": "typical_application",
+      "title": "Typical Application Variants (No-NTC, No-LED, Dual-Input, Thermal Resistor)",
+      "summary": "Four practical application configurations illustrating how to tie TEMP, /STDBY, and /CHRG to GND when unused, how to OR USB and 5V wall adapter inputs with a PMOS+Schottky diode, and how to insert a 0.4Ω thermal dissipation resistor.",
+      "key_observations": [
+        "Top-left: Single Red LED on /CHRG; unused TEMP (Pin 1) and /STDBY (Pin 6) tied directly to GND.",
+        "Top-right: No LEDs, no NTC; unused TEMP (Pin 1), /STDBY (Pin 6), and /CHRG (Pin 7) all tied directly to GND.",
+        "Bottom-left: Dual-source USB + 5V wall adapter input switching via P-MOSFET M1 + Schottky diode D1 + 10kΩ gate pull-down.",
+        "Bottom-right: Dual-LED charger with TEMP=GND and 0.4Ω series thermal dissipation resistor before VCC."
+      ]
+    }
+  ]
+}

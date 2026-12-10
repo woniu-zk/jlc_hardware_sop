@@ -1,0 +1,43 @@
+{
+  "schema_version": "3.0",
+  "figures": [
+    {
+      "figure_id": "fig_01",
+      "file_name": "figures/fig_01_p01.png",
+      "source_page": 1,
+      "figure_type": "pinout_diagram",
+      "title": "SOT23-6 Pinning Information and Internal Equivalent Circuit",
+      "summary": "Top-view SOT-23-6 pinout and internal steering-diode/TVS zener schematic showing Pin 1/6 (I/O1), Pin 2 (GND), Pin 3/4 (I/O2), and Pin 5 (VBUS) with Pin 1 dot at bottom-left.",
+      "key_observations": [
+        "Pin 1 and Pin 6 are internally connected together (I/O1); Pin 3 and Pin 4 are internally connected together (I/O2).",
+        "Internal TVS zener diode cathode connects to Pin 5 (VBUS) and anode connects to Pin 2 (GND), making the package strictly polarized.",
+        "Pin 1 index dot is located at bottom-left corner next to Pin 1."
+      ]
+    },
+    {
+      "figure_id": "fig_02",
+      "file_name": "figures/fig_02_p05.png",
+      "source_page": 5,
+      "figure_type": "mechanical_outline",
+      "title": "SOT-23-6 Package Outline Dimensions",
+      "summary": "Top, side, and end mechanical outline views plus full millimeter dimension table (A, A1, A2, b, c, D, E1, E, e, e1, L, θ) for SOT-23-6.",
+      "key_observations": [
+        "Body D = 2.820–3.020 mm, E1 = 1.500–1.700 mm, overall lead span E = 2.650–2.950 mm, total height A = 1.050–1.250 mm.",
+        "Lead pitch e = 0.950 mm BSC; lead width b = 0.300–0.500 mm; foot length L = 0.300–0.600 mm.",
+        "No recommended PCB land pattern is provided on this page or elsewhere in the datasheet."
+      ]
+    },
+    {
+      "figure_id": "fig_03",
+      "file_name": "figures/fig_03_p06.png",
+      "source_page": 6,
+      "figure_type": "other",
+      "title": "SOT23-6 Top Marking Diagram (UL26)",
+      "summary": "Top-view package marking illustration confirming 'UL26' / 'UMW yww' (batch code) and Pin 1 dot position at bottom-left.",
+      "key_observations": [
+        "Top marking reads 'UL26' above 'UMW yww' (yww = Batch Code).",
+        "Pin 1 dot sits at the bottom-left corner, consistent with the p.1 top-view pinning diagram."
+      ]
+    }
+  ]
+}

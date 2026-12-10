@@ -1,0 +1,180 @@
+{
+  "schema_version": "3.0",
+  "part_number": "USBLC6-2SC6",
+  "package_or_connector_type": "SOT-23-6 (SOT23-6)",
+  "is_polarized": true,
+  "pinout_view": "top_view",
+  "land_pattern_view": "unspecified",
+  "pin1_location_and_order": "Top view with Pin 1 index dot at bottom-left: bottom row left-to-right = Pin 1 (I/O1), Pin 2 (GND), Pin 3 (I/O2); top row right-to-left = Pin 4 (I/O2), Pin 5 (VBUS), Pin 6 (I/O1) (counter-clockwise, p.1 §4 & p.6 §9).",
+  "pin1_and_polarity_marking": "Top marking 'UL26' on line 1, 'UMW yww' (yww = Batch Code) on line 2, with Pin 1 dot at bottom-left corner next to Pin 1 (p.6 §9).",
+  "pitch_mm": "0.950",
+  "body_size_mm": "2.820-3.020 x 1.500-1.700 (lead span E: 2.650-2.950)",
+  "max_height_mm": "1.250",
+  "mating_connector_recommendation": "",
+  "dimensions": [
+    {
+      "source_page": 5,
+      "source_location": "p.5 §8 SOT-23-6 Package Outline Dimensions",
+      "feature": "A (Total Package Height)",
+      "min_val": "1.050",
+      "max_val": "1.250",
+      "unit": "mm"
+    },
+    {
+      "source_page": 5,
+      "source_location": "p.5 §8 SOT-23-6 Package Outline Dimensions",
+      "feature": "A1 (Seating Plane Standoff)",
+      "min_val": "0.000",
+      "max_val": "0.100",
+      "unit": "mm"
+    },
+    {
+      "source_page": 5,
+      "source_location": "p.5 §8 SOT-23-6 Package Outline Dimensions",
+      "feature": "A2 (Molded Body Thickness)",
+      "min_val": "1.050",
+      "max_val": "1.150",
+      "unit": "mm"
+    },
+    {
+      "source_page": 5,
+      "source_location": "p.5 §8 SOT-23-6 Package Outline Dimensions",
+      "feature": "b (Lead Width)",
+      "min_val": "0.300",
+      "max_val": "0.500",
+      "unit": "mm"
+    },
+    {
+      "source_page": 5,
+      "source_location": "p.5 §8 SOT-23-6 Package Outline Dimensions",
+      "feature": "c (Lead Thickness)",
+      "min_val": "0.100",
+      "max_val": "0.200",
+      "unit": "mm"
+    },
+    {
+      "source_page": 5,
+      "source_location": "p.5 §8 SOT-23-6 Package Outline Dimensions",
+      "feature": "D (Body Length)",
+      "min_val": "2.820",
+      "max_val": "3.020",
+      "unit": "mm"
+    },
+    {
+      "source_page": 5,
+      "source_location": "p.5 §8 SOT-23-6 Package Outline Dimensions",
+      "feature": "E1 (Body Width)",
+      "min_val": "1.500",
+      "max_val": "1.700",
+      "unit": "mm"
+    },
+    {
+      "source_page": 5,
+      "source_location": "p.5 §8 SOT-23-6 Package Outline Dimensions",
+      "feature": "E (Overall Lead Tip-to-Tip Span)",
+      "min_val": "2.650",
+      "max_val": "2.950",
+      "unit": "mm"
+    },
+    {
+      "source_page": 5,
+      "source_location": "p.5 §8 SOT-23-6 Package Outline Dimensions",
+      "feature": "e (Lead Pitch)",
+      "nominal": "0.950",
+      "tolerance": "BSC",
+      "unit": "mm"
+    },
+    {
+      "source_page": 5,
+      "source_location": "p.5 §8 SOT-23-6 Package Outline Dimensions",
+      "feature": "e1 (Outer Lead Center-to-Center Span)",
+      "min_val": "1.800",
+      "max_val": "2.000",
+      "unit": "mm"
+    },
+    {
+      "source_page": 5,
+      "source_location": "p.5 §8 SOT-23-6 Package Outline Dimensions",
+      "feature": "L (Lead Foot Length)",
+      "min_val": "0.300",
+      "max_val": "0.600",
+      "unit": "mm"
+    },
+    {
+      "source_page": 5,
+      "source_location": "p.5 §8 SOT-23-6 Package Outline Dimensions",
+      "feature": "θ (Lead Foot Angle)",
+      "min_val": "0",
+      "max_val": "8",
+      "unit": "°"
+    }
+  ],
+  "pcb_cutouts_and_holes": [],
+  "land_pattern_and_pad_notes": [],
+  "stencil_and_solder_mask_notes": [],
+  "thermal_and_via_requirements": [],
+  "high_speed_or_impedance_rules": [
+    {
+      "source_page": 1,
+      "source_location": "p.1 §4 Pinning information",
+      "text": "Flow-through pinout (Pin 1<->Pin 6 = I/O1, Pin 3<->Pin 4 = I/O2) allows USB 2.0 D+/D- 90 Ω differential traces to pass straight across the SOT-23-6 package without stubs."
+    }
+  ],
+  "keepout_and_mechanical_clearance": [],
+  "lceda_footprint_verify_points": [
+    {
+      "source_page": 5,
+      "source_location": "p.5 §8 SOT-23-6 Package Outline Dimensions",
+      "text": "Verify EasyEDA Pro SOT-23-6 footprint matches lead pitch e=0.950 mm BSC, outer span E=2.650-2.950 mm, lead width b=0.300-0.500 mm, and IPC-7351 courtyard/pad extension."
+    },
+    {
+      "source_page": 6,
+      "source_location": "p.6 §9 Ordering information",
+      "text": "Confirm Pin 1 silkscreen dot aligns with Pin 1 (I/O1, bottom-left when 'UL26' marking is upright) so Pin 2 (GND) and Pin 5 (VBUS) are not swapped."
+    }
+  ],
+  "dfm_facts": {
+    "source_page": 1,
+    "source_location": "p.1 §3 Mechanical Characteristics & p.5 §8",
+    "min_via_drill_mm": null,
+    "has_via_in_pad": false,
+    "min_npth_drill_mm": null,
+    "recommended_stencil_um": null,
+    "no_wash_or_ultrasonic_ban": false,
+    "msl_level": "",
+    "board_edge_overhang": false,
+    "antenna_keepout_required": false
+  },
+  "jlc_dfm_alerts": [],
+  "pcb_layout_rules": [
+    {
+      "source_page": 1,
+      "source_location": "p.1 §4 Pinning information",
+      "severity": "MUST",
+      "topic": "ESD Placement & Low-Inductance Grounding",
+      "rule": "Place USBLC6-2SC6 as close as possible to the USB connector pins; connect Pin 2 (GND) directly to the ground plane with short wide trace/via to minimize ESD clamping inductance."
+    },
+    {
+      "source_page": 1,
+      "source_location": "p.1 §4 Pinning information",
+      "severity": "RECOMMENDED",
+      "topic": "Flow-Through USB Differential Routing",
+      "rule": "Route USB D+ and D- straight through Pins 1->6 (I/O1) and Pins 3->4 (I/O2) to avoid stubs and preserve 90 Ω differential impedance."
+    }
+  ],
+  "soldering_and_msl_notes": [
+    {
+      "source_page": 1,
+      "source_location": "p.1 §3 Mechanical Characteristics",
+      "text": "Lead finish: Matte Tin; Pb-Free, Halogen Free, RoHS/WEEE compliant; UL 94V-0 flammability rating."
+    }
+  ],
+  "missing_source_data": [
+    {
+      "field": "pcb_land_pattern",
+      "reason": "Datasheet provides SOT-23-6 package outline dimensions on p.5 but omits a recommended PCB land pattern / solder mask / stencil drawing.",
+      "checked_pages": [1, 5, 6]
+    }
+  ],
+  "source_conflicts": []
+}

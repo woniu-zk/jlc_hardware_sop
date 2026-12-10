@@ -1,0 +1,39 @@
+{
+  "schema_version": "3.0",
+  "status": "verified",
+  "part_number": "AZ27170001",
+  "manufacturer": "TXC Corporation",
+  "designator_hint": "Y1",
+  "designators": [
+    "Y1"
+  ],
+  "lcsc_id": "C409397",
+  "selected_variant": "AZ27170001",
+  "device_class": "passive_crystal",
+  "package_or_connector": "SMD-2520-4P (2.50 × 2.00 × 0.55 mm Max Seam-Sealed Ceramic)",
+  "marking_code": "Line 1: T271 (T = TXC Symbol, 271 = 27.120000 MHz); Line 2: ■ + 1-char Production Control Code + 1-char Date Code + 2-char Lot Code (■ = Pin 1 Index)",
+  "pin_count": 4,
+  "has_exposed_pad": false,
+  "omitted_pins": [],
+  "source_filename": "Y1_AZ27170001_27.12MHz_C409397.pdf",
+  "source_sha256": "2101e09368538523a6e683924133a78440f27230373b9b8eade27304db489c3e",
+  "jlc_capability_version": "2026-Q4",
+  "counts": {
+    "warnings": 0,
+    "conflicts": 0,
+    "jlc_dfm_alerts": 0,
+    "figures": 5
+  },
+  "has_critical_dfm": false,
+  "spec_hashes": {
+    "spec/pins.json": "699572b27d2363666b74ff7f3ec0ce2d229f1183eb3f56cad509cb12cd798a1c",
+    "spec/schematic_spec.json": "c19e131b8c1b300b142f7d1d070145c9c0e4f89768c45f1f6ec7fc9bd0ed00ce",
+    "spec/pcb_spec.json": "bd1a5b84e2c55b553b3bff569f7e4d122b72ca1af777f7b2bc4c1cdc293dd767",
+    "spec/figures.json": "104ce78215e18031f8bc35ef050eb59880012883795188c195f47bd986a34938"
+  },
+  "guide_hashes": {
+    "guides/pins.csv": "d7941e2a34236c5810da38f767a02b54a323d2fa8a739bcae47e9f385fb63263",
+    "guides/schematic_guide.md": "ef863cda08fd0aeff5e1f12f68e877b8e59a615b2e86f31db06e2b2b39ab74c1",
+    "guides/pcb_guide.md": "1ed05eb8034f8f4a5b187f0186d68ac40d675f509bff1d6dd86078fa9b843212"
+  }
+}

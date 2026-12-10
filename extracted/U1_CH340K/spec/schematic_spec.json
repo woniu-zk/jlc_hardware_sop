@@ -1,0 +1,575 @@
+{
+  "schema_version": "3.0",
+  "part_number": "CH340K",
+  "absolute_maximum_ratings": [
+    {
+      "source_page": 5,
+      "source_location": "p.5 §6.1 Absolute Maximum Ratings (CH340C/N/K/E/X/B)",
+      "parameter": "Operating ambient temperature",
+      "symbol": "TA",
+      "min_val": "-20",
+      "max_val": "70",
+      "unit": "°C",
+      "condition": "CH340C/N/K/E/X/B"
+    },
+    {
+      "source_page": 5,
+      "source_location": "p.5 §6.1 Absolute Maximum Ratings",
+      "parameter": "Storage ambient temperature",
+      "symbol": "TS",
+      "min_val": "-55",
+      "max_val": "125",
+      "unit": "°C",
+      "condition": ""
+    },
+    {
+      "source_page": 5,
+      "source_location": "p.5 §6.1 Absolute Maximum Ratings",
+      "parameter": "Supply voltage",
+      "symbol": "VCC",
+      "min_val": "-0.5",
+      "max_val": "6.0",
+      "unit": "V",
+      "condition": "VCC to supply, GND to ground"
+    },
+    {
+      "source_page": 5,
+      "source_location": "p.5 §6.1 Absolute Maximum Ratings",
+      "parameter": "Input or output pin voltage",
+      "symbol": "VIO",
+      "min_val": "-0.5",
+      "max_val": "VCC+0.5",
+      "unit": "V",
+      "condition": ""
+    }
+  ],
+  "power_rails": [
+    {
+      "source_page": 5,
+      "source_location": "p.5 §6.2 5V Electrical Parameters; p.2 §4",
+      "rail_name": "VCC (5V Supply Mode)",
+      "voltage_min": "4.0",
+      "voltage_typ": "5",
+      "voltage_max": "5.3",
+      "abs_max": "6.0",
+      "max_current": "20 mA",
+      "decoupling_requirement": "Connect 0.1µF decoupling capacitor from VCC (Pin 7) to GND close to IC; V3 (Pin 10) MUST NOT connect to VCC and requires its own 0.1µF decoupling capacitor to GND (p.2 §4, p.5 §6.2, p.6 §7.1)."
+    },
+    {
+      "source_page": 5,
+      "source_location": "p.5 §6.3 3.3V Electrical Parameters (CH340C/N/K/E/X/B); p.3 §5.1",
+      "rail_name": "VCC = V3 (3.3V Supply Mode)",
+      "voltage_min": "3.1",
+      "voltage_typ": "3.3",
+      "voltage_max": "3.6",
+      "abs_max": "6.0",
+      "max_current": "12 mA",
+      "decoupling_requirement": "Short V3 (Pin 10) directly to VCC (Pin 7) and connect to external 3.3V supply with 0.1µF decoupling capacitor; connected external circuits must not exceed 3.3V (p.2 §4, p.3 §5.1, p.5 §6.3)."
+    }
+  ],
+  "key_electrical_characteristics": [
+    {
+      "source_page": 5,
+      "source_location": "p.5 §6.2 5V Electrical Parameters",
+      "parameter": "Operating supply current (5V)",
+      "symbol": "ICC",
+      "condition": "TA=25°C, VCC=5V, CH340G/C/N/K/E/X/T/R",
+      "min_val": "",
+      "typ_val": "7",
+      "max_val": "20",
+      "unit": "mA",
+      "notes": ""
+    },
+    {
+      "source_page": 5,
+      "source_location": "p.5 §6.2 5V Electrical Parameters",
+      "parameter": "USB suspend supply current (5V)",
+      "symbol": "ISLP",
+      "condition": "TA=25°C, VCC=5V, CH340G/K/T/R/B",
+      "min_val": "",
+      "typ_val": "0.09",
+      "max_val": "0.2",
+      "unit": "mA",
+      "notes": ""
+    },
+    {
+      "source_page": 5,
+      "source_location": "p.5 §6.2 5V Electrical Parameters",
+      "parameter": "Input low voltage (5V)",
+      "symbol": "VIL",
+      "condition": "TA=25°C, VCC=5V",
+      "min_val": "0",
+      "typ_val": "",
+      "max_val": "0.9",
+      "unit": "V",
+      "notes": "Excludes USB bus pins"
+    },
+    {
+      "source_page": 5,
+      "source_location": "p.5 §6.2 5V Electrical Parameters",
+      "parameter": "Input high voltage (5V)",
+      "symbol": "VIH",
+      "condition": "TA=25°C, VCC=5V",
+      "min_val": "2.3",
+      "typ_val": "",
+      "max_val": "VCC",
+      "unit": "V",
+      "notes": "Excludes USB bus pins"
+    },
+    {
+      "source_page": 5,
+      "source_location": "p.5 §6.2 5V Electrical Parameters",
+      "parameter": "Output low voltage (5V)",
+      "symbol": "VOL",
+      "condition": "TA=25°C, VCC=5V, 6mA sink current",
+      "min_val": "",
+      "typ_val": "",
+      "max_val": "0.5",
+      "unit": "V",
+      "notes": ""
+    },
+    {
+      "source_page": 5,
+      "source_location": "p.5 §6.2 5V Electrical Parameters",
+      "parameter": "Output high voltage (5V)",
+      "symbol": "VOH",
+      "condition": "TA=25°C, VCC=5V, 2mA source (100µA during reset)",
+      "min_val": "VCC-0.6",
+      "typ_val": "",
+      "max_val": "",
+      "unit": "V",
+      "notes": "CH340K TXD/RTS# use ~75kΩ weak pull-up in normal high state (p.9 §7.8)"
+    },
+    {
+      "source_page": 5,
+      "source_location": "p.5 §6.2 5V Electrical Parameters",
+      "parameter": "Input current with internal pull-up (5V)",
+      "symbol": "IUP",
+      "condition": "TA=25°C, VCC=5V",
+      "min_val": "3",
+      "typ_val": "150",
+      "max_val": "300",
+      "unit": "µA",
+      "notes": ""
+    },
+    {
+      "source_page": 5,
+      "source_location": "p.5 §6.2 5V Electrical Parameters",
+      "parameter": "Input current with internal pull-down (5V)",
+      "symbol": "IDN",
+      "condition": "TA=25°C, VCC=5V",
+      "min_val": "-40",
+      "typ_val": "-100",
+      "max_val": "-300",
+      "unit": "µA",
+      "notes": ""
+    },
+    {
+      "source_page": 5,
+      "source_location": "p.5 §6.2 5V Electrical Parameters",
+      "parameter": "Power-on reset threshold voltage (5V)",
+      "symbol": "VR",
+      "condition": "TA=25°C, VCC=5V",
+      "min_val": "2.4",
+      "typ_val": "2.6",
+      "max_val": "2.8",
+      "unit": "V",
+      "notes": ""
+    },
+    {
+      "source_page": 5,
+      "source_location": "p.5 §6.3 3.3V Electrical Parameters",
+      "parameter": "Operating supply current (3.3V)",
+      "symbol": "ICC",
+      "condition": "TA=25°C, VCC=V3=3.3V, CH340G/C/N/K/E/X/T/R",
+      "min_val": "",
+      "typ_val": "4",
+      "max_val": "12",
+      "unit": "mA",
+      "notes": ""
+    },
+    {
+      "source_page": 5,
+      "source_location": "p.5 §6.3 3.3V Electrical Parameters",
+      "parameter": "USB suspend supply current (3.3V)",
+      "symbol": "ISLP",
+      "condition": "TA=25°C, VCC=V3=3.3V, CH340G/K/T/R/B",
+      "min_val": "",
+      "typ_val": "0.08",
+      "max_val": "0.2",
+      "unit": "mA",
+      "notes": ""
+    },
+    {
+      "source_page": 5,
+      "source_location": "p.5 §6.3 3.3V Electrical Parameters",
+      "parameter": "Input low voltage (3.3V)",
+      "symbol": "VIL",
+      "condition": "TA=25°C, VCC=V3=3.3V",
+      "min_val": "0",
+      "typ_val": "",
+      "max_val": "0.8",
+      "unit": "V",
+      "notes": "Excludes USB bus pins"
+    },
+    {
+      "source_page": 5,
+      "source_location": "p.5 §6.3 3.3V Electrical Parameters",
+      "parameter": "Input high voltage (3.3V)",
+      "symbol": "VIH",
+      "condition": "TA=25°C, VCC=V3=3.3V",
+      "min_val": "1.9",
+      "typ_val": "",
+      "max_val": "VCC",
+      "unit": "V",
+      "notes": "Excludes USB bus pins"
+    },
+    {
+      "source_page": 5,
+      "source_location": "p.5 §6.3 3.3V Electrical Parameters",
+      "parameter": "Output low voltage (3.3V)",
+      "symbol": "VOL",
+      "condition": "TA=25°C, VCC=V3=3.3V, 4mA sink current",
+      "min_val": "",
+      "typ_val": "",
+      "max_val": "0.5",
+      "unit": "V",
+      "notes": ""
+    },
+    {
+      "source_page": 5,
+      "source_location": "p.5 §6.3 3.3V Electrical Parameters",
+      "parameter": "Output high voltage (3.3V)",
+      "symbol": "VOH",
+      "condition": "TA=25°C, VCC=V3=3.3V, 2mA source (40µA during reset)",
+      "min_val": "VCC-0.6",
+      "typ_val": "",
+      "max_val": "",
+      "unit": "V",
+      "notes": ""
+    },
+    {
+      "source_page": 5,
+      "source_location": "p.5 §6.3 3.3V Electrical Parameters",
+      "parameter": "Input current with internal pull-up (3.3V)",
+      "symbol": "IUP",
+      "condition": "TA=25°C, VCC=V3=3.3V",
+      "min_val": "3",
+      "typ_val": "70",
+      "max_val": "200",
+      "unit": "µA",
+      "notes": ""
+    },
+    {
+      "source_page": 5,
+      "source_location": "p.5 §6.3 3.3V Electrical Parameters",
+      "parameter": "Input current with internal pull-down (3.3V)",
+      "symbol": "IDN",
+      "condition": "TA=25°C, VCC=V3=3.3V",
+      "min_val": "-30",
+      "typ_val": "-70",
+      "max_val": "-200",
+      "unit": "µA",
+      "notes": ""
+    },
+    {
+      "source_page": 5,
+      "source_location": "p.5 §6.3 3.3V Electrical Parameters",
+      "parameter": "Power-on reset threshold voltage (3.3V)",
+      "symbol": "VR",
+      "condition": "TA=25°C, VCC=V3=3.3V",
+      "min_val": "2.4",
+      "typ_val": "2.6",
+      "max_val": "2.8",
+      "unit": "V",
+      "notes": ""
+    },
+    {
+      "source_page": 6,
+      "source_location": "p.6 §6.4 Timing Parameters",
+      "parameter": "Internal clock error (-5°C to 55°C)",
+      "symbol": "FD",
+      "condition": "TA=-5°C to 55°C, CH340C/N/K/E/X/B (affects baud rate proportionally)",
+      "min_val": "-1.2",
+      "typ_val": "±0.8",
+      "max_val": "+1.2",
+      "unit": "%",
+      "notes": ""
+    },
+    {
+      "source_page": 6,
+      "source_location": "p.6 §6.4 Timing Parameters",
+      "parameter": "Internal clock error (-25°C to 75°C)",
+      "symbol": "FD",
+      "condition": "TA=-25°C to 75°C, CH340C/N/K/E/X/B (affects baud rate proportionally)",
+      "min_val": "-1.8",
+      "typ_val": "±1.0",
+      "max_val": "+1.8",
+      "unit": "%",
+      "notes": ""
+    },
+    {
+      "source_page": 6,
+      "source_location": "p.6 §6.4 Timing Parameters",
+      "parameter": "Power-on reset time",
+      "symbol": "TPR",
+      "condition": "TA=25°C, VCC=5V or 3.3V",
+      "min_val": "20",
+      "typ_val": "35",
+      "max_val": "50",
+      "unit": "ms",
+      "notes": ""
+    },
+    {
+      "source_page": 9,
+      "source_location": "p.9 §7.8 Dual-Supply CH340K Application",
+      "parameter": "Outward current backflow to unpowered MCU",
+      "symbol": "I_backflow_out",
+      "condition": "CH340K powered, MCU unpowered, via RXD/TXD/RTS# internal diodes & weak pull-up",
+      "min_val": "",
+      "typ_val": "",
+      "max_val": "150",
+      "unit": "µA",
+      "notes": "Inward backflow from MCU to unpowered CH340K is completely blocked by built-in diodes."
+    },
+    {
+      "source_page": 9,
+      "source_location": "p.9 §7.8 Dual-Supply CH340K Application",
+      "parameter": "Internal weak pull-up resistance on RXD/TXD/RTS#",
+      "symbol": "R_PU_weak",
+      "condition": "CH340K RXD, TXD, RTS# pins",
+      "min_val": "",
+      "typ_val": "75",
+      "max_val": "",
+      "unit": "kΩ",
+      "notes": "Maintains default/idle high state while limiting outward backflow."
+    }
+  ],
+  "thermal_parameters": [],
+  "design_formulas": [],
+  "power_sequence": [
+    {
+      "source_page": 3,
+      "source_location": "p.3 §5.1; p.6 §6.4",
+      "text": "Internal power-on reset (POR) circuit resets CH340K when VCC crosses VR (2.4-2.8V, typ 2.6V) with reset pulse duration TPR = 20-50ms (typ 35ms)."
+    },
+    {
+      "source_page": 9,
+      "source_location": "p.9 §7.8",
+      "text": "In dual-supply systems (CH340K on USB VBUS, MCU on separate VDD 1.8V-5V), CH340K built-in diodes on RXD/TXD/RTS# prevent inward current backflow when CH340K is unpowered and limit outward leakage to <=150µA when MCU is unpowered."
+    }
+  ],
+  "external_components": [
+    {
+      "source_page": 2,
+      "source_location": "p.2 §4 Pin Table; p.6 §7.1; p.9 §7.8",
+      "ref_or_role": "VCC Decoupling Capacitor (C39 / C44 / C9)",
+      "value_spec": "0.1µF ceramic",
+      "package_and_rating_hint": "0402/0603 X7R/X5R >=10V",
+      "connected_pins": [
+        "VCC",
+        "GND"
+      ],
+      "purpose": "External power supply decoupling for VCC (Pin 7).",
+      "formula_or_selection_rule": "Place as close as possible to Pin 7 (VCC). Add optional 10µF bulk capacitor on USB VBUS rail if bus-powered (p.6 §7.1)."
+    },
+    {
+      "source_page": 2,
+      "source_location": "p.2 §4 Pin Table; p.3 §5.1; p.6 §7.1; p.9 §7.8",
+      "ref_or_role": "V3 Decoupling Capacitor (C38 / C45 / C8)",
+      "value_spec": "0.1µF ceramic (required in 5V mode; short V3 to VCC in 3.3V mode)",
+      "package_and_rating_hint": "0402/0603 X7R/X5R >=10V",
+      "connected_pins": [
+        "V3",
+        "GND"
+      ],
+      "purpose": "Decouples internal 3.3V LDO node when VCC is powered from 5V.",
+      "formula_or_selection_rule": "In 5V mode, connect 0.1µF from V3 (Pin 10) to GND and do NOT tie V3 to VCC. In 3.3V mode, tie V3 directly to VCC (Pin 7)."
+    },
+    {
+      "source_page": 9,
+      "source_location": "p.9 §7.8",
+      "ref_or_role": "MCU RXD Pull-up Resistor (optional, for >120kbps)",
+      "value_spec": "2kΩ-22kΩ to MCU VDD (if MCU RXD lacks internal pull-up)",
+      "package_and_rating_hint": "0402/0603 resistor",
+      "connected_pins": [
+        "TXD"
+      ],
+      "purpose": "Strengthens rising edge on CH340K TXD -> MCU RXD above 120kbps due to CH340K ~75kΩ weak high-level pull-up.",
+      "formula_or_selection_rule": "Required at >120kbps if MCU RXD internal pull-up is not enabled (p.9 §7.8)."
+    },
+    {
+      "source_page": 9,
+      "source_location": "p.8-9 §7.7 & §7.8",
+      "ref_or_role": "Zero-Backflow Isolation Components (D6, D7, Q5, optional)",
+      "value_spec": "Schottky diodes BAS70 / BAT54 / B0520 (D6 on TXD, optional D7 on RTS#); small-capacitance NMOS 2SK3018 / 1012 (Q5 on RXD)",
+      "package_and_rating_hint": "SOT-23 / SOD-323 low-capacitance",
+      "connected_pins": [
+        "TXD",
+        "RXD",
+        "RTS#"
+      ],
+      "purpose": "Eliminates residual <=150µA outward current backflow from powered CH340K to unpowered MCU in dual-supply systems.",
+      "formula_or_selection_rule": "Optional for CH340K (already blocks inward backflow completely). Use only when zero outward backflow to unpowered MCU is required (p.8-9 §7.7-7.8)."
+    },
+    {
+      "source_page": 3,
+      "source_location": "p.3 §5.1",
+      "ref_or_role": "DTR# USB High-Current Config Pull-down (optional)",
+      "value_spec": "4.7kΩ pull-down to GND",
+      "package_and_rating_hint": "0402/0603 resistor",
+      "connected_pins": [
+        "DTR#",
+        "GND"
+      ],
+      "purpose": "Configures CH340K before USB enumeration to request higher bus current via USB configuration descriptor.",
+      "formula_or_selection_rule": "Optional; sampled only before USB configuration completes (p.3 §5.1)."
+    }
+  ],
+  "interfaces": [
+    {
+      "source_page": 2,
+      "source_location": "p.1 §2; p.2 §3 note & §4; p.3 §5.1",
+      "interface_name": "USB 2.0 Full-Speed Device",
+      "signals": [
+        "UD+",
+        "UD-"
+      ],
+      "logic_voltage": "3.3V USB differential (internal LDO from 5V VCC, or external 3.3V VCC=V3)",
+      "max_frequency_or_rate": "12 Mbps (USB 2.0 Full-Speed)",
+      "address_or_id_config": "Default WCH USB VID=1A86H, PID=7523H (CH340K has no internal EEPROM; uses CH341 VCP driver)",
+      "pull_up_down_or_termination": "USB pull-up resistor and USB 2.0 transceiver fully integrated; do NOT add external series resistors on UD+/UD- (p.2 note & §4, p.3 §5.1).",
+      "timing_constraints": [
+        "Automatic USB suspend supported (ISLP typ 0.09mA @5V / 0.08mA @3.3V, p.5 §6.2-6.3)"
+      ]
+    },
+    {
+      "source_page": 4,
+      "source_location": "p.4 §5.4; p.6 §6.4; p.9 §7.8",
+      "interface_name": "Asynchronous UART + MODEM Control",
+      "signals": [
+        "TXD",
+        "RXD",
+        "RTS#",
+        "DTR#",
+        "CTS#"
+      ],
+      "logic_voltage": "VCC (5V or 3.3V); dual-supply MCU VDD 1.8V-5V supported on RXD/TXD/RTS# (p.9 §7.8)",
+      "max_frequency_or_rate": "50 bps to 2 Mbps (for >=1Mbps simplex or >=500kbps duplex WCH recommends CH343 with hardware flow control, p.4 §5.4)",
+      "address_or_id_config": "",
+      "pull_up_down_or_termination": "RXD/TXD/RTS# have built-in anti-backflow diodes and ~75kΩ weak pull-up; CTS# has built-in pull-up; DTR# is push-pull. Enable MCU RXD pull-up or add 2kΩ-22kΩ pull-up for >120kbps (p.9 §7.8).",
+      "timing_constraints": [
+        "1 low start bit, 5/6/7/8 data bits, 1 or 2 high stop bits; odd/even/mark/space parity (p.4 §5.4)",
+        "RX baud rate tolerance ~2%; CH340K TX baud rate error <1.8% (internal clock tolerance ±0.8% typ / ±1.2% max at -5°C~55°C; ±1.0% typ / ±1.8% max at -25°C~75°C, p.4 §5.4 & p.6 §6.4)"
+      ]
+    }
+  ],
+  "strapping_and_boot_pins": [
+    {
+      "source_page": 3,
+      "source_location": "p.3 §5.1",
+      "text": "DTR# (Pin 4) acts as a configuration input before USB enumeration completes: an optional 4.7kΩ pull-down to GND sets a default low level to request higher USB bus power current via the configuration descriptor."
+    },
+    {
+      "source_page": 4,
+      "source_location": "p.4 §5.3; p.9 §7.8",
+      "text": "Unlike CH340X (Pin 6 TNOW) and batch-4xx CH340C (Pin 8 OUT#), CH340K does NOT have the 4.7kΩ open-drain DTR enhanced mode; CH340K has dedicated standard push-pull DTR# (Pin 4) and diode-protected RTS# (Pin 6)."
+    }
+  ],
+  "unused_pin_handling": [
+    {
+      "source_page": 3,
+      "source_location": "p.3 §4 note; p.6 §7.1",
+      "text": "All unused CH340K I/O pins (DTR#, CTS#, RTS#, TXD, RXD) may be left floating (mark with EasyEDA Pro NC X flag)."
+    },
+    {
+      "source_page": 2,
+      "source_location": "p.2 §3 note; p.9 §7.8",
+      "text": "Exposed bottom pad Pin 0 (GND) is optional (connect to GND or leave floating per PCB routing convenience); Pin 3 (GND) MUST be connected to USB GND."
+    }
+  ],
+  "schematic_rules": [
+    {
+      "source_page": 3,
+      "source_location": "p.1 §2; p.2 §3 note; p.3 §5.1; p.6 §7.1",
+      "severity": "MUST",
+      "topic": "No External Crystal",
+      "rule": "CH340K integrates its own internal clock generator and has no XI/XO pins; do NOT place an external 12MHz crystal or oscillation capacitors."
+    },
+    {
+      "source_page": 3,
+      "source_location": "p.2 §4; p.3 §5.1; p.5 §6.2-6.3",
+      "severity": "MUST",
+      "topic": "V3 Pin Power Configuration (5V vs 3.3V)",
+      "rule": "For 5V supply (VCC=4.0-5.3V), connect a 0.1µF decoupling capacitor from V3 (Pin 10) to GND and NEVER short V3 to 5V VCC. For 3.3V supply (VCC=3.1-3.6V), short V3 (Pin 10) directly to VCC (Pin 7) and ensure connected I/O circuits do not exceed 3.3V."
+    },
+    {
+      "source_page": 2,
+      "source_location": "p.2 §3 note & §4 Pin Table; p.3 §5.1",
+      "severity": "MUST",
+      "topic": "USB Differential Lines (No Series Resistors)",
+      "rule": "Connect UD+ (Pin 1) and UD- (Pin 2) directly to USB D+ and D- without external series resistors; USB 2.0 termination and pull-up resistor are fully integrated."
+    },
+    {
+      "source_page": 2,
+      "source_location": "p.2 §3 note; p.9 §7.8",
+      "severity": "MUST",
+      "topic": "Mandatory Pin 3 GND vs Optional Pin 0 Pad",
+      "rule": "Pin 3 (GND) MUST be connected directly to USB bus GND; bottom exposed pad Pin 0 (GND) is optional."
+    },
+    {
+      "source_page": 9,
+      "source_location": "p.9 §7.8",
+      "severity": "WARNING",
+      "topic": "Dual-Supply Anti-Backflow & DTR#/CTS# Caution",
+      "rule": "Only RXD (Pin 9), TXD (Pin 8), and RTS# (Pin 6) have built-in anti-backflow diodes. DTR# (Pin 4, push-pull) and CTS# (Pin 5) lack anti-backflow diodes and should NOT be directly connected to an independently powered MCU without isolation."
+    },
+    {
+      "source_page": 9,
+      "source_location": "p.9 §7.8",
+      "severity": "RECOMMENDED",
+      "topic": "High Baud Rate (>120kbps) Pull-up on MCU RXD",
+      "rule": "Because CH340K TXD uses a ~75kΩ weak pull-up, enable the MCU RXD internal pull-up or add an external 2kΩ-22kΩ pull-up resistor to MCU VDD when operating above 120kbps."
+    }
+  ],
+  "missing_source_data": [
+    {
+      "field": "thermal_parameters",
+      "reason": "Datasheet CH340DS1 (v3D) does not publish thermal resistance parameters (RθJA, RθJC) or maximum junction temperature TJmax for CH340K.",
+      "checked_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    }
+  ],
+  "source_conflicts": [],
+  "cross_check": {
+    "pinout_vs_schematic_status": "passed",
+    "dimensions_vs_drawing_status": "not_applicable_no_source",
+    "units_and_magnitude_status": "passed",
+    "na_reasons": {
+      "dimensions_vs_drawing_status": "Datasheet CH340DS1 (v3D) provides only tabular ESSOP-10 body width (3.9mm / 150mil) and pin pitch (1.00mm / 39mil) on p.2 §3 with no mechanical outline drawing or PCB land pattern drawing across pages 1-10."
+    },
+    "pages_visually_inspected": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "notes": "All 10 pages of CH340DS1 (v3D) visually inspected. Verified CH340K ESSOP-10 11-pin mapping (Pin 0 exposed GND pad + Pins 1-10) consistently across p.1 §3 pinout diagram, p.2-3 §4 pin table, p.8 §7.7, and p.9 §7.8 schematics. Verified 5V/3.3V electrical parameters on p.5 and timing parameters on p.6 specifically for CH340K. Confirmed absence of mechanical outline drawing and PCB land pattern across all 10 pages."
+  }
+}

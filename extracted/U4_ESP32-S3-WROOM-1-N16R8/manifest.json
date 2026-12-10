@@ -1,0 +1,39 @@
+{
+  "schema_version": "3.0",
+  "status": "verified",
+  "part_number": "ESP32-S3-WROOM-1-N16R8",
+  "manufacturer": "Espressif Systems (乐鑫信息科技)",
+  "designator_hint": "U4",
+  "designators": [
+    "U4"
+  ],
+  "lcsc_id": "C2913202",
+  "selected_variant": "ESP32-S3-WROOM-1-N16R8",
+  "device_class": "module",
+  "package_or_connector": "SMD-41P Castellated Module (18.0 × 25.5 × 3.1 mm, 1.27 mm pitch, 3×3 EPAD)",
+  "marking_code": "",
+  "pin_count": 41,
+  "has_exposed_pad": true,
+  "omitted_pins": [],
+  "source_filename": "U4_ESP32-S3-WROOM-1-N16R8_C2913202.pdf",
+  "source_sha256": "d053da7fbeb6896bff4bd973239d1512924867d58e6ef6317fd678f7bf881ebe",
+  "jlc_capability_version": "2026-Q4",
+  "counts": {
+    "warnings": 0,
+    "conflicts": 0,
+    "jlc_dfm_alerts": 3,
+    "figures": 7
+  },
+  "has_critical_dfm": true,
+  "spec_hashes": {
+    "spec/pins.json": "b32f20b9a47646f540290e85ff552a92ce91603fbeeb689c8f7f4214f257bf37",
+    "spec/schematic_spec.json": "1980885c0f422ae6619f78c47c4c427d22de4f6c01a2faa7bb9e3a92e1de1a4e",
+    "spec/pcb_spec.json": "9bbfb5e6bb5db645e9a0ebc86e4c9bc6c4649f162b803ad20fc86f58c9e3a0ac",
+    "spec/figures.json": "59babf80dc0bc794c964fdeecce10ec79b273836fd739776006c58ea3e1547e6"
+  },
+  "guide_hashes": {
+    "guides/pins.csv": "3173f57f7eb3b4cbcb56832e42fc26b5c54c833be58b6208415e98f5b050b75d",
+    "guides/schematic_guide.md": "562bb0f435734ec9114685d55f7385abc22f5ad1daca7ce12913799e2692bc5e",
+    "guides/pcb_guide.md": "9e4b346236794e31e70946feaaa3f79abf06c6fbe1ac65be6024d9e38e5f6196"
+  }
+}

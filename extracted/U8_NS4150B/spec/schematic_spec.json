@@ -1,0 +1,665 @@
+{
+  "schema_version": "3.0",
+  "part_number": "NS4150B",
+  "absolute_maximum_ratings": [
+    {
+      "source_page": 2,
+      "source_location": "p.2 §6 极限工作参数",
+      "parameter": "Supply Voltage (VDD)",
+      "symbol": "VDD",
+      "min_val": "-0.3",
+      "max_val": "5.25",
+      "unit": "V",
+      "condition": ""
+    },
+    {
+      "source_page": 2,
+      "source_location": "p.2 §6 极限工作参数",
+      "parameter": "INP/INN/CTRL Pin Voltage",
+      "symbol": "VIN",
+      "min_val": "-0.3",
+      "max_val": "VDD+0.3",
+      "unit": "V",
+      "condition": ""
+    },
+    {
+      "source_page": 2,
+      "source_location": "p.2 §6 极限工作参数",
+      "parameter": "Storage Temperature",
+      "symbol": "Tstg",
+      "min_val": "-65",
+      "max_val": "150",
+      "unit": "°C",
+      "condition": ""
+    },
+    {
+      "source_page": 2,
+      "source_location": "p.2 §6 极限工作参数",
+      "parameter": "ESD Withstand Voltage",
+      "symbol": "VESD",
+      "min_val": "",
+      "max_val": "±4000",
+      "unit": "V",
+      "condition": ""
+    },
+    {
+      "source_page": 2,
+      "source_location": "p.2 §6 极限工作参数",
+      "parameter": "Junction Temperature",
+      "symbol": "TJ",
+      "min_val": "",
+      "max_val": "150",
+      "unit": "°C",
+      "condition": ""
+    },
+    {
+      "source_page": 2,
+      "source_location": "p.2 §6 极限工作参数",
+      "parameter": "Recommended Operating Temperature",
+      "symbol": "TA",
+      "min_val": "-40",
+      "max_val": "85",
+      "unit": "°C",
+      "condition": "Listed in §6 table as recommended operating temperature"
+    },
+    {
+      "source_page": 2,
+      "source_location": "p.2 §6 极限工作参数",
+      "parameter": "Recommended Operating Voltage (per §6 table)",
+      "symbol": "VDD(op)",
+      "min_val": "2.2",
+      "max_val": "5.0",
+      "unit": "V",
+      "condition": "Conflicts with §1 (p.1) and §7 (p.3) which specify 3.0 V to 5.0 V; use 3.0 V to 5.0 V for design"
+    },
+    {
+      "source_page": 2,
+      "source_location": "p.2 §6 极限工作参数",
+      "parameter": "Latch-up Current",
+      "symbol": "ILU",
+      "min_val": "",
+      "max_val": "±150",
+      "unit": "mA",
+      "condition": ""
+    },
+    {
+      "source_page": 2,
+      "source_location": "p.2 §6 极限工作参数",
+      "parameter": "Soldering Temperature",
+      "symbol": "Tsold",
+      "min_val": "",
+      "max_val": "220",
+      "unit": "°C",
+      "condition": "Within 15 s (15 秒内)"
+    }
+  ],
+  "power_rails": [
+    {
+      "source_page": 3,
+      "source_location": "p.3 §7 电气特性",
+      "rail_name": "VCC (VDD)",
+      "voltage_min": "3.0",
+      "voltage_typ": "4.8",
+      "voltage_max": "5.0",
+      "abs_max": "5.25",
+      "max_current": "",
+      "decoupling_requirement": "Place a 1 µF low-ESR ceramic capacitor (Cs) plus a 1 nF high-frequency bypass capacitor as close as possible to Pin 6 (VCC/VDD) and GND (p.1 §4, p.7 §9.8); add a ≥10 µF bulk capacitor for improved low-frequency noise filtering (p.7 §9.8)."
+    }
+  ],
+  "key_electrical_characteristics": [
+    {
+      "source_page": 3,
+      "source_location": "p.3 §7 电气特性",
+      "parameter": "Supply Voltage",
+      "symbol": "VDD",
+      "condition": "T=25°C",
+      "min_val": "3.0",
+      "typ_val": "4.8",
+      "max_val": "5.0",
+      "unit": "V",
+      "notes": "Guaranteed operating range per §1 (p.1) and §7 (p.3)."
+    },
+    {
+      "source_page": 3,
+      "source_location": "p.3 §7 电气特性",
+      "parameter": "Quiescent Supply Current",
+      "symbol": "IDD",
+      "condition": "VIN=0V, VDD=3.6V, No Load",
+      "min_val": "",
+      "typ_val": "3.0",
+      "max_val": "",
+      "unit": "mA",
+      "notes": "§1 Features (p.1) lists 4 mA under the same condition."
+    },
+    {
+      "source_page": 3,
+      "source_location": "p.3 §7 电气特性",
+      "parameter": "Shutdown Leakage Current",
+      "symbol": "ISD",
+      "condition": "VDD=3.6V, CTRL=0V",
+      "min_val": "",
+      "typ_val": "0.1",
+      "max_val": "10",
+      "unit": "µA",
+      "notes": ""
+    },
+    {
+      "source_page": 3,
+      "source_location": "p.3 §7 电气特性",
+      "parameter": "Output Offset Voltage",
+      "symbol": "VOS",
+      "condition": "VIN=0V, VDD=3.0V to 5.25V",
+      "min_val": "",
+      "typ_val": "5",
+      "max_val": "20",
+      "unit": "mV",
+      "notes": ""
+    },
+    {
+      "source_page": 3,
+      "source_location": "p.3 §7 电气特性",
+      "parameter": "Modulation Frequency",
+      "symbol": "fSW",
+      "condition": "VDD=3.0V to 5.25V",
+      "min_val": "",
+      "typ_val": "400",
+      "max_val": "",
+      "unit": "kHz",
+      "notes": "Spread-spectrum Class-D PWM modulation."
+    },
+    {
+      "source_page": 3,
+      "source_location": "p.3 §7 电气特性",
+      "parameter": "Output Power (4 Ω, 1% THD)",
+      "symbol": "PO",
+      "condition": "THD=1%, f=1kHz, VDD=5V, RL=4Ω",
+      "min_val": "",
+      "typ_val": "2.0",
+      "max_val": "",
+      "unit": "W",
+      "notes": ""
+    },
+    {
+      "source_page": 3,
+      "source_location": "p.3 §7 电气特性",
+      "parameter": "Output Power (8 Ω, 1% THD)",
+      "symbol": "PO",
+      "condition": "THD=1%, f=1kHz, VDD=5V, RL=8Ω",
+      "min_val": "",
+      "typ_val": "1.3",
+      "max_val": "",
+      "unit": "W",
+      "notes": ""
+    },
+    {
+      "source_page": 3,
+      "source_location": "p.3 §7 电气特性",
+      "parameter": "Output Power (4 Ω, 10% THD)",
+      "symbol": "PO",
+      "condition": "THD=10%, f=1kHz, VDD=5V, RL=4Ω",
+      "min_val": "",
+      "typ_val": "2.8",
+      "max_val": "",
+      "unit": "W",
+      "notes": "Marketing class is 3.0 W; tabulated 10% THD output at 5 V / 4 Ω is 2.8 W typ."
+    },
+    {
+      "source_page": 3,
+      "source_location": "p.3 §7 电气特性",
+      "parameter": "Output Power (8 Ω, 10% THD)",
+      "symbol": "PO",
+      "condition": "THD=10%, f=1kHz, VDD=5V, RL=8Ω",
+      "min_val": "",
+      "typ_val": "1.7",
+      "max_val": "",
+      "unit": "W",
+      "notes": ""
+    },
+    {
+      "source_page": 3,
+      "source_location": "p.3 §7 电气特性",
+      "parameter": "Total Harmonic Distortion + Noise (8 Ω)",
+      "symbol": "THD+N",
+      "condition": "VDD=3.6V, f=1kHz, RL=8Ω, Po=0.1W",
+      "min_val": "",
+      "typ_val": "0.15",
+      "max_val": "",
+      "unit": "%",
+      "notes": ""
+    },
+    {
+      "source_page": 3,
+      "source_location": "p.3 §7 电气特性",
+      "parameter": "Total Harmonic Distortion + Noise (4 Ω)",
+      "symbol": "THD+N",
+      "condition": "VDD=3.6V, f=1kHz, RL=4Ω, Po=0.5W",
+      "min_val": "",
+      "typ_val": "0.10",
+      "max_val": "",
+      "unit": "%",
+      "notes": ""
+    },
+    {
+      "source_page": 3,
+      "source_location": "p.3 §7 电气特性",
+      "parameter": "Power Supply Rejection Ratio (217 Hz)",
+      "symbol": "PSRR",
+      "condition": "f=217Hz",
+      "min_val": "",
+      "typ_val": "-80",
+      "max_val": "",
+      "unit": "dB",
+      "notes": ""
+    },
+    {
+      "source_page": 3,
+      "source_location": "p.3 §7 电气特性",
+      "parameter": "Power Supply Rejection Ratio (20 kHz)",
+      "symbol": "PSRR",
+      "condition": "f=20kHz",
+      "min_val": "",
+      "typ_val": "-72",
+      "max_val": "",
+      "unit": "dB",
+      "notes": ""
+    },
+    {
+      "source_page": 3,
+      "source_location": "p.3 §7 电气特性",
+      "parameter": "Common Mode Rejection Ratio",
+      "symbol": "CMRR",
+      "condition": "T=25°C, VDD=4.8V",
+      "min_val": "",
+      "typ_val": "-70",
+      "max_val": "",
+      "unit": "dB",
+      "notes": ""
+    },
+    {
+      "source_page": 3,
+      "source_location": "p.3 §7 电气特性",
+      "parameter": "Efficiency",
+      "symbol": "η",
+      "condition": "Po=0.6W, f=1kHz, VDD=3.6V, RL=8Ω",
+      "min_val": "",
+      "typ_val": "90",
+      "max_val": "",
+      "unit": "%",
+      "notes": "§1 (p.1) and §9.6 (p.7) cite up to 88% (typical for 4 Ω load per p.4 curves)."
+    },
+    {
+      "source_page": 3,
+      "source_location": "p.3 §7 电气特性",
+      "parameter": "CTRL Input High Voltage",
+      "symbol": "VIH",
+      "condition": "",
+      "min_val": "1.2",
+      "typ_val": "",
+      "max_val": "VDD",
+      "unit": "V",
+      "notes": "Enables active Class-D operation (Open mode)."
+    },
+    {
+      "source_page": 3,
+      "source_location": "p.3 §7 电气特性",
+      "parameter": "CTRL Input Low Voltage",
+      "symbol": "VIL",
+      "condition": "",
+      "min_val": "0",
+      "typ_val": "",
+      "max_val": "0.2",
+      "unit": "V",
+      "notes": "Places device into Shutdown mode."
+    },
+    {
+      "source_page": 3,
+      "source_location": "p.3 §7 电气特性",
+      "parameter": "Start-up Time",
+      "symbol": "Tst",
+      "condition": "",
+      "min_val": "",
+      "typ_val": "120",
+      "max_val": "",
+      "unit": "ms",
+      "notes": ""
+    },
+    {
+      "source_page": 3,
+      "source_location": "p.3 §7 电气特性",
+      "parameter": "Shutdown Time",
+      "symbol": "Tsd",
+      "condition": "",
+      "min_val": "80",
+      "typ_val": "",
+      "max_val": "",
+      "unit": "ms",
+      "notes": "Listed in the Minimum column in §7 (p.3)."
+    }
+  ],
+  "thermal_parameters": [
+    {
+      "source_page": 2,
+      "source_location": "p.2 §6 极限工作参数",
+      "parameter": "Junction-to-Case Thermal Resistance (MSOP-8)",
+      "symbol": "θJC",
+      "condition": "MSOP-8 package",
+      "min_val": "",
+      "typ_val": "",
+      "max_val": "190",
+      "unit": "°C/W",
+      "notes": "Tabulated under 热阻 in §6 (p.2) as θJC(MSOP-8) max 190 °C/W."
+    }
+  ],
+  "design_formulas": [
+    {
+      "source_page": 7,
+      "source_location": "p.7 §9.9 增益设置和输入电阻",
+      "name": "Closed-Loop Voltage Gain (AVD)",
+      "formula": "AVD = 240 kΩ / Rin",
+      "variables_and_constraints": "Internal feedback resistor is integrated at 240 kΩ. Rin is the external series input resistor connected to both INP and INN (matched pair recommended for high CMRR).",
+      "example": "With typical Rin = 30 kΩ (p.1 §4), AVD = 240 kΩ / 30 kΩ = 8 V/V (18.1 dB)."
+    },
+    {
+      "source_page": 8,
+      "source_location": "p.8 §9.10 输入滤波器",
+      "name": "Input High-Pass Filter Cutoff Frequency (fc)",
+      "formula": "fc = 1 / (2 × π × Rin × Cin)",
+      "variables_and_constraints": "Cin is the external DC-blocking input capacitor in series with Rin on INP and INN. Speakers typically cannot reproduce <100–150 Hz; excessively large Cin increases feedback settling delay and causes turn-on/switching POP noise, so choose smaller Cin to minimize POP noise.",
+      "example": "With typical Rin = 30 kΩ and Cin = 0.1 µF (p.1 §4), fc = 1 / (2π × 30 kΩ × 0.1 µF) ≈ 53 Hz."
+    }
+  ],
+  "power_sequence": [
+    {
+      "source_page": 3,
+      "source_location": "p.3 §7 电气特性 & p.6 §9.3",
+      "text": "Built-in power-on/power-off pop-and-click noise suppression operates during power-up, power-down, wake-up, and shutdown transitions; typical start-up time Tst = 120 ms and minimum shutdown time Tsd = 80 ms."
+    },
+    {
+      "source_page": 7,
+      "source_location": "p.7 §9.7 保护电路",
+      "text": "Internal OCP (output short-circuit protection), OTP (over-temperature protection), and UVLO (under-voltage lockout) automatically shut down the IC during faults and auto-recover once the fault condition clears."
+    }
+  ],
+  "external_components": [
+    {
+      "source_page": 7,
+      "source_location": "p.1 §4 & p.7 §9.8 电源去耦电容",
+      "ref_or_role": "Cs (Primary Supply Decoupling Capacitor)",
+      "value_spec": "1 µF ceramic (low ESR)",
+      "package_and_rating_hint": "X5R/X7R, ≥10 V rating, 0402/0603",
+      "connected_pins": [
+        "VCC",
+        "GND"
+      ],
+      "purpose": "Ensures high efficiency, optimal THD+N, and fast high-frequency transient response on the Class-D power stage.",
+      "formula_or_selection_rule": "Low-ESR ceramic capacitor placed as close as possible to Pin 6 (VCC/VDD)."
+    },
+    {
+      "source_page": 1,
+      "source_location": "p.1 §4 典型应用电路",
+      "ref_or_role": "C_HF (High-Frequency Supply Bypass Capacitor)",
+      "value_spec": "1 nF ceramic",
+      "package_and_rating_hint": "C0G/X7R, ≥10 V rating, 0402",
+      "connected_pins": [
+        "VCC",
+        "GND"
+      ],
+      "purpose": "High-frequency switching noise decoupling in parallel with the 1 µF capacitor on Pin 6.",
+      "formula_or_selection_rule": "Shown in parallel with 1 µF decoupling capacitor in §4 Typical Application Circuit (p.1)."
+    },
+    {
+      "source_page": 7,
+      "source_location": "p.7 §9.8 电源去耦电容",
+      "ref_or_role": "C_BULK (Optional Bulk Supply Capacitor)",
+      "value_spec": "≥10 µF",
+      "package_and_rating_hint": "X5R ceramic or electrolytic, ≥10 V rating",
+      "connected_pins": [
+        "VCC",
+        "GND"
+      ],
+      "purpose": "Optional bulk energy storage and improved low-frequency power-supply noise filtering.",
+      "formula_or_selection_rule": "Recommended in §9.8 (p.7) when stronger low-frequency noise suppression is needed."
+    },
+    {
+      "source_page": 2,
+      "source_location": "p.1 §4, p.2 §5 & p.6 §9.1",
+      "ref_or_role": "Cbyp (Internal Common-Mode Bypass Capacitor)",
+      "value_spec": "1 µF ceramic",
+      "package_and_rating_hint": "X5R/X7R, ≥6.3 V rating, 0402/0603",
+      "connected_pins": [
+        "Bypass",
+        "GND"
+      ],
+      "purpose": "Decouples the internal mid-supply common-mode bias reference for PSRR and pop-click suppression.",
+      "formula_or_selection_rule": "Mandatory 1 µF capacitor from Pin 2 (Bypass) to GND."
+    },
+    {
+      "source_page": 1,
+      "source_location": "p.1 §4, p.6 §9.1 & p.8 §9.10",
+      "ref_or_role": "Cin_P (Positive Audio Input Coupling Capacitor)",
+      "value_spec": "0.1 µF (typical)",
+      "package_and_rating_hint": "X7R/C0G ceramic, ≥10 V",
+      "connected_pins": [
+        "INP"
+      ],
+      "purpose": "DC-blocking capacitor forming input high-pass filter with Rin_P.",
+      "formula_or_selection_rule": "fc = 1 / (2π × Rin × Cin); avoid oversized Cin to prevent turn-on POP noise (p.8 §9.10)."
+    },
+    {
+      "source_page": 7,
+      "source_location": "p.1 §4, p.7 §9.9 & p.8 §9.10",
+      "ref_or_role": "Rin_P (Positive Audio Input Gain Resistor)",
+      "value_spec": "30 kΩ (typical for AVD = 8 V/V)",
+      "package_and_rating_hint": "1% thin/thick film resistor",
+      "connected_pins": [
+        "INP"
+      ],
+      "purpose": "Sets closed-loop voltage gain together with internal 240 kΩ feedback resistor.",
+      "formula_or_selection_rule": "AVD = 240 kΩ / Rin (p.7 §9.9); match Rin_P and Rin_N closely."
+    },
+    {
+      "source_page": 8,
+      "source_location": "p.1 §4, p.6 §9.1 & p.8 §9.10",
+      "ref_or_role": "Cin_N (Negative Audio Input Coupling Capacitor)",
+      "value_spec": "0.1 µF (matched to Cin_P)",
+      "package_and_rating_hint": "X7R/C0G ceramic, ≥10 V",
+      "connected_pins": [
+        "INN",
+        "GND"
+      ],
+      "purpose": "DC-blocking capacitor on INN (connected to negative audio input for differential drive, or to GND for single-ended drive).",
+      "formula_or_selection_rule": "Must match Cin_P value for balanced impedance and optimal CMRR / pop suppression (p.8 §9.10)."
+    },
+    {
+      "source_page": 8,
+      "source_location": "p.1 §4, p.7 §9.9 & p.8 §9.10",
+      "ref_or_role": "Rin_N (Negative Audio Input Gain Resistor)",
+      "value_spec": "30 kΩ (matched to Rin_P)",
+      "package_and_rating_hint": "1% resistor matched to Rin_P",
+      "connected_pins": [
+        "INN"
+      ],
+      "purpose": "Balanced inverting input resistor matching Rin_P in both differential and single-ended configurations.",
+      "formula_or_selection_rule": "AVD = 240 kΩ / Rin (p.7 §9.9)."
+    },
+    {
+      "source_page": 1,
+      "source_location": "p.1 §4 & p.7 §9.5",
+      "ref_or_role": "R_CTRL (CTRL Pull-Up / Mode Control Resistor)",
+      "value_spec": "Pull-up resistor to VCC (value unspecified in datasheet; or drive directly via MCU GPIO)",
+      "package_and_rating_hint": "0402/0603 resistor if hard-enabled",
+      "connected_pins": [
+        "CTRL",
+        "VCC"
+      ],
+      "purpose": "Sets CTRL HIGH (≥1.2 V to VDD) to enable active Class-D mode, with switch or MCU GPIO pulling LOW (≤0.2 V) for Shutdown.",
+      "formula_or_selection_rule": "Ensure VIH ≥ 1.2 V (max VDD) for Open and VIL ≤ 0.2 V for Shutdown (p.3 §7, p.7 §9.5)."
+    },
+    {
+      "source_page": 8,
+      "source_location": "p.6 §9.1 & p.8 §9.11 磁珠与电容",
+      "ref_or_role": "FB_P, FB_N (Optional Output EMI Ferrite Beads)",
+      "value_spec": "Ferrite chip beads (optional; recommended for speaker cable >60 cm or EMI-sensitive layouts)",
+      "package_and_rating_hint": "Low DCR, rated ≥1.5 A DC current",
+      "connected_pins": [
+        "VoP",
+        "VoN"
+      ],
+      "purpose": "Suppresses high-frequency Class-D radiated EMI on long speaker leads.",
+      "formula_or_selection_rule": "NS4150B passes FCC Class B without beads/caps up to 60 cm cable; add beads + 1 nF caps placed close to IC if cable >60 cm or near sensitive RF/analog circuits (p.8 §9.11)."
+    },
+    {
+      "source_page": 8,
+      "source_location": "p.6 §9.1 & p.8 §9.11 磁珠与电容",
+      "ref_or_role": "C_EMI_P, C_EMI_N (Optional Output EMI Capacitors)",
+      "value_spec": "1 nF each (paired with FB_P and FB_N)",
+      "package_and_rating_hint": "C0G/X7R, ≥16 V ceramic",
+      "connected_pins": [
+        "VoP",
+        "VoN",
+        "GND"
+      ],
+      "purpose": "Forms RC/LC high-frequency EMI filter after the optional output ferrite beads to GND.",
+      "formula_or_selection_rule": "Place on the speaker side of FB_P/FB_N as close as possible to the IC (p.8 §9.11)."
+    }
+  ],
+  "interfaces": [
+    {
+      "source_page": 7,
+      "source_location": "p.3 §7 & p.7 §9.5 CTRL 引脚设置",
+      "interface_name": "CTRL Enable / Shutdown Control",
+      "signals": [
+        "CTRL"
+      ],
+      "logic_voltage": "VIH = 1.2 V to VDD (Open/Active); VIL = 0 V to 0.2 V (Shutdown); compatible with 1.8 V / 3.3 V / 5 V MCUs when VDD ≥ logic high",
+      "max_frequency_or_rate": "",
+      "address_or_id_config": "H = Open (Class-D active); L = Shutdown (0.1 µA typ)",
+      "pull_up_down_or_termination": "External pull-up to VCC/VDD shown in p.1 §4 when controlled by a grounded switch; or drive directly from MCU GPIO with pull-down if default-off is required.",
+      "timing_constraints": [
+        "Start-up time Tst = 120 ms typ (p.3 §7)",
+        "Shutdown time Tsd = 80 ms min (p.3 §7)"
+      ]
+    },
+    {
+      "source_page": 8,
+      "source_location": "p.1 §4, p.6 §9.1 & p.8 §9.10–9.11",
+      "interface_name": "Analog Audio Input & Filterless Class-D BTL Output",
+      "signals": [
+        "INP",
+        "INN",
+        "VoP",
+        "VoN"
+      ],
+      "logic_voltage": "Analog AC-coupled input (-0.3 V to VDD+0.3 V abs max); BTL PWM output switching at 400 kHz typ",
+      "max_frequency_or_rate": "400 kHz PWM modulation",
+      "address_or_id_config": "Supports differential input (INP/INN driven out-of-phase via matched Cin/Rin) or single-ended input (INN AC-grounded via matched Cin/Rin)",
+      "pull_up_down_or_termination": "Series Cin (typ 0.1 µF) + Rin (typ 30 kΩ) on both INP and INN; BTL speaker load 4 Ω or 8 Ω across VoP and VoN",
+      "timing_constraints": []
+    }
+  ],
+  "strapping_and_boot_pins": [
+    {
+      "source_page": 7,
+      "source_location": "p.3 §7 & p.7 §9.5 CTRL 引脚设置",
+      "text": "CTRL (Pin 1) controls chip enable: HIGH (1.2 V to VDD) = Open (Class-D active), LOW (0 V to 0.2 V) = Shutdown. Never exceed VDD+0.3 V on CTRL."
+    }
+  ],
+  "unused_pin_handling": [
+    {
+      "source_page": 8,
+      "source_location": "p.1 §4 & p.8 §9.10 输入滤波器",
+      "text": "When driving single-ended audio into INP, INN MUST NOT be left floating—connect INN to GND through a matching DC-blocking capacitor Cin and resistor Rin (identical to INP) to preserve bias symmetry and CMRR."
+    },
+    {
+      "source_page": 7,
+      "source_location": "p.1 §4 & p.7 §9.5 CTRL 引脚设置",
+      "text": "CTRL (Pin 1) must not be left floating; tie to VCC/VDD via pull-up resistor or drive actively with an MCU GPIO."
+    }
+  ],
+  "schematic_rules": [
+    {
+      "source_page": 2,
+      "source_location": "p.2 §5 & p.1 §4",
+      "severity": "MUST",
+      "topic": "BTL Output Wiring (Never Ground VoP/VoN)",
+      "rule": "VoP (Pin 8) and VoN (Pin 5) form a Bridge-Tied Load (BTL) Class-D output. Connect the speaker exclusively between VoP and VoN; NEVER connect either output pin to GND."
+    },
+    {
+      "source_page": 3,
+      "source_location": "p.2 §6 & p.3 §7",
+      "severity": "MUST",
+      "topic": "Supply Voltage Operating Window",
+      "rule": "Operate VCC/VDD strictly within 3.0 V to 5.0 V (abs max 5.25 V). Do not rely on the contradictory 2.2 V minimum listed in §6 (p.2), as §1 and §7 electrical characteristics are specified from 3.0 V to 5.0 V."
+    },
+    {
+      "source_page": 2,
+      "source_location": "p.2 §5 管脚配置",
+      "severity": "MUST",
+      "topic": "Bypass Capacitor Mandatory",
+      "rule": "Connect a 1 µF ceramic capacitor from Bypass (Pin 2) to GND for internal common-mode reference stability and pop-click suppression."
+    },
+    {
+      "source_page": 7,
+      "source_location": "p.7 §9.9 & p.8 §9.10",
+      "severity": "RECOMMENDED",
+      "topic": "Gain & Input Coupling Sizing",
+      "rule": "Match Cin and Rin on both INP and INN (typical 0.1 µF and 30 kΩ for AVD = 8 V/V and fc ≈ 53 Hz). Keep Cin small rather than oversized to avoid turn-on/switching POP noise caused by feedback settling delay."
+    },
+    {
+      "source_page": 8,
+      "source_location": "p.8 §9.11 磁珠与电容",
+      "severity": "RECOMMENDED",
+      "topic": "Optional Output EMI Filter",
+      "rule": "No LC output filter is required for speaker cables ≤60 cm (passes FCC Part 15 Class B). If speaker wiring exceeds 60 cm or is routed near EMI-sensitive circuits (e.g., Wi-Fi/BLE antenna, analog mic), add series ferrite beads and 1 nF shunt capacitors to GND on VoP and VoN."
+    },
+    {
+      "source_page": 2,
+      "source_location": "p.2 §6 极限工作参数",
+      "severity": "WARNING",
+      "topic": "CTRL Voltage Must Not Exceed VDD+0.3 V",
+      "rule": "Ensure CTRL logic HIGH never exceeds VDD+0.3 V (for example, do not drive CTRL with 5 V logic when NS4150B is powered from a 3.3 V or 3.6 V rail)."
+    }
+  ],
+  "missing_source_data": [],
+  "source_conflicts": [
+    {
+      "conflict_type": "datasheet_internal",
+      "topic": "Minimum recommended operating voltage (2.2 V vs 3.0 V)",
+      "location_a": "p.2 §6 极限工作参数 ('推荐工作电压' listed as 2.2 to 5.0)",
+      "location_b": "p.1 §1 特性 ('工作电压范围：3.0V～5.0V') and p.3 §7 电气特性 (VDD = 3.0 V min to 5.0 V max)",
+      "resolution": "Follow the stricter, fully characterized 3.0 V to 5.0 V operating range from §1 and §7 for circuit design."
+    },
+    {
+      "conflict_type": "datasheet_internal",
+      "topic": "Quiescent supply current IDD at 3.6 V No Load (4 mA vs 3.0 mA)",
+      "location_a": "p.1 §1 特性 ('低静态电流：4mA（3.6V 电源、No load）')",
+      "location_b": "p.3 §7 电气特性 (IDD = 3.0 mA typ at VIN=0V, VDD=3.6V, No Load)",
+      "resolution": "Use §7 Electrical Characteristics (3.0 mA typ) as primary spec and note 4 mA from §1 as a conservative budget value."
+    },
+    {
+      "conflict_type": "datasheet_internal",
+      "topic": "Maximum efficiency claim (88% vs 90%)",
+      "location_a": "p.1 §1 特性 and p.7 §9.6 效率 ('高达 88%' / '最高可达 88%')",
+      "location_b": "p.1 §3 说明, p.3 §7 电气特性 (90% typ at Po=0.6W, VDD=3.6V, RL=8Ω), and p.6 §9.1 ('高达 90%')",
+      "resolution": "Typical efficiency reaches ~90% with an 8 Ω load (3.6 V, 0.6 W per §7) and ~88% with a 4 Ω load (consistent with p.4 characteristic curves)."
+    }
+  ],
+  "cross_check": {
+    "pinout_vs_schematic_status": "conflict_found",
+    "dimensions_vs_drawing_status": "passed",
+    "units_and_magnitude_status": "conflict_found",
+    "na_reasons": {},
+    "pages_visually_inspected": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "notes": "All 9 pages and all 6 cropped figures visually verified. Logged datasheet-internal conflicts: (1) Pin 6 named VCC in §5 vs VDD elsewhere, (2) recommended min voltage 2.2 V in §6 vs 3.0 V in §1/§7, (3) IDD 4 mA in §1 vs 3.0 mA in §7, (4) efficiency 88% vs 90%. MSOP-8 mechanical dimensions verified from 300 DPI crop of p.9 §10.1; no PCB land pattern is provided in the datasheet."
+  }
+}

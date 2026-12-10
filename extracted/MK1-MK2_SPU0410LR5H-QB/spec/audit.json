@@ -1,0 +1,212 @@
+{
+  "schema_version": "3.0",
+  "part_number": "SPU0410LR5H-QB",
+  "source_filename": "MK1-MK2_SPU0410LR5H-QB_C2918083.pdf",
+  "source_sha256": "115737f06149f84576c9c9429eb70bcf08a24ecb8f8f67170239eb9fa1d233d6",
+  "expected_device_class": "electromechanical",
+  "jlc_capability_version": "2026-Q4",
+  "audit_trail": {
+    "total_pages": 11,
+    "repaired": false,
+    "was_encrypted": false,
+    "rendered_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "visually_inspected_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "vector_cad_pages": [],
+    "pua_stats": {
+      "total_pua_chars": 25,
+      "total_symbol_ascii_remapped": 0,
+      "unmapped_pages": [],
+      "untrusted_font_pages": []
+    },
+    "cropped_figures": [
+      {
+        "figure_id": "fig_01",
+        "file_name": "figures/fig_01_p04.png",
+        "source_page": 4,
+        "figure_type": "typical_application",
+        "title": "Interface Circuit",
+        "mode": "crop",
+        "bbox": [
+          115.0,
+          125.0,
+          885.0,
+          560.0
+        ],
+        "rotate": 0,
+        "dpi": 250,
+        "effective_dpi": 250.0,
+        "dpi_clamped": false,
+        "sha256": "77ebdc5cebd033e598f8ef075d5ec20e473f394190e1b7b067155d2d3978c787",
+        "width_px": 1701,
+        "height_px": 1280
+      },
+      {
+        "figure_id": "fig_02",
+        "file_name": "figures/fig_02_p05.png",
+        "source_page": 5,
+        "figure_type": "mechanical_outline",
+        "title": "Mechanical Specifications and Pinout",
+        "mode": "crop",
+        "bbox": [
+          115.0,
+          125.0,
+          885.0,
+          895.0
+        ],
+        "rotate": 0,
+        "dpi": 300,
+        "effective_dpi": 300.0,
+        "dpi_clamped": false,
+        "sha256": "cc1a80f0c74450feaa038d4d876168572e77d8ea9b037fafc371e3972ff81489",
+        "width_px": 2040,
+        "height_px": 2640
+      },
+      {
+        "figure_id": "fig_06",
+        "file_name": "figures/fig_06_p08.png",
+        "source_page": 8,
+        "figure_type": "reflow_profile",
+        "title": "Recommended Reflow Profile",
+        "mode": "crop",
+        "bbox": [
+          115.0,
+          125.0,
+          885.0,
+          845.0
+        ],
+        "rotate": 0,
+        "dpi": 250,
+        "effective_dpi": 250.0,
+        "dpi_clamped": false,
+        "sha256": "8646fb30fe808458719c5742297c5b65d49bcbf3e99f8be93251252f2f0bbe44",
+        "width_px": 1701,
+        "height_px": 2063
+      },
+      {
+        "figure_id": "fig_03",
+        "file_name": "figures/fig_03_p06.png",
+        "source_page": 6,
+        "figure_type": "land_pattern",
+        "title": "Example Land Pattern (PCB Top View)",
+        "mode": "crop",
+        "bbox": [
+          115.0,
+          125.0,
+          760.0,
+          478.0
+        ],
+        "rotate": 0,
+        "dpi": 300,
+        "effective_dpi": 300.0,
+        "dpi_clamped": false,
+        "sha256": "d715da1b508eeb2d4fc173b7fc935202913478ae9b7877641daddac45b673c2f",
+        "width_px": 1722,
+        "height_px": 1264
+      },
+      {
+        "figure_id": "fig_04",
+        "file_name": "figures/fig_04_p06.png",
+        "source_page": 6,
+        "figure_type": "stencil_pattern",
+        "title": "Example Solder Stencil Pattern (PCB Top View)",
+        "mode": "crop",
+        "bbox": [
+          115.0,
+          488.0,
+          860.0,
+          890.0
+        ],
+        "rotate": 0,
+        "dpi": 300,
+        "effective_dpi": 300.0,
+        "dpi_clamped": false,
+        "sha256": "72f704c53aa95606b9ba95c3a09996543da1241316219f26c86e89e3b47a89df",
+        "width_px": 1977,
+        "height_px": 1427
+      },
+      {
+        "figure_id": "fig_05",
+        "file_name": "figures/fig_05_p07.png",
+        "source_page": 7,
+        "figure_type": "pinout_diagram",
+        "title": "Package Marking and Pin 1 Orientation",
+        "mode": "crop",
+        "bbox": [
+          115.0,
+          492.0,
+          760.0,
+          705.0
+        ],
+        "rotate": 0,
+        "dpi": 250,
+        "effective_dpi": 250.0,
+        "dpi_clamped": false,
+        "sha256": "78426c219a6e16d49d32e55d15554331eef59cdb5ec4d46bd39fd7c353010ecd",
+        "width_px": 1435,
+        "height_px": 669
+      }
+    ]
+  },
+  "critical_warnings": [
+    {
+      "code": "W03_SOURCE_CONFLICTS",
+      "severity": "WARNING",
+      "message": "[bom_vs_datasheet] Acoustic port orientation (Top-Port vs Bottom-Port): BOM / role_hint: '模拟 MEMS 麦克风 (顶进音, ×2)' (claims Top-Port) vs Knowles SPU0410LR5H-QB Datasheet Rev H (p.1 description 'bottom port silicon microphone', p.1 product photo, p.5 §4 Bottom View 'AP', p.6 §5 PCB Land Pattern 'AP') -> Follow manufacturer datasheet: SPU0410LR5H-QB is a BOTTOM-PORT MEMS microphone. PCB MUST include an acoustic port through-hole concentric with Pin 6 (inside Ø0.610 mm ID ring) and enclosure sound entry must route to the PCB bottom side — or replace the BOM part with a genuine top-port MEMS mic if top-side sound entry is required.",
+      "fix_hint": ""
+    }
+  ],
+  "source_conflicts": [
+    {
+      "conflict_type": "bom_vs_datasheet",
+      "topic": "Acoustic port orientation (Top-Port vs Bottom-Port)",
+      "location_a": "BOM / role_hint: '模拟 MEMS 麦克风 (顶进音, ×2)' (claims Top-Port)",
+      "location_b": "Knowles SPU0410LR5H-QB Datasheet Rev H (p.1 description 'bottom port silicon microphone', p.1 product photo, p.5 §4 Bottom View 'AP', p.6 §5 PCB Land Pattern 'AP')",
+      "resolution": "Follow manufacturer datasheet: SPU0410LR5H-QB is a BOTTOM-PORT MEMS microphone. PCB MUST include an acoustic port through-hole concentric with Pin 6 (inside Ø0.610 mm ID ring) and enclosure sound entry must route to the PCB bottom side — or replace the BOM part with a genuine top-port MEMS mic if top-side sound entry is required."
+    }
+  ],
+  "jlc_dfm_alerts": [
+    "[JLC-2026-Q4] 器件禁止水洗/超声波清洗（含声孔或敏感腔体）：嘉立创 SMT 下单须备注免洗焊膏工艺并禁止板级超声波清洗。"
+  ],
+  "validation_history": [],
+  "last_errors": [],
+  "sync_history": [
+    {
+      "timestamp": "2026-12-08T07:22:39.667850+00:00",
+      "reason": "manual_sync",
+      "source_filename": "MK1-MK2_SPU0410LR5H-QB_C2918083.pdf",
+      "source_sha256": "115737f06149f84576c9c9429eb70bcf08a24ecb8f8f67170239eb9fa1d233d6",
+      "warning_count": 1
+    },
+    {
+      "timestamp": "2026-12-08T08:14:36.828336+00:00",
+      "reason": "manual_sync",
+      "source_filename": "MK1-MK2_SPU0410LR5H-QB_C2918083.pdf",
+      "source_sha256": "115737f06149f84576c9c9429eb70bcf08a24ecb8f8f67170239eb9fa1d233d6",
+      "warning_count": 1
+    }
+  ]
+}

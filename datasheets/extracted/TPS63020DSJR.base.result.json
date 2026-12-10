@@ -1,0 +1,461 @@
+{
+  "task_id": "base",
+  "status": "complete",
+  "schema_version": "1.0",
+  "pdf_sha256": "sha256:dc0810f5fedbc7ab996cc00be2d09e7cb8ac9bd23bc57043f60d30c6d2abc2bf",
+  "model_tier": "B",
+  "model_id": "codex-gpt-6",
+  "extracted_at": "2026-12-08T09:40:11.899804+00:00",
+  "data": {
+    "family": "four-switch synchronous single-inductor buck-boost DC/DC regulator",
+    "description": "TPS63020 adjustable-output device. DSJR is the DSJ VSON-14 tape-and-reel orderable option (p.22 packaging information).",
+    "package": {
+      "code": "DSJ (R-PVSON-N14)",
+      "pin_count": 14,
+      "pitch_mm": 0.5,
+      "body_mm": {
+        "length": 4.0,
+        "width": 3.0
+      },
+      "thermal_pad": true,
+      "evidence": {
+        "page": 26,
+        "section": "MECHANICAL DATA: DSJ outline and 0.50 mm pitch; body nominal 4 × 3 mm also p.1 Features/Description",
+        "confidence": "high",
+        "method": "derived"
+      }
+    },
+    "thermal": {
+      "theta_ja": [
+        {
+          "min": null,
+          "typ": 41.8,
+          "max": null,
+          "unit": "°C/W",
+          "condition": null,
+          "notes": null,
+          "evidence": {
+            "page": 2,
+            "section": "THERMAL INFORMATION — DSJ 14 pins",
+            "confidence": "high",
+            "method": "table"
+          }
+        }
+      ],
+      "theta_jc_top": [
+        {
+          "min": null,
+          "typ": 47,
+          "max": null,
+          "unit": "°C/W",
+          "condition": null,
+          "notes": null,
+          "evidence": {
+            "page": 2,
+            "section": "THERMAL INFORMATION — DSJ 14 pins",
+            "confidence": "high",
+            "method": "table"
+          }
+        }
+      ],
+      "theta_jb": [
+        {
+          "min": null,
+          "typ": 17,
+          "max": null,
+          "unit": "°C/W",
+          "condition": null,
+          "notes": null,
+          "evidence": {
+            "page": 2,
+            "section": "THERMAL INFORMATION — DSJ 14 pins",
+            "confidence": "high",
+            "method": "table"
+          }
+        }
+      ],
+      "psi_jt": [
+        {
+          "min": null,
+          "typ": 0.9,
+          "max": null,
+          "unit": "°C/W",
+          "condition": null,
+          "notes": null,
+          "evidence": {
+            "page": 2,
+            "section": "THERMAL INFORMATION — DSJ 14 pins",
+            "confidence": "high",
+            "method": "table"
+          }
+        }
+      ],
+      "psi_jb": [
+        {
+          "min": null,
+          "typ": 16.8,
+          "max": null,
+          "unit": "°C/W",
+          "condition": null,
+          "notes": null,
+          "evidence": {
+            "page": 2,
+            "section": "THERMAL INFORMATION — DSJ 14 pins",
+            "confidence": "high",
+            "method": "table"
+          }
+        }
+      ],
+      "theta_jc_bottom": [
+        {
+          "min": null,
+          "typ": 3.6,
+          "max": null,
+          "unit": "°C/W",
+          "condition": null,
+          "notes": null,
+          "evidence": {
+            "page": 2,
+            "section": "THERMAL INFORMATION — DSJ 14 pins",
+            "confidence": "high",
+            "method": "table"
+          }
+        }
+      ]
+    },
+    "absolute_max": {
+      "VIN": [
+        {
+          "min": -0.3,
+          "typ": null,
+          "max": 7,
+          "unit": "V",
+          "condition": null,
+          "notes": "Voltage with respect to network ground.",
+          "evidence": {
+            "page": 2,
+            "section": "ABSOLUTE MAXIMUM RATINGS",
+            "confidence": "high",
+            "method": "table"
+          }
+        }
+      ],
+      "VINA": [
+        {
+          "min": -0.3,
+          "typ": null,
+          "max": 7,
+          "unit": "V",
+          "condition": null,
+          "notes": "Voltage with respect to network ground.",
+          "evidence": {
+            "page": 2,
+            "section": "ABSOLUTE MAXIMUM RATINGS",
+            "confidence": "high",
+            "method": "table"
+          }
+        }
+      ],
+      "L1": [
+        {
+          "min": -0.3,
+          "typ": null,
+          "max": 7,
+          "unit": "V",
+          "condition": null,
+          "notes": "Voltage with respect to network ground.",
+          "evidence": {
+            "page": 2,
+            "section": "ABSOLUTE MAXIMUM RATINGS",
+            "confidence": "high",
+            "method": "table"
+          }
+        }
+      ],
+      "L2": [
+        {
+          "min": -0.3,
+          "typ": null,
+          "max": 7,
+          "unit": "V",
+          "condition": null,
+          "notes": "Voltage with respect to network ground.",
+          "evidence": {
+            "page": 2,
+            "section": "ABSOLUTE MAXIMUM RATINGS",
+            "confidence": "high",
+            "method": "table"
+          }
+        }
+      ],
+      "VOUT": [
+        {
+          "min": -0.3,
+          "typ": null,
+          "max": 7,
+          "unit": "V",
+          "condition": null,
+          "notes": "Voltage with respect to network ground.",
+          "evidence": {
+            "page": 2,
+            "section": "ABSOLUTE MAXIMUM RATINGS",
+            "confidence": "high",
+            "method": "table"
+          }
+        }
+      ],
+      "PS/SYNC": [
+        {
+          "min": -0.3,
+          "typ": null,
+          "max": 7,
+          "unit": "V",
+          "condition": null,
+          "notes": "Voltage with respect to network ground.",
+          "evidence": {
+            "page": 2,
+            "section": "ABSOLUTE MAXIMUM RATINGS",
+            "confidence": "high",
+            "method": "table"
+          }
+        }
+      ],
+      "EN": [
+        {
+          "min": -0.3,
+          "typ": null,
+          "max": 7,
+          "unit": "V",
+          "condition": null,
+          "notes": "Voltage with respect to network ground.",
+          "evidence": {
+            "page": 2,
+            "section": "ABSOLUTE MAXIMUM RATINGS",
+            "confidence": "high",
+            "method": "table"
+          }
+        }
+      ],
+      "FB": [
+        {
+          "min": -0.3,
+          "typ": null,
+          "max": 7,
+          "unit": "V",
+          "condition": null,
+          "notes": "Voltage with respect to network ground.",
+          "evidence": {
+            "page": 2,
+            "section": "ABSOLUTE MAXIMUM RATINGS",
+            "confidence": "high",
+            "method": "table"
+          }
+        }
+      ],
+      "PG": [
+        {
+          "min": -0.3,
+          "typ": null,
+          "max": 7,
+          "unit": "V",
+          "condition": null,
+          "notes": "Voltage with respect to network ground.",
+          "evidence": {
+            "page": 2,
+            "section": "ABSOLUTE MAXIMUM RATINGS",
+            "confidence": "high",
+            "method": "table"
+          }
+        }
+      ],
+      "TJ": [
+        {
+          "min": -40,
+          "typ": null,
+          "max": 150,
+          "unit": "°C",
+          "condition": null,
+          "notes": null,
+          "evidence": {
+            "page": 2,
+            "section": "ABSOLUTE MAXIMUM RATINGS",
+            "confidence": "high",
+            "method": "table"
+          }
+        }
+      ],
+      "Tstg": [
+        {
+          "min": -65,
+          "typ": null,
+          "max": 150,
+          "unit": "°C",
+          "condition": null,
+          "notes": null,
+          "evidence": {
+            "page": 2,
+            "section": "ABSOLUTE MAXIMUM RATINGS",
+            "confidence": "high",
+            "method": "table"
+          }
+        }
+      ]
+    },
+    "recommended_operating": {
+      "VIN": [
+        {
+          "min": 1.8,
+          "typ": null,
+          "max": 5.5,
+          "unit": "V",
+          "condition": null,
+          "notes": null,
+          "evidence": {
+            "page": 3,
+            "section": "RECOMMENDED OPERATING CONDITIONS",
+            "confidence": "high",
+            "method": "table"
+          }
+        }
+      ],
+      "VINA": [
+        {
+          "min": 1.8,
+          "typ": null,
+          "max": 5.5,
+          "unit": "V",
+          "condition": null,
+          "notes": null,
+          "evidence": {
+            "page": 3,
+            "section": "RECOMMENDED OPERATING CONDITIONS",
+            "confidence": "high",
+            "method": "table"
+          }
+        }
+      ],
+      "VOUT": [
+        {
+          "min": 1.2,
+          "typ": null,
+          "max": 5.5,
+          "unit": "V",
+          "condition": "TPS63020 adjustable output",
+          "notes": null,
+          "evidence": {
+            "page": 3,
+            "section": "ELECTRICAL CHARACTERISTICS — DC/DC STAGE",
+            "confidence": "high",
+            "method": "table"
+          }
+        }
+      ],
+      "TA": [
+        {
+          "min": -40,
+          "typ": null,
+          "max": 85,
+          "unit": "°C",
+          "condition": null,
+          "notes": null,
+          "evidence": {
+            "page": 3,
+            "section": "RECOMMENDED OPERATING CONDITIONS",
+            "confidence": "high",
+            "method": "table"
+          }
+        }
+      ],
+      "TJ": [
+        {
+          "min": -40,
+          "typ": null,
+          "max": 125,
+          "unit": "°C",
+          "condition": null,
+          "notes": null,
+          "evidence": {
+            "page": 3,
+            "section": "RECOMMENDED OPERATING CONDITIONS",
+            "confidence": "high",
+            "method": "table"
+          }
+        }
+      ]
+    },
+    "esd": {
+      "HBM": [
+        {
+          "min": null,
+          "typ": 3000,
+          "max": null,
+          "unit": "V",
+          "condition": null,
+          "notes": null,
+          "evidence": {
+            "page": 2,
+            "section": "ABSOLUTE MAXIMUM RATINGS",
+            "confidence": "high",
+            "method": "table"
+          }
+        }
+      ],
+      "MM": [
+        {
+          "min": null,
+          "typ": 200,
+          "max": null,
+          "unit": "V",
+          "condition": null,
+          "notes": null,
+          "evidence": {
+            "page": 2,
+            "section": "ABSOLUTE MAXIMUM RATINGS",
+            "confidence": "high",
+            "method": "table"
+          }
+        }
+      ],
+      "CDM": [
+        {
+          "min": null,
+          "typ": 1500,
+          "max": null,
+          "unit": "V",
+          "condition": null,
+          "notes": null,
+          "evidence": {
+            "page": 2,
+            "section": "ABSOLUTE MAXIMUM RATINGS",
+            "confidence": "high",
+            "method": "table"
+          }
+        }
+      ]
+    },
+    "moisture_sensitivity": {
+      "msl": 1,
+      "peak_reflow_c": 260,
+      "evidence": {
+        "page": 22,
+        "section": "PACKAGE OPTION ADDENDUM — TPS63020DSJR / MSL Peak Temp",
+        "confidence": "high",
+        "method": "table"
+      }
+    },
+    "compliance": [
+      {
+        "mark": "RoHS",
+        "rating": "Green (RoHS & no Sb/Br) in the orderable-device table",
+        "evidence": {
+          "page": 22,
+          "section": "PACKAGE OPTION ADDENDUM — TPS63020DSJR / Eco Plan",
+          "confidence": "high",
+          "method": "table"
+        }
+      }
+    ],
+    "pinout": [],
+    "pin_relationships": []
+  }
+}

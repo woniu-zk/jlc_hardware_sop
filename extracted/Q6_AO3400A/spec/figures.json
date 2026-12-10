@@ -1,0 +1,45 @@
+{
+  "schema_version": "3.0",
+  "figures": [
+    {
+      "figure_id": "fig_01",
+      "file_name": "figures/fig_01_p01.png",
+      "source_page": 1,
+      "figure_type": "pinout_diagram",
+      "title": "SOT23 Top/Bottom View Pinout and N-Channel MOSFET Symbol",
+      "summary": "3D SOT23 Top View and Bottom View pinout illustrations alongside the N-Channel enhancement-mode MOSFET schematic symbol.",
+      "key_observations": [
+        "Top View shows white Pin 1 dot adjacent to Gate (G, Pin 1, bottom-left), Source (S, Pin 2, bottom-right), and Drain (D, Pin 3, top-center).",
+        "Bottom View confirms mirrored underside lead orientation (D top-left, S bottom-left, G bottom-right).",
+        "Schematic symbol confirms N-Channel MOSFET with internal body diode Anode connected to Source (S) and Cathode connected to Drain (D)."
+      ]
+    },
+    {
+      "figure_id": "fig_02",
+      "file_name": "figures/fig_02_p03.png",
+      "source_page": 3,
+      "figure_type": "other",
+      "title": "On-Resistance and Body-Diode Characteristics (Figures 3-6)",
+      "summary": "Typical RDS(ON) dependence on drain current, junction temperature, and gate-source voltage (Figs. 3-5) plus body-diode forward I-V curve (Fig. 6).",
+      "key_observations": [
+        "Fig. 3: RDS(ON) stays flat ~18mΩ (VGS=10V) and ~19-20mΩ (VGS=4.5V) up to ID=10A.",
+        "Fig. 4: Normalized RDS(ON) rises from 1.0 at 25°C to ~1.55 at 125°C and ~1.7 at 150°C.",
+        "Fig. 5: RDS(ON) at ID=5.7A rises sharply below VGS=2.5V; 3.3V-4.5V gate drive stays on the flat low-resistance knee (~20-23mΩ at 25°C).",
+        "Fig. 6: Body-diode VSD at IS=1A is ~0.7V at 25°C and drops to ~0.55V at 125°C."
+      ]
+    },
+    {
+      "figure_id": "fig_03",
+      "file_name": "figures/fig_03_p04.png",
+      "source_page": 4,
+      "figure_type": "other",
+      "title": "SOA, Single-Pulse Power Rating, and Transient Thermal Impedance (Figures 9-11)",
+      "summary": "Maximum Forward Biased Safe Operating Area (Fig. 9), Single Pulse Power Rating (Fig. 10), and Normalized Transient Thermal Impedance with TJ,PK formula (Fig. 11).",
+      "key_observations": [
+        "Fig. 9 (Note F): Single-pulse SOA bounded by RDS(ON) limit, 30V VDS limit, and 30A pulsed IDM limit at TA=25°C, TJ(MAX)=150°C.",
+        "Fig. 10 (Note F): Single-pulse power capability scales from >400W at 10µs down to ~1W steady-state.",
+        "Fig. 11 (Note F): Provides TJ,PK = TA + PDM·ZθJA·RθJA with D=Ton/T and RθJA=125°C/W (1in² 2oz Cu FR-4)."
+      ]
+    }
+  ]
+}

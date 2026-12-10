@@ -1,0 +1,91 @@
+{
+  "schema_version": "3.0",
+  "part_number": "AO3401A",
+  "manufacturer": "TECH PUBLIC (台舟电子)",
+  "designator_hint": "Q3, Q4, Q5",
+  "lcsc_id": "C5122001",
+  "selected_variant": "AO3401A (SOT-23)",
+  "available_variants_in_source": [
+    "AO3401A (SOT-23)"
+  ],
+  "device_class": "discrete",
+  "class_override_reason": "",
+  "package_or_connector": "SOT-23",
+  "marking_code": "",
+  "summary": "P-Channel Enhancement Mode Power MOSFET in SOT-23 package (VDS = -30V, continuous ID = -4.2A, VGS = ±12V, RDS(ON) max 55mΩ @ VGS=-10V / 75mΩ @ -4.5V / 90mΩ @ -2.5V), suitable for load/power switching, domain power control, and battery management.",
+  "pin_count": 3,
+  "has_exposed_pad": false,
+  "omitted_pins": [],
+  "pins": [
+    {
+      "source_page": 1,
+      "source_location": "p.1 Package and Pin Configuration / Circuit diagram",
+      "pin_number": "1",
+      "pin_name": "G",
+      "io_type": "Input",
+      "driver_type": "MOSFET Gate (insulated)",
+      "internal_pull": "None",
+      "max_voltage_or_5v_tolerant": "±12V (VGS abs max)",
+      "unconnected_action": "see_note",
+      "power_domain": "Referenced to Source (Pin 2)",
+      "default_state": "High-Z gate input",
+      "function": "MOSFET Gate terminal; pulling VGS negative below VGS(th) (-0.7V to -1.3V) turns on the P-channel between Source and Drain.",
+      "schematic_note": "SOT-23 bottom-left lead in Top View (p.1 labels terminal as G without printed pin number; corresponds to JEDEC TO-236 Pin 1). Never leave floating; add a pull-up resistor to Source (e.g. 10kΩ–100kΩ) to ensure OFF state when control input is Hi-Z, and strictly limit |VGS| ≤ 12V."
+    },
+    {
+      "source_page": 1,
+      "source_location": "p.1 Package and Pin Configuration / Circuit diagram",
+      "pin_number": "2",
+      "pin_name": "S",
+      "io_type": "Passive",
+      "driver_type": "",
+      "internal_pull": "",
+      "max_voltage_or_5v_tolerant": "30V relative to Drain (VDS abs max -30V)",
+      "unconnected_action": "",
+      "power_domain": "Power input / reference terminal",
+      "default_state": "",
+      "function": "MOSFET Source terminal and substrate/body connection (intrinsic body diode cathode).",
+      "schematic_note": "SOT-23 bottom-right lead in Top View (p.1 labels terminal as S without printed pin number; corresponds to JEDEC TO-236 Pin 2). For high-side power/domain switching, connect S to the supply input rail so the intrinsic body diode (Anode=D, Cathode=S) blocks when OFF."
+    },
+    {
+      "source_page": 1,
+      "source_location": "p.1 Package and Pin Configuration / Circuit diagram",
+      "pin_number": "3",
+      "pin_name": "D",
+      "io_type": "Passive",
+      "driver_type": "",
+      "internal_pull": "",
+      "max_voltage_or_5v_tolerant": "-30V relative to Source (VDS abs max -30V)",
+      "unconnected_action": "",
+      "power_domain": "Switched drain / load terminal",
+      "default_state": "",
+      "function": "MOSFET Drain terminal (intrinsic body diode anode).",
+      "schematic_note": "SOT-23 top-center single lead in Top View (p.1 labels terminal as D without printed pin number; corresponds to JEDEC TO-236 Pin 3). For high-side power/domain switching, connect D to the switched output/load side; note body diode conducts from D to S whenever VD > VS + |VSD|."
+    }
+  ],
+  "missing_source_data": [
+    {
+      "field": "marking_code",
+      "reason": "Datasheet does not specify package top-surface marking code or ordering information table across all 6 pages.",
+      "checked_pages": [1, 2, 3, 4, 5, 6]
+    },
+    {
+      "field": "explicit_numeric_pin_labels",
+      "reason": "Datasheet p.1 labels SOT-23 leads only with terminal symbols G, S, D on the 3D top-view diagram without printed numbers 1/2/3; pin numbers 1=G, 2=S, 3=D follow standard JEDEC TO-236 / SOT-23 convention and must be verified against the EasyEDA Pro library footprint.",
+      "checked_pages": [1, 6]
+    }
+  ],
+  "source_conflicts": [],
+  "notes": [
+    {
+      "source_page": 1,
+      "source_location": "p.1 Circuit diagram",
+      "text": "Intrinsic body diode orientation verified from p.1 Circuit diagram: Anode at Drain (D), Cathode at Source (S)."
+    },
+    {
+      "source_page": 6,
+      "source_location": "p.6 footer",
+      "text": "Vendor PDF page 6 prints page number '3' in the footer (typographical error in vendor document); actual PDF page index is 6 of 6."
+    }
+  ]
+}

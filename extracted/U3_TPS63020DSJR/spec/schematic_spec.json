@@ -1,0 +1,795 @@
+{
+  "schema_version": "3.0",
+  "part_number": "TPS63020DSJR",
+  "absolute_maximum_ratings": [
+    {
+      "source_page": 2,
+      "source_location": "p.2 Absolute Maximum Ratings",
+      "parameter": "Voltage range on VIN, VINA, L1, L2, VOUT, PS/SYNC, EN, FB, PG",
+      "symbol": "V_MAX",
+      "min_val": "-0.3",
+      "max_val": "7",
+      "unit": "V",
+      "condition": "With respect to network ground terminal"
+    },
+    {
+      "source_page": 2,
+      "source_location": "p.2 Absolute Maximum Ratings",
+      "parameter": "Operating junction temperature range",
+      "symbol": "TJ",
+      "min_val": "-40",
+      "max_val": "150",
+      "unit": "°C",
+      "condition": "Absolute maximum stress rating"
+    },
+    {
+      "source_page": 2,
+      "source_location": "p.2 Absolute Maximum Ratings",
+      "parameter": "Storage temperature range",
+      "symbol": "Tstg",
+      "min_val": "-65",
+      "max_val": "150",
+      "unit": "°C",
+      "condition": ""
+    },
+    {
+      "source_page": 2,
+      "source_location": "p.2 Absolute Maximum Ratings",
+      "parameter": "ESD rating - Human Body Model (HBM)",
+      "symbol": "ESD_HBM",
+      "min_val": "",
+      "max_val": "3",
+      "unit": "kV",
+      "condition": "JESD22 JEDEC standard"
+    },
+    {
+      "source_page": 2,
+      "source_location": "p.2 Absolute Maximum Ratings",
+      "parameter": "ESD rating - Machine Model (MM)",
+      "symbol": "ESD_MM",
+      "min_val": "",
+      "max_val": "200",
+      "unit": "V",
+      "condition": "JESD22 JEDEC standard"
+    },
+    {
+      "source_page": 2,
+      "source_location": "p.2 Absolute Maximum Ratings",
+      "parameter": "ESD rating - Charge Device Model (CDM)",
+      "symbol": "ESD_CDM",
+      "min_val": "",
+      "max_val": "1.5",
+      "unit": "kV",
+      "condition": "JESD22 JEDEC standard"
+    }
+  ],
+  "power_rails": [
+    {
+      "source_page": 3,
+      "source_location": "p.3 Recommended Operating Conditions & Electrical Characteristics",
+      "rail_name": "VIN / VINA (Input Supply)",
+      "voltage_min": "1.8 V",
+      "voltage_typ": "3.6 V",
+      "voltage_max": "5.5 V",
+      "abs_max": "7 V",
+      "max_current": "4000 mA",
+      "decoupling_requirement": "At least 10 µF ceramic input capacitor (typically 2 x 10 µF 6.3 V X5R) close to VIN and PGND; plus 0.1 µF (max 0.22 µF) ceramic bypass capacitor from VINA to GND."
+    },
+    {
+      "source_page": 3,
+      "source_location": "p.3 Electrical Characteristics (DC/DC Stage)",
+      "rail_name": "VOUT (Adjustable Buck-Boost Output)",
+      "voltage_min": "1.2 V",
+      "voltage_typ": "3.3 V",
+      "voltage_max": "5.5 V",
+      "abs_max": "7 V",
+      "max_current": "3500 mA",
+      "decoupling_requirement": "Typical 30 µF effective ceramic output capacitance close to VOUT and PGND (TI reference uses 3 x 22 µF 6.3 V X5R for 1.5 A or 4 x 22 µF 6.3 V X5R for 2 A to account for DC bias derating)."
+    }
+  ],
+  "key_electrical_characteristics": [
+    {
+      "source_page": 3,
+      "source_location": "p.3 Recommended Operating Conditions",
+      "parameter": "Operating free air temperature range",
+      "symbol": "TA",
+      "condition": "Recommended operating",
+      "min_val": "-40",
+      "typ_val": "",
+      "max_val": "85",
+      "unit": "°C",
+      "notes": ""
+    },
+    {
+      "source_page": 3,
+      "source_location": "p.3 Recommended Operating Conditions",
+      "parameter": "Operating junction temperature range",
+      "symbol": "TJ",
+      "condition": "Recommended operating",
+      "min_val": "-40",
+      "typ_val": "",
+      "max_val": "125",
+      "unit": "°C",
+      "notes": ""
+    },
+    {
+      "source_page": 3,
+      "source_location": "p.3 Electrical Characteristics",
+      "parameter": "Input voltage range",
+      "symbol": "VIN",
+      "condition": "",
+      "min_val": "1.8",
+      "typ_val": "",
+      "max_val": "5.5",
+      "unit": "V",
+      "notes": "Once started; dynamic current limit activates below 2.3 V"
+    },
+    {
+      "source_page": 3,
+      "source_location": "p.3 Electrical Characteristics",
+      "parameter": "Minimum input voltage for startup (0°C to 85°C)",
+      "symbol": "VIN_START",
+      "condition": "0°C <= TA <= 85°C",
+      "min_val": "1.5",
+      "typ_val": "1.8",
+      "max_val": "1.9",
+      "unit": "V",
+      "notes": ""
+    },
+    {
+      "source_page": 3,
+      "source_location": "p.3 Electrical Characteristics",
+      "parameter": "Minimum input voltage for startup (full TA range)",
+      "symbol": "VIN_START",
+      "condition": "-40°C <= TA <= 85°C",
+      "min_val": "1.5",
+      "typ_val": "1.8",
+      "max_val": "2.0",
+      "unit": "V",
+      "notes": ""
+    },
+    {
+      "source_page": 3,
+      "source_location": "p.3 Electrical Characteristics",
+      "parameter": "TPS63020 output voltage range",
+      "symbol": "VOUT",
+      "condition": "Adjustable via external FB divider",
+      "min_val": "1.2",
+      "typ_val": "",
+      "max_val": "5.5",
+      "unit": "V",
+      "notes": ""
+    },
+    {
+      "source_page": 3,
+      "source_location": "p.3 Electrical Characteristics",
+      "parameter": "Duty cycle in step down conversion",
+      "symbol": "D_MIN",
+      "condition": "Buck mode minimum",
+      "min_val": "20",
+      "typ_val": "",
+      "max_val": "",
+      "unit": "%",
+      "notes": ""
+    },
+    {
+      "source_page": 3,
+      "source_location": "p.3 Electrical Characteristics",
+      "parameter": "TPS63020 feedback voltage (PWM mode)",
+      "symbol": "VFB",
+      "condition": "PS/SYNC = VIN",
+      "min_val": "495",
+      "typ_val": "500",
+      "max_val": "505",
+      "unit": "mV",
+      "notes": "+/-1% regulation accuracy in forced PWM"
+    },
+    {
+      "source_page": 3,
+      "source_location": "p.3 Electrical Characteristics",
+      "parameter": "TPS63020 feedback voltage regulation (Power Save Mode)",
+      "symbol": "VFB",
+      "condition": "PS/SYNC = GND, referenced to 500 mV",
+      "min_val": "0.6",
+      "typ_val": "",
+      "max_val": "5",
+      "unit": "%",
+      "notes": "Positive offset due to dynamic voltage positioning (typ +3% at light load)"
+    },
+    {
+      "source_page": 3,
+      "source_location": "p.3 Electrical Characteristics",
+      "parameter": "Maximum line regulation",
+      "symbol": "",
+      "condition": "",
+      "min_val": "",
+      "typ_val": "0.5",
+      "max_val": "",
+      "unit": "%",
+      "notes": ""
+    },
+    {
+      "source_page": 3,
+      "source_location": "p.3 Electrical Characteristics",
+      "parameter": "Maximum load regulation",
+      "symbol": "",
+      "condition": "",
+      "min_val": "",
+      "typ_val": "0.5",
+      "max_val": "",
+      "unit": "%",
+      "notes": ""
+    },
+    {
+      "source_page": 3,
+      "source_location": "p.3 Electrical Characteristics",
+      "parameter": "Oscillator frequency",
+      "symbol": "f",
+      "condition": "",
+      "min_val": "2200",
+      "typ_val": "2400",
+      "max_val": "2600",
+      "unit": "kHz",
+      "notes": "2.4 MHz typical fixed switching frequency"
+    },
+    {
+      "source_page": 3,
+      "source_location": "p.3 Electrical Characteristics",
+      "parameter": "Frequency range for synchronization",
+      "symbol": "f_SYNC",
+      "condition": "Clock applied to PS/SYNC",
+      "min_val": "2200",
+      "typ_val": "2400",
+      "max_val": "2600",
+      "unit": "kHz",
+      "notes": "PLL-based synchronization"
+    },
+    {
+      "source_page": 3,
+      "source_location": "p.3 Electrical Characteristics",
+      "parameter": "Average switch current limit",
+      "symbol": "ISW",
+      "condition": "VIN = VINA = 3.6 V, TA = 25°C",
+      "min_val": "3500",
+      "typ_val": "4000",
+      "max_val": "4500",
+      "unit": "mA",
+      "notes": "Reduced dynamically when VIN < 2.3 V or die temperature exceeds limit"
+    },
+    {
+      "source_page": 3,
+      "source_location": "p.3 Electrical Characteristics",
+      "parameter": "High side switch on resistance",
+      "symbol": "RDS(on)_HS",
+      "condition": "VIN = VINA = 3.6 V",
+      "min_val": "",
+      "typ_val": "50",
+      "max_val": "",
+      "unit": "mΩ",
+      "notes": ""
+    },
+    {
+      "source_page": 3,
+      "source_location": "p.3 Electrical Characteristics",
+      "parameter": "Low side switch on resistance",
+      "symbol": "RDS(on)_LS",
+      "condition": "VIN = VINA = 3.6 V",
+      "min_val": "",
+      "typ_val": "50",
+      "max_val": "",
+      "unit": "mΩ",
+      "notes": ""
+    },
+    {
+      "source_page": 3,
+      "source_location": "p.3 Electrical Characteristics",
+      "parameter": "Quiescent current (VIN and VINA)",
+      "symbol": "Iq",
+      "condition": "IO = 0 mA, VEN = VIN = VINA = 3.6 V, VOUT = 3.3 V",
+      "min_val": "",
+      "typ_val": "25",
+      "max_val": "50",
+      "unit": "µA",
+      "notes": ""
+    },
+    {
+      "source_page": 3,
+      "source_location": "p.3 Electrical Characteristics",
+      "parameter": "Quiescent current (VOUT)",
+      "symbol": "Iq",
+      "condition": "IO = 0 mA, VEN = VIN = VINA = 3.6 V, VOUT = 3.3 V",
+      "min_val": "",
+      "typ_val": "5",
+      "max_val": "10",
+      "unit": "µA",
+      "notes": ""
+    },
+    {
+      "source_page": 3,
+      "source_location": "p.3 Electrical Characteristics",
+      "parameter": "Shutdown current",
+      "symbol": "IS",
+      "condition": "VEN = 0 V, VIN = VINA = 3.6 V",
+      "min_val": "",
+      "typ_val": "0.1",
+      "max_val": "1",
+      "unit": "µA",
+      "notes": "Load disconnected from input during shutdown"
+    },
+    {
+      "source_page": 3,
+      "source_location": "p.3 Electrical Characteristics (Control Stage)",
+      "parameter": "Under voltage lockout threshold",
+      "symbol": "UVLO",
+      "condition": "VINA voltage decreasing",
+      "min_val": "1.4",
+      "typ_val": "1.5",
+      "max_val": "1.6",
+      "unit": "V",
+      "notes": ""
+    },
+    {
+      "source_page": 3,
+      "source_location": "p.3 Electrical Characteristics (Control Stage)",
+      "parameter": "Under voltage lockout hysteresis",
+      "symbol": "UVLO_HYS",
+      "condition": "",
+      "min_val": "",
+      "typ_val": "200",
+      "max_val": "",
+      "unit": "mV",
+      "notes": ""
+    },
+    {
+      "source_page": 3,
+      "source_location": "p.3 Electrical Characteristics (Control Stage)",
+      "parameter": "EN, PS/SYNC input low voltage",
+      "symbol": "VIL",
+      "condition": "",
+      "min_val": "",
+      "typ_val": "",
+      "max_val": "0.4",
+      "unit": "V",
+      "notes": ""
+    },
+    {
+      "source_page": 3,
+      "source_location": "p.3 Electrical Characteristics (Control Stage)",
+      "parameter": "EN, PS/SYNC input high voltage",
+      "symbol": "VIH",
+      "condition": "",
+      "min_val": "1.2",
+      "typ_val": "",
+      "max_val": "",
+      "unit": "V",
+      "notes": ""
+    },
+    {
+      "source_page": 3,
+      "source_location": "p.3 Electrical Characteristics (Control Stage)",
+      "parameter": "EN, PS/SYNC input current",
+      "symbol": "I_IN",
+      "condition": "Clamped to GND or VINA",
+      "min_val": "",
+      "typ_val": "0.01",
+      "max_val": "0.1",
+      "unit": "µA",
+      "notes": ""
+    },
+    {
+      "source_page": 3,
+      "source_location": "p.3 Electrical Characteristics (Control Stage)",
+      "parameter": "PG output low voltage",
+      "symbol": "V_PGL",
+      "condition": "VOUT = 3.3 V, IPGL = 10 µA",
+      "min_val": "",
+      "typ_val": "0.04",
+      "max_val": "0.4",
+      "unit": "V",
+      "notes": "Open-drain output"
+    },
+    {
+      "source_page": 3,
+      "source_location": "p.3 Electrical Characteristics (Control Stage)",
+      "parameter": "PG output leakage current",
+      "symbol": "I_PGLK",
+      "condition": "",
+      "min_val": "",
+      "typ_val": "0.01",
+      "max_val": "0.1",
+      "unit": "µA",
+      "notes": ""
+    },
+    {
+      "source_page": 3,
+      "source_location": "p.3 Electrical Characteristics (Control Stage)",
+      "parameter": "Output overvoltage protection threshold",
+      "symbol": "V_OVP",
+      "condition": "",
+      "min_val": "5.5",
+      "typ_val": "",
+      "max_val": "7",
+      "unit": "V",
+      "notes": "Internal protection if FB loop opens"
+    },
+    {
+      "source_page": 3,
+      "source_location": "p.3 Electrical Characteristics (Control Stage)",
+      "parameter": "Overtemperature protection threshold",
+      "symbol": "OTP",
+      "condition": "",
+      "min_val": "",
+      "typ_val": "140",
+      "max_val": "",
+      "unit": "°C",
+      "notes": "Auto-restarts after cooling by hysteresis"
+    },
+    {
+      "source_page": 3,
+      "source_location": "p.3 Electrical Characteristics (Control Stage)",
+      "parameter": "Overtemperature hysteresis",
+      "symbol": "OTP_HYS",
+      "condition": "",
+      "min_val": "",
+      "typ_val": "20",
+      "max_val": "",
+      "unit": "°C",
+      "notes": ""
+    }
+  ],
+  "thermal_parameters": [
+    {
+      "source_page": 2,
+      "source_location": "p.2 Thermal Information (DSJ 14 Pins)",
+      "parameter": "Junction-to-ambient thermal resistance",
+      "symbol": "θJA",
+      "condition": "DSJ 14-pin package",
+      "min_val": "",
+      "typ_val": "41.8",
+      "max_val": "",
+      "unit": "°C/W",
+      "notes": ""
+    },
+    {
+      "source_page": 2,
+      "source_location": "p.2 Thermal Information (DSJ 14 Pins)",
+      "parameter": "Junction-to-case(top) thermal resistance",
+      "symbol": "θJC(TOP)",
+      "condition": "DSJ 14-pin package",
+      "min_val": "",
+      "typ_val": "47",
+      "max_val": "",
+      "unit": "°C/W",
+      "notes": ""
+    },
+    {
+      "source_page": 2,
+      "source_location": "p.2 Thermal Information (DSJ 14 Pins)",
+      "parameter": "Junction-to-board thermal resistance",
+      "symbol": "θJB",
+      "condition": "DSJ 14-pin package",
+      "min_val": "",
+      "typ_val": "17",
+      "max_val": "",
+      "unit": "°C/W",
+      "notes": ""
+    },
+    {
+      "source_page": 2,
+      "source_location": "p.2 Thermal Information (DSJ 14 Pins)",
+      "parameter": "Junction-to-top characterization parameter",
+      "symbol": "ψJT",
+      "condition": "DSJ 14-pin package",
+      "min_val": "",
+      "typ_val": "0.9",
+      "max_val": "",
+      "unit": "°C/W",
+      "notes": ""
+    },
+    {
+      "source_page": 2,
+      "source_location": "p.2 Thermal Information (DSJ 14 Pins)",
+      "parameter": "Junction-to-board characterization parameter",
+      "symbol": "ψJB",
+      "condition": "DSJ 14-pin package",
+      "min_val": "",
+      "typ_val": "16.8",
+      "max_val": "",
+      "unit": "°C/W",
+      "notes": ""
+    },
+    {
+      "source_page": 2,
+      "source_location": "p.2 Thermal Information (DSJ 14 Pins)",
+      "parameter": "Junction-to-case(bottom) thermal resistance",
+      "symbol": "θJC(BOTTOM)",
+      "condition": "DSJ 14-pin package (PowerPAD soldered)",
+      "min_val": "",
+      "typ_val": "3.6",
+      "max_val": "",
+      "unit": "°C/W",
+      "notes": "Low thermal impedance via PowerPAD"
+    }
+  ],
+  "design_formulas": [
+    {
+      "source_page": 18,
+      "source_location": "p.18 Setting the Output Voltage, Equation (4)",
+      "name": "Output Voltage Feedback Divider (TPS63020 Adjustable)",
+      "formula": "R1 = R2 × ((VOUT / VFB) - 1)",
+      "variables_and_constraints": "VFB = 500 mV (0.5 V) typ; FB input bias current = 0.01 µA typ; keep R2 < 500 kΩ (recommended around 200 kΩ, or 53 kΩ–180 kΩ in 3.3 V reference circuits) so divider current >= 1 µA. Recommended VOUT range: 1.2 V to 5.5 V.",
+      "example": "For VOUT = 3.3 V: with R2 = 180 kΩ, R1 = 180 kΩ × (3.3 / 0.5 - 1) = 1.008 MΩ -> use standard 1 MΩ (gives 3.28 V) or for 2 A circuit (Fig. 24): R2 = 53 kΩ, R1 = 300 kΩ (gives 3.33 V) with parallel feedforward 68 kΩ + 4.7 pF."
+    },
+    {
+      "source_page": 17,
+      "source_location": "p.17 Inductor Selection, Equations (1) & (2)",
+      "name": "Boost Mode Duty Cycle & Peak Inductor Current",
+      "formula": "D = (VOUT - VIN) / VOUT; IPEAK = IOUT / (η × (1 - D)) + (VIN × D) / (2 × f × L)",
+      "variables_and_constraints": "f = 2.4 MHz typ; L >= 1.0 µH minimum (1.0 µH or 1.5 µH recommended for 1.5 A–2 A; 2.2 µH allowed for lower load current); η = estimated efficiency (from curves or 0.80 conservative). Evaluate at worst-case boost VIN; select inductor saturation current > IPEAK plus transient margin.",
+      "example": "At VIN = 2.5 V, VOUT = 3.3 V, IOUT = 2 A, L = 1.0 µH, η = 0.85: D = 0.242, IPEAK ≈ 3.11 A + 0.126 A ≈ 3.24 A (use inductor rated >= 4 A Isat)."
+    },
+    {
+      "source_page": 17,
+      "source_location": "p.17 Inductor Selection, Equation (3)",
+      "name": "Boost Right Half-Plane Zero (RHPZ) Frequency",
+      "formula": "f_RHPZ = ((1 - D)^2 × VOUT) / (2 × π × IOUT × L)",
+      "variables_and_constraints": "Choose inductor value L such that f_RHPZ > 400 kHz to preserve feedback loop phase margin in boost mode.",
+      "example": "At VIN = 2.5 V, VOUT = 3.3 V, IOUT = 2 A, L = 1.0 µH: D = 0.242, f_RHPZ ≈ 151 kHz at 2 A / 2.5 V (confirms keeping L = 1.0 µH rather than larger inductance for 2 A boost loads)."
+    }
+  ],
+  "power_sequence": [
+    {
+      "source_page": 15,
+      "source_location": "p.15 Device Enable; p.16 Softstart and Short Circuit Protection",
+      "text": "Enable & Softstart: When EN goes HIGH (>= 1.2 V) and VINA exceeds startup threshold (1.8 V typ, 2.0 V max), converter starts with average current limit ramping from an initial 400 mA as VOUT rises. At VOUT ≈ 1.2 V, current limit reaches nominal 4 A. No fixed softstart timer is used; if VOUT fails to rise above 1.2 V (output short), current limit stays low (~400 mA)."
+    },
+    {
+      "source_page": 15,
+      "source_location": "p.15 Device Enable",
+      "text": "Shutdown & True Load Disconnect: Pulling EN LOW (<= 0.4 V) stops switching, turns off internal control circuitry (IS <= 1 µA), and disconnects the load from VIN via the 4-switch topology so VOUT can drop to 0 V even when VIN > VOUT."
+    },
+    {
+      "source_page": 16,
+      "source_location": "p.16 Undervoltage Lockout & Overtemperature Protection",
+      "text": "UVLO & OTP Auto-Recovery: If VINA falls below UVLO (1.5 V typ decreasing, 200 mV hysteresis) or junction exceeds OTP (140°C typ, 20°C hysteresis), converter enters shutdown and automatically restarts once VINA or temperature recovers."
+    }
+  ],
+  "external_components": [
+    {
+      "source_page": 12,
+      "source_location": "p.12 Table 1; p.17 Inductor Selection; p.18 Table 2; p.20 Fig. 24-25",
+      "ref_or_role": "L1 (Main Power Inductor)",
+      "value_spec": "1.0 µH (for 2 A load, Fig. 24) or 1.5 µH (for 1.5 A load, Fig. 25 / Table 1); min 1.0 µH (2.2 µH optional for light loads)",
+      "package_and_rating_hint": "4 mm x 4 mm x 2 mm low-DCR shielded inductor, Isat >= 4 A (e.g., Coilcraft XFL4020-102ME / XFL4020-152ML or Toko FDV0530S)",
+      "connected_pins": [
+        "L1",
+        "L2"
+      ],
+      "purpose": "Single energy-transfer inductor for 2.4 MHz buck-boost stage",
+      "formula_or_selection_rule": "Minimum L = 1.0 µH to prevent subharmonic oscillation; keep L low enough for f_RHPZ > 400 kHz and rate Isat above boost IPEAK."
+    },
+    {
+      "source_page": 12,
+      "source_location": "p.12 Table 1; p.18 Input Capacitor; p.20 Fig. 24-25",
+      "ref_or_role": "C1 (Input Decoupling Capacitors)",
+      "value_spec": "2 x 10 µF (minimum 10 µF recommended)",
+      "package_and_rating_hint": "0603, 6.3 V (or 10 V for lower DC bias loss), X5R ceramic (e.g., Murata GRM188R60J106ME84D)",
+      "connected_pins": [
+        "VIN",
+        "PGND"
+      ],
+      "purpose": "Input switching current bypass, transient stability, and EMI reduction",
+      "formula_or_selection_rule": "Place as close as possible to VIN (Pins 10-11) and PGND (EP); account for >=50% ceramic DC bias capacitance loss."
+    },
+    {
+      "source_page": 12,
+      "source_location": "p.12 Table 1; p.18 Output Capacitor; p.20 Fig. 24-25",
+      "ref_or_role": "C2 (Output Filter Capacitors)",
+      "value_spec": "4 x 22 µF (for 2 A load, Fig. 24) or 3 x 22 µF (for 1.5 A load, Fig. 25); >= 30 µF effective recommended",
+      "package_and_rating_hint": "0603, 6.3 V (or 10 V for lower DC bias loss), X5R ceramic (e.g., Murata GRM188R60J226MEAOL)",
+      "connected_pins": [
+        "VOUT",
+        "PGND"
+      ],
+      "purpose": "Output ripple filtering and load-transient hold-up",
+      "formula_or_selection_rule": "No upper capacitance limit; ceramic MLCCs can lose >50% capacitance at DC bias, so parallel 3–4 x 22 µF to guarantee >=30 µF effective capacitance."
+    },
+    {
+      "source_page": 12,
+      "source_location": "p.12 Table 1; p.18 Bypass Capacitor; p.20 Fig. 24-25",
+      "ref_or_role": "C3 (VINA Control Stage Bypass Capacitor)",
+      "value_spec": "0.1 µF (MUST NOT exceed 0.22 µF)",
+      "package_and_rating_hint": "0402/0603, >= 6.3 V, X5R or X7R ceramic",
+      "connected_pins": [
+        "VINA",
+        "GND"
+      ],
+      "purpose": "Low-noise supply decoupling for internal control circuits on VINA",
+      "formula_or_selection_rule": "Recommended 0.1 µF; strictly <= 0.22 µF (p.18). Return directly to control GND (Pin 2)."
+    },
+    {
+      "source_page": 18,
+      "source_location": "p.18 Setting the Output Voltage; p.20 Fig. 24-25",
+      "ref_or_role": "R1 / R2 (Feedback Voltage Divider for TPS63020)",
+      "value_spec": "3.3 V @ 1.5 A (Fig. 25): R1 = 1 MΩ, R2 = 180 kΩ; 3.3 V @ 2 A (Fig. 24): R1 = 300 kΩ, R2 = 53 kΩ",
+      "package_and_rating_hint": "0402/0603, 1% precision metal/thick-film resistors",
+      "connected_pins": [
+        "VOUT",
+        "FB",
+        "GND"
+      ],
+      "purpose": "Sets adjustable output voltage VOUT = 0.5 V × (1 + R1 / R2)",
+      "formula_or_selection_rule": "Keep R2 < 500 kΩ (ideally ~50 kΩ–200 kΩ) so divider current >= 1 µA. Return R2 to control GND (Pin 2), not noisy PGND."
+    },
+    {
+      "source_page": 20,
+      "source_location": "p.20 Figure 24 (2A Load Current)",
+      "ref_or_role": "C4 + R_FF (Optional Feedforward RC Network for 2 A Load Transient)",
+      "value_spec": "C4 = 4.7 pF in series with R_FF = 68 kΩ (labeled second 'R1' in TI Fig. 24)",
+      "package_and_rating_hint": "0402/0603, C0G/NP0 capacitor + 1% resistor",
+      "connected_pins": [
+        "VOUT",
+        "FB"
+      ],
+      "purpose": "Improves heavy-load transient response in 2 A applications (Fig. 24)",
+      "formula_or_selection_rule": "Connect series RC in parallel with upper feedback resistor R1 = 300 kΩ when designing for 2 A load transients."
+    },
+    {
+      "source_page": 12,
+      "source_location": "p.12 Table 1; p.16 Power Good; p.20 Fig. 24-25",
+      "ref_or_role": "R3 (Power Good Pull-Up Resistor)",
+      "value_spec": "1 MΩ (or 100 kΩ–1 MΩ to host logic supply / VOUT)",
+      "package_and_rating_hint": "0402/0603 resistor (keep sink current low; VOL <= 0.4 V specified at IPGL = 10 µA)",
+      "connected_pins": [
+        "PG",
+        "VOUT"
+      ],
+      "purpose": "Pull-up for open-drain PG status output",
+      "formula_or_selection_rule": "Pull up to VOUT or any target logic rail <= 5.5 V (abs max 7 V). Omit if PG is unused."
+    }
+  ],
+  "interfaces": [
+    {
+      "source_page": 14,
+      "source_location": "p.3 Electrical Characteristics; p.14 Power Save Mode and Synchronization",
+      "interface_name": "External Clock Synchronization (PS/SYNC)",
+      "signals": [
+        "PS/SYNC"
+      ],
+      "logic_voltage": "VIH >= 1.2 V, VIL <= 0.4 V (abs max 7 V)",
+      "max_frequency_or_rate": "2200 kHz to 2600 kHz (2400 kHz typ)",
+      "address_or_id_config": "LOW = Power Save Mode; HIGH = Forced PWM (2.4 MHz internal); Clock = PLL Sync",
+      "pull_up_down_or_termination": "Must not be left floating; drive directly or tie to VINA/GND",
+      "timing_constraints": [
+        "PLL tolerates missing clock pulses without converter malfunction (p.14)."
+      ]
+    },
+    {
+      "source_page": 16,
+      "source_location": "p.3 Electrical Characteristics; p.16 Power Good",
+      "interface_name": "Power Good Status Output (PG)",
+      "signals": [
+        "PG"
+      ],
+      "logic_voltage": "Open-drain up to 5.5 V operating (7 V abs max); VOL = 0.04 V typ / 0.4 V max at IPGL = 10 µA",
+      "max_frequency_or_rate": "",
+      "address_or_id_config": "HIGH (Hi-Z) = output regulated; LOW = current-loop limited / output breakdown warning",
+      "pull_up_down_or_termination": "External pull-up resistor required (1 MΩ typical in TI schematics)",
+      "timing_constraints": []
+    }
+  ],
+  "strapping_and_boot_pins": [
+    {
+      "source_page": 14,
+      "source_location": "p.4 Pin Functions; p.14 Power Save Mode and Synchronization; p.15 Dynamic Voltage Positioning",
+      "text": "PS/SYNC (Pin 13): Tie HIGH (to VINA/VIN) for forced fixed-frequency 2.4 MHz PWM (+/-1% VFB accuracy, lowest ripple); tie LOW (to GND) for Power Save Mode (PFM below ~100 mA inductor current; light-load VOUT rises ~3% typ via dynamic voltage positioning, +0.6% to +5% spec). Must not float."
+    },
+    {
+      "source_page": 15,
+      "source_location": "p.4 Pin Functions; p.15 Device Enable",
+      "text": "EN (Pin 12): Tie HIGH (to VINA/VIN, VIH >= 1.2 V) to enable or LOW (GND, VIL <= 0.4 V) for shutdown with load disconnect. Must not float."
+    }
+  ],
+  "unused_pin_handling": [
+    {
+      "source_page": 4,
+      "source_location": "p.4 Pin Functions",
+      "text": "PG (Pin 14, Open-Drain Output): May be left unconnected (place EasyEDA 'X' No-Connect marker) if Power Good monitoring is not required."
+    },
+    {
+      "source_page": 4,
+      "source_location": "p.4 Pin Functions",
+      "text": "EN (Pin 12) and PS/SYNC (Pin 13): NEVER leave open/floating; always tie to defined HIGH (VINA/VIN) or LOW (GND) logic level."
+    }
+  ],
+  "schematic_rules": [
+    {
+      "source_page": 1,
+      "source_location": "p.1 Features; p.6 Figure 2",
+      "severity": "MUST",
+      "topic": "Output Current Capability vs Input Voltage at 3.3 V",
+      "rule": "At VOUT = 3.3 V, TPS63020 delivers up to 3 A in step-down mode (VIN = 3.6 V to 5.5 V) and >2 A in boost mode (VIN > 2.5 V). Below VIN = 2.3 V, dynamic current limit reduces available output current (drops to ~0.6 A at VIN = 1.8 V per p.6 Fig. 2)."
+    },
+    {
+      "source_page": 13,
+      "source_location": "p.13 Detailed Description; p.19 Layout Considerations",
+      "severity": "MUST",
+      "topic": "Separate Control GND (Pin 2) and Power PGND (EP) Star Connection",
+      "rule": "Return C3 (VINA bypass) and R2 (FB lower divider) to control GND (Pin 2), and return C1/C2 power capacitors to PGND (PowerPAD). Join GND and PGND at a single star-ground point right next to Pin 2."
+    },
+    {
+      "source_page": 18,
+      "source_location": "p.18 Bypass Capacitor",
+      "severity": "MUST",
+      "topic": "VINA Bypass Capacitor Upper Limit",
+      "rule": "Decouple VINA (Pin 1) to GND (Pin 2) with a 0.1 µF ceramic capacitor; do NOT exceed 0.22 µF."
+    },
+    {
+      "source_page": 17,
+      "source_location": "p.17 Design Procedure",
+      "severity": "MUST",
+      "topic": "Minimum Inductance Limit for Internal Loop Compensation",
+      "rule": "Because TPS63020 uses internal loop compensation, keep L1 >= 1.0 µH minimum to prevent subharmonic oscillation (use 1.0 µH for 2 A or 1.5 µH for 1.5 A)."
+    },
+    {
+      "source_page": 18,
+      "source_location": "p.18 Output Capacitor",
+      "severity": "RECOMMENDED",
+      "topic": "MLCC DC Bias Derating on Input/Output Capacitors",
+      "rule": "Small SMD ceramic capacitors (0603 6.3 V X5R) can lose >50% of rated capacitance at 3.3 V–5 V DC bias. Use 2 x 10 µF on VIN and 3–4 x 22 µF on VOUT (or higher voltage rating 10 V / 0805) to maintain >=10 µF input and >=30 µF effective output capacitance."
+    },
+    {
+      "source_page": 20,
+      "source_location": "p.20 Figure 24",
+      "severity": "WARNING",
+      "topic": "Duplicate R1 Label in TI Figure 24 (2 A Circuit)",
+      "rule": "TI Figure 24 labels both the 300 kΩ upper FB resistor and the 68 kΩ feedforward series resistor (in series with C4 = 4.7 pF) as 'R1'. Assign distinct designators (e.g., R1 = 300 kΩ, R_FF = 68 kΩ) in your EasyEDA schematic."
+    },
+    {
+      "source_page": 18,
+      "source_location": "p.18 Setting the Output Voltage vs p.2-p.3",
+      "severity": "WARNING",
+      "topic": "Do Not Exceed 5.5 V Output Voltage (p.18 '8V' Typo)",
+      "rule": "Despite a typographical error on p.18 mentioning '8V', maximum recommended VOUT is 5.5 V (internal OVP clamps at 5.5 V–7 V; absolute maximum is 7 V)."
+    }
+  ],
+  "missing_source_data": [],
+  "source_conflicts": [
+    {
+      "conflict_type": "datasheet_internal",
+      "topic": "Maximum recommended output voltage (VOUT) text error on p.18 vs p.2-p.3 tables",
+      "location_a": "p.18 Setting the Output Voltage: text states 'The maximum recommended value for the output voltage is 8V.'",
+      "location_b": "p.2 Absolute Maximum Ratings (VOUT max = 7 V) and p.3 Electrical Characteristics (TPS63020 VOUT range = 1.2 V to 5.5 V; Output OVP = 5.5 V to 7 V)",
+      "resolution": "Follow p.2-p.3 authoritative tables: maximum recommended operating VOUT is 5.5 V (OVP triggers between 5.5 V and 7 V; absolute maximum rating is 7 V). Treat '8V' on p.18 as a datasheet typographical error."
+    }
+  ],
+  "cross_check": {
+    "pinout_vs_schematic_status": "passed",
+    "dimensions_vs_drawing_status": "passed",
+    "units_and_magnitude_status": "passed",
+    "na_reasons": {},
+    "pages_visually_inspected": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      12,
+      14,
+      15,
+      17,
+      18,
+      19,
+      20,
+      22,
+      26,
+      27,
+      28
+    ],
+    "notes": "Verified all 14 perimeter pins + PowerPAD (PGND) across p.4 Top View pinout, p.4 Pin Functions table, p.5 TPS63020 Block Diagram, p.1/p.12/p.20 application schematics, and p.26-p.28 300-DPI vector CAD mechanical/thermal/land drawings. Confirmed VINA internal feed resistor from VIN, 0.20 mm thermal via array (15x) in PowerPAD, 0.125 mm stencil, MSL-1, and flagged the p.18 '8V' VOUT datasheet typo as a datasheet_internal conflict."
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "schema_version": "3.0",
+  "part_number": "SS34",
+  "absolute_maximum_ratings": [
+    {
+      "source_page": 1,
+      "source_location": "p.1 Maximum Ratings And Electrical Characteristics (SS34)",
+      "parameter": "Maximum repetitive peak reverse voltage",
+      "symbol": "VRRM",
+      "max_val": "40",
+      "unit": "V"
+    },
+    {
+      "source_page": 1,
+      "source_location": "p.1 Maximum Ratings And Electrical Characteristics (SS34)",
+      "parameter": "Maximum RMS voltage",
+      "symbol": "VRMS",
+      "max_val": "28",
+      "unit": "V"
+    },
+    {
+      "source_page": 1,
+      "source_location": "p.1 Maximum Ratings And Electrical Characteristics (SS34)",
+      "parameter": "Maximum DC blocking voltage",
+      "symbol": "VDC",
+      "max_val": "40",
+      "unit": "V"
+    },
+    {
+      "source_page": 1,
+      "source_location": "p.1 Maximum Ratings And Electrical Characteristics (SS34)",
+      "parameter": "Maximum average forward rectified current",
+      "symbol": "I(AV)",
+      "max_val": "3.0",
+      "unit": "A",
+      "condition": "At TL (see Fig.1; derate by 20% for capacitive load)"
+    },
+    {
+      "source_page": 1,
+      "source_location": "p.1 Maximum Ratings And Electrical Characteristics (SS34)",
+      "parameter": "Peak forward surge current (8.3ms single half sine-wave)",
+      "symbol": "IFSM",
+      "max_val": "80",
+      "unit": "A",
+      "condition": "8.3ms single half sine-wave superimposed on rated load (JEDEC Method)"
+    },
+    {
+      "source_page": 1,
+      "source_location": "p.1 Maximum Ratings And Electrical Characteristics (SS34)",
+      "parameter": "Operating junction temperature range",
+      "symbol": "TJ",
+      "min_val": "-55",
+      "max_val": "+125",
+      "unit": "°C"
+    },
+    {
+      "source_page": 1,
+      "source_location": "p.1 Maximum Ratings And Electrical Characteristics (SS34)",
+      "parameter": "Storage temperature range",
+      "symbol": "TSTG",
+      "min_val": "-55",
+      "max_val": "+150",
+      "unit": "°C"
+    }
+  ],
+  "power_rails": [],
+  "key_electrical_characteristics": [
+    {
+      "source_page": 1,
+      "source_location": "p.1 Maximum Ratings And Electrical Characteristics (SS34)",
+      "parameter": "Maximum instantaneous forward voltage",
+      "symbol": "VF",
+      "condition": "IF=3.0A, TA=25°C",
+      "max_val": "0.55",
+      "unit": "V"
+    },
+    {
+      "source_page": 1,
+      "source_location": "p.1 Maximum Ratings And Electrical Characteristics (SS34)",
+      "parameter": "Maximum DC reverse current at TA=25°C",
+      "symbol": "IR",
+      "condition": "At rated DC blocking voltage (40V), TA=25°C",
+      "max_val": "0.5",
+      "unit": "mA"
+    },
+    {
+      "source_page": 1,
+      "source_location": "p.1 Maximum Ratings And Electrical Characteristics (SS34)",
+      "parameter": "Maximum DC reverse current at TA=125°C",
+      "symbol": "IR",
+      "condition": "At rated DC blocking voltage (40V), TA=125°C",
+      "max_val": "5",
+      "unit": "mA"
+    },
+    {
+      "source_page": 1,
+      "source_location": "p.1 Maximum Ratings And Electrical Characteristics (SS34, Note 1)",
+      "parameter": "Typical junction capacitance",
+      "symbol": "CJ",
+      "condition": "f=1MHz, VR=4.0V DC, TA=25°C",
+      "typ_val": "250",
+      "unit": "pF"
+    }
+  ],
+  "thermal_parameters": [
+    {
+      "source_page": 1,
+      "source_location": "p.1 Maximum Ratings And Electrical Characteristics (Note 2)",
+      "parameter": "Typical thermal resistance (Junction to Ambient)",
+      "symbol": "RθJA",
+      "condition": "PCB mounted with 0.2x0.2 inch (5.0x5.0 mm) copper pad areas",
+      "typ_val": "70",
+      "unit": "°C/W"
+    }
+  ],
+  "design_formulas": [],
+  "power_sequence": [],
+  "external_components": [],
+  "interfaces": [],
+  "strapping_and_boot_pins": [],
+  "unused_pin_handling": [],
+  "schematic_rules": [
+    {
+      "source_page": 1,
+      "source_location": "p.1 Maximum Ratings And Electrical Characteristics",
+      "severity": "MUST",
+      "topic": "Capacitive Load Current Derating (20%)",
+      "rule": "For capacitive loads (such as USB VBUS bulk decoupling capacitors), derate maximum average forward current I(AV)=3.0 A by 20% (to 2.4 A max)."
+    },
+    {
+      "source_page": 1,
+      "source_location": "p.1 Maximum Ratings And Electrical Characteristics",
+      "severity": "RECOMMENDED",
+      "topic": "Forward Voltage Drop & Reverse Leakage Awareness",
+      "rule": "Account for VF <= 0.55 V at 3.0 A (lower at typical USB 0.5–1 A currents, see Fig.3) and Schottky reverse leakage IR up to 0.5 mA at 25°C / 5 mA at 125°C when used for USB power anti-backflow protection."
+    }
+  ],
+  "missing_source_data": [],
+  "source_conflicts": [],
+  "cross_check": {
+    "pinout_vs_schematic_status": "passed",
+    "dimensions_vs_drawing_status": "passed",
+    "units_and_magnitude_status": "passed",
+    "na_reasons": {},
+    "pages_visually_inspected": [1, 2, 3],
+    "notes": "All 3 pages visually inspected. SS34 column values verified directly against p.1 table PNG (VRRM=40 V, VRMS=28 V, VDC=40 V, I(AV)=3.0 A, IFSM=80 A, VF=0.55 V, IR=0.5 mA/5 mA, CJ=250 pF, RθJA=70 °C/W). DO-214AC/SMA outline (p.1) and Suggested Pad Layout (p.3) verified at 300 DPI."
+  }
+}

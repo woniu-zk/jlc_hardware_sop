@@ -1,0 +1,314 @@
+{
+  "schema_version": "3.0",
+  "part_number": "ES8311",
+  "package_or_connector_type": "QFN-20 (3.0 x 3.0 x 0.55 mm, 0.4 mm pitch, 1.7 x 1.7 mm EP)",
+  "is_polarized": true,
+  "pinout_view": "top_view",
+  "land_pattern_view": "unspecified",
+  "pin1_location_and_order": "Top View (p.3 Pinout Diagram & p.11 Top View): Pin 1 is at the top-left corner along the left edge; numbering runs counter-clockwise — Pins 1–5 down left edge, Pins 6–10 left-to-right across bottom edge, Pins 11–15 bottom-to-top up right edge, Pins 16–20 right-to-left across top edge. Bottom View (p.11): Pin 1 is at the bottom-left corner with pins running clockwise (1–5 up left edge, 6–10 across top edge, 11–15 down right edge, 16–20 across bottom edge) surrounding the central Exposed Die Attach Pad (Pin 21 PGND).",
+  "pin1_and_polarity_marking": "Top View (p.11): Pin 1 corner index mark/region at top-left corner (between Pin 1 and Pin 20). Bottom View (p.11): 45° chamfered corner on the central Exposed Die Attach Pad pointing directly to Pin 1 ('PIN 1 I.D.').",
+  "pitch_mm": "0.4",
+  "body_size_mm": "3.0 x 3.0",
+  "max_height_mm": "0.6",
+  "mating_connector_recommendation": "",
+  "dimensions": [
+    {
+      "source_page": null,
+      "source_location": "p.11 §8 Package Outline Table (embedded raster image, visually verified via fig_04_p11.png)",
+      "feature": "Total Thickness (A)",
+      "min_val": "0.5",
+      "nominal": "0.55",
+      "max_val": "0.6",
+      "tolerance": "",
+      "unit": "mm",
+      "alt_unit_note": "Visually verified on 300 DPI rotated crop fig_04_p11.png"
+    },
+    {
+      "source_page": null,
+      "source_location": "p.11 §8 Package Outline Table (embedded raster image, visually verified via fig_04_p11.png)",
+      "feature": "Stand Off (A1)",
+      "min_val": "0",
+      "nominal": "0.02",
+      "max_val": "0.05",
+      "tolerance": "",
+      "unit": "mm",
+      "alt_unit_note": ""
+    },
+    {
+      "source_page": null,
+      "source_location": "p.11 §8 Package Outline Table (embedded raster image, visually verified via fig_04_p11.png)",
+      "feature": "Mold Thickness (A2)",
+      "min_val": "",
+      "nominal": "0.4",
+      "max_val": "",
+      "tolerance": "",
+      "unit": "mm",
+      "alt_unit_note": ""
+    },
+    {
+      "source_page": null,
+      "source_location": "p.11 §8 Package Outline Table (embedded raster image, visually verified via fig_04_p11.png)",
+      "feature": "Leadframe Thickness (A3)",
+      "min_val": "",
+      "nominal": "0.152",
+      "max_val": "",
+      "tolerance": "REF",
+      "unit": "mm",
+      "alt_unit_note": "0.152 REF"
+    },
+    {
+      "source_page": null,
+      "source_location": "p.11 §8 Package Outline Table (embedded raster image, visually verified via fig_04_p11.png)",
+      "feature": "Lead Width (b, 20X)",
+      "min_val": "0.15",
+      "nominal": "0.2",
+      "max_val": "0.25",
+      "tolerance": "",
+      "unit": "mm",
+      "alt_unit_note": ""
+    },
+    {
+      "source_page": null,
+      "source_location": "p.11 §8 Package Outline Table (embedded raster image, visually verified via fig_04_p11.png)",
+      "feature": "Body Size X (D)",
+      "min_val": "",
+      "nominal": "3",
+      "max_val": "",
+      "tolerance": "BSC",
+      "unit": "mm",
+      "alt_unit_note": "3 BSC; package edge tolerance aaa = 0.1 mm"
+    },
+    {
+      "source_page": null,
+      "source_location": "p.11 §8 Package Outline Table (embedded raster image, visually verified via fig_04_p11.png)",
+      "feature": "Body Size Y (E)",
+      "min_val": "",
+      "nominal": "3",
+      "max_val": "",
+      "tolerance": "BSC",
+      "unit": "mm",
+      "alt_unit_note": "3 BSC; package edge tolerance aaa = 0.1 mm"
+    },
+    {
+      "source_page": null,
+      "source_location": "p.11 §8 Package Outline Table (embedded raster image, visually verified via fig_04_p11.png)",
+      "feature": "Lead Pitch (e)",
+      "min_val": "",
+      "nominal": "0.4",
+      "max_val": "",
+      "tolerance": "BSC",
+      "unit": "mm",
+      "alt_unit_note": "0.4 BSC"
+    },
+    {
+      "source_page": null,
+      "source_location": "p.11 §8 Package Outline Table (embedded raster image, visually verified via fig_04_p11.png)",
+      "feature": "Exposed Pad Size X (D2)",
+      "min_val": "1.6",
+      "nominal": "1.7",
+      "max_val": "1.8",
+      "tolerance": "",
+      "unit": "mm",
+      "alt_unit_note": ""
+    },
+    {
+      "source_page": null,
+      "source_location": "p.11 §8 Package Outline Table (embedded raster image, visually verified via fig_04_p11.png)",
+      "feature": "Exposed Pad Size Y (E2)",
+      "min_val": "1.6",
+      "nominal": "1.7",
+      "max_val": "1.8",
+      "tolerance": "",
+      "unit": "mm",
+      "alt_unit_note": ""
+    },
+    {
+      "source_page": null,
+      "source_location": "p.11 §8 Package Outline Table (embedded raster image, visually verified via fig_04_p11.png)",
+      "feature": "Lead Length (L, 20X)",
+      "min_val": "0.2",
+      "nominal": "0.3",
+      "max_val": "0.4",
+      "tolerance": "",
+      "unit": "mm",
+      "alt_unit_note": ""
+    },
+    {
+      "source_page": null,
+      "source_location": "p.11 §8 Package Outline Table (embedded raster image, visually verified via fig_04_p11.png)",
+      "feature": "Lead Tip to Exposed Pad Edge (K, 20X)",
+      "min_val": "",
+      "nominal": "0.35",
+      "max_val": "",
+      "tolerance": "REF",
+      "unit": "mm",
+      "alt_unit_note": "0.35 REF; checks (3.0 - 1.7)/2 - 0.3 = 0.35 mm"
+    },
+    {
+      "source_page": null,
+      "source_location": "p.11 §8 Package Outline Table (embedded raster image, visually verified via fig_04_p11.png)",
+      "feature": "Package Edge Tolerance (aaa)",
+      "min_val": "",
+      "nominal": "0.1",
+      "max_val": "",
+      "tolerance": "",
+      "unit": "mm",
+      "alt_unit_note": ""
+    },
+    {
+      "source_page": null,
+      "source_location": "p.11 §8 Package Outline Table (embedded raster image, visually verified via fig_04_p11.png)",
+      "feature": "Mold Flatness (ccc)",
+      "min_val": "",
+      "nominal": "0.1",
+      "max_val": "",
+      "tolerance": "",
+      "unit": "mm",
+      "alt_unit_note": ""
+    },
+    {
+      "source_page": null,
+      "source_location": "p.11 §8 Package Outline Table (embedded raster image, visually verified via fig_04_p11.png)",
+      "feature": "Coplanarity (eee)",
+      "min_val": "",
+      "nominal": "0.08",
+      "max_val": "",
+      "tolerance": "",
+      "unit": "mm",
+      "alt_unit_note": ""
+    },
+    {
+      "source_page": null,
+      "source_location": "p.11 §8 Package Outline Table (embedded raster image, visually verified via fig_04_p11.png)",
+      "feature": "Lead Offset (bbb)",
+      "min_val": "",
+      "nominal": "0.1",
+      "max_val": "",
+      "tolerance": "",
+      "unit": "mm",
+      "alt_unit_note": ""
+    },
+    {
+      "source_page": null,
+      "source_location": "p.11 §8 Package Outline Table (embedded raster image, visually verified via fig_04_p11.png)",
+      "feature": "Exposed Pad Offset (fff)",
+      "min_val": "",
+      "nominal": "0.1",
+      "max_val": "",
+      "tolerance": "",
+      "unit": "mm",
+      "alt_unit_note": ""
+    }
+  ],
+  "pcb_cutouts_and_holes": [],
+  "land_pattern_and_pad_notes": [],
+  "stencil_and_solder_mask_notes": [
+    {
+      "source_page": 11,
+      "source_location": "p.11 §8 Package Outline Table",
+      "text": "Fine 0.4 mm lead pitch (lead width b = 0.20 mm nom, 0.25 mm max) leaves narrow inter-pad clearance (~0.20 mm nominal between pads). Verify solder mask bridge / expansion on the EasyEDA Pro QFN-20 footprint against JLCPCB solder mask dam capability (0.10 mm min for green, 0.12 mm for other colors), and segment exposed-pad paste mask (window-pane ~50–65% coverage) to prevent solder voiding and chip floating."
+    }
+  ],
+  "thermal_and_via_requirements": [
+    {
+      "source_page": 4,
+      "source_location": "p.4 §3 Typical Application Circuit & p.11 §8 Package Bottom View",
+      "text": "Exposed Die Attach Pad (Pin 21 PGND, 1.7 x 1.7 mm nom) MUST be soldered to a matching PCB pad connected directly to AGND. Datasheet does not mandate specific thermal via dimensions; if placing ground vias in the 1.7 x 1.7 mm thermal pad (e.g. 2x2 array of 0.3 mm drill / 0.5 mm pad), tent/plug or use JLC via-in-pad resin plugging only if needed, or avoid open vias inside paste windows to prevent solder wicking."
+    }
+  ],
+  "high_speed_or_impedance_rules": [],
+  "keepout_and_mechanical_clearance": [
+    {
+      "source_page": 11,
+      "source_location": "p.11 §8 Package Outline Table",
+      "text": "Lead tip to exposed pad edge clearance K is 0.35 mm REF (min body-to-EP gap can drop to ~0.20 mm at worst-case tolerances L=0.4, D2=1.8). Ensure EasyEDA Pro footprint maintains ≥ 0.15–0.20 mm copper clearance between perimeter pad inner toes and the exposed thermal pad."
+    }
+  ],
+  "lceda_footprint_verify_points": [
+    {
+      "source_page": 3,
+      "source_location": "p.3 §2 Pinout Diagram & p.11 §8 Package Views",
+      "text": "Verify EasyEDA Pro footprint (Top View looking down onto PCB) has Pin 1 at top-left, Pins 1–5 down left edge, 6–10 across bottom edge, 11–15 up right edge, 16–20 across top edge (counter-clockwise), and Pin 21 centered as the exposed thermal pad."
+    },
+    {
+      "source_page": 11,
+      "source_location": "p.11 §8 Package Outline Table",
+      "text": "Verify footprint body outline is 3.0 x 3.0 mm, lead pitch e = 0.40 mm (1.60 mm center-to-center 5-pin span), perimeter pads designed per IPC-7351 for b = 0.20 mm (0.15–0.25 mm) and L = 0.30 mm (0.20–0.40 mm), and center exposed pad sized ~1.70 x 1.70 mm (matching D2/E2 = 1.6–1.8 mm) with ≥ 0.15 mm clearance to perimeter pads."
+    },
+    {
+      "source_page": 11,
+      "source_location": "p.11 §8 Package Outline Table",
+      "text": "Verify Pin 1 silkscreen dot/triangle outside the courtyard aligns with Top View Pin 1 corner and does not overlap perimeter pads."
+    }
+  ],
+  "dfm_facts": {
+    "source_page": 11,
+    "source_location": "p.11 §8 Package Outline",
+    "min_via_drill_mm": null,
+    "has_via_in_pad": false,
+    "min_npth_drill_mm": null,
+    "recommended_stencil_um": null,
+    "no_wash_or_ultrasonic_ban": false,
+    "msl_level": "",
+    "board_edge_overhang": false,
+    "antenna_keepout_required": false
+  },
+  "jlc_dfm_alerts": [],
+  "pcb_layout_rules": [
+    {
+      "source_page": 4,
+      "source_location": "p.4 §3 Typical Application Circuit",
+      "severity": "MUST",
+      "topic": "Treat ES8311 as an Analog Device & Star-Ground AGND",
+      "rule": "Per p.4 explicit note ('In the layout, chip is treated as a analog device'): connect DGND (Pin 5), AGND (Pin 10), PGND (Pin 21), and all codec decoupling/reference capacitors to a dedicated quiet AGND plane/island, and tie AGND to system GND(SYS) at a single point through a 0 Ω resistor placed near the codec."
+    },
+    {
+      "source_page": 4,
+      "source_location": "p.4 §3 Typical Application Circuit",
+      "severity": "MUST",
+      "topic": "Tight Decoupling & Reference Capacitor Placement",
+      "rule": "Place DACVREF (1 µF, Pin 14), ADCVREF (1 µF, Pin 15), VMID (1 µF, Pin 16), AVDD (1 µF, Pin 11), DVDD (0.1 µF, Pin 4), and PVDD (0.1 µF, Pin 3) capacitors immediately adjacent to their respective QFN-20 pins with short, direct ground returns to AGND."
+    },
+    {
+      "source_page": 3,
+      "source_location": "p.3 §2 Pinout Diagram & p.4 §3 Typical Application Circuit",
+      "severity": "RECOMMENDED",
+      "topic": "Analog vs Digital Routing Isolation",
+      "rule": "Keep high-speed digital clocks and data lines (MCLK Pin 2, SCLK Pin 6, ASDOUT Pin 7, LRCK Pin 8, DSDIN Pin 9, CCLK Pin 1, CDATA Pin 19) on the left/bottom sides away from sensitive analog pins (OUTP/OUTN Pins 12–13, DACVREF/ADCVREF/VMID Pins 14–16, MIC1N/MIC1P Pins 17–18) on the right/top sides. Route MIC1P/MIC1N and OUTP/OUTN as tight differential pairs shielded by AGND."
+    },
+    {
+      "source_page": 11,
+      "source_location": "p.11 §8 Package Outline Table",
+      "severity": "WARNING",
+      "topic": "0.4 mm Fine-Pitch QFN Assembly & Solder Bridge Prevention",
+      "rule": "QFN-20 0.4 mm pitch requires accurate NSMD pad width (~0.20–0.22 mm) and controlled solder paste volume (stencil aperture reduction on EP to 50–65% segmented grid) to avoid inter-pin solder bridges and exposed-pad floating during reflow."
+    }
+  ],
+  "soldering_and_msl_notes": [],
+  "missing_source_data": [
+    {
+      "field": "pcb_land_pattern",
+      "reason": "Datasheet Section 8 (p.11) provides only the QFN-20 package mechanical outline and dimensions (Top/Bottom/Side View); no recommended PCB land pattern or stencil drawing is included. Verify EasyEDA Pro library footprint against IPC-7351 QFN 3x3mm 0.4mm pitch guidelines.",
+      "checked_pages": [11]
+    },
+    {
+      "field": "soldering_and_msl",
+      "reason": "Datasheet does not specify Moisture Sensitivity Level (MSL) or reflow soldering temperature profile.",
+      "checked_pages": [1, 8, 11, 12]
+    },
+    {
+      "field": "thermal_via_and_stencil_spec",
+      "reason": "Datasheet does not specify exposed pad thermal via drill/pitch or solder paste stencil thickness/aperture ratio.",
+      "checked_pages": [4, 11]
+    }
+  ],
+  "source_conflicts": [
+    {
+      "conflict_type": "bom_vs_datasheet",
+      "topic": "Package naming WQFN-20 vs datasheet QFN-20 (0.55 mm nominal thickness)",
+      "location_a": "BOM role_hint: 'WQFN-20' (LCSC C962342)",
+      "location_b": "p.1 Ordering Information ('QFN-20') & p.11 §8 Package Table (A = 0.50–0.60 mm, 0.55 mm nom)",
+      "resolution": "Use datasheet QFN-20 mechanical outline (3.0 x 3.0 x 0.60 mm max, 0.4 mm pitch, 1.7 x 1.7 mm EP) for PCB footprint and 3D clearance checks."
+    }
+  ]
+}

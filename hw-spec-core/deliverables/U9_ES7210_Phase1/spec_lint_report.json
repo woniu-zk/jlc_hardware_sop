@@ -1,0 +1,255 @@
+{
+  "counts": {
+    "error": 0,
+    "incomplete": 21,
+    "warning": 0
+  },
+  "diagnostics": [
+    {
+      "code": "INTENT_GAP",
+      "location": "U9 C365743 符号与封装",
+      "message": "在立创 EDA Pro 复核符号 3/4/33 脚、Pin 1 方向、中心焊盘和外围焊盘映射。",
+      "severity": "incomplete",
+      "source": "extracted/U9_ES7210/guides/pcb_guide.md#7-pcb-layout-rules--soldering--msl"
+    },
+    {
+      "code": "INTENT_GAP",
+      "location": "U9 QFN 贴装工艺",
+      "message": "对实际焊盘、阻焊桥、EP 钢网、过孔填盖和回流/MSL 条件执行嘉立创 DFM 工艺复核。",
+      "severity": "incomplete",
+      "source": "extracted/U9_ES7210/guides/pcb_guide.md#6-jlcpcb-嘉立创-dfm-alerts-baseline-2026-q4"
+    },
+    {
+      "code": "INTENT_GAP",
+      "location": "U9.12",
+      "message": "在选定单芯片 TDM 寄存器模式下，验证 TDMIN/SDOUT2 的 NC 处理和时隙分配。",
+      "severity": "incomplete",
+      "source": "arch_plan.md#待补证据"
+    },
+    {
+      "code": "INTENT_GAP",
+      "location": "主控 I2C 与 TDM",
+      "message": "确认主控物理引脚、I2C 总线上拉负载/上升时间和地址计划，闭合双向 I2C 电平及 TDM 数据/时钟端点和时序。",
+      "severity": "incomplete",
+      "source": "arch_plan.md#待补证据"
+    },
+    {
+      "code": "INTENT_GAP",
+      "location": "模拟麦克风前端",
+      "message": "确认外部音源型号、偏置接入、共模/幅度和增益，以确定耦合电容和量产工况。",
+      "severity": "incomplete",
+      "source": "arch_plan.md#待补证据"
+    },
+    {
+      "code": "INTENT_GAP",
+      "location": "电源输入",
+      "message": "确认四个电源网络的上游驱动端、工作容差与持续/峰值供电能力，按实际录音模式测量或取得各供电脚的峰值与持续电流及上电顺序。",
+      "severity": "incomplete",
+      "source": "arch_plan.md#待补证据"
+    },
+    {
+      "code": "LOGIC_DRIVER_LIMITS",
+      "location": "U9.11",
+      "message": "Driver output guarantees are incomplete",
+      "severity": "incomplete",
+      "source": "extracted/U9_ES7210/guides/schematic_guide.md#4-key-electrical-characteristics"
+    },
+    {
+      "code": "LOGIC_DRIVER_LIMITS",
+      "location": "U9.3",
+      "message": "Driver output guarantees are incomplete",
+      "severity": "incomplete",
+      "source": "extracted/U9_ES7210/spec/schematic_spec.json#/interfaces/0"
+    },
+    {
+      "code": "LOGIC_ENDPOINTS",
+      "location": "U9_BCLK",
+      "message": "Provide at least one fitted driver and receiver",
+      "severity": "incomplete",
+      "source": "extracted/U9_ES7210/guides/schematic_guide.md#4-key-electrical-characteristics"
+    },
+    {
+      "code": "LOGIC_ENDPOINTS",
+      "location": "U9_FSYNC",
+      "message": "Provide at least one fitted driver and receiver",
+      "severity": "incomplete",
+      "source": "extracted/U9_ES7210/guides/schematic_guide.md#4-key-electrical-characteristics"
+    },
+    {
+      "code": "LOGIC_ENDPOINTS",
+      "location": "U9_I2C_SCL",
+      "message": "Provide at least one fitted driver and receiver",
+      "severity": "incomplete",
+      "source": "extracted/U9_ES7210/spec/schematic_spec.json#/interfaces/0"
+    },
+    {
+      "code": "LOGIC_ENDPOINTS",
+      "location": "U9_MCLK",
+      "message": "Provide at least one fitted driver and receiver",
+      "severity": "incomplete",
+      "source": "extracted/U9_ES7210/guides/schematic_guide.md#4-key-electrical-characteristics"
+    },
+    {
+      "code": "LOGIC_ENDPOINTS",
+      "location": "U9_TDM_DOUT",
+      "message": "Provide at least one fitted driver and receiver",
+      "severity": "incomplete",
+      "source": "extracted/U9_ES7210/guides/schematic_guide.md#4-key-electrical-characteristics"
+    },
+    {
+      "code": "PWR_CURRENT_MISSING",
+      "location": "U9.22",
+      "message": "Missing current for board mode analog_4ch_capture",
+      "severity": "incomplete",
+      "source": "extracted/U9_ES7210/spec/schematic_spec.json#/power_rails/0"
+    },
+    {
+      "code": "PWR_CURRENT_MISSING",
+      "location": "U9.23",
+      "message": "Missing current for board mode analog_4ch_capture",
+      "severity": "incomplete",
+      "source": "extracted/U9_ES7210/spec/schematic_spec.json#/power_rails/1"
+    },
+    {
+      "code": "PWR_CURRENT_MISSING",
+      "location": "U9.6",
+      "message": "Missing current for board mode analog_4ch_capture",
+      "severity": "incomplete",
+      "source": "extracted/U9_ES7210/spec/schematic_spec.json#/power_rails/3"
+    },
+    {
+      "code": "PWR_CURRENT_MISSING",
+      "location": "U9.7",
+      "message": "Missing current for board mode analog_4ch_capture",
+      "severity": "incomplete",
+      "source": "extracted/U9_ES7210/spec/schematic_spec.json#/power_rails/2"
+    },
+    {
+      "code": "PWR_RAIL_EVIDENCE",
+      "location": "U9_VDDA_3V3",
+      "message": "Provide voltage range, source pin, and current capacity",
+      "severity": "incomplete",
+      "source": "arch_plan.md#电源与模拟参考"
+    },
+    {
+      "code": "PWR_RAIL_EVIDENCE",
+      "location": "U9_VDDD_3V3",
+      "message": "Provide voltage range, source pin, and current capacity",
+      "severity": "incomplete",
+      "source": "arch_plan.md#电源与模拟参考"
+    },
+    {
+      "code": "PWR_RAIL_EVIDENCE",
+      "location": "U9_VDDM_3V3",
+      "message": "Provide voltage range, source pin, and current capacity",
+      "severity": "incomplete",
+      "source": "arch_plan.md#电源与模拟参考"
+    },
+    {
+      "code": "PWR_RAIL_EVIDENCE",
+      "location": "U9_VDDP_3V3",
+      "message": "Provide voltage range, source pin, and current capacity",
+      "severity": "incomplete",
+      "source": "arch_plan.md#电源与模拟参考"
+    }
+  ],
+  "inputs_sha256": {
+    "extracted/U9_ES7210/manifest.json": "6f0d175b087bac55be5feb3e8896bfdfb44066a6fd7d7bcfb8206714875d6f16",
+    "extracted/U9_ES7210/spec/pcb_spec.json": "ebcfe11723acca0e2184bfb5fa134f583092624104d237fa9357235d770e247b",
+    "extracted/U9_ES7210/spec/pins.json": "27416c678bd88ff87ec7a1408ae32aadb72d959b6225290304022555761d493d",
+    "extracted/U9_ES7210/spec/schematic_spec.json": "c37c0ca0137367b07b225dfa19277432d8d43fa096e207b78f89a923c9f1d6aa",
+    "extracted/project_index.json": "e784bcee3498a438681140fbce35fad9b2e1d8e3e20daed95af03cb764acd61b",
+    "netlist_spec.json": "853a1b72957ea828f010b25ac40403c63a03badb0d242a5adb8e492a99f077d4",
+    "pcb_constraints.json": "9a34972f2197594743fc47b01907d4652791f8fce9cb2490e826fa44d27e1e87"
+  },
+  "schema_version": "1.0",
+  "source_requirements": [
+    {
+      "id": "U9/boot/64fbb97f7010a9c4",
+      "kind": "boot",
+      "ref": "U9",
+      "rule_sources": [
+        "extracted/U9_ES7210/spec/schematic_spec.json#/strapping_and_boot_pins/0"
+      ],
+      "source": "extracted/U9_ES7210/spec/schematic_spec.json#/strapping_and_boot_pins/0",
+      "status": "passed",
+      "target": "AD1 (Pin 2) and AD0 (Pin 1) set the lowest 2 bits of the 7-bit I2C chip address: 0b10000[AD1][AD0] (0x40, 0x41, 0x42, or 0x43). Tie directly to VDDP or GNDD/AGND so up to 4 ES7210 devices can share one I2C bus.",
+      "topic": "boot"
+    },
+    {
+      "id": "U9/decoupling/eb25cf4ec5259865",
+      "kind": "decoupling",
+      "pins": [
+        "22"
+      ],
+      "ref": "U9",
+      "rule_sources": [
+        "extracted/U9_ES7210/spec/schematic_spec.json#/power_rails/0/decoupling_requirement"
+      ],
+      "source": "extracted/U9_ES7210/spec/schematic_spec.json#/power_rails/0/decoupling_requirement",
+      "status": "passed",
+      "target": "VDDA",
+      "topic": "decoupling"
+    },
+    {
+      "id": "U9/decoupling/7bea8ce4667dbe94",
+      "kind": "decoupling",
+      "pins": [
+        "23"
+      ],
+      "ref": "U9",
+      "rule_sources": [
+        "extracted/U9_ES7210/spec/schematic_spec.json#/power_rails/1/decoupling_requirement"
+      ],
+      "source": "extracted/U9_ES7210/spec/schematic_spec.json#/power_rails/1/decoupling_requirement",
+      "status": "passed",
+      "target": "VDDM",
+      "topic": "decoupling"
+    },
+    {
+      "id": "U9/decoupling/44c87cbc7cea0be2",
+      "kind": "decoupling",
+      "pins": [
+        "7"
+      ],
+      "ref": "U9",
+      "rule_sources": [
+        "extracted/U9_ES7210/spec/schematic_spec.json#/power_rails/2/decoupling_requirement"
+      ],
+      "source": "extracted/U9_ES7210/spec/schematic_spec.json#/power_rails/2/decoupling_requirement",
+      "status": "passed",
+      "target": "VDDD",
+      "topic": "decoupling"
+    },
+    {
+      "id": "U9/decoupling/594cbd257a1373af",
+      "kind": "decoupling",
+      "pins": [
+        "6"
+      ],
+      "ref": "U9",
+      "rule_sources": [
+        "extracted/U9_ES7210/spec/schematic_spec.json#/power_rails/3/decoupling_requirement"
+      ],
+      "source": "extracted/U9_ES7210/spec/schematic_spec.json#/power_rails/3/decoupling_requirement",
+      "status": "passed",
+      "target": "VDDP",
+      "topic": "decoupling"
+    },
+    {
+      "id": "U9/i2c/d5d61049f3c500c8",
+      "kind": "i2c",
+      "ref": "U9",
+      "rule_sources": [
+        "extracted/U9_ES7210/spec/schematic_spec.json#/interfaces/0"
+      ],
+      "source": "extracted/U9_ES7210/spec/schematic_spec.json#/interfaces/0",
+      "status": "passed",
+      "target": "I2C Control Interface",
+      "topic": "i2c"
+    }
+  ],
+  "status": "blocked",
+  "tool": "hw-spec-lint",
+  "tool_version": "0.1.0"
+}

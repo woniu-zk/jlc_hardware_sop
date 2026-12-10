@@ -1,0 +1,279 @@
+{
+  "schema_version": "3.0",
+  "part_number": "S8050",
+  "absolute_maximum_ratings": [
+    {
+      "source_page": 1,
+      "source_location": "p.1 MAXIMUM RATINGS Table",
+      "parameter": "Collector-Base Voltage",
+      "symbol": "VCBO",
+      "min_val": "",
+      "max_val": "40",
+      "unit": "V",
+      "condition": "Ta = 25 °C unless otherwise noted"
+    },
+    {
+      "source_page": 1,
+      "source_location": "p.1 MAXIMUM RATINGS Table",
+      "parameter": "Collector-Emitter Voltage",
+      "symbol": "VCEO",
+      "min_val": "",
+      "max_val": "25",
+      "unit": "V",
+      "condition": "Ta = 25 °C unless otherwise noted"
+    },
+    {
+      "source_page": 1,
+      "source_location": "p.1 MAXIMUM RATINGS Table",
+      "parameter": "Emitter-Base Voltage",
+      "symbol": "VEBO",
+      "min_val": "",
+      "max_val": "5",
+      "unit": "V",
+      "condition": "Ta = 25 °C unless otherwise noted"
+    },
+    {
+      "source_page": 1,
+      "source_location": "p.1 MAXIMUM RATINGS Table",
+      "parameter": "Collector Current",
+      "symbol": "IC",
+      "min_val": "",
+      "max_val": "500",
+      "unit": "mA",
+      "condition": "Ta = 25 °C (0.5 A per FEATURES)"
+    },
+    {
+      "source_page": 1,
+      "source_location": "p.1 MAXIMUM RATINGS Table",
+      "parameter": "Collector Power Dissipation",
+      "symbol": "PC",
+      "min_val": "",
+      "max_val": "300",
+      "unit": "mW",
+      "condition": "Ta = 25 °C (derates linearly to 0 mW at Ta = 150 °C per p.2 PC-Ta curve)"
+    },
+    {
+      "source_page": 1,
+      "source_location": "p.1 MAXIMUM RATINGS Table",
+      "parameter": "Operation Junction and Storage Temperature Range",
+      "symbol": "TJ, Tstg",
+      "min_val": "-55",
+      "max_val": "+150",
+      "unit": "°C",
+      "condition": ""
+    }
+  ],
+  "power_rails": [],
+  "key_electrical_characteristics": [
+    {
+      "source_page": 1,
+      "source_location": "p.1 ELECTRICAL CHARACTERISTICS Table",
+      "parameter": "Collector-base breakdown voltage",
+      "symbol": "V(BR)CBO",
+      "condition": "IC = 100 μA, IE = 0",
+      "min_val": "40",
+      "typ_val": "",
+      "max_val": "",
+      "unit": "V",
+      "notes": "Ta = 25 °C"
+    },
+    {
+      "source_page": 1,
+      "source_location": "p.1 ELECTRICAL CHARACTERISTICS Table",
+      "parameter": "Collector-emitter breakdown voltage",
+      "symbol": "V(BR)CEO",
+      "condition": "IC = 1 mA, IB = 0",
+      "min_val": "25",
+      "typ_val": "",
+      "max_val": "",
+      "unit": "V",
+      "notes": "Ta = 25 °C"
+    },
+    {
+      "source_page": 1,
+      "source_location": "p.1 ELECTRICAL CHARACTERISTICS Table",
+      "parameter": "Emitter-base breakdown voltage",
+      "symbol": "V(BR)EBO",
+      "condition": "IE = 100 μA, IC = 0",
+      "min_val": "5",
+      "typ_val": "",
+      "max_val": "",
+      "unit": "V",
+      "notes": "Ta = 25 °C"
+    },
+    {
+      "source_page": 1,
+      "source_location": "p.1 ELECTRICAL CHARACTERISTICS Table",
+      "parameter": "Collector cut-off current (CBO)",
+      "symbol": "ICBO",
+      "condition": "VCB = 40 V, IE = 0",
+      "min_val": "",
+      "typ_val": "",
+      "max_val": "0.1",
+      "unit": "μA",
+      "notes": "Ta = 25 °C"
+    },
+    {
+      "source_page": 1,
+      "source_location": "p.1 ELECTRICAL CHARACTERISTICS Table",
+      "parameter": "Collector cut-off current (CEO)",
+      "symbol": "ICEO",
+      "condition": "VCE = 20 V, IB = 0",
+      "min_val": "",
+      "typ_val": "",
+      "max_val": "0.1",
+      "unit": "μA",
+      "notes": "Ta = 25 °C"
+    },
+    {
+      "source_page": 1,
+      "source_location": "p.1 ELECTRICAL CHARACTERISTICS Table",
+      "parameter": "Emitter cut-off current",
+      "symbol": "IEBO",
+      "condition": "VEB = 5 V, IC = 0",
+      "min_val": "",
+      "typ_val": "",
+      "max_val": "0.1",
+      "unit": "μA",
+      "notes": "Ta = 25 °C"
+    },
+    {
+      "source_page": 1,
+      "source_location": "p.1 ELECTRICAL CHARACTERISTICS & CLASSIFICATION OF hFE(1) Tables",
+      "parameter": "DC current gain (1)",
+      "symbol": "hFE(1)",
+      "condition": "VCE = 1 V, IC = 50 mA",
+      "min_val": "120",
+      "typ_val": "",
+      "max_val": "400",
+      "unit": "dimensionless",
+      "notes": "Ranks: L = 120-200, H = 200-350, J = 300-400"
+    },
+    {
+      "source_page": 1,
+      "source_location": "p.1 ELECTRICAL CHARACTERISTICS Table",
+      "parameter": "DC current gain (2)",
+      "symbol": "hFE(2)",
+      "condition": "VCE = 1 V, IC = 500 mA",
+      "min_val": "50",
+      "typ_val": "",
+      "max_val": "",
+      "unit": "dimensionless",
+      "notes": "Ta = 25 °C"
+    },
+    {
+      "source_page": 1,
+      "source_location": "p.1 ELECTRICAL CHARACTERISTICS Table",
+      "parameter": "Collector-emitter saturation voltage",
+      "symbol": "VCE(sat)",
+      "condition": "IC = 500 mA, IB = 50 mA",
+      "min_val": "",
+      "typ_val": "",
+      "max_val": "0.6",
+      "unit": "V",
+      "notes": "At IC = 10 mA, beta = 10, Ta = 25 °C, typical VCE(sat) is ~18 mV (p.2 curve)"
+    },
+    {
+      "source_page": 1,
+      "source_location": "p.1 ELECTRICAL CHARACTERISTICS Table",
+      "parameter": "Base-emitter saturation voltage",
+      "symbol": "VBE(sat)",
+      "condition": "IC = 500 mA, IB = 50 mA",
+      "min_val": "",
+      "typ_val": "",
+      "max_val": "1.2",
+      "unit": "V",
+      "notes": "At IC = 10 mA, beta = 10, Ta = 25 °C, typical VBE(sat) is ~0.72 V (p.2 curve)"
+    },
+    {
+      "source_page": 1,
+      "source_location": "p.1 ELECTRICAL CHARACTERISTICS Table",
+      "parameter": "Transition frequency",
+      "symbol": "fT",
+      "condition": "VCE = 6 V, IC = 20 mA, f = 30 MHz",
+      "min_val": "150",
+      "typ_val": "",
+      "max_val": "",
+      "unit": "MHz",
+      "notes": "Ta = 25 °C"
+    }
+  ],
+  "thermal_parameters": [
+    {
+      "source_page": 1,
+      "source_location": "p.1 MAXIMUM RATINGS Table",
+      "parameter": "Thermal Resistance From Junction To Ambient",
+      "symbol": "RθJA",
+      "condition": "Ta = 25 °C",
+      "min_val": "",
+      "typ_val": "",
+      "max_val": "417",
+      "unit": "°C/W",
+      "notes": "Consistent with PC = 300 mW at Ta = 25 °C and TJ(max) = 150 °C ((150 - 25) / 0.3 = 416.7 °C/W)"
+    }
+  ],
+  "design_formulas": [],
+  "power_sequence": [],
+  "external_components": [],
+  "interfaces": [],
+  "strapping_and_boot_pins": [],
+  "unused_pin_handling": [],
+  "schematic_rules": [
+    {
+      "source_page": 1,
+      "source_location": "p.1 MAXIMUM RATINGS Table & p.2 PC-Ta curve",
+      "severity": "MUST",
+      "topic": "Safe Operating Envelope & Thermal Derating",
+      "rule": "Keep VCEO <= 25 V, VCBO <= 40 V, VEBO <= 5 V, IC <= 500 mA, and PC <= 300 mW at Ta = 25 °C. Above 25 °C ambient, derate PC linearly at 2.4 mW/°C (1 / RθJA, RθJA = 417 °C/W) to 0 mW at 150 °C."
+    },
+    {
+      "source_page": 1,
+      "source_location": "p.1 ELECTRICAL CHARACTERISTICS & p.2 VCEsat/VBEsat curves",
+      "severity": "MUST",
+      "topic": "Base Current Limiting & Saturation Drive",
+      "rule": "Always place a series resistor in the BASE (Pin 1) path to limit base current and protect against reverse VEB > 5 V (e.g., 10 kΩ series base resistors in standard 3.3 V ESP32 DTR/RTS cross-coupled auto-download circuits). For heavy-load switching up to 500 mA, drive at forced beta = 10 (IB = IC / 10) to guarantee VCE(sat) <= 0.6 V and VBE(sat) <= 1.2 V."
+    },
+    {
+      "source_page": 1,
+      "source_location": "p.1 SOT-23 Pinout Diagram & Marking",
+      "severity": "MUST",
+      "topic": "Pinout Verification in EasyEDA Pro",
+      "rule": "Confirm EasyEDA Pro schematic symbol pin numbers match JSCJ S8050 SOT-23 physical pins: Pin 1 = BASE, Pin 2 = EMITTER, Pin 3 = COLLECTOR (marking J3Y). Complimentary PNP pair is S8550."
+    },
+    {
+      "source_page": 1,
+      "source_location": "p.1 CLASSIFICATION OF hFE(1) Table",
+      "severity": "RECOMMENDED",
+      "topic": "hFE Rank Tolerance Margin",
+      "rule": "Design switching circuits assuming worst-case hFE(1) >= 120 (at IC = 50 mA) or hFE(2) >= 50 (at IC = 500 mA) across all ranks (L: 120-200, H: 200-350, J: 300-400) so circuit operation does not depend on a specific hFE bin."
+    }
+  ],
+  "missing_source_data": [
+    {
+      "field": "typical_application_circuit",
+      "reason": "Discrete SOT-23 NPN transistor datasheet does not include a typical application schematic or external component sizing table.",
+      "checked_pages": [
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  ],
+  "source_conflicts": [],
+  "cross_check": {
+    "pinout_vs_schematic_status": "not_applicable_no_source",
+    "dimensions_vs_drawing_status": "passed",
+    "units_and_magnitude_status": "passed",
+    "na_reasons": {
+      "pinout_vs_schematic_status": "Datasheet is for a discrete SOT-23 NPN transistor and contains no typical application schematic; Pin 1=BASE, Pin 2=EMITTER, Pin 3=COLLECTOR were cross-checked between p.1 text, p.1 3D SOT-23 diagram, and p.3 mechanical outline."
+    },
+    "pages_visually_inspected": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "notes": "All 4 pages visually inspected. Maximum ratings, electrical characteristics, hFE(1) rank table (L/H/J), typical curves (p.2), SOT-23 outline & suggested pad layout (p.3), and tape-and-reel data (p.4) verified with zero PUA or unmapped glyphs."
+  }
+}

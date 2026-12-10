@@ -1,0 +1,48 @@
+{
+  "task_id": "scout",
+  "pdf_sha256": "sha256:ce58129dd6ad3372a88037a6ef1ab5a438cc4d269e5d06f41418d19e52dbef84",
+  "schema_version": "1.0",
+  "status": "complete",
+  "extracted_at": "2026-12-08T09:37:18.315541+00:00",
+  "model_tier": "B",
+  "model_id": "codex-gpt-6",
+  "data": {
+    "mpn": "TP4056-42-ESOP8",
+    "pdf_sha256": "sha256:ce58129dd6ad3372a88037a6ef1ab5a438cc4d269e5d06f41418d19e52dbef84",
+    "metadata": {
+      "manufacturer": "NanJing Top Power ASIC Corp. (南京拓微集成电路有限公司)",
+      "datasheet_revision": null,
+      "datasheet_date": null,
+      "page_count": 17,
+      "source_url": null,
+      "is_family_pdf": true,
+      "family_member_mpns": [
+        "TP4056-42-ESOP8",
+        "TP4056-42-EMSOP8"
+      ]
+    },
+    "categories": [],
+    "extraction_pages": {
+      "base": [
+        2,
+        3,
+        4,
+        13
+      ],
+      "pinout": [
+        3,
+        4,
+        6,
+        7,
+        8,
+        9,
+        15,
+        16
+      ]
+    },
+    "quality_verdict": {
+      "verdict": "extractable",
+      "reason": null
+    }
+  }
+}

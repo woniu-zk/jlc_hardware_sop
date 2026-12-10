@@ -1,0 +1,502 @@
+{
+  "schema_version": "3.0",
+  "part_number": "AO3400A",
+  "absolute_maximum_ratings": [
+    {
+      "source_page": 1,
+      "source_location": "p.1 Absolute Maximum Ratings Table",
+      "parameter": "Drain-Source Voltage",
+      "symbol": "VDS",
+      "min_val": "",
+      "max_val": "30",
+      "unit": "V",
+      "condition": "TA=25°C"
+    },
+    {
+      "source_page": 1,
+      "source_location": "p.1 Absolute Maximum Ratings Table",
+      "parameter": "Gate-Source Voltage",
+      "symbol": "VGS",
+      "min_val": "",
+      "max_val": "±12",
+      "unit": "V",
+      "condition": "TA=25°C"
+    },
+    {
+      "source_page": 1,
+      "source_location": "p.1 Absolute Maximum Ratings Table",
+      "parameter": "Continuous Drain Current (TA=25°C)",
+      "symbol": "ID",
+      "min_val": "",
+      "max_val": "5.7",
+      "unit": "A",
+      "condition": "TA=25°C"
+    },
+    {
+      "source_page": 1,
+      "source_location": "p.1 Absolute Maximum Ratings Table",
+      "parameter": "Continuous Drain Current (TA=70°C)",
+      "symbol": "ID",
+      "min_val": "",
+      "max_val": "4.7",
+      "unit": "A",
+      "condition": "TA=70°C"
+    },
+    {
+      "source_page": 1,
+      "source_location": "p.1 Absolute Maximum Ratings Table",
+      "parameter": "Pulsed Drain Current",
+      "symbol": "IDM",
+      "min_val": "",
+      "max_val": "30",
+      "unit": "A",
+      "condition": "Note C: repetitive rating, pulse width limited by TJ(MAX)=150°C"
+    },
+    {
+      "source_page": 1,
+      "source_location": "p.1 Absolute Maximum Ratings Table",
+      "parameter": "Power Dissipation (TA=25°C)",
+      "symbol": "PD",
+      "min_val": "",
+      "max_val": "1.4",
+      "unit": "W",
+      "condition": "TA=25°C, Note B (based on TJ(MAX)=150°C, t ≤ 10s RθJA)"
+    },
+    {
+      "source_page": 1,
+      "source_location": "p.1 Absolute Maximum Ratings Table",
+      "parameter": "Power Dissipation (TA=70°C)",
+      "symbol": "PD",
+      "min_val": "",
+      "max_val": "0.9",
+      "unit": "W",
+      "condition": "TA=70°C, Note B (based on TJ(MAX)=150°C, t ≤ 10s RθJA)"
+    },
+    {
+      "source_page": 1,
+      "source_location": "p.1 Absolute Maximum Ratings Table",
+      "parameter": "Junction and Storage Temperature Range",
+      "symbol": "TJ, TSTG",
+      "min_val": "-55",
+      "max_val": "150",
+      "unit": "°C",
+      "condition": ""
+    }
+  ],
+  "power_rails": [],
+  "key_electrical_characteristics": [
+    {
+      "source_page": 2,
+      "source_location": "p.2 Electrical Characteristics Table (Static Parameters)",
+      "parameter": "Drain-Source Breakdown Voltage",
+      "symbol": "BVDSS",
+      "condition": "ID=250µA, VGS=0V",
+      "min_val": "30",
+      "typ_val": "",
+      "max_val": "",
+      "unit": "V",
+      "notes": ""
+    },
+    {
+      "source_page": 2,
+      "source_location": "p.2 Electrical Characteristics Table (Static Parameters)",
+      "parameter": "Zero Gate Voltage Drain Current (TJ=25°C)",
+      "symbol": "IDSS",
+      "condition": "VDS=30V, VGS=0V",
+      "min_val": "",
+      "typ_val": "",
+      "max_val": "1",
+      "unit": "µA",
+      "notes": ""
+    },
+    {
+      "source_page": 2,
+      "source_location": "p.2 Electrical Characteristics Table (Static Parameters)",
+      "parameter": "Zero Gate Voltage Drain Current (TJ=55°C)",
+      "symbol": "IDSS",
+      "condition": "VDS=30V, VGS=0V, TJ=55°C",
+      "min_val": "",
+      "typ_val": "",
+      "max_val": "5",
+      "unit": "µA",
+      "notes": ""
+    },
+    {
+      "source_page": 2,
+      "source_location": "p.2 Electrical Characteristics Table (Static Parameters)",
+      "parameter": "Gate-Body Leakage Current",
+      "symbol": "IGSS",
+      "condition": "VDS=0V, VGS=±12V",
+      "min_val": "",
+      "typ_val": "",
+      "max_val": "100",
+      "unit": "nA",
+      "notes": ""
+    },
+    {
+      "source_page": 2,
+      "source_location": "p.2 Electrical Characteristics Table (Static Parameters)",
+      "parameter": "Gate Threshold Voltage",
+      "symbol": "VGS(th)",
+      "condition": "VDS=VGS, ID=250µA",
+      "min_val": "0.65",
+      "typ_val": "1.05",
+      "max_val": "1.45",
+      "unit": "V",
+      "notes": "Logic-level threshold compatible with 3.3V/2.5V gate drive"
+    },
+    {
+      "source_page": 2,
+      "source_location": "p.2 Electrical Characteristics Table (Static Parameters)",
+      "parameter": "On State Drain Current",
+      "symbol": "ID(ON)",
+      "condition": "VGS=4.5V, VDS=5V",
+      "min_val": "30",
+      "typ_val": "",
+      "max_val": "",
+      "unit": "A",
+      "notes": ""
+    },
+    {
+      "source_page": 2,
+      "source_location": "p.2 Electrical Characteristics Table (Static Parameters)",
+      "parameter": "Static Drain-Source On-Resistance (VGS=10V, TJ=25°C)",
+      "symbol": "RDS(ON)",
+      "condition": "VGS=10V, ID=5.7A",
+      "min_val": "",
+      "typ_val": "18",
+      "max_val": "26.5",
+      "unit": "mΩ",
+      "notes": ""
+    },
+    {
+      "source_page": 2,
+      "source_location": "p.2 Electrical Characteristics Table (Static Parameters)",
+      "parameter": "Static Drain-Source On-Resistance (VGS=10V, TJ=125°C)",
+      "symbol": "RDS(ON)",
+      "condition": "VGS=10V, ID=5.7A, TJ=125°C",
+      "min_val": "",
+      "typ_val": "28",
+      "max_val": "38",
+      "unit": "mΩ",
+      "notes": ""
+    },
+    {
+      "source_page": 2,
+      "source_location": "p.2 Electrical Characteristics Table (Static Parameters)",
+      "parameter": "Static Drain-Source On-Resistance (VGS=4.5V)",
+      "symbol": "RDS(ON)",
+      "condition": "VGS=4.5V, ID=5A",
+      "min_val": "",
+      "typ_val": "19",
+      "max_val": "32",
+      "unit": "mΩ",
+      "notes": ""
+    },
+    {
+      "source_page": 2,
+      "source_location": "p.2 Electrical Characteristics Table (Static Parameters)",
+      "parameter": "Static Drain-Source On-Resistance (VGS=2.5V)",
+      "symbol": "RDS(ON)",
+      "condition": "VGS=2.5V, ID=3A",
+      "min_val": "",
+      "typ_val": "24",
+      "max_val": "48",
+      "unit": "mΩ",
+      "notes": ""
+    },
+    {
+      "source_page": 2,
+      "source_location": "p.2 Electrical Characteristics Table (Static Parameters)",
+      "parameter": "Forward Transconductance",
+      "symbol": "gFS",
+      "condition": "VDS=5V, ID=5.7A",
+      "min_val": "",
+      "typ_val": "33",
+      "max_val": "",
+      "unit": "S",
+      "notes": ""
+    },
+    {
+      "source_page": 2,
+      "source_location": "p.2 Electrical Characteristics Table (Static Parameters)",
+      "parameter": "Diode Forward Voltage",
+      "symbol": "VSD",
+      "condition": "IS=1A, VGS=0V",
+      "min_val": "",
+      "typ_val": "0.7",
+      "max_val": "1",
+      "unit": "V",
+      "notes": "Internal Source-to-Drain body diode"
+    },
+    {
+      "source_page": 2,
+      "source_location": "p.2 Electrical Characteristics Table (Static Parameters)",
+      "parameter": "Maximum Body-Diode Continuous Current",
+      "symbol": "IS",
+      "condition": "TJ=25°C",
+      "min_val": "",
+      "typ_val": "",
+      "max_val": "2",
+      "unit": "A",
+      "notes": ""
+    },
+    {
+      "source_page": 2,
+      "source_location": "p.2 Electrical Characteristics Table (Dynamic Parameters)",
+      "parameter": "Input Capacitance",
+      "symbol": "Ciss",
+      "condition": "VGS=0V, VDS=15V, f=1MHz",
+      "min_val": "",
+      "typ_val": "630",
+      "max_val": "",
+      "unit": "pF",
+      "notes": ""
+    },
+    {
+      "source_page": 2,
+      "source_location": "p.2 Electrical Characteristics Table (Dynamic Parameters)",
+      "parameter": "Output Capacitance",
+      "symbol": "Coss",
+      "condition": "VGS=0V, VDS=15V, f=1MHz",
+      "min_val": "",
+      "typ_val": "75",
+      "max_val": "",
+      "unit": "pF",
+      "notes": ""
+    },
+    {
+      "source_page": 2,
+      "source_location": "p.2 Electrical Characteristics Table (Dynamic Parameters)",
+      "parameter": "Reverse Transfer Capacitance",
+      "symbol": "Crss",
+      "condition": "VGS=0V, VDS=15V, f=1MHz",
+      "min_val": "",
+      "typ_val": "50",
+      "max_val": "",
+      "unit": "pF",
+      "notes": ""
+    },
+    {
+      "source_page": 2,
+      "source_location": "p.2 Electrical Characteristics Table (Dynamic Parameters)",
+      "parameter": "Gate Resistance",
+      "symbol": "Rg",
+      "condition": "VGS=0V, VDS=0V, f=1MHz",
+      "min_val": "1.5",
+      "typ_val": "3",
+      "max_val": "4.5",
+      "unit": "Ω",
+      "notes": ""
+    },
+    {
+      "source_page": 2,
+      "source_location": "p.2 Electrical Characteristics Table (Switching Parameters)",
+      "parameter": "Total Gate Charge",
+      "symbol": "Qg",
+      "condition": "VGS=4.5V, VDS=15V, ID=5.7A",
+      "min_val": "",
+      "typ_val": "6",
+      "max_val": "7",
+      "unit": "nC",
+      "notes": ""
+    },
+    {
+      "source_page": 2,
+      "source_location": "p.2 Electrical Characteristics Table (Switching Parameters)",
+      "parameter": "Gate Source Charge",
+      "symbol": "Qgs",
+      "condition": "VGS=4.5V, VDS=15V, ID=5.7A",
+      "min_val": "",
+      "typ_val": "1.3",
+      "max_val": "",
+      "unit": "nC",
+      "notes": ""
+    },
+    {
+      "source_page": 2,
+      "source_location": "p.2 Electrical Characteristics Table (Switching Parameters)",
+      "parameter": "Gate Drain Charge",
+      "symbol": "Qgd",
+      "condition": "VGS=4.5V, VDS=15V, ID=5.7A",
+      "min_val": "",
+      "typ_val": "1.8",
+      "max_val": "",
+      "unit": "nC",
+      "notes": ""
+    },
+    {
+      "source_page": 2,
+      "source_location": "p.2 Electrical Characteristics Table (Switching Parameters)",
+      "parameter": "Turn-On Delay Time",
+      "symbol": "tD(on)",
+      "condition": "VGS=10V, VDS=15V, RL=2.6Ω, RGEN=3Ω",
+      "min_val": "",
+      "typ_val": "3",
+      "max_val": "",
+      "unit": "ns",
+      "notes": ""
+    },
+    {
+      "source_page": 2,
+      "source_location": "p.2 Electrical Characteristics Table (Switching Parameters)",
+      "parameter": "Turn-On Rise Time",
+      "symbol": "tr",
+      "condition": "VGS=10V, VDS=15V, RL=2.6Ω, RGEN=3Ω",
+      "min_val": "",
+      "typ_val": "2.5",
+      "max_val": "",
+      "unit": "ns",
+      "notes": ""
+    },
+    {
+      "source_page": 2,
+      "source_location": "p.2 Electrical Characteristics Table (Switching Parameters)",
+      "parameter": "Turn-Off Delay Time",
+      "symbol": "tD(off)",
+      "condition": "VGS=10V, VDS=15V, RL=2.6Ω, RGEN=3Ω",
+      "min_val": "",
+      "typ_val": "25",
+      "max_val": "",
+      "unit": "ns",
+      "notes": ""
+    },
+    {
+      "source_page": 2,
+      "source_location": "p.2 Electrical Characteristics Table (Switching Parameters)",
+      "parameter": "Turn-Off Fall Time",
+      "symbol": "tf",
+      "condition": "VGS=10V, VDS=15V, RL=2.6Ω, RGEN=3Ω",
+      "min_val": "",
+      "typ_val": "4",
+      "max_val": "",
+      "unit": "ns",
+      "notes": ""
+    },
+    {
+      "source_page": 2,
+      "source_location": "p.2 Electrical Characteristics Table (Switching Parameters)",
+      "parameter": "Body Diode Reverse Recovery Time",
+      "symbol": "trr",
+      "condition": "IF=5.7A, dI/dt=100A/µs",
+      "min_val": "",
+      "typ_val": "8.5",
+      "max_val": "",
+      "unit": "ns",
+      "notes": ""
+    },
+    {
+      "source_page": 2,
+      "source_location": "p.2 Electrical Characteristics Table (Switching Parameters)",
+      "parameter": "Body Diode Reverse Recovery Charge",
+      "symbol": "Qrr",
+      "condition": "IF=5.7A, dI/dt=100A/µs",
+      "min_val": "",
+      "typ_val": "2.6",
+      "max_val": "",
+      "unit": "nC",
+      "notes": ""
+    }
+  ],
+  "thermal_parameters": [
+    {
+      "source_page": 1,
+      "source_location": "p.1 Thermal Characteristics Table",
+      "parameter": "Maximum Junction-to-Ambient (t ≤ 10s)",
+      "symbol": "RθJA",
+      "condition": "t ≤ 10s, Note A (1in² FR-4 board with 2oz Cu, still air TA=25°C)",
+      "min_val": "",
+      "typ_val": "70",
+      "max_val": "90",
+      "unit": "°C/W",
+      "notes": "Basis for PD=1.4W rating at TA=25°C (Note B)"
+    },
+    {
+      "source_page": 1,
+      "source_location": "p.1 Thermal Characteristics Table",
+      "parameter": "Maximum Junction-to-Ambient (Steady-State)",
+      "symbol": "RθJA",
+      "condition": "Steady-State, Notes A & D (1in² FR-4 board with 2oz Cu, still air TA=25°C)",
+      "min_val": "",
+      "typ_val": "100",
+      "max_val": "125",
+      "unit": "°C/W",
+      "notes": "RθJA is sum of RθJL and lead-to-ambient thermal impedance"
+    },
+    {
+      "source_page": 1,
+      "source_location": "p.1 Thermal Characteristics Table",
+      "parameter": "Maximum Junction-to-Lead (Steady-State)",
+      "symbol": "RθJL",
+      "condition": "Steady-State",
+      "min_val": "",
+      "typ_val": "63",
+      "max_val": "80",
+      "unit": "°C/W",
+      "notes": ""
+    }
+  ],
+  "design_formulas": [
+    {
+      "source_page": 4,
+      "source_location": "p.4 Figure 11 (Normalized Maximum Transient Thermal Impedance)",
+      "name": "Peak Junction Temperature under Pulsed Power",
+      "formula": "TJ,PK = TA + PDM · ZθJA · RθJA (with duty cycle D = Ton / T)",
+      "variables_and_constraints": "TA = ambient temperature (°C); PDM = pulse power dissipation (W); ZθJA = normalized transient thermal impedance from Fig. 11; RθJA = 125°C/W (steady-state, 1in² 2oz Cu FR-4). Keep TJ,PK ≤ 150°C.",
+      "example": "Under steady-state DC (ZθJA = 1.0) at TA = 25°C with RθJA = 125°C/W, max continuous power is (150 - 25) / 125 = 1.0W."
+    }
+  ],
+  "power_sequence": [],
+  "external_components": [],
+  "interfaces": [],
+  "strapping_and_boot_pins": [],
+  "unused_pin_handling": [],
+  "schematic_rules": [
+    {
+      "source_page": 1,
+      "source_location": "p.1 Absolute Maximum Ratings Table",
+      "severity": "MUST",
+      "topic": "Drain-Source Voltage Rating (VDS ≤ 30V)",
+      "rule": "Ensure peak Drain-Source voltage including inductive switching overshoot/ringing in Boost converter topologies stays strictly below VDS max = 30V (BVDSS min = 30V)."
+    },
+    {
+      "source_page": 1,
+      "source_location": "p.1 Absolute Maximum Ratings & p.3 Figure 5",
+      "severity": "MUST",
+      "topic": "Gate-Source Voltage Window (±12V max, ≥2.5V for low RDS(ON))",
+      "rule": "Keep VGS strictly within ±12V abs max. For low conduction loss, drive VGS ≥ 2.5V (RDS(ON) max 48mΩ @ 2.5V, 32mΩ @ 4.5V, 26.5mΩ @ 10V); Fig. 5 shows RDS(ON) increases sharply below VGS ≈ 2.5V."
+    },
+    {
+      "source_page": 1,
+      "source_location": "p.1 Schematic Symbol & p.2 Electrical Characteristics",
+      "severity": "MUST",
+      "topic": "N-Channel Polarity and Body Diode Orientation",
+      "rule": "Verify schematic symbol is N-Channel enhancement MOSFET with internal body diode Anode at Source (Pin 2) and Cathode at Drain (Pin 3). Swapping Drain and Source causes uncontrolled forward conduction through the body diode (VSD typ 0.7V, IS max 2A)."
+    },
+    {
+      "source_page": 2,
+      "source_location": "p.2 Notes A, B & p.1 Thermal Characteristics",
+      "severity": "RECOMMENDED",
+      "topic": "Continuous Thermal Derating on Standard 1oz PCB",
+      "rule": "PD = 1.4W (TA=25°C) / 0.9W (TA=70°C) assumes t ≤ 10s RθJA on 1in² 2oz Cu FR-4. For steady-state operation on smaller 1oz Cu areas, derate power using steady-state RθJA (≥125°C/W) and verify TJ ≤ 150°C."
+    }
+  ],
+  "missing_source_data": [],
+  "source_conflicts": [],
+  "cross_check": {
+    "pinout_vs_schematic_status": "passed",
+    "dimensions_vs_drawing_status": "not_applicable_no_source",
+    "units_and_magnitude_status": "passed",
+    "na_reasons": {
+      "dimensions_vs_drawing_status": "All 5 pages of the AOS AO3400A Rev 3 (Dec 2011) datasheet were rendered and visually inspected; no mechanical package outline dimension drawing or recommended PCB land pattern table is included (p.1 shows only a 3D perspective SOT23 Top/Bottom View pinout)."
+    },
+    "pages_visually_inspected": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "notes": "All 5 pages visually inspected (including all 4 vector CAD pages p.1, p.3, p.4, p.5). SOT23 Top/Bottom View pinout (1=G with Pin 1 dot, 2=S, 3=D) verified against p.1 N-Channel MOSFET symbol (body diode Anode=S, Cathode=D) and p.5 test circuits. All electrical & thermal specs verified with exact raw datasheet units and positive N-channel signs."
+  }
+}

@@ -1,0 +1,189 @@
+{
+  "schema_version": "3.0",
+  "part_number": "SS34",
+  "package_or_connector_type": "DO-214AC / SMA",
+  "is_polarized": true,
+  "pinout_view": "top_view",
+  "land_pattern_view": "top_view",
+  "pin1_location_and_order": "2-terminal polarized SMD diode: Cathode (K) is the color-band end (left in p.1 top view); Anode (A) is the unmarked end (right in p.1 top view). Datasheet does not assign numeric pin 1/2.",
+  "pin1_and_polarity_marking": "Color band on molded plastic body denotes cathode (K) end; top marking reads 'MDD / SS34' (p.1).",
+  "pitch_mm": "3.93 (suggested pad center-to-center C)",
+  "body_size_mm": "3.80-4.50 x 2.30-2.80 (overall lead length 4.70-5.30)",
+  "max_height_mm": "2.45",
+  "mating_connector_recommendation": "",
+  "dimensions": [
+    {
+      "source_page": 1,
+      "source_location": "p.1 DO-214AC/SMA Package Outline",
+      "feature": "Body Length",
+      "min_val": "3.80",
+      "max_val": "4.50",
+      "unit": "mm",
+      "alt_unit_note": "0.150-0.177 inch"
+    },
+    {
+      "source_page": 1,
+      "source_location": "p.1 DO-214AC/SMA Package Outline",
+      "feature": "Body Width",
+      "min_val": "2.30",
+      "max_val": "2.80",
+      "unit": "mm",
+      "alt_unit_note": "0.090-0.110 inch"
+    },
+    {
+      "source_page": 1,
+      "source_location": "p.1 DO-214AC/SMA Package Outline",
+      "feature": "Overall Length (Lead-to-Lead)",
+      "min_val": "4.70",
+      "max_val": "5.30",
+      "unit": "mm",
+      "alt_unit_note": "0.184-0.209 inch"
+    },
+    {
+      "source_page": 1,
+      "source_location": "p.1 DO-214AC/SMA Package Outline",
+      "feature": "Total Package Height",
+      "min_val": "1.85",
+      "max_val": "2.45",
+      "unit": "mm",
+      "alt_unit_note": "0.073-0.097 inch"
+    },
+    {
+      "source_page": 1,
+      "source_location": "p.1 DO-214AC/SMA Package Outline",
+      "feature": "Lead Width",
+      "min_val": "1.30",
+      "max_val": "1.70",
+      "unit": "mm",
+      "alt_unit_note": "0.051-0.067 inch"
+    },
+    {
+      "source_page": 1,
+      "source_location": "p.1 DO-214AC/SMA Package Outline",
+      "feature": "Lead Foot Length",
+      "min_val": "0.75",
+      "max_val": "1.55",
+      "unit": "mm",
+      "alt_unit_note": "0.029-0.061 inch"
+    },
+    {
+      "source_page": 1,
+      "source_location": "p.1 DO-214AC/SMA Package Outline",
+      "feature": "Lead Thickness",
+      "min_val": "0.152",
+      "max_val": "0.305",
+      "unit": "mm",
+      "alt_unit_note": "0.006-0.012 inch"
+    },
+    {
+      "source_page": 1,
+      "source_location": "p.1 DO-214AC/SMA Package Outline",
+      "feature": "Seating Plane Standoff",
+      "min_val": "0.05",
+      "max_val": "0.20",
+      "unit": "mm",
+      "alt_unit_note": "0.002-0.008 inch"
+    },
+    {
+      "source_page": 3,
+      "source_location": "p.3 Suggested Pad Layout",
+      "feature": "Pad Layout A (Pad Width)",
+      "nominal": "1.68",
+      "unit": "mm",
+      "alt_unit_note": "0.066 inch"
+    },
+    {
+      "source_page": 3,
+      "source_location": "p.3 Suggested Pad Layout",
+      "feature": "Pad Layout B (Pad Length)",
+      "nominal": "1.52",
+      "unit": "mm",
+      "alt_unit_note": "0.060 inch"
+    },
+    {
+      "source_page": 3,
+      "source_location": "p.3 Suggested Pad Layout",
+      "feature": "Pad Layout C (Pad Center-to-Center Pitch)",
+      "nominal": "3.93",
+      "unit": "mm",
+      "alt_unit_note": "0.154 inch"
+    },
+    {
+      "source_page": 3,
+      "source_location": "p.3 Suggested Pad Layout",
+      "feature": "Pad Layout D (Inner Pad-to-Pad Gap)",
+      "nominal": "2.41",
+      "unit": "mm",
+      "alt_unit_note": "0.095 inch"
+    },
+    {
+      "source_page": 3,
+      "source_location": "p.3 Suggested Pad Layout",
+      "feature": "Pad Layout E (Overall Outer Pad Span)",
+      "nominal": "5.45",
+      "unit": "mm",
+      "alt_unit_note": "0.215 inch"
+    }
+  ],
+  "pcb_cutouts_and_holes": [],
+  "land_pattern_and_pad_notes": [
+    {
+      "source_page": 3,
+      "source_location": "p.3 Suggested Pad Layout",
+      "text": "Suggested SMA pad layout: two rectangular pads 1.68 mm (A) × 1.52 mm (B), center-to-center pitch 3.93 mm (C), inner gap 2.41 mm (D), outer span 5.45 mm (E)."
+    }
+  ],
+  "stencil_and_solder_mask_notes": [],
+  "thermal_and_via_requirements": [
+    {
+      "source_page": 1,
+      "source_location": "p.1 Note 2 & p.2 Fig.1",
+      "text": "RθJA = 70 °C/W is measured on PCB mounted with 5.0 × 5.0 mm (0.2 × 0.2 inch) copper pad areas; provide generous copper pours on both Cathode and Anode pads when carrying >1 A continuous current to keep lead temperature TL <= 100 °C."
+    }
+  ],
+  "high_speed_or_impedance_rules": [],
+  "keepout_and_mechanical_clearance": [],
+  "lceda_footprint_verify_points": [
+    {
+      "source_page": 1,
+      "source_location": "p.1 Mechanical Data & p.3 Suggested Pad Layout",
+      "text": "Verify EasyEDA Pro SMA (DO-214AC) footprint has clear cathode silkscreen bar matching the package color band (Cathode = K) and pad geometry consistent with A=1.68 mm, B=1.52 mm, C=3.93 mm, E=5.45 mm."
+    },
+    {
+      "source_page": 1,
+      "source_location": "p.1 Mechanical Data",
+      "text": "Because the datasheet does not label numeric pins 1/2, verify schematic symbol Cathode/Anode pin numbers match the EasyEDA Pro SMA footprint polarity bar."
+    }
+  ],
+  "dfm_facts": {
+    "source_page": 1,
+    "source_location": "p.1 Features & Mechanical Data",
+    "min_via_drill_mm": null,
+    "has_via_in_pad": false,
+    "min_npth_drill_mm": null,
+    "recommended_stencil_um": null,
+    "no_wash_or_ultrasonic_ban": false,
+    "msl_level": "",
+    "board_edge_overhang": false,
+    "antenna_keepout_required": false
+  },
+  "jlc_dfm_alerts": [],
+  "pcb_layout_rules": [
+    {
+      "source_page": 1,
+      "source_location": "p.1 Note 2",
+      "severity": "RECOMMENDED",
+      "topic": "Thermal Copper Area on Power Path",
+      "rule": "Use wide copper pours (target >=5.0 × 5.0 mm copper area where space permits) on cathode and anode pads to match the 70 °C/W thermal characterization and minimize voltage drop/heating."
+    }
+  ],
+  "soldering_and_msl_notes": [
+    {
+      "source_page": 1,
+      "source_location": "p.1 Features & Mechanical Data",
+      "text": "High temperature soldering guaranteed: 250 °C / 10 seconds at terminals; terminals solderable per MIL-STD-750, Method 2026; UL 94V-0 molded plastic body; RoHS compliant."
+    }
+  ],
+  "missing_source_data": [],
+  "source_conflicts": []
+}

@@ -1,0 +1,41 @@
+{
+  "task_id": "scout",
+  "pdf_sha256": "sha256:69cc689b6afbd586ecfa97ff8a84566116814beb0f3027f547c2a079714156e4",
+  "schema_version": "1.0",
+  "status": "complete",
+  "extracted_at": "2026-12-08T09:17:11.434369+00:00",
+  "model_tier": "B",
+  "model_id": "gpt-6-codex",
+  "data": {
+    "mpn": "ES8311",
+    "metadata": {
+      "manufacturer": "Everest Semiconductor Co., Ltd.",
+      "datasheet_revision": "5.0",
+      "datasheet_date": "2019-03",
+      "page_count": 12,
+      "source_url": "https://www.everest-semi.com/",
+      "is_family_pdf": false,
+      "family_member_mpns": []
+    },
+    "categories": [],
+    "extraction_pages": {
+      "base": [
+        1,
+        2,
+        3,
+        4,
+        8,
+        11
+      ],
+      "pinout": [
+        3,
+        4,
+        11
+      ]
+    },
+    "quality_verdict": {
+      "verdict": "extractable",
+      "reason": null
+    }
+  }
+}

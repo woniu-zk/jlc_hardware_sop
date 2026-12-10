@@ -1,0 +1,487 @@
+{
+  "task_id": "pinout",
+  "pdf_sha256": "sha256:69cc689b6afbd586ecfa97ff8a84566116814beb0f3027f547c2a079714156e4",
+  "schema_version": "1.0",
+  "status": "complete",
+  "extracted_at": "2026-12-08T09:19:32Z",
+  "model_tier": "A",
+  "model_id": "codex-gpt-6",
+  "data": [
+    {
+      "numbers": [
+        "1"
+      ],
+      "name": "CCLK",
+      "type": "input",
+      "subtype": "i2c",
+      "description": "I2C configuration clock input",
+      "power_domain": "PVDD",
+      "alt_functions": [],
+      "is_5v_tolerant": null,
+      "absolute_max": null,
+      "recommended": null,
+      "drive_strength": null,
+      "notes": "Direction follows the p.3 pin table and p.5 I2C description. Clock frequency up to 400 kHz per p.10.",
+      "evidence": {
+        "page": 3,
+        "section": "2. Pin Out and Description",
+        "confidence": "high",
+        "method": "table"
+      }
+    },
+    {
+      "numbers": [
+        "2"
+      ],
+      "name": "MCLK",
+      "type": "input",
+      "subtype": "clock",
+      "description": "Audio system master clock input",
+      "power_domain": "PVDD",
+      "alt_functions": [],
+      "is_5v_tolerant": null,
+      "absolute_max": null,
+      "recommended": null,
+      "drive_strength": null,
+      "notes": null,
+      "evidence": {
+        "page": 3,
+        "section": "2. Pin Out and Description",
+        "confidence": "high",
+        "method": "table"
+      }
+    },
+    {
+      "numbers": [
+        "3"
+      ],
+      "name": "PVDD",
+      "type": "power_in",
+      "subtype": null,
+      "description": "Power supply for digital inputs and outputs",
+      "power_domain": "PVDD",
+      "alt_functions": [],
+      "is_5v_tolerant": null,
+      "absolute_max": null,
+      "recommended": null,
+      "drive_strength": null,
+      "notes": "Typical application on p.4 shows 0.1 uF to AGND.",
+      "evidence": {
+        "page": 3,
+        "section": "2. Pin Out and Description",
+        "confidence": "high",
+        "method": "table"
+      }
+    },
+    {
+      "numbers": [
+        "4"
+      ],
+      "name": "DVDD",
+      "type": "power_in",
+      "subtype": null,
+      "description": "Digital core power supply",
+      "power_domain": "DVDD",
+      "alt_functions": [],
+      "is_5v_tolerant": null,
+      "absolute_max": null,
+      "recommended": null,
+      "drive_strength": null,
+      "notes": "Typical application on p.4 shows 0.1 uF to AGND.",
+      "evidence": {
+        "page": 3,
+        "section": "2. Pin Out and Description",
+        "confidence": "high",
+        "method": "table"
+      }
+    },
+    {
+      "numbers": [
+        "5"
+      ],
+      "name": "DGND",
+      "type": "power_in",
+      "subtype": null,
+      "description": "Digital ground",
+      "power_domain": null,
+      "alt_functions": [],
+      "is_5v_tolerant": null,
+      "absolute_max": null,
+      "recommended": null,
+      "drive_strength": null,
+      "notes": "Typical application on p.4 connects DGND to local AGND.",
+      "evidence": {
+        "page": 3,
+        "section": "2. Pin Out and Description",
+        "confidence": "high",
+        "method": "table"
+      }
+    },
+    {
+      "numbers": [
+        "6"
+      ],
+      "name": "SCLK/DMIC_SCL",
+      "type": "bidirectional",
+      "subtype": "clock",
+      "description": "Serial audio bit clock or digital microphone bit clock",
+      "power_domain": "PVDD",
+      "alt_functions": [
+        {
+          "name": "DMIC_SCL",
+          "peripheral": "DMIC",
+          "role": "bit clock",
+          "af_code": null
+        }
+      ],
+      "is_5v_tolerant": null,
+      "absolute_max": null,
+      "recommended": null,
+      "drive_strength": null,
+      "notes": "In serial audio mode, clock is supplied externally in slave mode and derived internally in master mode (p.5).",
+      "evidence": {
+        "page": 3,
+        "section": "2. Pin Out and Description",
+        "confidence": "high",
+        "method": "table"
+      }
+    },
+    {
+      "numbers": [
+        "7"
+      ],
+      "name": "ASDOUT",
+      "type": "output",
+      "subtype": "serial_audio",
+      "description": "ADC serial data output",
+      "power_domain": "PVDD",
+      "alt_functions": [],
+      "is_5v_tolerant": null,
+      "absolute_max": null,
+      "recommended": null,
+      "drive_strength": null,
+      "notes": "Updates on the falling edge of SCLK (p.7).",
+      "evidence": {
+        "page": 3,
+        "section": "2. Pin Out and Description",
+        "confidence": "high",
+        "method": "table"
+      }
+    },
+    {
+      "numbers": [
+        "8"
+      ],
+      "name": "LRCK",
+      "type": "bidirectional",
+      "subtype": "clock",
+      "description": "Serial audio left/right frame clock",
+      "power_domain": "PVDD",
+      "alt_functions": [],
+      "is_5v_tolerant": null,
+      "absolute_max": null,
+      "recommended": null,
+      "drive_strength": null,
+      "notes": "Clock is supplied externally in slave mode and derived internally in master mode (p.5).",
+      "evidence": {
+        "page": 3,
+        "section": "2. Pin Out and Description",
+        "confidence": "high",
+        "method": "table"
+      }
+    },
+    {
+      "numbers": [
+        "9"
+      ],
+      "name": "DSDIN",
+      "type": "input",
+      "subtype": "serial_audio",
+      "description": "DAC serial data input",
+      "power_domain": "PVDD",
+      "alt_functions": [],
+      "is_5v_tolerant": null,
+      "absolute_max": null,
+      "recommended": null,
+      "drive_strength": null,
+      "notes": "Sampled on the rising edge of SCLK (p.7).",
+      "evidence": {
+        "page": 3,
+        "section": "2. Pin Out and Description",
+        "confidence": "high",
+        "method": "table"
+      }
+    },
+    {
+      "numbers": [
+        "10"
+      ],
+      "name": "AGND",
+      "type": "power_in",
+      "subtype": null,
+      "description": "Analog ground",
+      "power_domain": null,
+      "alt_functions": [],
+      "is_5v_tolerant": null,
+      "absolute_max": null,
+      "recommended": null,
+      "drive_strength": null,
+      "notes": "Typical application on p.4 shows a 0 ohm link from AGND to system ground.",
+      "evidence": {
+        "page": 3,
+        "section": "2. Pin Out and Description",
+        "confidence": "high",
+        "method": "table"
+      }
+    },
+    {
+      "numbers": [
+        "11"
+      ],
+      "name": "AVDD",
+      "type": "power_in",
+      "subtype": null,
+      "description": "Analog power supply",
+      "power_domain": "AVDD",
+      "alt_functions": [],
+      "is_5v_tolerant": null,
+      "absolute_max": null,
+      "recommended": null,
+      "drive_strength": null,
+      "notes": "Typical application on p.4 shows 1 uF to AGND.",
+      "evidence": {
+        "page": 3,
+        "section": "2. Pin Out and Description",
+        "confidence": "high",
+        "method": "table"
+      }
+    },
+    {
+      "numbers": [
+        "12"
+      ],
+      "name": "OUTP",
+      "type": "output",
+      "subtype": "analog",
+      "description": "Positive differential analog output",
+      "power_domain": "AVDD",
+      "alt_functions": [],
+      "is_5v_tolerant": null,
+      "absolute_max": null,
+      "recommended": null,
+      "drive_strength": null,
+      "notes": "Typical application on p.4 shows a 1 uF series coupling capacitor.",
+      "evidence": {
+        "page": 3,
+        "section": "2. Pin Out and Description",
+        "confidence": "high",
+        "method": "table"
+      }
+    },
+    {
+      "numbers": [
+        "13"
+      ],
+      "name": "OUTN",
+      "type": "output",
+      "subtype": "analog",
+      "description": "Negative differential analog output",
+      "power_domain": "AVDD",
+      "alt_functions": [],
+      "is_5v_tolerant": null,
+      "absolute_max": null,
+      "recommended": null,
+      "drive_strength": null,
+      "notes": "Typical application on p.4 shows a 1 uF series coupling capacitor.",
+      "evidence": {
+        "page": 3,
+        "section": "2. Pin Out and Description",
+        "confidence": "high",
+        "method": "table"
+      }
+    },
+    {
+      "numbers": [
+        "14"
+      ],
+      "name": "DACVREF",
+      "type": "passive",
+      "subtype": "analog",
+      "description": "DAC reference filtering capacitor connection",
+      "power_domain": null,
+      "alt_functions": [],
+      "is_5v_tolerant": null,
+      "absolute_max": null,
+      "recommended": null,
+      "drive_strength": null,
+      "notes": "Typical application on p.4 shows 1 uF to AGND. Direction is unspecified in the p.3 table.",
+      "evidence": {
+        "page": 3,
+        "section": "2. Pin Out and Description",
+        "confidence": "high",
+        "method": "table"
+      }
+    },
+    {
+      "numbers": [
+        "15"
+      ],
+      "name": "ADCVREF",
+      "type": "passive",
+      "subtype": "analog",
+      "description": "ADC reference filtering capacitor connection",
+      "power_domain": null,
+      "alt_functions": [],
+      "is_5v_tolerant": null,
+      "absolute_max": null,
+      "recommended": null,
+      "drive_strength": null,
+      "notes": "Typical application on p.4 shows 1 uF to AGND. Direction is unspecified in the p.3 table.",
+      "evidence": {
+        "page": 3,
+        "section": "2. Pin Out and Description",
+        "confidence": "high",
+        "method": "table"
+      }
+    },
+    {
+      "numbers": [
+        "16"
+      ],
+      "name": "VMID",
+      "type": "passive",
+      "subtype": "analog",
+      "description": "Mid-level reference filtering capacitor connection",
+      "power_domain": null,
+      "alt_functions": [],
+      "is_5v_tolerant": null,
+      "absolute_max": null,
+      "recommended": null,
+      "drive_strength": null,
+      "notes": "Typical application on p.4 shows 1 uF to AGND. Direction is unspecified in the p.3 table.",
+      "evidence": {
+        "page": 3,
+        "section": "2. Pin Out and Description",
+        "confidence": "high",
+        "method": "table"
+      }
+    },
+    {
+      "numbers": [
+        "17"
+      ],
+      "name": "MIC1N",
+      "type": "input",
+      "subtype": "analog",
+      "description": "Negative microphone input",
+      "power_domain": "AVDD",
+      "alt_functions": [],
+      "is_5v_tolerant": null,
+      "absolute_max": null,
+      "recommended": null,
+      "drive_strength": null,
+      "notes": "Typical analog application on p.4 shows a 1 uF series coupling capacitor.",
+      "evidence": {
+        "page": 3,
+        "section": "2. Pin Out and Description",
+        "confidence": "high",
+        "method": "table"
+      }
+    },
+    {
+      "numbers": [
+        "18"
+      ],
+      "name": "MIC1P/DMIC_SDA",
+      "type": "input",
+      "subtype": "analog",
+      "description": "Positive analog microphone input or digital microphone data input",
+      "power_domain": null,
+      "alt_functions": [
+        {
+          "name": "DMIC_SDA",
+          "peripheral": "DMIC",
+          "role": "data input",
+          "af_code": null
+        }
+      ],
+      "is_5v_tolerant": null,
+      "absolute_max": null,
+      "recommended": null,
+      "drive_strength": null,
+      "notes": "Typical analog application on p.4 shows a 1 uF series coupling capacitor.",
+      "evidence": {
+        "page": 3,
+        "section": "2. Pin Out and Description",
+        "confidence": "high",
+        "method": "table"
+      }
+    },
+    {
+      "numbers": [
+        "19"
+      ],
+      "name": "CDATA",
+      "type": "bidirectional",
+      "subtype": "i2c",
+      "description": "I2C configuration data",
+      "power_domain": "PVDD",
+      "alt_functions": [],
+      "is_5v_tolerant": null,
+      "absolute_max": null,
+      "recommended": null,
+      "drive_strength": null,
+      "notes": "Direction follows the p.3 pin table and p.5 I2C description. The receiver pulls CDATA low during acknowledgement (p.5).",
+      "evidence": {
+        "page": 3,
+        "section": "2. Pin Out and Description",
+        "confidence": "high",
+        "method": "table"
+      }
+    },
+    {
+      "numbers": [
+        "20"
+      ],
+      "name": "CE",
+      "type": "input",
+      "subtype": "i2c_address",
+      "description": "I2C address selection input",
+      "power_domain": "PVDD",
+      "alt_functions": [],
+      "is_5v_tolerant": null,
+      "absolute_max": null,
+      "recommended": null,
+      "drive_strength": null,
+      "notes": "The 7-bit I2C address pattern 001100x uses CE as x: CE low yields 0x18, CE high yields 0x19 (p.5).",
+      "evidence": {
+        "page": 3,
+        "section": "2. Pin Out and Description",
+        "confidence": "high",
+        "method": "table"
+      }
+    },
+    {
+      "numbers": [
+        "21"
+      ],
+      "name": "PGND",
+      "type": "passive",
+      "subtype": "thermal_pad",
+      "description": "Exposed die attach pad",
+      "power_domain": null,
+      "alt_functions": [],
+      "is_5v_tolerant": null,
+      "absolute_max": null,
+      "recommended": null,
+      "drive_strength": null,
+      "notes": "p.4 shows pin 21 tied to AGND. The pad is omitted from the p.3 pin table and shown physically in the p.11 bottom view.",
+      "evidence": {
+        "page": 4,
+        "section": "3. Typical Application Circuit",
+        "confidence": "high",
+        "method": "curve"
+      }
+    }
+  ]
+}

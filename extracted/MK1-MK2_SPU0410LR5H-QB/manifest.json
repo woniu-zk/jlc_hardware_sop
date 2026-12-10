@@ -1,0 +1,40 @@
+{
+  "schema_version": "3.0",
+  "status": "verified",
+  "part_number": "SPU0410LR5H-QB",
+  "manufacturer": "Knowles",
+  "designator_hint": "MK1, MK2",
+  "designators": [
+    "MK1",
+    "MK2"
+  ],
+  "lcsc_id": "C2918083",
+  "selected_variant": "SPU0410LR5H-QB-7",
+  "device_class": "electromechanical",
+  "package_or_connector": "LGA-6 Bottom-Port MEMS Microphone (3.76 × 3.00 × 1.10 mm)",
+  "marking_code": "A \"JIN NUMBER\" + Pin 1 dot (A: S=Production, E=Engineering Samples, P=Prototype Samples)",
+  "pin_count": 6,
+  "has_exposed_pad": false,
+  "omitted_pins": [],
+  "source_filename": "MK1-MK2_SPU0410LR5H-QB_C2918083.pdf",
+  "source_sha256": "115737f06149f84576c9c9429eb70bcf08a24ecb8f8f67170239eb9fa1d233d6",
+  "jlc_capability_version": "2026-Q4",
+  "counts": {
+    "warnings": 1,
+    "conflicts": 1,
+    "jlc_dfm_alerts": 1,
+    "figures": 6
+  },
+  "has_critical_dfm": true,
+  "spec_hashes": {
+    "spec/pins.json": "d94ade2f514d881ec90144865b7e4f51d24c89eb7591d5b91e60be97452bf6c9",
+    "spec/schematic_spec.json": "fbd9535ee66c7926fea4a202de33eaec3c271671acbb79a976d3a4445cfb5a6e",
+    "spec/pcb_spec.json": "497298d8db4320c879522bb3dd606955e7b90e43fc6373a6765df0b03019bb41",
+    "spec/figures.json": "06236ab87aa510b31fe12e81271a2b159c22aa6e977dec9e945b0c7093d4417b"
+  },
+  "guide_hashes": {
+    "guides/pins.csv": "125d400a4c245535aaf7dbf4f9489f44c24e548bc55cb7ae6c7172f45cf9ca9f",
+    "guides/schematic_guide.md": "3496d364c56049999100e152c6208a116be21746cef6e2fd288c36aa7969a74e",
+    "guides/pcb_guide.md": "4e7367b676098c3ce09469ddbb6191c8ed663cb4e62a4406370e71b71a001c0f"
+  }
+}

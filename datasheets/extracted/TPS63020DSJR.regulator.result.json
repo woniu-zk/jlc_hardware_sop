@@ -1,0 +1,220 @@
+{
+  "task_id": "regulator",
+  "status": "complete",
+  "schema_version": "0.4",
+  "pdf_sha256": "sha256:dc0810f5fedbc7ab996cc00be2d09e7cb8ac9bd23bc57043f60d30c6d2abc2bf",
+  "model_tier": "B",
+  "model_id": "codex-gpt-6",
+  "extracted_at": "2026-12-08T09:40:16.267371+00:00",
+  "data": {
+    "topology": "buck_boost",
+    "vin_range": [
+      {
+        "min": 1.8,
+        "typ": null,
+        "max": 5.5,
+        "unit": "V",
+        "condition": null,
+        "notes": null,
+        "evidence": {
+          "page": 3,
+          "section": "ELECTRICAL CHARACTERISTICS — DC/DC STAGE",
+          "confidence": "high",
+          "method": "table"
+        }
+      }
+    ],
+    "vout_range": [
+      {
+        "min": 1.2,
+        "typ": null,
+        "max": 5.5,
+        "unit": "V",
+        "condition": "TPS63020 adjustable output",
+        "notes": "p.18 Setting the Output Voltage says 8 V, conflicting with the p.3 electrical range and p.2 VOUT absolute max 7 V; prefer p.3 electrical range.",
+        "evidence": {
+          "page": 3,
+          "section": "ELECTRICAL CHARACTERISTICS — DC/DC STAGE",
+          "confidence": "high",
+          "method": "table"
+        }
+      }
+    ],
+    "iout_max": [
+      {
+        "min": null,
+        "typ": null,
+        "max": 3,
+        "unit": "A",
+        "condition": "Step-down: VOUT=3.3 V, VIN=3.6–5.5 V",
+        "notes": null,
+        "evidence": {
+          "page": 1,
+          "section": "FEATURES",
+          "confidence": "high",
+          "method": "prose"
+        }
+      },
+      {
+        "min": 2,
+        "typ": null,
+        "max": null,
+        "unit": "A",
+        "condition": "Boost: VOUT=3.3 V, VIN>2.5 V",
+        "notes": "Original says more than 2 A; this is not a high limit.",
+        "evidence": {
+          "page": 1,
+          "section": "FEATURES",
+          "confidence": "high",
+          "method": "prose"
+        }
+      }
+    ],
+    "reference_voltage": [
+      {
+        "min": 0.495,
+        "typ": 0.5,
+        "max": 0.505,
+        "unit": "V",
+        "condition": "TPS63020, PS/SYNC = VIN",
+        "notes": null,
+        "evidence": {
+          "page": 3,
+          "section": "ELECTRICAL CHARACTERISTICS — DC/DC STAGE",
+          "confidence": "high",
+          "method": "table"
+        }
+      }
+    ],
+    "feedback_pin": "3",
+    "enable_pin": "12",
+    "power_good_pin": "14",
+    "compensation_pin": null,
+    "cin_min": [
+      {
+        "min": 1e-05,
+        "typ": null,
+        "max": null,
+        "unit": "F",
+        "condition": "Ceramic capacitor close to VIN and PGND",
+        "notes": null,
+        "evidence": {
+          "page": 18,
+          "section": "APPLICATION INFORMATION — Capacitor selection",
+          "confidence": "high",
+          "method": "prose"
+        }
+      }
+    ],
+    "cout_min": [
+      {
+        "min": null,
+        "typ": 3e-05,
+        "max": null,
+        "unit": "F",
+        "condition": "Ceramic capacitor close to VOUT and PGND",
+        "notes": "30 µF typical recommendation; minimum not stated. No upper limit stated.",
+        "evidence": {
+          "page": 18,
+          "section": "APPLICATION INFORMATION — Capacitor selection",
+          "confidence": "high",
+          "method": "prose"
+        }
+      }
+    ],
+    "inductor_range": [
+      {
+        "min": 1e-06,
+        "typ": null,
+        "max": 1.5e-06,
+        "unit": "H",
+        "condition": "At 1.5–2 A load; either 1 or 1.5 µH recommended",
+        "notes": null,
+        "evidence": {
+          "page": 17,
+          "section": "APPLICATION INFORMATION — DESIGN PROCEDURE",
+          "confidence": "high",
+          "method": "prose"
+        }
+      },
+      {
+        "min": null,
+        "typ": 2.2e-06,
+        "max": null,
+        "unit": "H",
+        "condition": "Lower load current",
+        "notes": "2.2 µH is a permitted example, not a typical value guarantee.",
+        "evidence": {
+          "page": 17,
+          "section": "APPLICATION INFORMATION — DESIGN PROCEDURE",
+          "confidence": "high",
+          "method": "prose"
+        }
+      }
+    ],
+    "switching_freq": [
+      {
+        "min": 2200000.0,
+        "typ": 2400000.0,
+        "max": 2600000.0,
+        "unit": "Hz",
+        "condition": null,
+        "notes": "Oscillator frequency; external synchronization has the same stated range.",
+        "evidence": {
+          "page": 3,
+          "section": "ELECTRICAL CHARACTERISTICS — DC/DC STAGE",
+          "confidence": "high",
+          "method": "table"
+        }
+      }
+    ],
+    "dropout": null,
+    "psrr": null,
+    "line_regulation": [
+      {
+        "min": null,
+        "typ": null,
+        "max": 0.5,
+        "unit": "%",
+        "condition": null,
+        "notes": null,
+        "evidence": {
+          "page": 3,
+          "section": "ELECTRICAL CHARACTERISTICS — DC/DC STAGE",
+          "confidence": "high",
+          "method": "table"
+        }
+      }
+    ],
+    "load_regulation": [
+      {
+        "min": null,
+        "typ": null,
+        "max": 0.5,
+        "unit": "%",
+        "condition": null,
+        "notes": null,
+        "evidence": {
+          "page": 3,
+          "section": "ELECTRICAL CHARACTERISTICS — DC/DC STAGE",
+          "confidence": "high",
+          "method": "table"
+        }
+      }
+    ],
+    "stability_conditions": {
+      "cap_types_allowed": [
+        "ceramic"
+      ],
+      "esr_range": null,
+      "notes": "p.17 design procedure says select external L×C to suit the internal compensation; avoid moving it over a wide range. p.18 recommends local ceramic decoupling and checking effective capacitance under DC bias and temperature.",
+      "evidence": {
+        "page": 17,
+        "section": "APPLICATION INFORMATION — DESIGN PROCEDURE",
+        "confidence": "high",
+        "method": "prose"
+      }
+    },
+    "sequencing": null
+  }
+}

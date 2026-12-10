@@ -1,0 +1,8 @@
+{
+  "schema_version": "1.0",
+  "boards": 10,
+  "smt_mode": "economic",
+  "max_stock_age_hours": 24,
+  "reserve": {},
+  "package_aliases": []
+}

@@ -1,0 +1,260 @@
+{
+  "schema_version": "3.0",
+  "part_number": "ESP32-S3-WROOM-1-N16R8",
+  "source_filename": "U4_ESP32-S3-WROOM-1-N16R8_C2913202.pdf",
+  "source_sha256": "d053da7fbeb6896bff4bd973239d1512924867d58e6ef6317fd678f7bf881ebe",
+  "expected_device_class": "module",
+  "jlc_capability_version": "2026-Q4",
+  "audit_trail": {
+    "total_pages": 37,
+    "repaired": false,
+    "was_encrypted": false,
+    "rendered_pages": [
+      3,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34
+    ],
+    "visually_inspected_pages": [
+      3,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34
+    ],
+    "vector_cad_pages": [
+      9,
+      10,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "pua_stats": {
+      "total_pua_chars": 1,
+      "total_symbol_ascii_remapped": 0,
+      "unmapped_pages": [
+        19
+      ],
+      "untrusted_font_pages": []
+    },
+    "cropped_figures": [
+      {
+        "figure_id": "fig_01",
+        "file_name": "figures/fig_01_p09.png",
+        "source_page": 9,
+        "figure_type": "block_diagram",
+        "title": "ESP32-S3-WROOM-1 功能框图",
+        "mode": "crop",
+        "bbox": [
+          165.0,
+          115.0,
+          765.0,
+          405.0
+        ],
+        "rotate": 0,
+        "dpi": 300,
+        "effective_dpi": 300.0,
+        "dpi_clamped": false,
+        "sha256": "087b4b49229897877080632c1c712fa6d41cdd85387f9fb5ee0d9aecd59fa657",
+        "width_px": 1402,
+        "height_px": 973
+      },
+      {
+        "figure_id": "fig_03",
+        "file_name": "figures/fig_03_p26.png",
+        "source_page": 26,
+        "figure_type": "other",
+        "title": "ESP32-S3-WROOM-1 模组内部原理图",
+        "mode": "crop",
+        "bbox": [
+          145.0,
+          195.0,
+          870.0,
+          865.0
+        ],
+        "rotate": 0,
+        "dpi": 300,
+        "effective_dpi": 300.0,
+        "dpi_clamped": false,
+        "sha256": "07683e0fee436c0fa5dcf9de78cd24a7cd1d333183dfcb50fc349cde55b65ad9",
+        "width_px": 2541,
+        "height_px": 1682
+      },
+      {
+        "figure_id": "fig_05",
+        "file_name": "figures/fig_05_p29.png",
+        "source_page": 29,
+        "figure_type": "mechanical_outline",
+        "title": "ESP32-S3-WROOM-1 模组机械尺寸图",
+        "mode": "crop",
+        "bbox": [
+          100.0,
+          155.0,
+          900.0,
+          500.0
+        ],
+        "rotate": 0,
+        "dpi": 300,
+        "effective_dpi": 300.0,
+        "dpi_clamped": false,
+        "sha256": "fa08c8dd5f148c306c6f31edaa3544511a265475dcb1f6433d520074037567bc",
+        "width_px": 2010,
+        "height_px": 1190
+      },
+      {
+        "figure_id": "fig_06",
+        "file_name": "figures/fig_06_p30.png",
+        "source_page": 30,
+        "figure_type": "land_pattern",
+        "title": "ESP32-S3-WROOM-1 推荐 PCB 封装图及天线净空区",
+        "mode": "crop",
+        "bbox": [
+          215.0,
+          255.0,
+          785.0,
+          820.0
+        ],
+        "rotate": 0,
+        "dpi": 300,
+        "effective_dpi": 300.0,
+        "dpi_clamped": false,
+        "sha256": "42c775e2bc6338e0defe96319ee85002a9270b1f9f5ee0a8740d94238ef02404",
+        "width_px": 1420,
+        "height_px": 1963
+      },
+      {
+        "figure_id": "fig_07",
+        "file_name": "figures/fig_07_p33.png",
+        "source_page": 33,
+        "figure_type": "reflow_profile",
+        "title": "ESP32-S3-WROOM-1 回流焊温度曲线",
+        "mode": "crop",
+        "bbox": [
+          100.0,
+          415.0,
+          900.0,
+          870.0
+        ],
+        "rotate": 0,
+        "dpi": 300,
+        "effective_dpi": 300.0,
+        "dpi_clamped": false,
+        "sha256": "a7b55381723fdf2b8580a9e6b4cf49933ee16d335f21f7a15e8a24844f568dbb",
+        "width_px": 2024,
+        "height_px": 1643
+      },
+      {
+        "figure_id": "fig_02",
+        "file_name": "figures/fig_02_p10.png",
+        "source_page": 10,
+        "figure_type": "pinout_diagram",
+        "title": "ESP32-S3-WROOM-1 管脚布局 (顶视图)",
+        "mode": "crop",
+        "bbox": [
+          195.0,
+          204.0,
+          805.0,
+          745.0
+        ],
+        "rotate": 0,
+        "dpi": 300,
+        "effective_dpi": 300.0,
+        "dpi_clamped": false,
+        "sha256": "09edc9b2def934003af356eac014d42152647d1d9517bff321dc721d53ea8c32",
+        "width_px": 1435,
+        "height_px": 1899
+      },
+      {
+        "figure_id": "fig_04",
+        "file_name": "figures/fig_04_p28.png",
+        "source_page": 28,
+        "figure_type": "typical_application",
+        "title": "ESP32-S3-WROOM-1 外围设计原理图",
+        "mode": "crop",
+        "bbox": [
+          90.0,
+          146.0,
+          920.0,
+          470.0
+        ],
+        "rotate": 0,
+        "dpi": 300,
+        "effective_dpi": 300.0,
+        "dpi_clamped": false,
+        "sha256": "916428f8a24cab7e72036a291b598edc2a34d86896758f20ecc210058a99a529",
+        "width_px": 2069,
+        "height_px": 1146
+      }
+    ]
+  },
+  "critical_warnings": [],
+  "source_conflicts": [],
+  "jlc_dfm_alerts": [
+    "[JLC-2026-Q4] 器件禁止水洗/超声波清洗（含声孔或敏感腔体）：嘉立创 SMT 下单须备注免洗焊膏工艺并禁止板级超声波清洗。",
+    "[JLC-2026-Q4] 器件湿敏等级 MSL 3（≥ MSL 3）：SMT 贴片前须确认防潮袋密封状态及车间寿命，超期须按 IPC/JEDEC J-STD-033 烘烤。",
+    "[JLC-2026-Q4] 板载天线全层净空要求：天线区域所有铜层禁止铺铜/走线且优先伸出板边，投板前核对铺铜挖空区。"
+  ],
+  "validation_history": [
+    {
+      "attempt": 1,
+      "error_codes": [
+        "E11_VALUE_GROUNDING"
+      ],
+      "error_count": 1
+    }
+  ],
+  "last_errors": [],
+  "sync_history": [
+    {
+      "timestamp": "2026-12-08T07:23:13.973422+00:00",
+      "reason": "manual_sync",
+      "source_filename": "U4_ESP32-S3-WROOM-1-N16R8_C2913202.pdf",
+      "source_sha256": "d053da7fbeb6896bff4bd973239d1512924867d58e6ef6317fd678f7bf881ebe",
+      "warning_count": 0
+    },
+    {
+      "timestamp": "2026-12-08T08:15:09.899955+00:00",
+      "reason": "manual_sync",
+      "source_filename": "U4_ESP32-S3-WROOM-1-N16R8_C2913202.pdf",
+      "source_sha256": "d053da7fbeb6896bff4bd973239d1512924867d58e6ef6317fd678f7bf881ebe",
+      "warning_count": 0
+    }
+  ]
+}

@@ -1,0 +1,7938 @@
+{
+  "schema_version": "1.0",
+  "components": [
+    {
+      "ref": "D1",
+      "mpn": "USBLC6-2SC6",
+      "variant": null,
+      "manufacturer": "UMW(友台半导体) / UTD Semiconductor Co.,Limited",
+      "lcsc_id": "C2687116",
+      "part_slug": "D1_USBLC6-2SC6",
+      "package": {
+        "name": "SOT-23-6 (SOT23-6)",
+        "pin_count": 6,
+        "pitch_mm": "0.950",
+        "exposed_pad": false
+      },
+      "assembly": "jlc_smt",
+      "pinout": [
+        {
+          "pin": "5",
+          "role": "power",
+          "disposition": "supply",
+          "source": "extracted/D1_USBLC6-2SC6/spec/pins.json"
+        }
+      ]
+    },
+    {
+      "ref": "D2",
+      "mpn": "SS34",
+      "variant": "SS34",
+      "manufacturer": "MDD(辰达半导体)",
+      "lcsc_id": "C8678",
+      "part_slug": "D2_SS34",
+      "package": {
+        "name": "DO-214AC / SMA",
+        "pin_count": 2,
+        "exposed_pad": false
+      },
+      "assembly": "jlc_smt"
+    },
+    {
+      "ref": "Q3",
+      "mpn": "AO3401A",
+      "variant": "AO3401A (SOT-23)",
+      "manufacturer": "TECH PUBLIC (台舟电子)",
+      "lcsc_id": "C5122001",
+      "part_slug": "Q3-Q5_AO3401A",
+      "package": {
+        "name": "SOT-23",
+        "pin_count": 3,
+        "exposed_pad": false
+      },
+      "assembly": "jlc_smt",
+      "pinout": [
+        {
+          "pin": "1",
+          "role": "input",
+          "disposition": "supply",
+          "source": "extracted/Q3-Q5_AO3401A/spec/pins.json"
+        }
+      ]
+    },
+    {
+      "ref": "Q6",
+      "mpn": "AO3400A",
+      "variant": "AO3400A (SOT23)",
+      "manufacturer": "Alpha & Omega Semiconductor",
+      "lcsc_id": "C20917",
+      "part_slug": "Q6_AO3400A",
+      "package": {
+        "name": "SOT23",
+        "pin_count": 3,
+        "exposed_pad": false
+      },
+      "assembly": "jlc_smt",
+      "pinout": [
+        {
+          "pin": "1",
+          "role": "input",
+          "disposition": "connect",
+          "source": "extracted/Q6_AO3400A/spec/pins.json"
+        }
+      ]
+    },
+    {
+      "ref": "U2",
+      "mpn": "TP4056-42-ESOP8",
+      "variant": "TP4056-42-ESOP8",
+      "manufacturer": "南京拓微集成电路有限公司 (TOPPOWER / NanJing Top Power ASIC Corp.)",
+      "lcsc_id": "C16581",
+      "part_slug": "U2_TP4056-42-ESOP8",
+      "package": {
+        "name": "ESOP-8 (8-Pin Exposed-Pad SOIC, 1.27mm pitch)",
+        "pin_count": 9,
+        "exposed_pad": true
+      },
+      "assembly": "jlc_smt",
+      "pinout": [
+        {
+          "pin": "2",
+          "role": "other",
+          "disposition": "connect",
+          "source": "extracted/U2_TP4056-42-ESOP8/spec/pins.json"
+        }
+      ]
+    },
+    {
+      "ref": "U3",
+      "mpn": "TPS63020DSJR",
+      "variant": "TPS63020DSJR",
+      "manufacturer": "Texas Instruments",
+      "lcsc_id": "C15483",
+      "part_slug": "U3_TPS63020DSJR",
+      "package": {
+        "name": "VSON-14 (TI DSJ / R-PVSON-N14, 14-Pin QFN PowerPAD, 3.0 x 4.0 mm, 0.50 mm pitch)",
+        "pin_count": 15,
+        "pitch_mm": "0.50",
+        "exposed_pad": true
+      },
+      "assembly": "jlc_smt",
+      "pinout": [
+        {
+          "pin": "1",
+          "role": "power",
+          "disposition": "supply",
+          "source": "extracted/U3_TPS63020DSJR/spec/pins.json"
+        },
+        {
+          "pin": "12",
+          "role": "input",
+          "disposition": "supply",
+          "source": "extracted/U3_TPS63020DSJR/spec/pins.json"
+        },
+        {
+          "pin": "13",
+          "role": "input",
+          "disposition": "supply",
+          "source": "extracted/U3_TPS63020DSJR/spec/pins.json"
+        }
+      ]
+    },
+    {
+      "ref": "U4",
+      "mpn": "ESP32-S3-WROOM-1-N16R8",
+      "variant": "ESP32-S3-WROOM-1-N16R8",
+      "manufacturer": "Espressif Systems (乐鑫信息科技)",
+      "lcsc_id": "C2913202",
+      "part_slug": "U4_ESP32-S3-WROOM-1-N16R8",
+      "package": {
+        "name": "SMD-41P Castellated Module with 3×3 Exposed Thermal Pad Array (18.0 × 25.5 × 3.1 mm)",
+        "pin_count": 41,
+        "pitch_mm": "1.27",
+        "exposed_pad": true
+      },
+      "assembly": "jlc_smt",
+      "pinout": [
+        {
+          "pin": "3",
+          "role": "input",
+          "disposition": "connect",
+          "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json"
+        },
+        {
+          "pin": "27",
+          "role": "bidirectional",
+          "disposition": "connect",
+          "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json"
+        }
+      ]
+    },
+    {
+      "ref": "U5",
+      "mpn": "QMI8658C",
+      "variant": "QMI8658C",
+      "manufacturer": "QST Corporation",
+      "lcsc_id": "C2842151",
+      "part_slug": "U5_QMI8658C",
+      "package": {
+        "name": "LGA-14 (2.5 x 3.0 x 0.86 mm)",
+        "pin_count": 14,
+        "pitch_mm": "0.5",
+        "exposed_pad": false
+      },
+      "assembly": "jlc_smt",
+      "pinout": [
+        {
+          "pin": "1",
+          "role": "bidirectional",
+          "disposition": "ground",
+          "source": "extracted/U5_QMI8658C/spec/pins.json"
+        },
+        {
+          "pin": "2",
+          "role": "bidirectional",
+          "disposition": "ground",
+          "source": "extracted/U5_QMI8658C/spec/pins.json"
+        },
+        {
+          "pin": "3",
+          "role": "bidirectional",
+          "disposition": "ground",
+          "source": "extracted/U5_QMI8658C/spec/pins.json"
+        },
+        {
+          "pin": "10",
+          "role": "bidirectional",
+          "disposition": "supply",
+          "source": "extracted/U5_QMI8658C/spec/pins.json"
+        },
+        {
+          "pin": "12",
+          "role": "input",
+          "disposition": "supply",
+          "source": "extracted/U5_QMI8658C/spec/pins.json"
+        }
+      ]
+    },
+    {
+      "ref": "U7",
+      "mpn": "ES8311",
+      "variant": "ES8311 (QFN-20)",
+      "manufacturer": "Everest Semiconductor (顺芯)",
+      "lcsc_id": "C962342",
+      "part_slug": "U7_ES8311",
+      "package": {
+        "name": "QFN-20 (3.0 x 3.0 x 0.55 mm, 0.4 mm pitch, 1.7 x 1.7 mm EP)",
+        "pin_count": 21,
+        "pitch_mm": "0.4",
+        "exposed_pad": true
+      },
+      "assembly": "jlc_smt",
+      "pinout": [
+        {
+          "pin": "9",
+          "role": "input",
+          "disposition": "connect",
+          "source": "extracted/U7_ES8311/spec/pins.json"
+        },
+        {
+          "pin": "14",
+          "role": "other",
+          "disposition": "connect",
+          "source": "extracted/U7_ES8311/spec/pins.json"
+        },
+        {
+          "pin": "15",
+          "role": "other",
+          "disposition": "connect",
+          "source": "extracted/U7_ES8311/spec/pins.json"
+        },
+        {
+          "pin": "16",
+          "role": "other",
+          "disposition": "connect",
+          "source": "extracted/U7_ES8311/spec/pins.json"
+        },
+        {
+          "pin": "17",
+          "role": "other",
+          "disposition": "connect",
+          "source": "extracted/U7_ES8311/spec/pins.json"
+        },
+        {
+          "pin": "18",
+          "role": "input",
+          "disposition": "connect",
+          "source": "extracted/U7_ES8311/spec/pins.json"
+        },
+        {
+          "pin": "20",
+          "role": "input",
+          "disposition": "ground",
+          "source": "extracted/U7_ES8311/spec/pins.json"
+        },
+        {
+          "pin": "21",
+          "role": "thermal",
+          "disposition": "ground",
+          "source": "extracted/U7_ES8311/spec/pins.json"
+        }
+      ]
+    },
+    {
+      "ref": "U8",
+      "mpn": "NS4150B",
+      "variant": "MSOP-8",
+      "manufacturer": "Shenzhen Nsiway Technology Co., Ltd. (深圳市纳芯威科技有限公司)",
+      "lcsc_id": "C189961",
+      "part_slug": "U8_NS4150B",
+      "package": {
+        "name": "MSOP-8",
+        "pin_count": 8,
+        "pitch_mm": "0.65",
+        "exposed_pad": false
+      },
+      "assembly": "jlc_smt",
+      "pinout": [
+        {
+          "pin": "1",
+          "role": "input",
+          "disposition": "connect",
+          "source": "extracted/U8_NS4150B/spec/pins.json"
+        },
+        {
+          "pin": "2",
+          "role": "other",
+          "disposition": "connect",
+          "source": "extracted/U8_NS4150B/spec/pins.json"
+        },
+        {
+          "pin": "3",
+          "role": "input",
+          "disposition": "connect",
+          "source": "extracted/U8_NS4150B/spec/pins.json"
+        },
+        {
+          "pin": "4",
+          "role": "input",
+          "disposition": "connect",
+          "source": "extracted/U8_NS4150B/spec/pins.json"
+        },
+        {
+          "pin": "5",
+          "role": "output",
+          "disposition": "connect",
+          "source": "extracted/U8_NS4150B/spec/pins.json"
+        },
+        {
+          "pin": "8",
+          "role": "output",
+          "disposition": "connect",
+          "source": "extracted/U8_NS4150B/spec/pins.json"
+        }
+      ]
+    },
+    {
+      "ref": "U9",
+      "mpn": "ES7210",
+      "variant": "ES7210 (QFN-32)",
+      "manufacturer": "Everest Semiconductor (顺芯)",
+      "lcsc_id": "C365743",
+      "part_slug": "U9_ES7210",
+      "package": {
+        "name": "QFN-32 (4.0 × 4.0 × 0.75 mm, 0.4 mm pitch, 2.8 × 2.8 mm Exposed Pad)",
+        "pin_count": 33,
+        "pitch_mm": "0.4",
+        "exposed_pad": true
+      },
+      "assembly": "jlc_smt",
+      "pinout": [
+        {
+          "pin": "1",
+          "role": "input",
+          "disposition": "ground",
+          "source": "extracted/U9_ES7210/spec/pins.json"
+        },
+        {
+          "pin": "2",
+          "role": "input",
+          "disposition": "ground",
+          "source": "extracted/U9_ES7210/spec/pins.json"
+        },
+        {
+          "pin": "15",
+          "role": "other",
+          "disposition": "connect",
+          "source": "extracted/U9_ES7210/spec/pins.json"
+        },
+        {
+          "pin": "16",
+          "role": "other",
+          "disposition": "connect",
+          "source": "extracted/U9_ES7210/spec/pins.json"
+        },
+        {
+          "pin": "19",
+          "role": "other",
+          "disposition": "connect",
+          "source": "extracted/U9_ES7210/spec/pins.json"
+        },
+        {
+          "pin": "20",
+          "role": "other",
+          "disposition": "connect",
+          "source": "extracted/U9_ES7210/spec/pins.json"
+        },
+        {
+          "pin": "24",
+          "role": "other",
+          "disposition": "connect",
+          "source": "extracted/U9_ES7210/spec/pins.json"
+        },
+        {
+          "pin": "26",
+          "role": "other",
+          "disposition": "connect",
+          "source": "extracted/U9_ES7210/spec/pins.json"
+        },
+        {
+          "pin": "33",
+          "role": "thermal",
+          "disposition": "ground",
+          "source": "extracted/U9_ES7210/spec/pins.json"
+        }
+      ]
+    },
+    {
+      "ref": "MK1",
+      "mpn": "SPU0410LR5H-QB",
+      "variant": "SPU0410LR5H-QB-7",
+      "manufacturer": "Knowles",
+      "lcsc_id": "C2918083",
+      "part_slug": "MK1-MK2_SPU0410LR5H-QB",
+      "package": {
+        "name": "LGA-6 Bottom-Port MEMS Microphone (Zero-Height SiSonic™, 3.76 × 3.00 × 1.10 mm)",
+        "pin_count": 6,
+        "exposed_pad": false
+      },
+      "assembly": "jlc_smt"
+    },
+    {
+      "ref": "MK2",
+      "mpn": "SPU0410LR5H-QB",
+      "variant": "SPU0410LR5H-QB-7",
+      "manufacturer": "Knowles",
+      "lcsc_id": "C2918083",
+      "part_slug": "MK1-MK2_SPU0410LR5H-QB",
+      "package": {
+        "name": "LGA-6 Bottom-Port MEMS Microphone (Zero-Height SiSonic™, 3.76 × 3.00 × 1.10 mm)",
+        "pin_count": 6,
+        "exposed_pad": false
+      },
+      "assembly": "jlc_smt"
+    },
+    {
+      "ref": "SW4",
+      "mpn": "SIQ-02FVS3",
+      "variant": "SIQ-02FVS3",
+      "manufacturer": "MITSUMI(美上美)",
+      "lcsc_id": "C2925423",
+      "part_slug": "SW4_SIQ-02FVS3",
+      "package": {
+        "name": "SMT Reflow Side/Dial Rotary Encoder + Slide/Push Switch (SIQ-02FVS3, with ø14.5 mm black dial knob)",
+        "pin_count": 10,
+        "exposed_pad": false
+      },
+      "assembly": "jlc_smt",
+      "pinout": [
+        {
+          "pin": "MT1",
+          "role": "other",
+          "disposition": "ground",
+          "source": "extracted/SW4_SIQ-02FVS3/spec/pins.json"
+        },
+        {
+          "pin": "MT2",
+          "role": "other",
+          "disposition": "ground",
+          "source": "extracted/SW4_SIQ-02FVS3/spec/pins.json"
+        },
+        {
+          "pin": "MT3",
+          "role": "other",
+          "disposition": "ground",
+          "source": "extracted/SW4_SIQ-02FVS3/spec/pins.json"
+        },
+        {
+          "pin": "MT4",
+          "role": "other",
+          "disposition": "ground",
+          "source": "extracted/SW4_SIQ-02FVS3/spec/pins.json"
+        },
+        {
+          "pin": "MT5",
+          "role": "other",
+          "disposition": "ground",
+          "source": "extracted/SW4_SIQ-02FVS3/spec/pins.json"
+        },
+        {
+          "pin": "MT6",
+          "role": "other",
+          "disposition": "ground",
+          "source": "extracted/SW4_SIQ-02FVS3/spec/pins.json"
+        }
+      ]
+    },
+    {
+      "ref": "J1",
+      "mpn": "USB4105-GF-A",
+      "assembly": "self_supplied",
+      "package": {
+        "name": "USB-C GCT USB4105 16-contact top mount"
+      },
+      "pinout": [
+        {
+          "pin": "A1",
+          "role": "ground",
+          "source": "https://gct.co/files/drawings/usb4105.pdf"
+        },
+        {
+          "pin": "A12",
+          "role": "ground",
+          "source": "https://gct.co/files/drawings/usb4105.pdf"
+        },
+        {
+          "pin": "B1",
+          "role": "ground",
+          "source": "https://gct.co/files/drawings/usb4105.pdf"
+        },
+        {
+          "pin": "B12",
+          "role": "ground",
+          "source": "https://gct.co/files/drawings/usb4105.pdf"
+        },
+        {
+          "pin": "A4",
+          "role": "passive",
+          "source": "https://gct.co/files/drawings/usb4105.pdf"
+        },
+        {
+          "pin": "A9",
+          "role": "passive",
+          "source": "https://gct.co/files/drawings/usb4105.pdf"
+        },
+        {
+          "pin": "B4",
+          "role": "passive",
+          "source": "https://gct.co/files/drawings/usb4105.pdf"
+        },
+        {
+          "pin": "B9",
+          "role": "passive",
+          "source": "https://gct.co/files/drawings/usb4105.pdf"
+        },
+        {
+          "pin": "A5",
+          "role": "passive",
+          "source": "https://gct.co/files/drawings/usb4105.pdf"
+        },
+        {
+          "pin": "B5",
+          "role": "passive",
+          "source": "https://gct.co/files/drawings/usb4105.pdf"
+        },
+        {
+          "pin": "A6",
+          "role": "passive",
+          "source": "https://gct.co/files/drawings/usb4105.pdf"
+        },
+        {
+          "pin": "B6",
+          "role": "passive",
+          "source": "https://gct.co/files/drawings/usb4105.pdf"
+        },
+        {
+          "pin": "A7",
+          "role": "passive",
+          "source": "https://gct.co/files/drawings/usb4105.pdf"
+        },
+        {
+          "pin": "B7",
+          "role": "passive",
+          "source": "https://gct.co/files/drawings/usb4105.pdf"
+        },
+        {
+          "pin": "A8",
+          "role": "passive",
+          "source": "https://gct.co/files/drawings/usb4105.pdf"
+        },
+        {
+          "pin": "B8",
+          "role": "passive",
+          "source": "https://gct.co/files/drawings/usb4105.pdf"
+        },
+        {
+          "pin": "SHIELD",
+          "role": "passive",
+          "source": "https://gct.co/files/drawings/usb4105.pdf"
+        }
+      ],
+      "evidence": "https://gct.co/files/drawings/usb4105.pdf"
+    },
+    {
+      "ref": "J2",
+      "mpn": "protected 1S 4.2 V pack interface",
+      "assembly": "jlc_smt",
+      "package": {
+        "name": "2-pin interface, mechanical part TBD"
+      },
+      "pinout": [
+        {
+          "pin": "1",
+          "role": "passive",
+          "source": "test/arch_plan.md"
+        },
+        {
+          "pin": "2",
+          "role": "passive",
+          "source": "test/arch_plan.md"
+        }
+      ],
+      "evidence": "test/arch_plan.md"
+    },
+    {
+      "ref": "J4",
+      "mpn": "8 ohm speaker interface",
+      "assembly": "jlc_smt",
+      "package": {
+        "name": "2-pin interface, mechanical part TBD"
+      },
+      "pinout": [
+        {
+          "pin": "1",
+          "role": "passive",
+          "source": "test/arch_plan.md"
+        },
+        {
+          "pin": "2",
+          "role": "passive",
+          "source": "test/arch_plan.md"
+        }
+      ],
+      "evidence": "test/arch_plan.md"
+    },
+    {
+      "ref": "SW1",
+      "mpn": "BOOT momentary switch",
+      "assembly": "jlc_smt",
+      "package": {
+        "name": "2-pin interface, mechanical part TBD"
+      },
+      "pinout": [
+        {
+          "pin": "1",
+          "role": "passive",
+          "source": "test/arch_plan.md"
+        },
+        {
+          "pin": "2",
+          "role": "passive",
+          "source": "test/arch_plan.md"
+        }
+      ],
+      "evidence": "test/arch_plan.md"
+    },
+    {
+      "ref": "SW2",
+      "mpn": "RESET momentary switch",
+      "assembly": "jlc_smt",
+      "package": {
+        "name": "2-pin interface, mechanical part TBD"
+      },
+      "pinout": [
+        {
+          "pin": "1",
+          "role": "passive",
+          "source": "test/arch_plan.md"
+        },
+        {
+          "pin": "2",
+          "role": "passive",
+          "source": "test/arch_plan.md"
+        }
+      ],
+      "evidence": "test/arch_plan.md"
+    },
+    {
+      "ref": "U6",
+      "mpn": "PN5321A3HN/C106,55",
+      "assembly": "jlc_smt",
+      "package": {
+        "name": "HVQFN40"
+      },
+      "pinout": [],
+      "lcsc_id": "C28925"
+    },
+    {
+      "ref": "J3",
+      "mpn": "THD05175-24CL-GF",
+      "assembly": "jlc_smt",
+      "package": {
+        "name": "SMD,P=0.5mm,24P"
+      },
+      "pinout": [],
+      "lcsc_id": "C40520172"
+    },
+    {
+      "ref": "R1",
+      "mpn": "5100 ohm 0603 candidate",
+      "assembly": "jlc_smt",
+      "package": {
+        "name": "0603",
+        "pin_count": 2
+      },
+      "pinout": [
+        {
+          "pin": "1",
+          "role": "passive",
+          "source": "test/arch_plan.md"
+        },
+        {
+          "pin": "2",
+          "role": "passive",
+          "source": "test/arch_plan.md"
+        }
+      ],
+      "kind": "resistor",
+      "resistance_ohm": 5100,
+      "evidence": "test/arch_plan.md"
+    },
+    {
+      "ref": "R2",
+      "mpn": "5100 ohm 0603 candidate",
+      "assembly": "jlc_smt",
+      "package": {
+        "name": "0603",
+        "pin_count": 2
+      },
+      "pinout": [
+        {
+          "pin": "1",
+          "role": "passive",
+          "source": "test/arch_plan.md"
+        },
+        {
+          "pin": "2",
+          "role": "passive",
+          "source": "test/arch_plan.md"
+        }
+      ],
+      "kind": "resistor",
+      "resistance_ohm": 5100,
+      "evidence": "test/arch_plan.md"
+    },
+    {
+      "ref": "R3",
+      "mpn": "10000 ohm 0603 candidate",
+      "assembly": "jlc_smt",
+      "package": {
+        "name": "0603",
+        "pin_count": 2
+      },
+      "pinout": [
+        {
+          "pin": "1",
+          "role": "passive",
+          "source": "test/arch_plan.md"
+        },
+        {
+          "pin": "2",
+          "role": "passive",
+          "source": "test/arch_plan.md"
+        }
+      ],
+      "kind": "resistor",
+      "resistance_ohm": 10000,
+      "evidence": "test/arch_plan.md"
+    },
+    {
+      "ref": "R4",
+      "mpn": "4000 ohm 0603 candidate",
+      "assembly": "jlc_smt",
+      "package": {
+        "name": "0603",
+        "pin_count": 2
+      },
+      "pinout": [
+        {
+          "pin": "1",
+          "role": "passive",
+          "source": "extracted/U2_TP4056-42-ESOP8/guides/schematic_guide.md"
+        },
+        {
+          "pin": "2",
+          "role": "passive",
+          "source": "extracted/U2_TP4056-42-ESOP8/guides/schematic_guide.md"
+        }
+      ],
+      "kind": "resistor",
+      "resistance_ohm": 4000,
+      "evidence": "extracted/U2_TP4056-42-ESOP8/guides/schematic_guide.md"
+    },
+    {
+      "ref": "R5",
+      "mpn": "1e+06 ohm 0603 candidate",
+      "assembly": "jlc_smt",
+      "package": {
+        "name": "0603",
+        "pin_count": 2
+      },
+      "pinout": [
+        {
+          "pin": "1",
+          "role": "passive",
+          "source": "extracted/U3_TPS63020DSJR/guides/schematic_guide.md"
+        },
+        {
+          "pin": "2",
+          "role": "passive",
+          "source": "extracted/U3_TPS63020DSJR/guides/schematic_guide.md"
+        }
+      ],
+      "kind": "resistor",
+      "resistance_ohm": 1000000,
+      "evidence": "extracted/U3_TPS63020DSJR/guides/schematic_guide.md"
+    },
+    {
+      "ref": "R6",
+      "mpn": "180000 ohm 0603 candidate",
+      "assembly": "jlc_smt",
+      "package": {
+        "name": "0603",
+        "pin_count": 2
+      },
+      "pinout": [
+        {
+          "pin": "1",
+          "role": "passive",
+          "source": "extracted/U3_TPS63020DSJR/guides/schematic_guide.md"
+        },
+        {
+          "pin": "2",
+          "role": "passive",
+          "source": "extracted/U3_TPS63020DSJR/guides/schematic_guide.md"
+        }
+      ],
+      "kind": "resistor",
+      "resistance_ohm": 180000,
+      "evidence": "extracted/U3_TPS63020DSJR/guides/schematic_guide.md"
+    },
+    {
+      "ref": "R7",
+      "mpn": "10000 ohm 0603 candidate",
+      "assembly": "jlc_smt",
+      "package": {
+        "name": "0603",
+        "pin_count": 2
+      },
+      "pinout": [
+        {
+          "pin": "1",
+          "role": "passive",
+          "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/guides/schematic_guide.md"
+        },
+        {
+          "pin": "2",
+          "role": "passive",
+          "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/guides/schematic_guide.md"
+        }
+      ],
+      "kind": "resistor",
+      "resistance_ohm": 10000,
+      "evidence": "extracted/U4_ESP32-S3-WROOM-1-N16R8/guides/schematic_guide.md"
+    },
+    {
+      "ref": "R8",
+      "mpn": "10000 ohm 0603 candidate",
+      "assembly": "jlc_smt",
+      "package": {
+        "name": "0603",
+        "pin_count": 2
+      },
+      "pinout": [
+        {
+          "pin": "1",
+          "role": "passive",
+          "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/guides/schematic_guide.md"
+        },
+        {
+          "pin": "2",
+          "role": "passive",
+          "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/guides/schematic_guide.md"
+        }
+      ],
+      "kind": "resistor",
+      "resistance_ohm": 10000,
+      "evidence": "extracted/U4_ESP32-S3-WROOM-1-N16R8/guides/schematic_guide.md"
+    },
+    {
+      "ref": "R9",
+      "mpn": "22 ohm 0603 candidate",
+      "assembly": "jlc_smt",
+      "package": {
+        "name": "0603",
+        "pin_count": 2
+      },
+      "pinout": [
+        {
+          "pin": "1",
+          "role": "passive",
+          "source": "https://docs.espressif.com/projects/esp-hardware-design-guidelines/en/latest/esp32s3/pcb-layout-design.html"
+        },
+        {
+          "pin": "2",
+          "role": "passive",
+          "source": "https://docs.espressif.com/projects/esp-hardware-design-guidelines/en/latest/esp32s3/pcb-layout-design.html"
+        }
+      ],
+      "kind": "resistor",
+      "resistance_ohm": 22,
+      "evidence": "https://docs.espressif.com/projects/esp-hardware-design-guidelines/en/latest/esp32s3/pcb-layout-design.html"
+    },
+    {
+      "ref": "R10",
+      "mpn": "22 ohm 0603 candidate",
+      "assembly": "jlc_smt",
+      "package": {
+        "name": "0603",
+        "pin_count": 2
+      },
+      "pinout": [
+        {
+          "pin": "1",
+          "role": "passive",
+          "source": "https://docs.espressif.com/projects/esp-hardware-design-guidelines/en/latest/esp32s3/pcb-layout-design.html"
+        },
+        {
+          "pin": "2",
+          "role": "passive",
+          "source": "https://docs.espressif.com/projects/esp-hardware-design-guidelines/en/latest/esp32s3/pcb-layout-design.html"
+        }
+      ],
+      "kind": "resistor",
+      "resistance_ohm": 22,
+      "evidence": "https://docs.espressif.com/projects/esp-hardware-design-guidelines/en/latest/esp32s3/pcb-layout-design.html"
+    },
+    {
+      "ref": "R11",
+      "mpn": "4700 ohm 0603 candidate",
+      "assembly": "jlc_smt",
+      "package": {
+        "name": "0603",
+        "pin_count": 2
+      },
+      "pinout": [
+        {
+          "pin": "1",
+          "role": "passive",
+          "source": "extracted/U5_QMI8658C/guides/schematic_guide.md"
+        },
+        {
+          "pin": "2",
+          "role": "passive",
+          "source": "extracted/U5_QMI8658C/guides/schematic_guide.md"
+        }
+      ],
+      "kind": "resistor",
+      "resistance_ohm": 4700,
+      "evidence": "extracted/U5_QMI8658C/guides/schematic_guide.md"
+    },
+    {
+      "ref": "R12",
+      "mpn": "4700 ohm 0603 candidate",
+      "assembly": "jlc_smt",
+      "package": {
+        "name": "0603",
+        "pin_count": 2
+      },
+      "pinout": [
+        {
+          "pin": "1",
+          "role": "passive",
+          "source": "extracted/U5_QMI8658C/guides/schematic_guide.md"
+        },
+        {
+          "pin": "2",
+          "role": "passive",
+          "source": "extracted/U5_QMI8658C/guides/schematic_guide.md"
+        }
+      ],
+      "kind": "resistor",
+      "resistance_ohm": 4700,
+      "evidence": "extracted/U5_QMI8658C/guides/schematic_guide.md"
+    },
+    {
+      "ref": "R13",
+      "mpn": "10000 ohm 0603 candidate",
+      "assembly": "jlc_smt",
+      "package": {
+        "name": "0603",
+        "pin_count": 2
+      },
+      "pinout": [
+        {
+          "pin": "1",
+          "role": "passive",
+          "source": "extracted/SW4_SIQ-02FVS3/guides/schematic_guide.md"
+        },
+        {
+          "pin": "2",
+          "role": "passive",
+          "source": "extracted/SW4_SIQ-02FVS3/guides/schematic_guide.md"
+        }
+      ],
+      "kind": "resistor",
+      "resistance_ohm": 10000,
+      "evidence": "extracted/SW4_SIQ-02FVS3/guides/schematic_guide.md"
+    },
+    {
+      "ref": "R14",
+      "mpn": "10000 ohm 0603 candidate",
+      "assembly": "jlc_smt",
+      "package": {
+        "name": "0603",
+        "pin_count": 2
+      },
+      "pinout": [
+        {
+          "pin": "1",
+          "role": "passive",
+          "source": "extracted/SW4_SIQ-02FVS3/guides/schematic_guide.md"
+        },
+        {
+          "pin": "2",
+          "role": "passive",
+          "source": "extracted/SW4_SIQ-02FVS3/guides/schematic_guide.md"
+        }
+      ],
+      "kind": "resistor",
+      "resistance_ohm": 10000,
+      "evidence": "extracted/SW4_SIQ-02FVS3/guides/schematic_guide.md"
+    },
+    {
+      "ref": "R15",
+      "mpn": "10000 ohm 0603 candidate",
+      "assembly": "jlc_smt",
+      "package": {
+        "name": "0603",
+        "pin_count": 2
+      },
+      "pinout": [
+        {
+          "pin": "1",
+          "role": "passive",
+          "source": "extracted/SW4_SIQ-02FVS3/guides/schematic_guide.md"
+        },
+        {
+          "pin": "2",
+          "role": "passive",
+          "source": "extracted/SW4_SIQ-02FVS3/guides/schematic_guide.md"
+        }
+      ],
+      "kind": "resistor",
+      "resistance_ohm": 10000,
+      "evidence": "extracted/SW4_SIQ-02FVS3/guides/schematic_guide.md"
+    },
+    {
+      "ref": "R16",
+      "mpn": "10000 ohm 0603 candidate",
+      "assembly": "jlc_smt",
+      "package": {
+        "name": "0603",
+        "pin_count": 2
+      },
+      "pinout": [
+        {
+          "pin": "1",
+          "role": "passive",
+          "source": "extracted/Q6_AO3400A/guides/schematic_guide.md"
+        },
+        {
+          "pin": "2",
+          "role": "passive",
+          "source": "extracted/Q6_AO3400A/guides/schematic_guide.md"
+        }
+      ],
+      "kind": "resistor",
+      "resistance_ohm": 10000,
+      "evidence": "extracted/Q6_AO3400A/guides/schematic_guide.md"
+    },
+    {
+      "ref": "R17",
+      "mpn": "120000 ohm 0603 candidate",
+      "assembly": "jlc_smt",
+      "package": {
+        "name": "0603",
+        "pin_count": 2
+      },
+      "pinout": [
+        {
+          "pin": "1",
+          "role": "passive",
+          "source": "extracted/U8_NS4150B/guides/schematic_guide.md"
+        },
+        {
+          "pin": "2",
+          "role": "passive",
+          "source": "extracted/U8_NS4150B/guides/schematic_guide.md"
+        }
+      ],
+      "kind": "resistor",
+      "resistance_ohm": 120000,
+      "evidence": "extracted/U8_NS4150B/guides/schematic_guide.md"
+    },
+    {
+      "ref": "R18",
+      "mpn": "120000 ohm 0603 candidate",
+      "assembly": "jlc_smt",
+      "package": {
+        "name": "0603",
+        "pin_count": 2
+      },
+      "pinout": [
+        {
+          "pin": "1",
+          "role": "passive",
+          "source": "extracted/U8_NS4150B/guides/schematic_guide.md"
+        },
+        {
+          "pin": "2",
+          "role": "passive",
+          "source": "extracted/U8_NS4150B/guides/schematic_guide.md"
+        }
+      ],
+      "kind": "resistor",
+      "resistance_ohm": 120000,
+      "evidence": "extracted/U8_NS4150B/guides/schematic_guide.md"
+    },
+    {
+      "ref": "R19",
+      "mpn": "10000 ohm 0603 candidate",
+      "assembly": "jlc_smt",
+      "package": {
+        "name": "0603",
+        "pin_count": 2
+      },
+      "pinout": [
+        {
+          "pin": "1",
+          "role": "passive",
+          "source": "extracted/U8_NS4150B/guides/schematic_guide.md"
+        },
+        {
+          "pin": "2",
+          "role": "passive",
+          "source": "extracted/U8_NS4150B/guides/schematic_guide.md"
+        }
+      ],
+      "kind": "resistor",
+      "resistance_ohm": 10000,
+      "evidence": "extracted/U8_NS4150B/guides/schematic_guide.md"
+    },
+    {
+      "ref": "R20",
+      "mpn": "10000 ohm 0603 candidate",
+      "assembly": "jlc_smt",
+      "package": {
+        "name": "0603",
+        "pin_count": 2
+      },
+      "pinout": [
+        {
+          "pin": "1",
+          "role": "passive",
+          "source": "extracted/U2_TP4056-42-ESOP8/guides/schematic_guide.md"
+        },
+        {
+          "pin": "2",
+          "role": "passive",
+          "source": "extracted/U2_TP4056-42-ESOP8/guides/schematic_guide.md"
+        }
+      ],
+      "kind": "resistor",
+      "resistance_ohm": 10000,
+      "evidence": "extracted/U2_TP4056-42-ESOP8/guides/schematic_guide.md"
+    },
+    {
+      "ref": "R21",
+      "mpn": "10000 ohm 0603 candidate",
+      "assembly": "jlc_smt",
+      "package": {
+        "name": "0603",
+        "pin_count": 2
+      },
+      "pinout": [
+        {
+          "pin": "1",
+          "role": "passive",
+          "source": "extracted/U2_TP4056-42-ESOP8/guides/schematic_guide.md"
+        },
+        {
+          "pin": "2",
+          "role": "passive",
+          "source": "extracted/U2_TP4056-42-ESOP8/guides/schematic_guide.md"
+        }
+      ],
+      "kind": "resistor",
+      "resistance_ohm": 10000,
+      "evidence": "extracted/U2_TP4056-42-ESOP8/guides/schematic_guide.md"
+    },
+    {
+      "ref": "L1",
+      "mpn": "XFL4020-152ML candidate",
+      "assembly": "jlc_smt",
+      "package": {
+        "name": "4 x 4 mm shielded inductor",
+        "pin_count": 2
+      },
+      "pinout": [
+        {
+          "pin": "1",
+          "role": "passive",
+          "source": "extracted/U3_TPS63020DSJR/guides/schematic_guide.md"
+        },
+        {
+          "pin": "2",
+          "role": "passive",
+          "source": "extracted/U3_TPS63020DSJR/guides/schematic_guide.md"
+        }
+      ],
+      "evidence": "extracted/U3_TPS63020DSJR/guides/schematic_guide.md"
+    },
+    {
+      "ref": "C1",
+      "mpn": "100 nF X7R 0603 candidate",
+      "assembly": "jlc_smt",
+      "package": {
+        "name": "0603",
+        "pin_count": 2
+      },
+      "pinout": [
+        {
+          "pin": "1",
+          "role": "passive",
+          "source": "extracted/D1_USBLC6-2SC6/guides/schematic_guide.md"
+        },
+        {
+          "pin": "2",
+          "role": "passive",
+          "source": "extracted/D1_USBLC6-2SC6/guides/schematic_guide.md"
+        }
+      ],
+      "kind": "capacitor",
+      "capacitance_nf": 100,
+      "evidence": "extracted/D1_USBLC6-2SC6/guides/schematic_guide.md"
+    },
+    {
+      "ref": "C2",
+      "mpn": "10 uF X7R 0805 candidate",
+      "assembly": "jlc_smt",
+      "package": {
+        "name": "0805",
+        "pin_count": 2
+      },
+      "pinout": [
+        {
+          "pin": "1",
+          "role": "passive",
+          "source": "extracted/U2_TP4056-42-ESOP8/guides/schematic_guide.md"
+        },
+        {
+          "pin": "2",
+          "role": "passive",
+          "source": "extracted/U2_TP4056-42-ESOP8/guides/schematic_guide.md"
+        }
+      ],
+      "kind": "capacitor",
+      "capacitance_nf": 10000,
+      "evidence": "extracted/U2_TP4056-42-ESOP8/guides/schematic_guide.md"
+    },
+    {
+      "ref": "C3",
+      "mpn": "100 nF X7R 0603 candidate",
+      "assembly": "jlc_smt",
+      "package": {
+        "name": "0603",
+        "pin_count": 2
+      },
+      "pinout": [
+        {
+          "pin": "1",
+          "role": "passive",
+          "source": "extracted/U2_TP4056-42-ESOP8/guides/schematic_guide.md"
+        },
+        {
+          "pin": "2",
+          "role": "passive",
+          "source": "extracted/U2_TP4056-42-ESOP8/guides/schematic_guide.md"
+        }
+      ],
+      "kind": "capacitor",
+      "capacitance_nf": 100,
+      "evidence": "extracted/U2_TP4056-42-ESOP8/guides/schematic_guide.md"
+    },
+    {
+      "ref": "C4",
+      "mpn": "10 uF X7R 0805 candidate",
+      "assembly": "jlc_smt",
+      "package": {
+        "name": "0805",
+        "pin_count": 2
+      },
+      "pinout": [
+        {
+          "pin": "1",
+          "role": "passive",
+          "source": "extracted/U2_TP4056-42-ESOP8/guides/schematic_guide.md"
+        },
+        {
+          "pin": "2",
+          "role": "passive",
+          "source": "extracted/U2_TP4056-42-ESOP8/guides/schematic_guide.md"
+        }
+      ],
+      "kind": "capacitor",
+      "capacitance_nf": 10000,
+      "evidence": "extracted/U2_TP4056-42-ESOP8/guides/schematic_guide.md"
+    },
+    {
+      "ref": "C5",
+      "mpn": "100 nF X7R 0603 candidate",
+      "assembly": "jlc_smt",
+      "package": {
+        "name": "0603",
+        "pin_count": 2
+      },
+      "pinout": [
+        {
+          "pin": "1",
+          "role": "passive",
+          "source": "extracted/U2_TP4056-42-ESOP8/guides/schematic_guide.md"
+        },
+        {
+          "pin": "2",
+          "role": "passive",
+          "source": "extracted/U2_TP4056-42-ESOP8/guides/schematic_guide.md"
+        }
+      ],
+      "kind": "capacitor",
+      "capacitance_nf": 100,
+      "evidence": "extracted/U2_TP4056-42-ESOP8/guides/schematic_guide.md"
+    },
+    {
+      "ref": "C6",
+      "mpn": "10 uF X7R 0805 candidate",
+      "assembly": "jlc_smt",
+      "package": {
+        "name": "0805",
+        "pin_count": 2
+      },
+      "pinout": [
+        {
+          "pin": "1",
+          "role": "passive",
+          "source": "extracted/U3_TPS63020DSJR/guides/schematic_guide.md"
+        },
+        {
+          "pin": "2",
+          "role": "passive",
+          "source": "extracted/U3_TPS63020DSJR/guides/schematic_guide.md"
+        }
+      ],
+      "kind": "capacitor",
+      "capacitance_nf": 10000,
+      "evidence": "extracted/U3_TPS63020DSJR/guides/schematic_guide.md"
+    },
+    {
+      "ref": "C7",
+      "mpn": "10 uF X7R 0805 candidate",
+      "assembly": "jlc_smt",
+      "package": {
+        "name": "0805",
+        "pin_count": 2
+      },
+      "pinout": [
+        {
+          "pin": "1",
+          "role": "passive",
+          "source": "extracted/U3_TPS63020DSJR/guides/schematic_guide.md"
+        },
+        {
+          "pin": "2",
+          "role": "passive",
+          "source": "extracted/U3_TPS63020DSJR/guides/schematic_guide.md"
+        }
+      ],
+      "kind": "capacitor",
+      "capacitance_nf": 10000,
+      "evidence": "extracted/U3_TPS63020DSJR/guides/schematic_guide.md"
+    },
+    {
+      "ref": "C8",
+      "mpn": "100 nF X7R 0603 candidate",
+      "assembly": "jlc_smt",
+      "package": {
+        "name": "0603",
+        "pin_count": 2
+      },
+      "pinout": [
+        {
+          "pin": "1",
+          "role": "passive",
+          "source": "extracted/U3_TPS63020DSJR/guides/schematic_guide.md"
+        },
+        {
+          "pin": "2",
+          "role": "passive",
+          "source": "extracted/U3_TPS63020DSJR/guides/schematic_guide.md"
+        }
+      ],
+      "kind": "capacitor",
+      "capacitance_nf": 100,
+      "evidence": "extracted/U3_TPS63020DSJR/guides/schematic_guide.md"
+    },
+    {
+      "ref": "C9",
+      "mpn": "22 uF X7R 0805 candidate",
+      "assembly": "jlc_smt",
+      "package": {
+        "name": "0805",
+        "pin_count": 2
+      },
+      "pinout": [
+        {
+          "pin": "1",
+          "role": "passive",
+          "source": "extracted/U3_TPS63020DSJR/guides/schematic_guide.md"
+        },
+        {
+          "pin": "2",
+          "role": "passive",
+          "source": "extracted/U3_TPS63020DSJR/guides/schematic_guide.md"
+        }
+      ],
+      "kind": "capacitor",
+      "capacitance_nf": 22000,
+      "evidence": "extracted/U3_TPS63020DSJR/guides/schematic_guide.md"
+    },
+    {
+      "ref": "C10",
+      "mpn": "22 uF X7R 0805 candidate",
+      "assembly": "jlc_smt",
+      "package": {
+        "name": "0805",
+        "pin_count": 2
+      },
+      "pinout": [
+        {
+          "pin": "1",
+          "role": "passive",
+          "source": "extracted/U3_TPS63020DSJR/guides/schematic_guide.md"
+        },
+        {
+          "pin": "2",
+          "role": "passive",
+          "source": "extracted/U3_TPS63020DSJR/guides/schematic_guide.md"
+        }
+      ],
+      "kind": "capacitor",
+      "capacitance_nf": 22000,
+      "evidence": "extracted/U3_TPS63020DSJR/guides/schematic_guide.md"
+    },
+    {
+      "ref": "C11",
+      "mpn": "22 uF X7R 0805 candidate",
+      "assembly": "jlc_smt",
+      "package": {
+        "name": "0805",
+        "pin_count": 2
+      },
+      "pinout": [
+        {
+          "pin": "1",
+          "role": "passive",
+          "source": "extracted/U3_TPS63020DSJR/guides/schematic_guide.md"
+        },
+        {
+          "pin": "2",
+          "role": "passive",
+          "source": "extracted/U3_TPS63020DSJR/guides/schematic_guide.md"
+        }
+      ],
+      "kind": "capacitor",
+      "capacitance_nf": 22000,
+      "evidence": "extracted/U3_TPS63020DSJR/guides/schematic_guide.md"
+    },
+    {
+      "ref": "C12",
+      "mpn": "22 uF X7R 0805 candidate",
+      "assembly": "jlc_smt",
+      "package": {
+        "name": "0805",
+        "pin_count": 2
+      },
+      "pinout": [
+        {
+          "pin": "1",
+          "role": "passive",
+          "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/guides/schematic_guide.md"
+        },
+        {
+          "pin": "2",
+          "role": "passive",
+          "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/guides/schematic_guide.md"
+        }
+      ],
+      "kind": "capacitor",
+      "capacitance_nf": 22000,
+      "evidence": "extracted/U4_ESP32-S3-WROOM-1-N16R8/guides/schematic_guide.md"
+    },
+    {
+      "ref": "C13",
+      "mpn": "100 nF X7R 0603 candidate",
+      "assembly": "jlc_smt",
+      "package": {
+        "name": "0603",
+        "pin_count": 2
+      },
+      "pinout": [
+        {
+          "pin": "1",
+          "role": "passive",
+          "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/guides/schematic_guide.md"
+        },
+        {
+          "pin": "2",
+          "role": "passive",
+          "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/guides/schematic_guide.md"
+        }
+      ],
+      "kind": "capacitor",
+      "capacitance_nf": 100,
+      "evidence": "extracted/U4_ESP32-S3-WROOM-1-N16R8/guides/schematic_guide.md"
+    },
+    {
+      "ref": "C14",
+      "mpn": "1 uF X7R 0603 candidate",
+      "assembly": "jlc_smt",
+      "package": {
+        "name": "0603",
+        "pin_count": 2
+      },
+      "pinout": [
+        {
+          "pin": "1",
+          "role": "passive",
+          "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/guides/schematic_guide.md"
+        },
+        {
+          "pin": "2",
+          "role": "passive",
+          "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/guides/schematic_guide.md"
+        }
+      ],
+      "kind": "capacitor",
+      "capacitance_nf": 1000,
+      "evidence": "extracted/U4_ESP32-S3-WROOM-1-N16R8/guides/schematic_guide.md"
+    },
+    {
+      "ref": "C15",
+      "mpn": "100 nF X7R 0603 candidate",
+      "assembly": "jlc_smt",
+      "package": {
+        "name": "0603",
+        "pin_count": 2
+      },
+      "pinout": [
+        {
+          "pin": "1",
+          "role": "passive",
+          "source": "extracted/U5_QMI8658C/guides/schematic_guide.md"
+        },
+        {
+          "pin": "2",
+          "role": "passive",
+          "source": "extracted/U5_QMI8658C/guides/schematic_guide.md"
+        }
+      ],
+      "kind": "capacitor",
+      "capacitance_nf": 100,
+      "evidence": "extracted/U5_QMI8658C/guides/schematic_guide.md"
+    },
+    {
+      "ref": "C16",
+      "mpn": "100 nF X7R 0603 candidate",
+      "assembly": "jlc_smt",
+      "package": {
+        "name": "0603",
+        "pin_count": 2
+      },
+      "pinout": [
+        {
+          "pin": "1",
+          "role": "passive",
+          "source": "extracted/U5_QMI8658C/guides/schematic_guide.md"
+        },
+        {
+          "pin": "2",
+          "role": "passive",
+          "source": "extracted/U5_QMI8658C/guides/schematic_guide.md"
+        }
+      ],
+      "kind": "capacitor",
+      "capacitance_nf": 100,
+      "evidence": "extracted/U5_QMI8658C/guides/schematic_guide.md"
+    },
+    {
+      "ref": "C17",
+      "mpn": "1 uF X7R 0603 candidate",
+      "assembly": "jlc_smt",
+      "package": {
+        "name": "0603",
+        "pin_count": 2
+      },
+      "pinout": [
+        {
+          "pin": "1",
+          "role": "passive",
+          "source": "extracted/U7_ES8311/guides/schematic_guide.md"
+        },
+        {
+          "pin": "2",
+          "role": "passive",
+          "source": "extracted/U7_ES8311/guides/schematic_guide.md"
+        }
+      ],
+      "kind": "capacitor",
+      "capacitance_nf": 1000,
+      "evidence": "extracted/U7_ES8311/guides/schematic_guide.md"
+    },
+    {
+      "ref": "C18",
+      "mpn": "100 nF X7R 0603 candidate",
+      "assembly": "jlc_smt",
+      "package": {
+        "name": "0603",
+        "pin_count": 2
+      },
+      "pinout": [
+        {
+          "pin": "1",
+          "role": "passive",
+          "source": "extracted/U7_ES8311/guides/schematic_guide.md"
+        },
+        {
+          "pin": "2",
+          "role": "passive",
+          "source": "extracted/U7_ES8311/guides/schematic_guide.md"
+        }
+      ],
+      "kind": "capacitor",
+      "capacitance_nf": 100,
+      "evidence": "extracted/U7_ES8311/guides/schematic_guide.md"
+    },
+    {
+      "ref": "C19",
+      "mpn": "100 nF X7R 0603 candidate",
+      "assembly": "jlc_smt",
+      "package": {
+        "name": "0603",
+        "pin_count": 2
+      },
+      "pinout": [
+        {
+          "pin": "1",
+          "role": "passive",
+          "source": "extracted/U7_ES8311/guides/schematic_guide.md"
+        },
+        {
+          "pin": "2",
+          "role": "passive",
+          "source": "extracted/U7_ES8311/guides/schematic_guide.md"
+        }
+      ],
+      "kind": "capacitor",
+      "capacitance_nf": 100,
+      "evidence": "extracted/U7_ES8311/guides/schematic_guide.md"
+    },
+    {
+      "ref": "C20",
+      "mpn": "1 uF X7R 0603 candidate",
+      "assembly": "jlc_smt",
+      "package": {
+        "name": "0603",
+        "pin_count": 2
+      },
+      "pinout": [
+        {
+          "pin": "1",
+          "role": "passive",
+          "source": "extracted/U7_ES8311/guides/schematic_guide.md"
+        },
+        {
+          "pin": "2",
+          "role": "passive",
+          "source": "extracted/U7_ES8311/guides/schematic_guide.md"
+        }
+      ],
+      "kind": "capacitor",
+      "capacitance_nf": 1000,
+      "evidence": "extracted/U7_ES8311/guides/schematic_guide.md"
+    },
+    {
+      "ref": "C21",
+      "mpn": "1 uF X7R 0603 candidate",
+      "assembly": "jlc_smt",
+      "package": {
+        "name": "0603",
+        "pin_count": 2
+      },
+      "pinout": [
+        {
+          "pin": "1",
+          "role": "passive",
+          "source": "extracted/U7_ES8311/guides/schematic_guide.md"
+        },
+        {
+          "pin": "2",
+          "role": "passive",
+          "source": "extracted/U7_ES8311/guides/schematic_guide.md"
+        }
+      ],
+      "kind": "capacitor",
+      "capacitance_nf": 1000,
+      "evidence": "extracted/U7_ES8311/guides/schematic_guide.md"
+    },
+    {
+      "ref": "C22",
+      "mpn": "1 uF X7R 0603 candidate",
+      "assembly": "jlc_smt",
+      "package": {
+        "name": "0603",
+        "pin_count": 2
+      },
+      "pinout": [
+        {
+          "pin": "1",
+          "role": "passive",
+          "source": "extracted/U7_ES8311/guides/schematic_guide.md"
+        },
+        {
+          "pin": "2",
+          "role": "passive",
+          "source": "extracted/U7_ES8311/guides/schematic_guide.md"
+        }
+      ],
+      "kind": "capacitor",
+      "capacitance_nf": 1000,
+      "evidence": "extracted/U7_ES8311/guides/schematic_guide.md"
+    },
+    {
+      "ref": "C23",
+      "mpn": "1 uF X7R 0603 candidate",
+      "assembly": "jlc_smt",
+      "package": {
+        "name": "0603",
+        "pin_count": 2
+      },
+      "pinout": [
+        {
+          "pin": "1",
+          "role": "passive",
+          "source": "extracted/U7_ES8311/guides/schematic_guide.md"
+        },
+        {
+          "pin": "2",
+          "role": "passive",
+          "source": "extracted/U7_ES8311/guides/schematic_guide.md"
+        }
+      ],
+      "kind": "capacitor",
+      "capacitance_nf": 1000,
+      "evidence": "extracted/U7_ES8311/guides/schematic_guide.md"
+    },
+    {
+      "ref": "C24",
+      "mpn": "1 uF X7R 0603 candidate",
+      "assembly": "jlc_smt",
+      "package": {
+        "name": "0603",
+        "pin_count": 2
+      },
+      "pinout": [
+        {
+          "pin": "1",
+          "role": "passive",
+          "source": "extracted/U7_ES8311/guides/schematic_guide.md"
+        },
+        {
+          "pin": "2",
+          "role": "passive",
+          "source": "extracted/U7_ES8311/guides/schematic_guide.md"
+        }
+      ],
+      "kind": "capacitor",
+      "capacitance_nf": 1000,
+      "evidence": "extracted/U7_ES8311/guides/schematic_guide.md"
+    },
+    {
+      "ref": "C25",
+      "mpn": "1 uF X7R 0603 candidate",
+      "assembly": "jlc_smt",
+      "package": {
+        "name": "0603",
+        "pin_count": 2
+      },
+      "pinout": [
+        {
+          "pin": "1",
+          "role": "passive",
+          "source": "extracted/U8_NS4150B/guides/schematic_guide.md"
+        },
+        {
+          "pin": "2",
+          "role": "passive",
+          "source": "extracted/U8_NS4150B/guides/schematic_guide.md"
+        }
+      ],
+      "kind": "capacitor",
+      "capacitance_nf": 1000,
+      "evidence": "extracted/U8_NS4150B/guides/schematic_guide.md"
+    },
+    {
+      "ref": "C26",
+      "mpn": "100 nF X7R 0603 candidate",
+      "assembly": "jlc_smt",
+      "package": {
+        "name": "0603",
+        "pin_count": 2
+      },
+      "pinout": [
+        {
+          "pin": "1",
+          "role": "passive",
+          "source": "extracted/U8_NS4150B/guides/schematic_guide.md"
+        },
+        {
+          "pin": "2",
+          "role": "passive",
+          "source": "extracted/U8_NS4150B/guides/schematic_guide.md"
+        }
+      ],
+      "kind": "capacitor",
+      "capacitance_nf": 100,
+      "evidence": "extracted/U8_NS4150B/guides/schematic_guide.md"
+    },
+    {
+      "ref": "C27",
+      "mpn": "10 uF X7R 0805 candidate",
+      "assembly": "jlc_smt",
+      "package": {
+        "name": "0805",
+        "pin_count": 2
+      },
+      "pinout": [
+        {
+          "pin": "1",
+          "role": "passive",
+          "source": "extracted/U8_NS4150B/guides/schematic_guide.md"
+        },
+        {
+          "pin": "2",
+          "role": "passive",
+          "source": "extracted/U8_NS4150B/guides/schematic_guide.md"
+        }
+      ],
+      "kind": "capacitor",
+      "capacitance_nf": 10000,
+      "evidence": "extracted/U8_NS4150B/guides/schematic_guide.md"
+    },
+    {
+      "ref": "C28",
+      "mpn": "100 nF X7R 0603 candidate",
+      "assembly": "jlc_smt",
+      "package": {
+        "name": "0603",
+        "pin_count": 2
+      },
+      "pinout": [
+        {
+          "pin": "1",
+          "role": "passive",
+          "source": "extracted/U9_ES7210/guides/schematic_guide.md"
+        },
+        {
+          "pin": "2",
+          "role": "passive",
+          "source": "extracted/U9_ES7210/guides/schematic_guide.md"
+        }
+      ],
+      "kind": "capacitor",
+      "capacitance_nf": 100,
+      "evidence": "extracted/U9_ES7210/guides/schematic_guide.md"
+    },
+    {
+      "ref": "C29",
+      "mpn": "100 nF X7R 0603 candidate",
+      "assembly": "jlc_smt",
+      "package": {
+        "name": "0603",
+        "pin_count": 2
+      },
+      "pinout": [
+        {
+          "pin": "1",
+          "role": "passive",
+          "source": "extracted/U9_ES7210/guides/schematic_guide.md"
+        },
+        {
+          "pin": "2",
+          "role": "passive",
+          "source": "extracted/U9_ES7210/guides/schematic_guide.md"
+        }
+      ],
+      "kind": "capacitor",
+      "capacitance_nf": 100,
+      "evidence": "extracted/U9_ES7210/guides/schematic_guide.md"
+    },
+    {
+      "ref": "C30",
+      "mpn": "1 uF X7R 0603 candidate",
+      "assembly": "jlc_smt",
+      "package": {
+        "name": "0603",
+        "pin_count": 2
+      },
+      "pinout": [
+        {
+          "pin": "1",
+          "role": "passive",
+          "source": "extracted/U9_ES7210/guides/schematic_guide.md"
+        },
+        {
+          "pin": "2",
+          "role": "passive",
+          "source": "extracted/U9_ES7210/guides/schematic_guide.md"
+        }
+      ],
+      "kind": "capacitor",
+      "capacitance_nf": 1000,
+      "evidence": "extracted/U9_ES7210/guides/schematic_guide.md"
+    },
+    {
+      "ref": "C31",
+      "mpn": "1 uF X7R 0603 candidate",
+      "assembly": "jlc_smt",
+      "package": {
+        "name": "0603",
+        "pin_count": 2
+      },
+      "pinout": [
+        {
+          "pin": "1",
+          "role": "passive",
+          "source": "extracted/U9_ES7210/guides/schematic_guide.md"
+        },
+        {
+          "pin": "2",
+          "role": "passive",
+          "source": "extracted/U9_ES7210/guides/schematic_guide.md"
+        }
+      ],
+      "kind": "capacitor",
+      "capacitance_nf": 1000,
+      "evidence": "extracted/U9_ES7210/guides/schematic_guide.md"
+    },
+    {
+      "ref": "C32",
+      "mpn": "1 uF X7R 0603 candidate",
+      "assembly": "jlc_smt",
+      "package": {
+        "name": "0603",
+        "pin_count": 2
+      },
+      "pinout": [
+        {
+          "pin": "1",
+          "role": "passive",
+          "source": "extracted/U9_ES7210/guides/schematic_guide.md"
+        },
+        {
+          "pin": "2",
+          "role": "passive",
+          "source": "extracted/U9_ES7210/guides/schematic_guide.md"
+        }
+      ],
+      "kind": "capacitor",
+      "capacitance_nf": 1000,
+      "evidence": "extracted/U9_ES7210/guides/schematic_guide.md"
+    },
+    {
+      "ref": "C33",
+      "mpn": "1 uF X7R 0603 candidate",
+      "assembly": "jlc_smt",
+      "package": {
+        "name": "0603",
+        "pin_count": 2
+      },
+      "pinout": [
+        {
+          "pin": "1",
+          "role": "passive",
+          "source": "extracted/U9_ES7210/guides/schematic_guide.md"
+        },
+        {
+          "pin": "2",
+          "role": "passive",
+          "source": "extracted/U9_ES7210/guides/schematic_guide.md"
+        }
+      ],
+      "kind": "capacitor",
+      "capacitance_nf": 1000,
+      "evidence": "extracted/U9_ES7210/guides/schematic_guide.md"
+    },
+    {
+      "ref": "C34",
+      "mpn": "1 uF X7R 0603 candidate",
+      "assembly": "jlc_smt",
+      "package": {
+        "name": "0603",
+        "pin_count": 2
+      },
+      "pinout": [
+        {
+          "pin": "1",
+          "role": "passive",
+          "source": "extracted/U9_ES7210/guides/schematic_guide.md"
+        },
+        {
+          "pin": "2",
+          "role": "passive",
+          "source": "extracted/U9_ES7210/guides/schematic_guide.md"
+        }
+      ],
+      "kind": "capacitor",
+      "capacitance_nf": 1000,
+      "evidence": "extracted/U9_ES7210/guides/schematic_guide.md"
+    },
+    {
+      "ref": "C35",
+      "mpn": "1 uF X7R 0603 candidate",
+      "assembly": "jlc_smt",
+      "package": {
+        "name": "0603",
+        "pin_count": 2
+      },
+      "pinout": [
+        {
+          "pin": "1",
+          "role": "passive",
+          "source": "extracted/U9_ES7210/guides/schematic_guide.md"
+        },
+        {
+          "pin": "2",
+          "role": "passive",
+          "source": "extracted/U9_ES7210/guides/schematic_guide.md"
+        }
+      ],
+      "kind": "capacitor",
+      "capacitance_nf": 1000,
+      "evidence": "extracted/U9_ES7210/guides/schematic_guide.md"
+    },
+    {
+      "ref": "C36",
+      "mpn": "1 uF X7R 0603 candidate",
+      "assembly": "jlc_smt",
+      "package": {
+        "name": "0603",
+        "pin_count": 2
+      },
+      "pinout": [
+        {
+          "pin": "1",
+          "role": "passive",
+          "source": "extracted/U9_ES7210/guides/schematic_guide.md"
+        },
+        {
+          "pin": "2",
+          "role": "passive",
+          "source": "extracted/U9_ES7210/guides/schematic_guide.md"
+        }
+      ],
+      "kind": "capacitor",
+      "capacitance_nf": 1000,
+      "evidence": "extracted/U9_ES7210/guides/schematic_guide.md"
+    },
+    {
+      "ref": "C37",
+      "mpn": "1 uF X7R 0603 candidate",
+      "assembly": "jlc_smt",
+      "package": {
+        "name": "0603",
+        "pin_count": 2
+      },
+      "pinout": [
+        {
+          "pin": "1",
+          "role": "passive",
+          "source": "extracted/U9_ES7210/guides/schematic_guide.md"
+        },
+        {
+          "pin": "2",
+          "role": "passive",
+          "source": "extracted/U9_ES7210/guides/schematic_guide.md"
+        }
+      ],
+      "kind": "capacitor",
+      "capacitance_nf": 1000,
+      "evidence": "extracted/U9_ES7210/guides/schematic_guide.md"
+    },
+    {
+      "ref": "C38",
+      "mpn": "1 uF X7R 0603 candidate",
+      "assembly": "jlc_smt",
+      "package": {
+        "name": "0603",
+        "pin_count": 2
+      },
+      "pinout": [
+        {
+          "pin": "1",
+          "role": "passive",
+          "source": "extracted/U9_ES7210/guides/schematic_guide.md"
+        },
+        {
+          "pin": "2",
+          "role": "passive",
+          "source": "extracted/U9_ES7210/guides/schematic_guide.md"
+        }
+      ],
+      "kind": "capacitor",
+      "capacitance_nf": 1000,
+      "evidence": "extracted/U9_ES7210/guides/schematic_guide.md"
+    },
+    {
+      "ref": "C39",
+      "mpn": "100 nF C0G TBD candidate",
+      "assembly": "jlc_smt",
+      "package": {
+        "name": "TBD",
+        "pin_count": 2
+      },
+      "pinout": [
+        {
+          "pin": "1",
+          "role": "passive",
+          "source": "extracted/MK1-MK2_SPU0410LR5H-QB/guides/schematic_guide.md"
+        },
+        {
+          "pin": "2",
+          "role": "passive",
+          "source": "extracted/MK1-MK2_SPU0410LR5H-QB/guides/schematic_guide.md"
+        }
+      ],
+      "kind": "capacitor",
+      "capacitance_nf": 100,
+      "evidence": "extracted/MK1-MK2_SPU0410LR5H-QB/guides/schematic_guide.md"
+    },
+    {
+      "ref": "C40",
+      "mpn": "100 nF C0G TBD candidate",
+      "assembly": "jlc_smt",
+      "package": {
+        "name": "TBD",
+        "pin_count": 2
+      },
+      "pinout": [
+        {
+          "pin": "1",
+          "role": "passive",
+          "source": "extracted/MK1-MK2_SPU0410LR5H-QB/guides/schematic_guide.md"
+        },
+        {
+          "pin": "2",
+          "role": "passive",
+          "source": "extracted/MK1-MK2_SPU0410LR5H-QB/guides/schematic_guide.md"
+        }
+      ],
+      "kind": "capacitor",
+      "capacitance_nf": 100,
+      "evidence": "extracted/MK1-MK2_SPU0410LR5H-QB/guides/schematic_guide.md"
+    },
+    {
+      "ref": "C41",
+      "mpn": "100 nF X7R 0603 candidate",
+      "assembly": "jlc_smt",
+      "package": {
+        "name": "0603",
+        "pin_count": 2
+      },
+      "pinout": [
+        {
+          "pin": "1",
+          "role": "passive",
+          "source": "extracted/U8_NS4150B/guides/schematic_guide.md"
+        },
+        {
+          "pin": "2",
+          "role": "passive",
+          "source": "extracted/U8_NS4150B/guides/schematic_guide.md"
+        }
+      ],
+      "kind": "capacitor",
+      "capacitance_nf": 100,
+      "evidence": "extracted/U8_NS4150B/guides/schematic_guide.md"
+    },
+    {
+      "ref": "C42",
+      "mpn": "100 nF X7R 0603 candidate",
+      "assembly": "jlc_smt",
+      "package": {
+        "name": "0603",
+        "pin_count": 2
+      },
+      "pinout": [
+        {
+          "pin": "1",
+          "role": "passive",
+          "source": "extracted/U8_NS4150B/guides/schematic_guide.md"
+        },
+        {
+          "pin": "2",
+          "role": "passive",
+          "source": "extracted/U8_NS4150B/guides/schematic_guide.md"
+        }
+      ],
+      "kind": "capacitor",
+      "capacitance_nf": 100,
+      "evidence": "extracted/U8_NS4150B/guides/schematic_guide.md"
+    },
+    {
+      "ref": "C43",
+      "mpn": "1 uF X7R 0603 candidate",
+      "assembly": "jlc_smt",
+      "package": {
+        "name": "0603",
+        "pin_count": 2
+      },
+      "pinout": [
+        {
+          "pin": "1",
+          "role": "passive",
+          "source": "extracted/U9_ES7210/guides/schematic_guide.md"
+        },
+        {
+          "pin": "2",
+          "role": "passive",
+          "source": "extracted/U9_ES7210/guides/schematic_guide.md"
+        }
+      ],
+      "kind": "capacitor",
+      "capacitance_nf": 1000,
+      "evidence": "extracted/U9_ES7210/guides/schematic_guide.md"
+    },
+    {
+      "ref": "C44",
+      "mpn": "1 uF X7R 0603 candidate",
+      "assembly": "jlc_smt",
+      "package": {
+        "name": "0603",
+        "pin_count": 2
+      },
+      "pinout": [
+        {
+          "pin": "1",
+          "role": "passive",
+          "source": "extracted/U9_ES7210/guides/schematic_guide.md"
+        },
+        {
+          "pin": "2",
+          "role": "passive",
+          "source": "extracted/U9_ES7210/guides/schematic_guide.md"
+        }
+      ],
+      "kind": "capacitor",
+      "capacitance_nf": 1000,
+      "evidence": "extracted/U9_ES7210/guides/schematic_guide.md"
+    },
+    {
+      "ref": "C45",
+      "mpn": "1 uF X7R 0603 candidate",
+      "assembly": "jlc_smt",
+      "package": {
+        "name": "0603",
+        "pin_count": 2
+      },
+      "pinout": [
+        {
+          "pin": "1",
+          "role": "passive",
+          "source": "extracted/U9_ES7210/guides/schematic_guide.md"
+        },
+        {
+          "pin": "2",
+          "role": "passive",
+          "source": "extracted/U9_ES7210/guides/schematic_guide.md"
+        }
+      ],
+      "kind": "capacitor",
+      "capacitance_nf": 1000,
+      "evidence": "extracted/U9_ES7210/guides/schematic_guide.md"
+    },
+    {
+      "ref": "C46",
+      "mpn": "1 uF X7R 0603 candidate",
+      "assembly": "jlc_smt",
+      "package": {
+        "name": "0603",
+        "pin_count": 2
+      },
+      "pinout": [
+        {
+          "pin": "1",
+          "role": "passive",
+          "source": "extracted/U9_ES7210/guides/schematic_guide.md"
+        },
+        {
+          "pin": "2",
+          "role": "passive",
+          "source": "extracted/U9_ES7210/guides/schematic_guide.md"
+        }
+      ],
+      "kind": "capacitor",
+      "capacitance_nf": 1000,
+      "evidence": "extracted/U9_ES7210/guides/schematic_guide.md"
+    }
+  ],
+  "nets": [
+    {
+      "name": "3V3",
+      "kind": "power",
+      "pins": [
+        {
+          "ref": "U3",
+          "pin": "4"
+        },
+        {
+          "ref": "U3",
+          "pin": "5"
+        },
+        {
+          "ref": "U4",
+          "pin": "2"
+        },
+        {
+          "ref": "U5",
+          "pin": "5"
+        },
+        {
+          "ref": "U5",
+          "pin": "8"
+        },
+        {
+          "ref": "U5",
+          "pin": "10"
+        },
+        {
+          "ref": "U5",
+          "pin": "12"
+        },
+        {
+          "ref": "U7",
+          "pin": "3"
+        },
+        {
+          "ref": "U7",
+          "pin": "4"
+        },
+        {
+          "ref": "U7",
+          "pin": "11"
+        },
+        {
+          "ref": "U8",
+          "pin": "6"
+        },
+        {
+          "ref": "U9",
+          "pin": "6"
+        },
+        {
+          "ref": "U9",
+          "pin": "7"
+        },
+        {
+          "ref": "U9",
+          "pin": "22"
+        },
+        {
+          "ref": "U9",
+          "pin": "23"
+        },
+        {
+          "ref": "MK1",
+          "pin": "4"
+        },
+        {
+          "ref": "MK2",
+          "pin": "4"
+        },
+        {
+          "ref": "R5",
+          "pin": "1"
+        },
+        {
+          "ref": "R7",
+          "pin": "2"
+        },
+        {
+          "ref": "R8",
+          "pin": "2"
+        },
+        {
+          "ref": "R11",
+          "pin": "2"
+        },
+        {
+          "ref": "R12",
+          "pin": "2"
+        },
+        {
+          "ref": "R13",
+          "pin": "2"
+        },
+        {
+          "ref": "R14",
+          "pin": "2"
+        },
+        {
+          "ref": "R15",
+          "pin": "2"
+        },
+        {
+          "ref": "R16",
+          "pin": "2"
+        },
+        {
+          "ref": "R19",
+          "pin": "2"
+        },
+        {
+          "ref": "C9",
+          "pin": "1"
+        },
+        {
+          "ref": "C10",
+          "pin": "1"
+        },
+        {
+          "ref": "C11",
+          "pin": "1"
+        },
+        {
+          "ref": "C12",
+          "pin": "1"
+        },
+        {
+          "ref": "C13",
+          "pin": "1"
+        },
+        {
+          "ref": "C15",
+          "pin": "1"
+        },
+        {
+          "ref": "C16",
+          "pin": "1"
+        },
+        {
+          "ref": "C17",
+          "pin": "1"
+        },
+        {
+          "ref": "C18",
+          "pin": "1"
+        },
+        {
+          "ref": "C19",
+          "pin": "1"
+        },
+        {
+          "ref": "C26",
+          "pin": "1"
+        },
+        {
+          "ref": "C27",
+          "pin": "1"
+        },
+        {
+          "ref": "C28",
+          "pin": "1"
+        },
+        {
+          "ref": "C29",
+          "pin": "1"
+        },
+        {
+          "ref": "C30",
+          "pin": "1"
+        },
+        {
+          "ref": "C31",
+          "pin": "1"
+        },
+        {
+          "ref": "C39",
+          "pin": "1"
+        },
+        {
+          "ref": "C40",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "ADC_BIAS12",
+      "kind": "signal",
+      "pins": [
+        {
+          "ref": "U9",
+          "pin": "24"
+        },
+        {
+          "ref": "C37",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "ADC_BIAS34",
+      "kind": "signal",
+      "pins": [
+        {
+          "ref": "U9",
+          "pin": "26"
+        },
+        {
+          "ref": "C38",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "ADC_MIC1_N",
+      "kind": "signal",
+      "pins": [
+        {
+          "ref": "U9",
+          "pin": "15"
+        },
+        {
+          "ref": "C44",
+          "pin": "2"
+        }
+      ]
+    },
+    {
+      "name": "ADC_MIC1_P",
+      "kind": "signal",
+      "pins": [
+        {
+          "ref": "U9",
+          "pin": "16"
+        },
+        {
+          "ref": "C43",
+          "pin": "2"
+        }
+      ]
+    },
+    {
+      "name": "ADC_MIC2_N",
+      "kind": "signal",
+      "pins": [
+        {
+          "ref": "U9",
+          "pin": "20"
+        },
+        {
+          "ref": "C46",
+          "pin": "2"
+        }
+      ]
+    },
+    {
+      "name": "ADC_MIC2_P",
+      "kind": "signal",
+      "pins": [
+        {
+          "ref": "U9",
+          "pin": "19"
+        },
+        {
+          "ref": "C45",
+          "pin": "2"
+        }
+      ]
+    },
+    {
+      "name": "ADC_REF",
+      "kind": "signal",
+      "pins": [
+        {
+          "ref": "U7",
+          "pin": "15"
+        },
+        {
+          "ref": "C21",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "ADC_REFP12",
+      "kind": "signal",
+      "pins": [
+        {
+          "ref": "U9",
+          "pin": "17"
+        },
+        {
+          "ref": "C32",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "ADC_REFP34",
+      "kind": "signal",
+      "pins": [
+        {
+          "ref": "U9",
+          "pin": "29"
+        },
+        {
+          "ref": "C35",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "ADC_REFQ12",
+      "kind": "signal",
+      "pins": [
+        {
+          "ref": "U9",
+          "pin": "18"
+        },
+        {
+          "ref": "C33",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "ADC_REFQ34",
+      "kind": "signal",
+      "pins": [
+        {
+          "ref": "U9",
+          "pin": "30"
+        },
+        {
+          "ref": "C36",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "ADC_REFQM",
+      "kind": "signal",
+      "pins": [
+        {
+          "ref": "U9",
+          "pin": "25"
+        },
+        {
+          "ref": "C34",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "AMP_AC_N",
+      "kind": "signal",
+      "pins": [
+        {
+          "ref": "R18",
+          "pin": "1"
+        },
+        {
+          "ref": "C42",
+          "pin": "2"
+        }
+      ]
+    },
+    {
+      "name": "AMP_AC_P",
+      "kind": "signal",
+      "pins": [
+        {
+          "ref": "R17",
+          "pin": "1"
+        },
+        {
+          "ref": "C41",
+          "pin": "2"
+        }
+      ]
+    },
+    {
+      "name": "AMP_BYP",
+      "kind": "signal",
+      "pins": [
+        {
+          "ref": "U8",
+          "pin": "2"
+        },
+        {
+          "ref": "C25",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "AMP_EN",
+      "kind": "signal",
+      "pins": [
+        {
+          "ref": "Q6",
+          "pin": "3"
+        },
+        {
+          "ref": "U8",
+          "pin": "1"
+        },
+        {
+          "ref": "R19",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "AMP_IN_N",
+      "kind": "signal",
+      "pins": [
+        {
+          "ref": "U8",
+          "pin": "4"
+        },
+        {
+          "ref": "R18",
+          "pin": "2"
+        }
+      ]
+    },
+    {
+      "name": "AMP_IN_P",
+      "kind": "signal",
+      "pins": [
+        {
+          "ref": "U8",
+          "pin": "3"
+        },
+        {
+          "ref": "R17",
+          "pin": "2"
+        }
+      ]
+    },
+    {
+      "name": "AMP_SHDN",
+      "kind": "signal",
+      "pins": [
+        {
+          "ref": "Q6",
+          "pin": "1"
+        },
+        {
+          "ref": "U4",
+          "pin": "7"
+        },
+        {
+          "ref": "R16",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "AUD_ADC_DATA",
+      "kind": "signal",
+      "pins": [
+        {
+          "ref": "U4",
+          "pin": "12"
+        },
+        {
+          "ref": "U9",
+          "pin": "11"
+        }
+      ]
+    },
+    {
+      "name": "AUD_BCLK",
+      "kind": "signal",
+      "pins": [
+        {
+          "ref": "U4",
+          "pin": "9"
+        },
+        {
+          "ref": "U7",
+          "pin": "6"
+        },
+        {
+          "ref": "U9",
+          "pin": "9"
+        }
+      ]
+    },
+    {
+      "name": "AUD_DAC_DATA",
+      "kind": "signal",
+      "pins": [
+        {
+          "ref": "U4",
+          "pin": "11"
+        },
+        {
+          "ref": "U7",
+          "pin": "9"
+        }
+      ]
+    },
+    {
+      "name": "AUD_LRCK",
+      "kind": "signal",
+      "pins": [
+        {
+          "ref": "U4",
+          "pin": "10"
+        },
+        {
+          "ref": "U7",
+          "pin": "8"
+        },
+        {
+          "ref": "U9",
+          "pin": "10"
+        }
+      ]
+    },
+    {
+      "name": "AUD_MCLK",
+      "kind": "signal",
+      "pins": [
+        {
+          "ref": "U4",
+          "pin": "8"
+        },
+        {
+          "ref": "U7",
+          "pin": "2"
+        },
+        {
+          "ref": "U9",
+          "pin": "5"
+        }
+      ]
+    },
+    {
+      "name": "BOOT0",
+      "kind": "signal",
+      "pins": [
+        {
+          "ref": "U4",
+          "pin": "27"
+        },
+        {
+          "ref": "SW1",
+          "pin": "1"
+        },
+        {
+          "ref": "R8",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "BUCK_FB",
+      "kind": "signal",
+      "pins": [
+        {
+          "ref": "U3",
+          "pin": "3"
+        },
+        {
+          "ref": "R5",
+          "pin": "2"
+        },
+        {
+          "ref": "R6",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "CHG_ACTIVE_N",
+      "kind": "signal",
+      "pins": [
+        {
+          "ref": "U2",
+          "pin": "7"
+        },
+        {
+          "ref": "R21",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "CHG_DONE_N",
+      "kind": "signal",
+      "pins": [
+        {
+          "ref": "U2",
+          "pin": "6"
+        },
+        {
+          "ref": "R20",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "CHG_PROG",
+      "kind": "signal",
+      "pins": [
+        {
+          "ref": "U2",
+          "pin": "2"
+        },
+        {
+          "ref": "R4",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "CODEC_MIC_N",
+      "kind": "signal",
+      "pins": [
+        {
+          "ref": "U7",
+          "pin": "17"
+        },
+        {
+          "ref": "C23",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "CODEC_MIC_P",
+      "kind": "signal",
+      "pins": [
+        {
+          "ref": "U7",
+          "pin": "18"
+        },
+        {
+          "ref": "C24",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "CODEC_VMID",
+      "kind": "signal",
+      "pins": [
+        {
+          "ref": "U7",
+          "pin": "16"
+        },
+        {
+          "ref": "C22",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "DAC_N",
+      "kind": "signal",
+      "pins": [
+        {
+          "ref": "U7",
+          "pin": "13"
+        },
+        {
+          "ref": "C42",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "DAC_P",
+      "kind": "signal",
+      "pins": [
+        {
+          "ref": "U7",
+          "pin": "12"
+        },
+        {
+          "ref": "C41",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "DAC_REF",
+      "kind": "signal",
+      "pins": [
+        {
+          "ref": "U7",
+          "pin": "14"
+        },
+        {
+          "ref": "C20",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "DEBUG_RX",
+      "kind": "signal",
+      "pins": [
+        {
+          "ref": "U4",
+          "pin": "36"
+        }
+      ]
+    },
+    {
+      "name": "DEBUG_TX",
+      "kind": "signal",
+      "pins": [
+        {
+          "ref": "U4",
+          "pin": "37"
+        }
+      ]
+    },
+    {
+      "name": "ENC_A",
+      "kind": "signal",
+      "pins": [
+        {
+          "ref": "U4",
+          "pin": "39"
+        },
+        {
+          "ref": "SW4",
+          "pin": "A"
+        },
+        {
+          "ref": "R13",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "ENC_B",
+      "kind": "signal",
+      "pins": [
+        {
+          "ref": "U4",
+          "pin": "38"
+        },
+        {
+          "ref": "SW4",
+          "pin": "B"
+        },
+        {
+          "ref": "R14",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "ENC_PUSH",
+      "kind": "signal",
+      "pins": [
+        {
+          "ref": "U4",
+          "pin": "24"
+        },
+        {
+          "ref": "SW4",
+          "pin": "S"
+        },
+        {
+          "ref": "R15",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "EPD_BUSY",
+      "kind": "signal",
+      "pins": [
+        {
+          "ref": "U4",
+          "pin": "17"
+        }
+      ]
+    },
+    {
+      "name": "EPD_CS",
+      "kind": "signal",
+      "pins": [
+        {
+          "ref": "U4",
+          "pin": "18"
+        }
+      ]
+    },
+    {
+      "name": "EPD_DC",
+      "kind": "signal",
+      "pins": [
+        {
+          "ref": "U4",
+          "pin": "21"
+        }
+      ]
+    },
+    {
+      "name": "EPD_MOSI",
+      "kind": "signal",
+      "pins": [
+        {
+          "ref": "U4",
+          "pin": "19"
+        }
+      ]
+    },
+    {
+      "name": "EPD_PWR_EN",
+      "kind": "signal",
+      "pins": [
+        {
+          "ref": "U4",
+          "pin": "23"
+        }
+      ]
+    },
+    {
+      "name": "EPD_RST",
+      "kind": "signal",
+      "pins": [
+        {
+          "ref": "U4",
+          "pin": "22"
+        }
+      ]
+    },
+    {
+      "name": "EPD_SCK",
+      "kind": "signal",
+      "pins": [
+        {
+          "ref": "U4",
+          "pin": "20"
+        }
+      ]
+    },
+    {
+      "name": "GND",
+      "kind": "ground",
+      "pins": [
+        {
+          "ref": "D1",
+          "pin": "2"
+        },
+        {
+          "ref": "Q6",
+          "pin": "2"
+        },
+        {
+          "ref": "U2",
+          "pin": "1"
+        },
+        {
+          "ref": "U2",
+          "pin": "3"
+        },
+        {
+          "ref": "U2",
+          "pin": "EP"
+        },
+        {
+          "ref": "U3",
+          "pin": "2"
+        },
+        {
+          "ref": "U3",
+          "pin": "EP"
+        },
+        {
+          "ref": "U4",
+          "pin": "1"
+        },
+        {
+          "ref": "U4",
+          "pin": "40"
+        },
+        {
+          "ref": "U4",
+          "pin": "41"
+        },
+        {
+          "ref": "U5",
+          "pin": "1"
+        },
+        {
+          "ref": "U5",
+          "pin": "2"
+        },
+        {
+          "ref": "U5",
+          "pin": "3"
+        },
+        {
+          "ref": "U5",
+          "pin": "6"
+        },
+        {
+          "ref": "U5",
+          "pin": "7"
+        },
+        {
+          "ref": "U7",
+          "pin": "5"
+        },
+        {
+          "ref": "U7",
+          "pin": "10"
+        },
+        {
+          "ref": "U7",
+          "pin": "20"
+        },
+        {
+          "ref": "U7",
+          "pin": "21"
+        },
+        {
+          "ref": "U8",
+          "pin": "7"
+        },
+        {
+          "ref": "U9",
+          "pin": "1"
+        },
+        {
+          "ref": "U9",
+          "pin": "2"
+        },
+        {
+          "ref": "U9",
+          "pin": "8"
+        },
+        {
+          "ref": "U9",
+          "pin": "21"
+        },
+        {
+          "ref": "U9",
+          "pin": "33"
+        },
+        {
+          "ref": "MK1",
+          "pin": "2"
+        },
+        {
+          "ref": "MK1",
+          "pin": "3"
+        },
+        {
+          "ref": "MK1",
+          "pin": "5"
+        },
+        {
+          "ref": "MK1",
+          "pin": "6"
+        },
+        {
+          "ref": "MK2",
+          "pin": "2"
+        },
+        {
+          "ref": "MK2",
+          "pin": "3"
+        },
+        {
+          "ref": "MK2",
+          "pin": "5"
+        },
+        {
+          "ref": "MK2",
+          "pin": "6"
+        },
+        {
+          "ref": "SW4",
+          "pin": "C"
+        },
+        {
+          "ref": "SW4",
+          "pin": "MT1"
+        },
+        {
+          "ref": "SW4",
+          "pin": "MT2"
+        },
+        {
+          "ref": "SW4",
+          "pin": "MT3"
+        },
+        {
+          "ref": "SW4",
+          "pin": "MT4"
+        },
+        {
+          "ref": "SW4",
+          "pin": "MT5"
+        },
+        {
+          "ref": "SW4",
+          "pin": "MT6"
+        },
+        {
+          "ref": "J1",
+          "pin": "A1"
+        },
+        {
+          "ref": "J1",
+          "pin": "A12"
+        },
+        {
+          "ref": "J1",
+          "pin": "B1"
+        },
+        {
+          "ref": "J1",
+          "pin": "B12"
+        },
+        {
+          "ref": "J1",
+          "pin": "SHIELD"
+        },
+        {
+          "ref": "J2",
+          "pin": "2"
+        },
+        {
+          "ref": "SW1",
+          "pin": "2"
+        },
+        {
+          "ref": "SW2",
+          "pin": "2"
+        },
+        {
+          "ref": "R1",
+          "pin": "2"
+        },
+        {
+          "ref": "R2",
+          "pin": "2"
+        },
+        {
+          "ref": "R3",
+          "pin": "2"
+        },
+        {
+          "ref": "R4",
+          "pin": "2"
+        },
+        {
+          "ref": "R6",
+          "pin": "2"
+        },
+        {
+          "ref": "C1",
+          "pin": "2"
+        },
+        {
+          "ref": "C2",
+          "pin": "2"
+        },
+        {
+          "ref": "C3",
+          "pin": "2"
+        },
+        {
+          "ref": "C4",
+          "pin": "2"
+        },
+        {
+          "ref": "C5",
+          "pin": "2"
+        },
+        {
+          "ref": "C6",
+          "pin": "2"
+        },
+        {
+          "ref": "C7",
+          "pin": "2"
+        },
+        {
+          "ref": "C8",
+          "pin": "2"
+        },
+        {
+          "ref": "C9",
+          "pin": "2"
+        },
+        {
+          "ref": "C10",
+          "pin": "2"
+        },
+        {
+          "ref": "C11",
+          "pin": "2"
+        },
+        {
+          "ref": "C12",
+          "pin": "2"
+        },
+        {
+          "ref": "C13",
+          "pin": "2"
+        },
+        {
+          "ref": "C14",
+          "pin": "2"
+        },
+        {
+          "ref": "C15",
+          "pin": "2"
+        },
+        {
+          "ref": "C16",
+          "pin": "2"
+        },
+        {
+          "ref": "C17",
+          "pin": "2"
+        },
+        {
+          "ref": "C18",
+          "pin": "2"
+        },
+        {
+          "ref": "C19",
+          "pin": "2"
+        },
+        {
+          "ref": "C20",
+          "pin": "2"
+        },
+        {
+          "ref": "C21",
+          "pin": "2"
+        },
+        {
+          "ref": "C22",
+          "pin": "2"
+        },
+        {
+          "ref": "C23",
+          "pin": "2"
+        },
+        {
+          "ref": "C24",
+          "pin": "2"
+        },
+        {
+          "ref": "C25",
+          "pin": "2"
+        },
+        {
+          "ref": "C26",
+          "pin": "2"
+        },
+        {
+          "ref": "C27",
+          "pin": "2"
+        },
+        {
+          "ref": "C28",
+          "pin": "2"
+        },
+        {
+          "ref": "C29",
+          "pin": "2"
+        },
+        {
+          "ref": "C30",
+          "pin": "2"
+        },
+        {
+          "ref": "C31",
+          "pin": "2"
+        },
+        {
+          "ref": "C32",
+          "pin": "2"
+        },
+        {
+          "ref": "C33",
+          "pin": "2"
+        },
+        {
+          "ref": "C34",
+          "pin": "2"
+        },
+        {
+          "ref": "C35",
+          "pin": "2"
+        },
+        {
+          "ref": "C36",
+          "pin": "2"
+        },
+        {
+          "ref": "C37",
+          "pin": "2"
+        },
+        {
+          "ref": "C38",
+          "pin": "2"
+        },
+        {
+          "ref": "C39",
+          "pin": "2"
+        },
+        {
+          "ref": "C40",
+          "pin": "2"
+        },
+        {
+          "ref": "C44",
+          "pin": "1"
+        },
+        {
+          "ref": "C46",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "I2C_SCL",
+      "kind": "signal",
+      "pins": [
+        {
+          "ref": "U4",
+          "pin": "5"
+        },
+        {
+          "ref": "U5",
+          "pin": "13"
+        },
+        {
+          "ref": "U7",
+          "pin": "1"
+        },
+        {
+          "ref": "U9",
+          "pin": "4"
+        },
+        {
+          "ref": "R12",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "I2C_SDA",
+      "kind": "signal",
+      "pins": [
+        {
+          "ref": "U4",
+          "pin": "4"
+        },
+        {
+          "ref": "U5",
+          "pin": "14"
+        },
+        {
+          "ref": "U7",
+          "pin": "19"
+        },
+        {
+          "ref": "U9",
+          "pin": "3"
+        },
+        {
+          "ref": "R11",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "IMU_INT",
+      "kind": "signal",
+      "pins": [
+        {
+          "ref": "U4",
+          "pin": "6"
+        },
+        {
+          "ref": "U5",
+          "pin": "4"
+        }
+      ]
+    },
+    {
+      "name": "MCU_EN",
+      "kind": "signal",
+      "pins": [
+        {
+          "ref": "U4",
+          "pin": "3"
+        },
+        {
+          "ref": "SW2",
+          "pin": "1"
+        },
+        {
+          "ref": "R7",
+          "pin": "1"
+        },
+        {
+          "ref": "C14",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "MK1_OUT",
+      "kind": "signal",
+      "pins": [
+        {
+          "ref": "MK1",
+          "pin": "1"
+        },
+        {
+          "ref": "C43",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "MK2_OUT",
+      "kind": "signal",
+      "pins": [
+        {
+          "ref": "MK2",
+          "pin": "1"
+        },
+        {
+          "ref": "C45",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "NFC_CS",
+      "kind": "signal",
+      "pins": [
+        {
+          "ref": "U4",
+          "pin": "31"
+        }
+      ]
+    },
+    {
+      "name": "NFC_IRQ",
+      "kind": "signal",
+      "pins": [
+        {
+          "ref": "U4",
+          "pin": "35"
+        }
+      ]
+    },
+    {
+      "name": "NFC_MISO",
+      "kind": "signal",
+      "pins": [
+        {
+          "ref": "U4",
+          "pin": "33"
+        }
+      ]
+    },
+    {
+      "name": "NFC_MOSI",
+      "kind": "signal",
+      "pins": [
+        {
+          "ref": "U4",
+          "pin": "34"
+        }
+      ]
+    },
+    {
+      "name": "NFC_RST",
+      "kind": "signal",
+      "pins": [
+        {
+          "ref": "U4",
+          "pin": "25"
+        }
+      ]
+    },
+    {
+      "name": "NFC_SCK",
+      "kind": "signal",
+      "pins": [
+        {
+          "ref": "U4",
+          "pin": "32"
+        }
+      ]
+    },
+    {
+      "name": "SPK_N",
+      "kind": "signal",
+      "pins": [
+        {
+          "ref": "U8",
+          "pin": "5"
+        },
+        {
+          "ref": "J4",
+          "pin": "2"
+        }
+      ]
+    },
+    {
+      "name": "SPK_P",
+      "kind": "signal",
+      "pins": [
+        {
+          "ref": "U8",
+          "pin": "8"
+        },
+        {
+          "ref": "J4",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "SW_L1",
+      "kind": "signal",
+      "pins": [
+        {
+          "ref": "U3",
+          "pin": "8"
+        },
+        {
+          "ref": "U3",
+          "pin": "9"
+        },
+        {
+          "ref": "L1",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "SW_L2",
+      "kind": "signal",
+      "pins": [
+        {
+          "ref": "U3",
+          "pin": "6"
+        },
+        {
+          "ref": "U3",
+          "pin": "7"
+        },
+        {
+          "ref": "L1",
+          "pin": "2"
+        }
+      ]
+    },
+    {
+      "name": "USB_CC1",
+      "kind": "signal",
+      "pins": [
+        {
+          "ref": "J1",
+          "pin": "A5"
+        },
+        {
+          "ref": "R1",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "USB_CC2",
+      "kind": "signal",
+      "pins": [
+        {
+          "ref": "J1",
+          "pin": "B5"
+        },
+        {
+          "ref": "R2",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "USB_DM",
+      "kind": "signal",
+      "pins": [
+        {
+          "ref": "U4",
+          "pin": "13"
+        },
+        {
+          "ref": "R10",
+          "pin": "2"
+        }
+      ]
+    },
+    {
+      "name": "USB_DM_CONN",
+      "kind": "signal",
+      "pins": [
+        {
+          "ref": "D1",
+          "pin": "3"
+        },
+        {
+          "ref": "D1",
+          "pin": "4"
+        },
+        {
+          "ref": "J1",
+          "pin": "A7"
+        },
+        {
+          "ref": "J1",
+          "pin": "B7"
+        },
+        {
+          "ref": "R10",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "USB_DP",
+      "kind": "signal",
+      "pins": [
+        {
+          "ref": "U4",
+          "pin": "14"
+        },
+        {
+          "ref": "R9",
+          "pin": "2"
+        }
+      ]
+    },
+    {
+      "name": "USB_DP_CONN",
+      "kind": "signal",
+      "pins": [
+        {
+          "ref": "D1",
+          "pin": "6"
+        },
+        {
+          "ref": "J1",
+          "pin": "A6"
+        },
+        {
+          "ref": "J1",
+          "pin": "B6"
+        },
+        {
+          "ref": "R9",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "USB_VBUS",
+      "kind": "power",
+      "pins": [
+        {
+          "ref": "D1",
+          "pin": "5"
+        },
+        {
+          "ref": "D2",
+          "pin": "A"
+        },
+        {
+          "ref": "Q3",
+          "pin": "1"
+        },
+        {
+          "ref": "U2",
+          "pin": "4"
+        },
+        {
+          "ref": "U2",
+          "pin": "8"
+        },
+        {
+          "ref": "J1",
+          "pin": "A4"
+        },
+        {
+          "ref": "J1",
+          "pin": "A9"
+        },
+        {
+          "ref": "J1",
+          "pin": "B4"
+        },
+        {
+          "ref": "J1",
+          "pin": "B9"
+        },
+        {
+          "ref": "R3",
+          "pin": "1"
+        },
+        {
+          "ref": "R20",
+          "pin": "2"
+        },
+        {
+          "ref": "R21",
+          "pin": "2"
+        },
+        {
+          "ref": "C1",
+          "pin": "1"
+        },
+        {
+          "ref": "C2",
+          "pin": "1"
+        },
+        {
+          "ref": "C3",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "VBAT",
+      "kind": "power",
+      "pins": [
+        {
+          "ref": "Q3",
+          "pin": "3"
+        },
+        {
+          "ref": "U2",
+          "pin": "5"
+        },
+        {
+          "ref": "J2",
+          "pin": "1"
+        },
+        {
+          "ref": "C4",
+          "pin": "1"
+        },
+        {
+          "ref": "C5",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "VINA",
+      "kind": "power",
+      "pins": [
+        {
+          "ref": "U3",
+          "pin": "1"
+        },
+        {
+          "ref": "U3",
+          "pin": "12"
+        },
+        {
+          "ref": "U3",
+          "pin": "13"
+        },
+        {
+          "ref": "C8",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "VSYS",
+      "kind": "power",
+      "pins": [
+        {
+          "ref": "D2",
+          "pin": "K"
+        },
+        {
+          "ref": "Q3",
+          "pin": "2"
+        },
+        {
+          "ref": "U3",
+          "pin": "10"
+        },
+        {
+          "ref": "U3",
+          "pin": "11"
+        },
+        {
+          "ref": "C6",
+          "pin": "1"
+        },
+        {
+          "ref": "C7",
+          "pin": "1"
+        }
+      ]
+    }
+  ],
+  "nc": [
+    {
+      "ref": "D1",
+      "pin": "1"
+    },
+    {
+      "ref": "U3",
+      "pin": "14"
+    },
+    {
+      "ref": "U4",
+      "pin": "15"
+    },
+    {
+      "ref": "U4",
+      "pin": "16"
+    },
+    {
+      "ref": "U4",
+      "pin": "26"
+    },
+    {
+      "ref": "U4",
+      "pin": "28"
+    },
+    {
+      "ref": "U4",
+      "pin": "29"
+    },
+    {
+      "ref": "U4",
+      "pin": "30"
+    },
+    {
+      "ref": "U5",
+      "pin": "9"
+    },
+    {
+      "ref": "U5",
+      "pin": "11"
+    },
+    {
+      "ref": "U7",
+      "pin": "7"
+    },
+    {
+      "ref": "U9",
+      "pin": "12"
+    },
+    {
+      "ref": "U9",
+      "pin": "13"
+    },
+    {
+      "ref": "U9",
+      "pin": "14"
+    },
+    {
+      "ref": "U9",
+      "pin": "27"
+    },
+    {
+      "ref": "U9",
+      "pin": "28"
+    },
+    {
+      "ref": "U9",
+      "pin": "31"
+    },
+    {
+      "ref": "U9",
+      "pin": "32"
+    },
+    {
+      "ref": "J1",
+      "pin": "A8"
+    },
+    {
+      "ref": "J1",
+      "pin": "B8"
+    }
+  ],
+  "pin_usage": [
+    {
+      "pin": {
+        "ref": "U2",
+        "pin": "1"
+      },
+      "state": "unused",
+      "source": "extracted/U2_TP4056-42-ESOP8/guides/schematic_guide.md"
+    },
+    {
+      "pin": {
+        "ref": "U2",
+        "pin": "6"
+      },
+      "state": "enabled",
+      "source": "extracted/U2_TP4056-42-ESOP8/guides/schematic_guide.md"
+    },
+    {
+      "pin": {
+        "ref": "U2",
+        "pin": "7"
+      },
+      "state": "enabled",
+      "source": "extracted/U2_TP4056-42-ESOP8/guides/schematic_guide.md"
+    },
+    {
+      "pin": {
+        "ref": "U2",
+        "pin": "8"
+      },
+      "state": "unused",
+      "source": "extracted/U2_TP4056-42-ESOP8/guides/schematic_guide.md"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "41"
+      },
+      "state": "enabled",
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/guides/schematic_guide.md"
+    }
+  ],
+  "modes": [
+    "idle",
+    "wifi_audio",
+    "display_refresh",
+    "nfc_scan",
+    "usb_charge_run"
+  ],
+  "rails": [
+    {
+      "net": "USB_VBUS",
+      "ground_net": "GND",
+      "voltage": {
+        "min_v": 4.75,
+        "max_v": 5.25
+      },
+      "provider": {
+        "ref": "J1",
+        "pin": "A4"
+      },
+      "source": "test/arch_plan.md"
+    },
+    {
+      "net": "VBAT",
+      "ground_net": "GND",
+      "voltage": {
+        "min_v": 3.0,
+        "max_v": 4.25
+      },
+      "provider": {
+        "ref": "J2",
+        "pin": "1"
+      },
+      "source": "test/arch_plan.md"
+    },
+    {
+      "net": "VSYS",
+      "ground_net": "GND",
+      "voltage": {
+        "min_v": 2.8,
+        "max_v": 5.15
+      },
+      "source": "test/arch_plan.md"
+    },
+    {
+      "net": "VINA",
+      "ground_net": "GND",
+      "voltage": {
+        "min_v": 1.8,
+        "max_v": 5.5
+      },
+      "provider": {
+        "ref": "U3",
+        "pin": "1"
+      },
+      "source": "https://www.ti.com/lit/ds/symlink/tps63020.pdf, startup threshold and pin operating range"
+    },
+    {
+      "net": "3V3",
+      "ground_net": "GND",
+      "voltage": {
+        "min_v": 3.15,
+        "max_v": 3.45
+      },
+      "provider": {
+        "ref": "U3",
+        "pin": "4"
+      },
+      "source": "extracted/U3_TPS63020DSJR/guides/schematic_guide.md",
+      "capacity": {
+        "continuous_ma": 800,
+        "peak_ma": 1100,
+        "source": "test/arch_plan.md"
+      }
+    }
+  ],
+  "loads": [
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "2"
+      },
+      "operating": {
+        "min_v": 3.0,
+        "max_v": 3.6
+      },
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/guides/schematic_guide.md",
+      "current_by_mode": {
+        "idle": {
+          "continuous_ma": 80,
+          "peak_ma": 180,
+          "source": "test/arch_plan.md"
+        },
+        "wifi_audio": {
+          "continuous_ma": 300,
+          "peak_ma": 500,
+          "source": "test/arch_plan.md"
+        },
+        "display_refresh": {
+          "continuous_ma": 150,
+          "peak_ma": 350,
+          "source": "test/arch_plan.md"
+        },
+        "nfc_scan": {
+          "continuous_ma": 150,
+          "peak_ma": 350,
+          "source": "test/arch_plan.md"
+        },
+        "usb_charge_run": {
+          "continuous_ma": 250,
+          "peak_ma": 500,
+          "source": "test/arch_plan.md"
+        }
+      }
+    },
+    {
+      "pin": {
+        "ref": "U5",
+        "pin": "5"
+      },
+      "operating": {
+        "min_v": 1.71,
+        "max_v": 3.6
+      },
+      "source": "extracted/U5_QMI8658C/guides/schematic_guide.md",
+      "current_by_mode": {
+        "idle": {
+          "continuous_ma": 1,
+          "peak_ma": 3,
+          "source": "test/arch_plan.md"
+        },
+        "wifi_audio": {
+          "continuous_ma": 1,
+          "peak_ma": 3,
+          "source": "test/arch_plan.md"
+        },
+        "display_refresh": {
+          "continuous_ma": 1,
+          "peak_ma": 3,
+          "source": "test/arch_plan.md"
+        },
+        "nfc_scan": {
+          "continuous_ma": 1,
+          "peak_ma": 3,
+          "source": "test/arch_plan.md"
+        },
+        "usb_charge_run": {
+          "continuous_ma": 1,
+          "peak_ma": 3,
+          "source": "test/arch_plan.md"
+        }
+      }
+    },
+    {
+      "pin": {
+        "ref": "U5",
+        "pin": "8"
+      },
+      "operating": {
+        "min_v": 1.71,
+        "max_v": 3.6
+      },
+      "source": "extracted/U5_QMI8658C/guides/schematic_guide.md",
+      "current_by_mode": {
+        "idle": {
+          "continuous_ma": 2,
+          "peak_ma": 4,
+          "source": "test/arch_plan.md"
+        },
+        "wifi_audio": {
+          "continuous_ma": 2,
+          "peak_ma": 4,
+          "source": "test/arch_plan.md"
+        },
+        "display_refresh": {
+          "continuous_ma": 2,
+          "peak_ma": 4,
+          "source": "test/arch_plan.md"
+        },
+        "nfc_scan": {
+          "continuous_ma": 2,
+          "peak_ma": 4,
+          "source": "test/arch_plan.md"
+        },
+        "usb_charge_run": {
+          "continuous_ma": 2,
+          "peak_ma": 4,
+          "source": "test/arch_plan.md"
+        }
+      }
+    },
+    {
+      "pin": {
+        "ref": "U7",
+        "pin": "3"
+      },
+      "operating": {
+        "min_v": 1.6,
+        "max_v": 3.6
+      },
+      "source": "extracted/U7_ES8311/guides/schematic_guide.md",
+      "current_by_mode": {
+        "idle": {
+          "continuous_ma": 2,
+          "peak_ma": 5,
+          "source": "test/arch_plan.md"
+        },
+        "wifi_audio": {
+          "continuous_ma": 2,
+          "peak_ma": 5,
+          "source": "test/arch_plan.md"
+        },
+        "display_refresh": {
+          "continuous_ma": 2,
+          "peak_ma": 5,
+          "source": "test/arch_plan.md"
+        },
+        "nfc_scan": {
+          "continuous_ma": 2,
+          "peak_ma": 5,
+          "source": "test/arch_plan.md"
+        },
+        "usb_charge_run": {
+          "continuous_ma": 2,
+          "peak_ma": 5,
+          "source": "test/arch_plan.md"
+        }
+      }
+    },
+    {
+      "pin": {
+        "ref": "U7",
+        "pin": "4"
+      },
+      "operating": {
+        "min_v": 1.6,
+        "max_v": 3.6
+      },
+      "source": "extracted/U7_ES8311/guides/schematic_guide.md",
+      "current_by_mode": {
+        "idle": {
+          "continuous_ma": 5,
+          "peak_ma": 10,
+          "source": "test/arch_plan.md"
+        },
+        "wifi_audio": {
+          "continuous_ma": 5,
+          "peak_ma": 10,
+          "source": "test/arch_plan.md"
+        },
+        "display_refresh": {
+          "continuous_ma": 5,
+          "peak_ma": 10,
+          "source": "test/arch_plan.md"
+        },
+        "nfc_scan": {
+          "continuous_ma": 5,
+          "peak_ma": 10,
+          "source": "test/arch_plan.md"
+        },
+        "usb_charge_run": {
+          "continuous_ma": 5,
+          "peak_ma": 10,
+          "source": "test/arch_plan.md"
+        }
+      }
+    },
+    {
+      "pin": {
+        "ref": "U7",
+        "pin": "11"
+      },
+      "operating": {
+        "min_v": 1.7,
+        "max_v": 3.6
+      },
+      "source": "extracted/U7_ES8311/guides/schematic_guide.md",
+      "current_by_mode": {
+        "idle": {
+          "continuous_ma": 10,
+          "peak_ma": 20,
+          "source": "test/arch_plan.md"
+        },
+        "wifi_audio": {
+          "continuous_ma": 10,
+          "peak_ma": 20,
+          "source": "test/arch_plan.md"
+        },
+        "display_refresh": {
+          "continuous_ma": 10,
+          "peak_ma": 20,
+          "source": "test/arch_plan.md"
+        },
+        "nfc_scan": {
+          "continuous_ma": 10,
+          "peak_ma": 20,
+          "source": "test/arch_plan.md"
+        },
+        "usb_charge_run": {
+          "continuous_ma": 10,
+          "peak_ma": 20,
+          "source": "test/arch_plan.md"
+        }
+      }
+    },
+    {
+      "pin": {
+        "ref": "U9",
+        "pin": "6"
+      },
+      "operating": {
+        "min_v": 1.6,
+        "max_v": 3.6
+      },
+      "source": "extracted/U9_ES7210/guides/schematic_guide.md",
+      "current_by_mode": {
+        "idle": {
+          "continuous_ma": 2,
+          "peak_ma": 5,
+          "source": "test/arch_plan.md"
+        },
+        "wifi_audio": {
+          "continuous_ma": 2,
+          "peak_ma": 5,
+          "source": "test/arch_plan.md"
+        },
+        "display_refresh": {
+          "continuous_ma": 2,
+          "peak_ma": 5,
+          "source": "test/arch_plan.md"
+        },
+        "nfc_scan": {
+          "continuous_ma": 2,
+          "peak_ma": 5,
+          "source": "test/arch_plan.md"
+        },
+        "usb_charge_run": {
+          "continuous_ma": 2,
+          "peak_ma": 5,
+          "source": "test/arch_plan.md"
+        }
+      }
+    },
+    {
+      "pin": {
+        "ref": "U9",
+        "pin": "7"
+      },
+      "operating": {
+        "min_v": 1.6,
+        "max_v": 3.6
+      },
+      "source": "extracted/U9_ES7210/guides/schematic_guide.md",
+      "current_by_mode": {
+        "idle": {
+          "continuous_ma": 10,
+          "peak_ma": 20,
+          "source": "test/arch_plan.md"
+        },
+        "wifi_audio": {
+          "continuous_ma": 10,
+          "peak_ma": 20,
+          "source": "test/arch_plan.md"
+        },
+        "display_refresh": {
+          "continuous_ma": 10,
+          "peak_ma": 20,
+          "source": "test/arch_plan.md"
+        },
+        "nfc_scan": {
+          "continuous_ma": 10,
+          "peak_ma": 20,
+          "source": "test/arch_plan.md"
+        },
+        "usb_charge_run": {
+          "continuous_ma": 10,
+          "peak_ma": 20,
+          "source": "test/arch_plan.md"
+        }
+      }
+    },
+    {
+      "pin": {
+        "ref": "U9",
+        "pin": "22"
+      },
+      "operating": {
+        "min_v": 1.6,
+        "max_v": 3.6
+      },
+      "source": "extracted/U9_ES7210/guides/schematic_guide.md",
+      "current_by_mode": {
+        "idle": {
+          "continuous_ma": 15,
+          "peak_ma": 30,
+          "source": "test/arch_plan.md"
+        },
+        "wifi_audio": {
+          "continuous_ma": 15,
+          "peak_ma": 30,
+          "source": "test/arch_plan.md"
+        },
+        "display_refresh": {
+          "continuous_ma": 15,
+          "peak_ma": 30,
+          "source": "test/arch_plan.md"
+        },
+        "nfc_scan": {
+          "continuous_ma": 15,
+          "peak_ma": 30,
+          "source": "test/arch_plan.md"
+        },
+        "usb_charge_run": {
+          "continuous_ma": 15,
+          "peak_ma": 30,
+          "source": "test/arch_plan.md"
+        }
+      }
+    },
+    {
+      "pin": {
+        "ref": "U9",
+        "pin": "23"
+      },
+      "operating": {
+        "min_v": 1.6,
+        "max_v": 3.6
+      },
+      "source": "extracted/U9_ES7210/guides/schematic_guide.md",
+      "current_by_mode": {
+        "idle": {
+          "continuous_ma": 3,
+          "peak_ma": 5,
+          "source": "test/arch_plan.md"
+        },
+        "wifi_audio": {
+          "continuous_ma": 3,
+          "peak_ma": 5,
+          "source": "test/arch_plan.md"
+        },
+        "display_refresh": {
+          "continuous_ma": 3,
+          "peak_ma": 5,
+          "source": "test/arch_plan.md"
+        },
+        "nfc_scan": {
+          "continuous_ma": 3,
+          "peak_ma": 5,
+          "source": "test/arch_plan.md"
+        },
+        "usb_charge_run": {
+          "continuous_ma": 3,
+          "peak_ma": 5,
+          "source": "test/arch_plan.md"
+        }
+      }
+    },
+    {
+      "pin": {
+        "ref": "MK1",
+        "pin": "4"
+      },
+      "operating": {
+        "min_v": 1.5,
+        "max_v": 3.6
+      },
+      "source": "extracted/MK1-MK2_SPU0410LR5H-QB/guides/schematic_guide.md",
+      "current_by_mode": {
+        "idle": {
+          "continuous_ma": 0.2,
+          "peak_ma": 0.3,
+          "source": "test/arch_plan.md"
+        },
+        "wifi_audio": {
+          "continuous_ma": 0.2,
+          "peak_ma": 0.3,
+          "source": "test/arch_plan.md"
+        },
+        "display_refresh": {
+          "continuous_ma": 0.2,
+          "peak_ma": 0.3,
+          "source": "test/arch_plan.md"
+        },
+        "nfc_scan": {
+          "continuous_ma": 0.2,
+          "peak_ma": 0.3,
+          "source": "test/arch_plan.md"
+        },
+        "usb_charge_run": {
+          "continuous_ma": 0.2,
+          "peak_ma": 0.3,
+          "source": "test/arch_plan.md"
+        }
+      }
+    },
+    {
+      "pin": {
+        "ref": "MK2",
+        "pin": "4"
+      },
+      "operating": {
+        "min_v": 1.5,
+        "max_v": 3.6
+      },
+      "source": "extracted/MK1-MK2_SPU0410LR5H-QB/guides/schematic_guide.md",
+      "current_by_mode": {
+        "idle": {
+          "continuous_ma": 0.2,
+          "peak_ma": 0.3,
+          "source": "test/arch_plan.md"
+        },
+        "wifi_audio": {
+          "continuous_ma": 0.2,
+          "peak_ma": 0.3,
+          "source": "test/arch_plan.md"
+        },
+        "display_refresh": {
+          "continuous_ma": 0.2,
+          "peak_ma": 0.3,
+          "source": "test/arch_plan.md"
+        },
+        "nfc_scan": {
+          "continuous_ma": 0.2,
+          "peak_ma": 0.3,
+          "source": "test/arch_plan.md"
+        },
+        "usb_charge_run": {
+          "continuous_ma": 0.2,
+          "peak_ma": 0.3,
+          "source": "test/arch_plan.md"
+        }
+      }
+    },
+    {
+      "pin": {
+        "ref": "U8",
+        "pin": "6"
+      },
+      "operating": {
+        "min_v": 3.0,
+        "max_v": 5.0
+      },
+      "source": "extracted/U8_NS4150B/guides/schematic_guide.md",
+      "current_by_mode": {
+        "idle": {
+          "continuous_ma": 1,
+          "peak_ma": 5,
+          "source": "test/arch_plan.md"
+        },
+        "wifi_audio": {
+          "continuous_ma": 160,
+          "peak_ma": 300,
+          "source": "test/arch_plan.md"
+        },
+        "display_refresh": {
+          "continuous_ma": 1,
+          "peak_ma": 5,
+          "source": "test/arch_plan.md"
+        },
+        "nfc_scan": {
+          "continuous_ma": 1,
+          "peak_ma": 5,
+          "source": "test/arch_plan.md"
+        },
+        "usb_charge_run": {
+          "continuous_ma": 100,
+          "peak_ma": 250,
+          "source": "test/arch_plan.md"
+        }
+      }
+    },
+    {
+      "pin": {
+        "ref": "U2",
+        "pin": "4"
+      },
+      "operating": {
+        "min_v": 4.0,
+        "max_v": 8.0
+      },
+      "source": "extracted/U2_TP4056-42-ESOP8/guides/schematic_guide.md",
+      "current_by_mode": {
+        "idle": {
+          "continuous_ma": 0,
+          "peak_ma": 0,
+          "source": "test/arch_plan.md"
+        },
+        "wifi_audio": {
+          "continuous_ma": 0,
+          "peak_ma": 0,
+          "source": "test/arch_plan.md"
+        },
+        "display_refresh": {
+          "continuous_ma": 0,
+          "peak_ma": 0,
+          "source": "test/arch_plan.md"
+        },
+        "nfc_scan": {
+          "continuous_ma": 0,
+          "peak_ma": 0,
+          "source": "test/arch_plan.md"
+        },
+        "usb_charge_run": {
+          "continuous_ma": 330,
+          "peak_ma": 400,
+          "source": "test/arch_plan.md"
+        }
+      }
+    },
+    {
+      "pin": {
+        "ref": "U3",
+        "pin": "10"
+      },
+      "operating": {
+        "min_v": 1.8,
+        "max_v": 5.5
+      },
+      "source": "extracted/U3_TPS63020DSJR/guides/schematic_guide.md",
+      "current_by_mode": {}
+    },
+    {
+      "pin": {
+        "ref": "U3",
+        "pin": "11"
+      },
+      "operating": {
+        "min_v": 1.8,
+        "max_v": 5.5
+      },
+      "source": "extracted/U3_TPS63020DSJR/guides/schematic_guide.md",
+      "current_by_mode": {}
+    },
+    {
+      "pin": {
+        "ref": "D1",
+        "pin": "5"
+      },
+      "operating": null,
+      "source": "extracted/D1_USBLC6-2SC6/guides/schematic_guide.md",
+      "current_by_mode": {}
+    }
+  ],
+  "signals": [
+    {
+      "net": "I2C_SDA",
+      "kind": "open_drain",
+      "source": "test/arch_plan.md",
+      "drivers": [
+        {
+          "pin": {
+            "ref": "U4",
+            "pin": "4"
+          },
+          "source": "https://documentation.espressif.com/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf#page=27",
+          "vol_max_v": 0.345,
+          "voh_min_v": 2.52,
+          "output_range": {
+            "min_v": 0,
+            "max_v": 3.45
+          }
+        },
+        {
+          "pin": {
+            "ref": "U5",
+            "pin": "14"
+          },
+          "source": "extracted/U5_QMI8658C/guides/schematic_guide.md",
+          "vol_max_v": 0.345,
+          "voh_min_v": 2.835,
+          "output_range": {
+            "min_v": 0,
+            "max_v": 3.45
+          }
+        },
+        {
+          "pin": {
+            "ref": "U7",
+            "pin": "19"
+          },
+          "source": "extracted/U7_ES8311/guides/schematic_guide.md"
+        },
+        {
+          "pin": {
+            "ref": "U9",
+            "pin": "3"
+          },
+          "source": "extracted/U9_ES7210/guides/schematic_guide.md"
+        }
+      ],
+      "receivers": [
+        {
+          "pin": {
+            "ref": "U4",
+            "pin": "4"
+          },
+          "source": "https://documentation.espressif.com/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf#page=27",
+          "vil_max_v": 0.7875,
+          "vih_min_v": 2.5875,
+          "input_range": {
+            "min_v": -0.3,
+            "max_v": 3.45
+          }
+        },
+        {
+          "pin": {
+            "ref": "U5",
+            "pin": "14"
+          },
+          "source": "extracted/U5_QMI8658C/guides/schematic_guide.md",
+          "vil_max_v": 0.945,
+          "vih_min_v": 2.415,
+          "input_range": {
+            "min_v": -0.3,
+            "max_v": 3.45
+          }
+        },
+        {
+          "pin": {
+            "ref": "U7",
+            "pin": "19"
+          },
+          "source": "extracted/U7_ES8311/guides/schematic_guide.md",
+          "vil_max_v": 0.5,
+          "vih_min_v": 2.415,
+          "input_range": {
+            "min_v": -0.3,
+            "max_v": 3.45
+          }
+        },
+        {
+          "pin": {
+            "ref": "U9",
+            "pin": "3"
+          },
+          "source": "extracted/U9_ES7210/guides/schematic_guide.md",
+          "vil_max_v": 0.5,
+          "vih_min_v": 2.415
+        }
+      ],
+      "pullups": [
+        {
+          "ref": "R11",
+          "to_net": "3V3",
+          "source": "extracted/U5_QMI8658C/guides/schematic_guide.md"
+        }
+      ]
+    },
+    {
+      "net": "I2C_SCL",
+      "kind": "open_drain",
+      "source": "test/arch_plan.md",
+      "drivers": [
+        {
+          "pin": {
+            "ref": "U4",
+            "pin": "5"
+          },
+          "source": "https://documentation.espressif.com/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf#page=27",
+          "vol_max_v": 0.345,
+          "voh_min_v": 2.52,
+          "output_range": {
+            "min_v": 0,
+            "max_v": 3.45
+          }
+        }
+      ],
+      "receivers": [
+        {
+          "pin": {
+            "ref": "U5",
+            "pin": "13"
+          },
+          "source": "extracted/U5_QMI8658C/guides/schematic_guide.md",
+          "vil_max_v": 0.945,
+          "vih_min_v": 2.415,
+          "input_range": {
+            "min_v": -0.3,
+            "max_v": 3.45
+          }
+        },
+        {
+          "pin": {
+            "ref": "U7",
+            "pin": "1"
+          },
+          "source": "extracted/U7_ES8311/guides/schematic_guide.md",
+          "vil_max_v": 0.5,
+          "vih_min_v": 2.415,
+          "input_range": {
+            "min_v": -0.3,
+            "max_v": 3.45
+          }
+        },
+        {
+          "pin": {
+            "ref": "U9",
+            "pin": "4"
+          },
+          "source": "extracted/U9_ES7210/guides/schematic_guide.md",
+          "vil_max_v": 0.5,
+          "vih_min_v": 2.415
+        }
+      ],
+      "pullups": [
+        {
+          "ref": "R12",
+          "to_net": "3V3",
+          "source": "extracted/U5_QMI8658C/guides/schematic_guide.md"
+        }
+      ]
+    },
+    {
+      "net": "AUD_MCLK",
+      "kind": "push_pull",
+      "source": "test/arch_plan.md",
+      "drivers": [
+        {
+          "pin": {
+            "ref": "U4",
+            "pin": "8"
+          },
+          "source": "https://documentation.espressif.com/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf#page=27",
+          "vol_max_v": 0.345,
+          "voh_min_v": 2.52,
+          "output_range": {
+            "min_v": 0,
+            "max_v": 3.45
+          }
+        }
+      ],
+      "receivers": [
+        {
+          "pin": {
+            "ref": "U7",
+            "pin": "2"
+          },
+          "source": "extracted/U7_ES8311/guides/schematic_guide.md",
+          "vil_max_v": 0.5,
+          "vih_min_v": 2.415,
+          "input_range": {
+            "min_v": -0.3,
+            "max_v": 3.45
+          }
+        },
+        {
+          "pin": {
+            "ref": "U9",
+            "pin": "5"
+          },
+          "source": "extracted/U9_ES7210/guides/schematic_guide.md",
+          "vil_max_v": 0.5,
+          "vih_min_v": 2.415
+        }
+      ],
+      "pullups": []
+    },
+    {
+      "net": "AUD_BCLK",
+      "kind": "push_pull",
+      "source": "test/arch_plan.md",
+      "drivers": [
+        {
+          "pin": {
+            "ref": "U4",
+            "pin": "9"
+          },
+          "source": "https://documentation.espressif.com/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf#page=27",
+          "vol_max_v": 0.345,
+          "voh_min_v": 2.52,
+          "output_range": {
+            "min_v": 0,
+            "max_v": 3.45
+          }
+        }
+      ],
+      "receivers": [
+        {
+          "pin": {
+            "ref": "U7",
+            "pin": "6"
+          },
+          "source": "extracted/U7_ES8311/guides/schematic_guide.md",
+          "vil_max_v": 0.5,
+          "vih_min_v": 2.415,
+          "input_range": {
+            "min_v": -0.3,
+            "max_v": 3.45
+          }
+        },
+        {
+          "pin": {
+            "ref": "U9",
+            "pin": "9"
+          },
+          "source": "extracted/U9_ES7210/guides/schematic_guide.md",
+          "vil_max_v": 0.5,
+          "vih_min_v": 2.415
+        }
+      ],
+      "pullups": []
+    },
+    {
+      "net": "AUD_LRCK",
+      "kind": "push_pull",
+      "source": "test/arch_plan.md",
+      "drivers": [
+        {
+          "pin": {
+            "ref": "U4",
+            "pin": "10"
+          },
+          "source": "https://documentation.espressif.com/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf#page=27",
+          "vol_max_v": 0.345,
+          "voh_min_v": 2.52,
+          "output_range": {
+            "min_v": 0,
+            "max_v": 3.45
+          }
+        }
+      ],
+      "receivers": [
+        {
+          "pin": {
+            "ref": "U7",
+            "pin": "8"
+          },
+          "source": "extracted/U7_ES8311/guides/schematic_guide.md",
+          "vil_max_v": 0.5,
+          "vih_min_v": 2.415,
+          "input_range": {
+            "min_v": -0.3,
+            "max_v": 3.45
+          }
+        },
+        {
+          "pin": {
+            "ref": "U9",
+            "pin": "10"
+          },
+          "source": "extracted/U9_ES7210/guides/schematic_guide.md",
+          "vil_max_v": 0.5,
+          "vih_min_v": 2.415
+        }
+      ],
+      "pullups": []
+    },
+    {
+      "net": "AUD_DAC_DATA",
+      "kind": "push_pull",
+      "source": "test/arch_plan.md",
+      "drivers": [
+        {
+          "pin": {
+            "ref": "U4",
+            "pin": "11"
+          },
+          "source": "https://documentation.espressif.com/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf#page=27",
+          "vol_max_v": 0.345,
+          "voh_min_v": 2.52,
+          "output_range": {
+            "min_v": 0,
+            "max_v": 3.45
+          }
+        }
+      ],
+      "receivers": [
+        {
+          "pin": {
+            "ref": "U7",
+            "pin": "9"
+          },
+          "source": "extracted/U7_ES8311/guides/schematic_guide.md",
+          "vil_max_v": 0.5,
+          "vih_min_v": 2.415,
+          "input_range": {
+            "min_v": -0.3,
+            "max_v": 3.45
+          }
+        }
+      ],
+      "pullups": []
+    },
+    {
+      "net": "AUD_ADC_DATA",
+      "kind": "push_pull",
+      "source": "test/arch_plan.md",
+      "drivers": [
+        {
+          "pin": {
+            "ref": "U9",
+            "pin": "11"
+          },
+          "source": "extracted/U9_ES7210/guides/schematic_guide.md"
+        }
+      ],
+      "receivers": [
+        {
+          "pin": {
+            "ref": "U4",
+            "pin": "12"
+          },
+          "source": "https://documentation.espressif.com/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf#page=27",
+          "vil_max_v": 0.7875,
+          "vih_min_v": 2.5875,
+          "input_range": {
+            "min_v": -0.3,
+            "max_v": 3.45
+          }
+        }
+      ],
+      "pullups": []
+    },
+    {
+      "net": "IMU_INT",
+      "kind": "push_pull",
+      "source": "test/arch_plan.md",
+      "drivers": [
+        {
+          "pin": {
+            "ref": "U5",
+            "pin": "4"
+          },
+          "source": "extracted/U5_QMI8658C/guides/schematic_guide.md",
+          "vol_max_v": 0.345,
+          "voh_min_v": 2.835,
+          "output_range": {
+            "min_v": 0,
+            "max_v": 3.45
+          }
+        }
+      ],
+      "receivers": [
+        {
+          "pin": {
+            "ref": "U4",
+            "pin": "6"
+          },
+          "source": "https://documentation.espressif.com/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf#page=27",
+          "vil_max_v": 0.7875,
+          "vih_min_v": 2.5875,
+          "input_range": {
+            "min_v": -0.3,
+            "max_v": 3.45
+          }
+        }
+      ],
+      "pullups": []
+    },
+    {
+      "net": "AMP_SHDN",
+      "kind": "push_pull",
+      "source": "test/arch_plan.md",
+      "drivers": [
+        {
+          "pin": {
+            "ref": "U4",
+            "pin": "7"
+          },
+          "source": "https://documentation.espressif.com/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf#page=27",
+          "vol_max_v": 0.345,
+          "voh_min_v": 2.52,
+          "output_range": {
+            "min_v": 0,
+            "max_v": 3.45
+          }
+        }
+      ],
+      "receivers": [
+        {
+          "pin": {
+            "ref": "Q6",
+            "pin": "1"
+          },
+          "source": "extracted/Q6_AO3400A/guides/schematic_guide.md",
+          "vih_min_v": 2.5,
+          "input_range": {
+            "min_v": 0,
+            "max_v": 3.45
+          }
+        }
+      ],
+      "pullups": []
+    },
+    {
+      "net": "AMP_EN",
+      "kind": "open_drain",
+      "source": "test/arch_plan.md",
+      "drivers": [
+        {
+          "pin": {
+            "ref": "Q6",
+            "pin": "3"
+          },
+          "source": "test/arch_plan.md",
+          "vol_max_v": 0.1
+        }
+      ],
+      "receivers": [
+        {
+          "pin": {
+            "ref": "U8",
+            "pin": "1"
+          },
+          "source": "extracted/U8_NS4150B/guides/schematic_guide.md",
+          "vil_max_v": 0.2,
+          "vih_min_v": 1.2,
+          "input_range": {
+            "min_v": 0,
+            "max_v": 3.45
+          }
+        }
+      ],
+      "pullups": [
+        {
+          "ref": "R19",
+          "to_net": "3V3",
+          "source": "extracted/U8_NS4150B/guides/schematic_guide.md"
+        }
+      ]
+    }
+  ],
+  "pulls": [
+    {
+      "ref": "R7",
+      "to_net": "3V3",
+      "source": "test/arch_plan.md"
+    },
+    {
+      "ref": "R8",
+      "to_net": "3V3",
+      "source": "test/arch_plan.md"
+    },
+    {
+      "ref": "R13",
+      "to_net": "3V3",
+      "source": "test/arch_plan.md"
+    },
+    {
+      "ref": "R14",
+      "to_net": "3V3",
+      "source": "test/arch_plan.md"
+    },
+    {
+      "ref": "R15",
+      "to_net": "3V3",
+      "source": "test/arch_plan.md"
+    },
+    {
+      "ref": "R16",
+      "to_net": "3V3",
+      "source": "test/arch_plan.md"
+    }
+  ],
+  "i2c_segments": [
+    {
+      "name": "MAIN_I2C",
+      "sda": "I2C_SDA",
+      "scl": "I2C_SCL",
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/guides/schematic_guide.md",
+      "endpoints": [
+        {
+          "ref": "U4",
+          "pin": "4"
+        },
+        {
+          "ref": "U4",
+          "pin": "5"
+        }
+      ],
+      "devices": [
+        {
+          "ref": "U5",
+          "sda_pin": "14",
+          "scl_pin": "13",
+          "source": "extracted/U5_QMI8658C/guides/schematic_guide.md",
+          "requirement_ids": [
+            "U5/i2c/8a7a15d3e0bd9a93"
+          ],
+          "address_options": [
+            {
+              "address": 106,
+              "source": "extracted/U5_QMI8658C/guides/schematic_guide.md",
+              "straps": [
+                {
+                  "pin": "1",
+                  "level": "high",
+                  "source": "extracted/U5_QMI8658C/guides/schematic_guide.md"
+                }
+              ]
+            },
+            {
+              "address": 107,
+              "source": "extracted/U5_QMI8658C/guides/schematic_guide.md",
+              "straps": [
+                {
+                  "pin": "1",
+                  "level": "low",
+                  "source": "extracted/U5_QMI8658C/guides/schematic_guide.md"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ref": "U7",
+          "sda_pin": "19",
+          "scl_pin": "1",
+          "source": "extracted/U7_ES8311/guides/schematic_guide.md",
+          "requirement_ids": [
+            "U7/i2c/62530229110e99b4"
+          ],
+          "address_options": [
+            {
+              "address": 24,
+              "source": "extracted/U7_ES8311/guides/schematic_guide.md",
+              "straps": [
+                {
+                  "pin": "20",
+                  "level": "low",
+                  "source": "extracted/U7_ES8311/guides/schematic_guide.md"
+                }
+              ]
+            },
+            {
+              "address": 25,
+              "source": "extracted/U7_ES8311/guides/schematic_guide.md",
+              "straps": [
+                {
+                  "pin": "20",
+                  "level": "high",
+                  "source": "extracted/U7_ES8311/guides/schematic_guide.md"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ref": "U9",
+          "sda_pin": "3",
+          "scl_pin": "4",
+          "source": "extracted/U9_ES7210/guides/schematic_guide.md",
+          "requirement_ids": [
+            "U9/i2c/d5d61049f3c500c8"
+          ],
+          "address_options": [
+            {
+              "address": 64,
+              "source": "extracted/U9_ES7210/guides/schematic_guide.md",
+              "straps": [
+                {
+                  "pin": "1",
+                  "level": "low",
+                  "source": "extracted/U9_ES7210/guides/schematic_guide.md"
+                },
+                {
+                  "pin": "2",
+                  "level": "low",
+                  "source": "extracted/U9_ES7210/guides/schematic_guide.md"
+                }
+              ]
+            },
+            {
+              "address": 65,
+              "source": "extracted/U9_ES7210/guides/schematic_guide.md",
+              "straps": [
+                {
+                  "pin": "1",
+                  "level": "high",
+                  "source": "extracted/U9_ES7210/guides/schematic_guide.md"
+                },
+                {
+                  "pin": "2",
+                  "level": "low",
+                  "source": "extracted/U9_ES7210/guides/schematic_guide.md"
+                }
+              ]
+            },
+            {
+              "address": 66,
+              "source": "extracted/U9_ES7210/guides/schematic_guide.md",
+              "straps": [
+                {
+                  "pin": "1",
+                  "level": "low",
+                  "source": "extracted/U9_ES7210/guides/schematic_guide.md"
+                },
+                {
+                  "pin": "2",
+                  "level": "high",
+                  "source": "extracted/U9_ES7210/guides/schematic_guide.md"
+                }
+              ]
+            },
+            {
+              "address": 67,
+              "source": "extracted/U9_ES7210/guides/schematic_guide.md",
+              "straps": [
+                {
+                  "pin": "1",
+                  "level": "high",
+                  "source": "extracted/U9_ES7210/guides/schematic_guide.md"
+                },
+                {
+                  "pin": "2",
+                  "level": "high",
+                  "source": "extracted/U9_ES7210/guides/schematic_guide.md"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "boot_straps": [
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "27"
+      },
+      "expected": "high",
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/guides/schematic_guide.md",
+      "requirement_ids": [
+        "U4/boot/f9e568b72c702779"
+      ],
+      "internal_pull": "high"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "16"
+      },
+      "expected": "low",
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/guides/schematic_guide.md",
+      "requirement_ids": [
+        "U4/boot/16fb93cf4bdbc403"
+      ],
+      "internal_pull": "low"
+    },
+    {
+      "pin": {
+        "ref": "U3",
+        "pin": "13"
+      },
+      "expected": "high",
+      "source": "extracted/U3_TPS63020DSJR/guides/schematic_guide.md",
+      "requirement_ids": [
+        "U3/boot/5c9dd6806810c0ff"
+      ]
+    },
+    {
+      "pin": {
+        "ref": "U3",
+        "pin": "12"
+      },
+      "expected": "high",
+      "source": "extracted/U3_TPS63020DSJR/guides/schematic_guide.md",
+      "requirement_ids": [
+        "U3/boot/fc194b92623e0239"
+      ]
+    },
+    {
+      "pin": {
+        "ref": "U5",
+        "pin": "12"
+      },
+      "expected": "high",
+      "source": "extracted/U5_QMI8658C/guides/schematic_guide.md",
+      "requirement_ids": [
+        "U5/boot/cbb332f970099b23"
+      ],
+      "drivers": [
+        {
+          "pin": {
+            "ref": "U5",
+            "pin": "10"
+          },
+          "state": "high_z",
+          "source": "extracted/U5_QMI8658C/guides/schematic_guide.md"
+        }
+      ]
+    },
+    {
+      "pin": {
+        "ref": "U5",
+        "pin": "1"
+      },
+      "expected": "low",
+      "source": "extracted/U5_QMI8658C/guides/schematic_guide.md",
+      "requirement_ids": [
+        "U5/boot/8b57aac3cf368398"
+      ],
+      "drivers": [
+        {
+          "pin": {
+            "ref": "U5",
+            "pin": "2"
+          },
+          "state": "high_z",
+          "source": "extracted/U5_QMI8658C/guides/schematic_guide.md"
+        },
+        {
+          "pin": {
+            "ref": "U5",
+            "pin": "3"
+          },
+          "state": "high_z",
+          "source": "extracted/U5_QMI8658C/guides/schematic_guide.md"
+        }
+      ]
+    },
+    {
+      "pin": {
+        "ref": "U5",
+        "pin": "10"
+      },
+      "expected": "high",
+      "source": "extracted/U5_QMI8658C/guides/schematic_guide.md",
+      "requirement_ids": [
+        "U5/boot/a761fef79046084e"
+      ]
+    },
+    {
+      "pin": {
+        "ref": "U7",
+        "pin": "20"
+      },
+      "expected": "low",
+      "source": "extracted/U7_ES8311/guides/schematic_guide.md",
+      "requirement_ids": [
+        "U7/boot/71e15cb2cbce7dd3"
+      ],
+      "drivers": [
+        {
+          "pin": {
+            "ref": "U5",
+            "pin": "1"
+          },
+          "state": "high_z",
+          "source": "extracted/U5_QMI8658C/guides/schematic_guide.md"
+        },
+        {
+          "pin": {
+            "ref": "U5",
+            "pin": "2"
+          },
+          "state": "high_z",
+          "source": "extracted/U5_QMI8658C/guides/schematic_guide.md"
+        },
+        {
+          "pin": {
+            "ref": "U5",
+            "pin": "3"
+          },
+          "state": "high_z",
+          "source": "extracted/U5_QMI8658C/guides/schematic_guide.md"
+        }
+      ]
+    },
+    {
+      "pin": {
+        "ref": "U9",
+        "pin": "1"
+      },
+      "expected": "low",
+      "source": "extracted/U9_ES7210/guides/schematic_guide.md",
+      "requirement_ids": [
+        "U9/boot/64fbb97f7010a9c4"
+      ],
+      "drivers": [
+        {
+          "pin": {
+            "ref": "U5",
+            "pin": "1"
+          },
+          "state": "high_z",
+          "source": "extracted/U5_QMI8658C/guides/schematic_guide.md"
+        },
+        {
+          "pin": {
+            "ref": "U5",
+            "pin": "2"
+          },
+          "state": "high_z",
+          "source": "extracted/U5_QMI8658C/guides/schematic_guide.md"
+        },
+        {
+          "pin": {
+            "ref": "U5",
+            "pin": "3"
+          },
+          "state": "high_z",
+          "source": "extracted/U5_QMI8658C/guides/schematic_guide.md"
+        }
+      ]
+    },
+    {
+      "pin": {
+        "ref": "U9",
+        "pin": "2"
+      },
+      "expected": "low",
+      "source": "extracted/U9_ES7210/guides/schematic_guide.md",
+      "drivers": [
+        {
+          "pin": {
+            "ref": "U5",
+            "pin": "1"
+          },
+          "state": "high_z",
+          "source": "extracted/U5_QMI8658C/guides/schematic_guide.md"
+        },
+        {
+          "pin": {
+            "ref": "U5",
+            "pin": "2"
+          },
+          "state": "high_z",
+          "source": "extracted/U5_QMI8658C/guides/schematic_guide.md"
+        },
+        {
+          "pin": {
+            "ref": "U5",
+            "pin": "3"
+          },
+          "state": "high_z",
+          "source": "extracted/U5_QMI8658C/guides/schematic_guide.md"
+        }
+      ]
+    },
+    {
+      "pin": {
+        "ref": "U8",
+        "pin": "1"
+      },
+      "expected": "low",
+      "source": "extracted/U8_NS4150B/guides/schematic_guide.md",
+      "requirement_ids": [
+        "U8/boot/ee3f451cd456ede7"
+      ],
+      "drivers": [
+        {
+          "pin": {
+            "ref": "Q6",
+            "pin": "3"
+          },
+          "state": "low",
+          "source": "test/arch_plan.md"
+        }
+      ]
+    }
+  ],
+  "pinmux": [
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "4"
+      },
+      "mode": "idle",
+      "function": "GPIO4/I2C0_SDA",
+      "allowed_functions": [
+        "GPIO4/I2C0_SDA"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "4"
+      },
+      "mode": "wifi_audio",
+      "function": "GPIO4/I2C0_SDA",
+      "allowed_functions": [
+        "GPIO4/I2C0_SDA"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "4"
+      },
+      "mode": "display_refresh",
+      "function": "GPIO4/I2C0_SDA",
+      "allowed_functions": [
+        "GPIO4/I2C0_SDA"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "4"
+      },
+      "mode": "nfc_scan",
+      "function": "GPIO4/I2C0_SDA",
+      "allowed_functions": [
+        "GPIO4/I2C0_SDA"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "4"
+      },
+      "mode": "usb_charge_run",
+      "function": "GPIO4/I2C0_SDA",
+      "allowed_functions": [
+        "GPIO4/I2C0_SDA"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "5"
+      },
+      "mode": "idle",
+      "function": "GPIO5/I2C0_SCL",
+      "allowed_functions": [
+        "GPIO5/I2C0_SCL"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "5"
+      },
+      "mode": "wifi_audio",
+      "function": "GPIO5/I2C0_SCL",
+      "allowed_functions": [
+        "GPIO5/I2C0_SCL"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "5"
+      },
+      "mode": "display_refresh",
+      "function": "GPIO5/I2C0_SCL",
+      "allowed_functions": [
+        "GPIO5/I2C0_SCL"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "5"
+      },
+      "mode": "nfc_scan",
+      "function": "GPIO5/I2C0_SCL",
+      "allowed_functions": [
+        "GPIO5/I2C0_SCL"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "5"
+      },
+      "mode": "usb_charge_run",
+      "function": "GPIO5/I2C0_SCL",
+      "allowed_functions": [
+        "GPIO5/I2C0_SCL"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "6"
+      },
+      "mode": "idle",
+      "function": "GPIO6/IMU_INT",
+      "allowed_functions": [
+        "GPIO6/IMU_INT"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "6"
+      },
+      "mode": "wifi_audio",
+      "function": "GPIO6/IMU_INT",
+      "allowed_functions": [
+        "GPIO6/IMU_INT"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "6"
+      },
+      "mode": "display_refresh",
+      "function": "GPIO6/IMU_INT",
+      "allowed_functions": [
+        "GPIO6/IMU_INT"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "6"
+      },
+      "mode": "nfc_scan",
+      "function": "GPIO6/IMU_INT",
+      "allowed_functions": [
+        "GPIO6/IMU_INT"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "6"
+      },
+      "mode": "usb_charge_run",
+      "function": "GPIO6/IMU_INT",
+      "allowed_functions": [
+        "GPIO6/IMU_INT"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "7"
+      },
+      "mode": "idle",
+      "function": "GPIO7/AMP_EN",
+      "allowed_functions": [
+        "GPIO7/AMP_EN"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "7"
+      },
+      "mode": "wifi_audio",
+      "function": "GPIO7/AMP_EN",
+      "allowed_functions": [
+        "GPIO7/AMP_EN"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "7"
+      },
+      "mode": "display_refresh",
+      "function": "GPIO7/AMP_EN",
+      "allowed_functions": [
+        "GPIO7/AMP_EN"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "7"
+      },
+      "mode": "nfc_scan",
+      "function": "GPIO7/AMP_EN",
+      "allowed_functions": [
+        "GPIO7/AMP_EN"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "7"
+      },
+      "mode": "usb_charge_run",
+      "function": "GPIO7/AMP_EN",
+      "allowed_functions": [
+        "GPIO7/AMP_EN"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "8"
+      },
+      "mode": "idle",
+      "function": "GPIO15/I2S_MCLK",
+      "allowed_functions": [
+        "GPIO15/I2S_MCLK"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "8"
+      },
+      "mode": "wifi_audio",
+      "function": "GPIO15/I2S_MCLK",
+      "allowed_functions": [
+        "GPIO15/I2S_MCLK"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "8"
+      },
+      "mode": "display_refresh",
+      "function": "GPIO15/I2S_MCLK",
+      "allowed_functions": [
+        "GPIO15/I2S_MCLK"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "8"
+      },
+      "mode": "nfc_scan",
+      "function": "GPIO15/I2S_MCLK",
+      "allowed_functions": [
+        "GPIO15/I2S_MCLK"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "8"
+      },
+      "mode": "usb_charge_run",
+      "function": "GPIO15/I2S_MCLK",
+      "allowed_functions": [
+        "GPIO15/I2S_MCLK"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "9"
+      },
+      "mode": "idle",
+      "function": "GPIO16/I2S_BCLK",
+      "allowed_functions": [
+        "GPIO16/I2S_BCLK"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "9"
+      },
+      "mode": "wifi_audio",
+      "function": "GPIO16/I2S_BCLK",
+      "allowed_functions": [
+        "GPIO16/I2S_BCLK"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "9"
+      },
+      "mode": "display_refresh",
+      "function": "GPIO16/I2S_BCLK",
+      "allowed_functions": [
+        "GPIO16/I2S_BCLK"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "9"
+      },
+      "mode": "nfc_scan",
+      "function": "GPIO16/I2S_BCLK",
+      "allowed_functions": [
+        "GPIO16/I2S_BCLK"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "9"
+      },
+      "mode": "usb_charge_run",
+      "function": "GPIO16/I2S_BCLK",
+      "allowed_functions": [
+        "GPIO16/I2S_BCLK"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "10"
+      },
+      "mode": "idle",
+      "function": "GPIO17/I2S_WS",
+      "allowed_functions": [
+        "GPIO17/I2S_WS"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "10"
+      },
+      "mode": "wifi_audio",
+      "function": "GPIO17/I2S_WS",
+      "allowed_functions": [
+        "GPIO17/I2S_WS"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "10"
+      },
+      "mode": "display_refresh",
+      "function": "GPIO17/I2S_WS",
+      "allowed_functions": [
+        "GPIO17/I2S_WS"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "10"
+      },
+      "mode": "nfc_scan",
+      "function": "GPIO17/I2S_WS",
+      "allowed_functions": [
+        "GPIO17/I2S_WS"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "10"
+      },
+      "mode": "usb_charge_run",
+      "function": "GPIO17/I2S_WS",
+      "allowed_functions": [
+        "GPIO17/I2S_WS"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "11"
+      },
+      "mode": "idle",
+      "function": "GPIO18/I2S_DOUT",
+      "allowed_functions": [
+        "GPIO18/I2S_DOUT"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "11"
+      },
+      "mode": "wifi_audio",
+      "function": "GPIO18/I2S_DOUT",
+      "allowed_functions": [
+        "GPIO18/I2S_DOUT"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "11"
+      },
+      "mode": "display_refresh",
+      "function": "GPIO18/I2S_DOUT",
+      "allowed_functions": [
+        "GPIO18/I2S_DOUT"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "11"
+      },
+      "mode": "nfc_scan",
+      "function": "GPIO18/I2S_DOUT",
+      "allowed_functions": [
+        "GPIO18/I2S_DOUT"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "11"
+      },
+      "mode": "usb_charge_run",
+      "function": "GPIO18/I2S_DOUT",
+      "allowed_functions": [
+        "GPIO18/I2S_DOUT"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "12"
+      },
+      "mode": "idle",
+      "function": "GPIO8/I2S_DIN",
+      "allowed_functions": [
+        "GPIO8/I2S_DIN"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "12"
+      },
+      "mode": "wifi_audio",
+      "function": "GPIO8/I2S_DIN",
+      "allowed_functions": [
+        "GPIO8/I2S_DIN"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "12"
+      },
+      "mode": "display_refresh",
+      "function": "GPIO8/I2S_DIN",
+      "allowed_functions": [
+        "GPIO8/I2S_DIN"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "12"
+      },
+      "mode": "nfc_scan",
+      "function": "GPIO8/I2S_DIN",
+      "allowed_functions": [
+        "GPIO8/I2S_DIN"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "12"
+      },
+      "mode": "usb_charge_run",
+      "function": "GPIO8/I2S_DIN",
+      "allowed_functions": [
+        "GPIO8/I2S_DIN"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "13"
+      },
+      "mode": "idle",
+      "function": "USB_DM",
+      "allowed_functions": [
+        "USB_DM"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "13"
+      },
+      "mode": "wifi_audio",
+      "function": "USB_DM",
+      "allowed_functions": [
+        "USB_DM"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "13"
+      },
+      "mode": "display_refresh",
+      "function": "USB_DM",
+      "allowed_functions": [
+        "USB_DM"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "13"
+      },
+      "mode": "nfc_scan",
+      "function": "USB_DM",
+      "allowed_functions": [
+        "USB_DM"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "13"
+      },
+      "mode": "usb_charge_run",
+      "function": "USB_DM",
+      "allowed_functions": [
+        "USB_DM"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "14"
+      },
+      "mode": "idle",
+      "function": "USB_DP",
+      "allowed_functions": [
+        "USB_DP"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "14"
+      },
+      "mode": "wifi_audio",
+      "function": "USB_DP",
+      "allowed_functions": [
+        "USB_DP"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "14"
+      },
+      "mode": "display_refresh",
+      "function": "USB_DP",
+      "allowed_functions": [
+        "USB_DP"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "14"
+      },
+      "mode": "nfc_scan",
+      "function": "USB_DP",
+      "allowed_functions": [
+        "USB_DP"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "14"
+      },
+      "mode": "usb_charge_run",
+      "function": "USB_DP",
+      "allowed_functions": [
+        "USB_DP"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "17"
+      },
+      "mode": "idle",
+      "function": "GPIO9/EPD_BUSY",
+      "allowed_functions": [
+        "GPIO9/EPD_BUSY"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "17"
+      },
+      "mode": "wifi_audio",
+      "function": "GPIO9/EPD_BUSY",
+      "allowed_functions": [
+        "GPIO9/EPD_BUSY"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "17"
+      },
+      "mode": "display_refresh",
+      "function": "GPIO9/EPD_BUSY",
+      "allowed_functions": [
+        "GPIO9/EPD_BUSY"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "17"
+      },
+      "mode": "nfc_scan",
+      "function": "GPIO9/EPD_BUSY",
+      "allowed_functions": [
+        "GPIO9/EPD_BUSY"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "17"
+      },
+      "mode": "usb_charge_run",
+      "function": "GPIO9/EPD_BUSY",
+      "allowed_functions": [
+        "GPIO9/EPD_BUSY"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "18"
+      },
+      "mode": "idle",
+      "function": "GPIO10/EPD_CS",
+      "allowed_functions": [
+        "GPIO10/EPD_CS"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "18"
+      },
+      "mode": "wifi_audio",
+      "function": "GPIO10/EPD_CS",
+      "allowed_functions": [
+        "GPIO10/EPD_CS"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "18"
+      },
+      "mode": "display_refresh",
+      "function": "GPIO10/EPD_CS",
+      "allowed_functions": [
+        "GPIO10/EPD_CS"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "18"
+      },
+      "mode": "nfc_scan",
+      "function": "GPIO10/EPD_CS",
+      "allowed_functions": [
+        "GPIO10/EPD_CS"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "18"
+      },
+      "mode": "usb_charge_run",
+      "function": "GPIO10/EPD_CS",
+      "allowed_functions": [
+        "GPIO10/EPD_CS"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "19"
+      },
+      "mode": "idle",
+      "function": "GPIO11/EPD_MOSI",
+      "allowed_functions": [
+        "GPIO11/EPD_MOSI"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "19"
+      },
+      "mode": "wifi_audio",
+      "function": "GPIO11/EPD_MOSI",
+      "allowed_functions": [
+        "GPIO11/EPD_MOSI"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "19"
+      },
+      "mode": "display_refresh",
+      "function": "GPIO11/EPD_MOSI",
+      "allowed_functions": [
+        "GPIO11/EPD_MOSI"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "19"
+      },
+      "mode": "nfc_scan",
+      "function": "GPIO11/EPD_MOSI",
+      "allowed_functions": [
+        "GPIO11/EPD_MOSI"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "19"
+      },
+      "mode": "usb_charge_run",
+      "function": "GPIO11/EPD_MOSI",
+      "allowed_functions": [
+        "GPIO11/EPD_MOSI"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "20"
+      },
+      "mode": "idle",
+      "function": "GPIO12/EPD_SCK",
+      "allowed_functions": [
+        "GPIO12/EPD_SCK"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "20"
+      },
+      "mode": "wifi_audio",
+      "function": "GPIO12/EPD_SCK",
+      "allowed_functions": [
+        "GPIO12/EPD_SCK"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "20"
+      },
+      "mode": "display_refresh",
+      "function": "GPIO12/EPD_SCK",
+      "allowed_functions": [
+        "GPIO12/EPD_SCK"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "20"
+      },
+      "mode": "nfc_scan",
+      "function": "GPIO12/EPD_SCK",
+      "allowed_functions": [
+        "GPIO12/EPD_SCK"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "20"
+      },
+      "mode": "usb_charge_run",
+      "function": "GPIO12/EPD_SCK",
+      "allowed_functions": [
+        "GPIO12/EPD_SCK"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "21"
+      },
+      "mode": "idle",
+      "function": "GPIO13/EPD_DC",
+      "allowed_functions": [
+        "GPIO13/EPD_DC"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "21"
+      },
+      "mode": "wifi_audio",
+      "function": "GPIO13/EPD_DC",
+      "allowed_functions": [
+        "GPIO13/EPD_DC"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "21"
+      },
+      "mode": "display_refresh",
+      "function": "GPIO13/EPD_DC",
+      "allowed_functions": [
+        "GPIO13/EPD_DC"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "21"
+      },
+      "mode": "nfc_scan",
+      "function": "GPIO13/EPD_DC",
+      "allowed_functions": [
+        "GPIO13/EPD_DC"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "21"
+      },
+      "mode": "usb_charge_run",
+      "function": "GPIO13/EPD_DC",
+      "allowed_functions": [
+        "GPIO13/EPD_DC"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "22"
+      },
+      "mode": "idle",
+      "function": "GPIO14/EPD_RST",
+      "allowed_functions": [
+        "GPIO14/EPD_RST"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "22"
+      },
+      "mode": "wifi_audio",
+      "function": "GPIO14/EPD_RST",
+      "allowed_functions": [
+        "GPIO14/EPD_RST"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "22"
+      },
+      "mode": "display_refresh",
+      "function": "GPIO14/EPD_RST",
+      "allowed_functions": [
+        "GPIO14/EPD_RST"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "22"
+      },
+      "mode": "nfc_scan",
+      "function": "GPIO14/EPD_RST",
+      "allowed_functions": [
+        "GPIO14/EPD_RST"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "22"
+      },
+      "mode": "usb_charge_run",
+      "function": "GPIO14/EPD_RST",
+      "allowed_functions": [
+        "GPIO14/EPD_RST"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "23"
+      },
+      "mode": "idle",
+      "function": "GPIO21/EPD_PWR_EN",
+      "allowed_functions": [
+        "GPIO21/EPD_PWR_EN"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "23"
+      },
+      "mode": "wifi_audio",
+      "function": "GPIO21/EPD_PWR_EN",
+      "allowed_functions": [
+        "GPIO21/EPD_PWR_EN"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "23"
+      },
+      "mode": "display_refresh",
+      "function": "GPIO21/EPD_PWR_EN",
+      "allowed_functions": [
+        "GPIO21/EPD_PWR_EN"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "23"
+      },
+      "mode": "nfc_scan",
+      "function": "GPIO21/EPD_PWR_EN",
+      "allowed_functions": [
+        "GPIO21/EPD_PWR_EN"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "23"
+      },
+      "mode": "usb_charge_run",
+      "function": "GPIO21/EPD_PWR_EN",
+      "allowed_functions": [
+        "GPIO21/EPD_PWR_EN"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "24"
+      },
+      "mode": "idle",
+      "function": "GPIO47/ENC_PUSH",
+      "allowed_functions": [
+        "GPIO47/ENC_PUSH"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "24"
+      },
+      "mode": "wifi_audio",
+      "function": "GPIO47/ENC_PUSH",
+      "allowed_functions": [
+        "GPIO47/ENC_PUSH"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "24"
+      },
+      "mode": "display_refresh",
+      "function": "GPIO47/ENC_PUSH",
+      "allowed_functions": [
+        "GPIO47/ENC_PUSH"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "24"
+      },
+      "mode": "nfc_scan",
+      "function": "GPIO47/ENC_PUSH",
+      "allowed_functions": [
+        "GPIO47/ENC_PUSH"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "24"
+      },
+      "mode": "usb_charge_run",
+      "function": "GPIO47/ENC_PUSH",
+      "allowed_functions": [
+        "GPIO47/ENC_PUSH"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "25"
+      },
+      "mode": "idle",
+      "function": "GPIO48/NFC_RST",
+      "allowed_functions": [
+        "GPIO48/NFC_RST"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "25"
+      },
+      "mode": "wifi_audio",
+      "function": "GPIO48/NFC_RST",
+      "allowed_functions": [
+        "GPIO48/NFC_RST"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "25"
+      },
+      "mode": "display_refresh",
+      "function": "GPIO48/NFC_RST",
+      "allowed_functions": [
+        "GPIO48/NFC_RST"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "25"
+      },
+      "mode": "nfc_scan",
+      "function": "GPIO48/NFC_RST",
+      "allowed_functions": [
+        "GPIO48/NFC_RST"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "25"
+      },
+      "mode": "usb_charge_run",
+      "function": "GPIO48/NFC_RST",
+      "allowed_functions": [
+        "GPIO48/NFC_RST"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "31"
+      },
+      "mode": "idle",
+      "function": "GPIO38/NFC_CS",
+      "allowed_functions": [
+        "GPIO38/NFC_CS"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "31"
+      },
+      "mode": "wifi_audio",
+      "function": "GPIO38/NFC_CS",
+      "allowed_functions": [
+        "GPIO38/NFC_CS"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "31"
+      },
+      "mode": "display_refresh",
+      "function": "GPIO38/NFC_CS",
+      "allowed_functions": [
+        "GPIO38/NFC_CS"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "31"
+      },
+      "mode": "nfc_scan",
+      "function": "GPIO38/NFC_CS",
+      "allowed_functions": [
+        "GPIO38/NFC_CS"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "31"
+      },
+      "mode": "usb_charge_run",
+      "function": "GPIO38/NFC_CS",
+      "allowed_functions": [
+        "GPIO38/NFC_CS"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "32"
+      },
+      "mode": "idle",
+      "function": "GPIO39/NFC_SCK",
+      "allowed_functions": [
+        "GPIO39/NFC_SCK"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "32"
+      },
+      "mode": "wifi_audio",
+      "function": "GPIO39/NFC_SCK",
+      "allowed_functions": [
+        "GPIO39/NFC_SCK"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "32"
+      },
+      "mode": "display_refresh",
+      "function": "GPIO39/NFC_SCK",
+      "allowed_functions": [
+        "GPIO39/NFC_SCK"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "32"
+      },
+      "mode": "nfc_scan",
+      "function": "GPIO39/NFC_SCK",
+      "allowed_functions": [
+        "GPIO39/NFC_SCK"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "32"
+      },
+      "mode": "usb_charge_run",
+      "function": "GPIO39/NFC_SCK",
+      "allowed_functions": [
+        "GPIO39/NFC_SCK"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "33"
+      },
+      "mode": "idle",
+      "function": "GPIO40/NFC_MISO",
+      "allowed_functions": [
+        "GPIO40/NFC_MISO"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "33"
+      },
+      "mode": "wifi_audio",
+      "function": "GPIO40/NFC_MISO",
+      "allowed_functions": [
+        "GPIO40/NFC_MISO"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "33"
+      },
+      "mode": "display_refresh",
+      "function": "GPIO40/NFC_MISO",
+      "allowed_functions": [
+        "GPIO40/NFC_MISO"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "33"
+      },
+      "mode": "nfc_scan",
+      "function": "GPIO40/NFC_MISO",
+      "allowed_functions": [
+        "GPIO40/NFC_MISO"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "33"
+      },
+      "mode": "usb_charge_run",
+      "function": "GPIO40/NFC_MISO",
+      "allowed_functions": [
+        "GPIO40/NFC_MISO"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "34"
+      },
+      "mode": "idle",
+      "function": "GPIO41/NFC_MOSI",
+      "allowed_functions": [
+        "GPIO41/NFC_MOSI"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "34"
+      },
+      "mode": "wifi_audio",
+      "function": "GPIO41/NFC_MOSI",
+      "allowed_functions": [
+        "GPIO41/NFC_MOSI"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "34"
+      },
+      "mode": "display_refresh",
+      "function": "GPIO41/NFC_MOSI",
+      "allowed_functions": [
+        "GPIO41/NFC_MOSI"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "34"
+      },
+      "mode": "nfc_scan",
+      "function": "GPIO41/NFC_MOSI",
+      "allowed_functions": [
+        "GPIO41/NFC_MOSI"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "34"
+      },
+      "mode": "usb_charge_run",
+      "function": "GPIO41/NFC_MOSI",
+      "allowed_functions": [
+        "GPIO41/NFC_MOSI"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "35"
+      },
+      "mode": "idle",
+      "function": "GPIO42/NFC_IRQ",
+      "allowed_functions": [
+        "GPIO42/NFC_IRQ"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "35"
+      },
+      "mode": "wifi_audio",
+      "function": "GPIO42/NFC_IRQ",
+      "allowed_functions": [
+        "GPIO42/NFC_IRQ"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "35"
+      },
+      "mode": "display_refresh",
+      "function": "GPIO42/NFC_IRQ",
+      "allowed_functions": [
+        "GPIO42/NFC_IRQ"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "35"
+      },
+      "mode": "nfc_scan",
+      "function": "GPIO42/NFC_IRQ",
+      "allowed_functions": [
+        "GPIO42/NFC_IRQ"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "35"
+      },
+      "mode": "usb_charge_run",
+      "function": "GPIO42/NFC_IRQ",
+      "allowed_functions": [
+        "GPIO42/NFC_IRQ"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "36"
+      },
+      "mode": "idle",
+      "function": "U0RXD",
+      "allowed_functions": [
+        "U0RXD"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "36"
+      },
+      "mode": "wifi_audio",
+      "function": "U0RXD",
+      "allowed_functions": [
+        "U0RXD"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "36"
+      },
+      "mode": "display_refresh",
+      "function": "U0RXD",
+      "allowed_functions": [
+        "U0RXD"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "36"
+      },
+      "mode": "nfc_scan",
+      "function": "U0RXD",
+      "allowed_functions": [
+        "U0RXD"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "36"
+      },
+      "mode": "usb_charge_run",
+      "function": "U0RXD",
+      "allowed_functions": [
+        "U0RXD"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "37"
+      },
+      "mode": "idle",
+      "function": "U0TXD",
+      "allowed_functions": [
+        "U0TXD"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "37"
+      },
+      "mode": "wifi_audio",
+      "function": "U0TXD",
+      "allowed_functions": [
+        "U0TXD"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "37"
+      },
+      "mode": "display_refresh",
+      "function": "U0TXD",
+      "allowed_functions": [
+        "U0TXD"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "37"
+      },
+      "mode": "nfc_scan",
+      "function": "U0TXD",
+      "allowed_functions": [
+        "U0TXD"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "37"
+      },
+      "mode": "usb_charge_run",
+      "function": "U0TXD",
+      "allowed_functions": [
+        "U0TXD"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "38"
+      },
+      "mode": "idle",
+      "function": "GPIO2/ENC_B",
+      "allowed_functions": [
+        "GPIO2/ENC_B"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "38"
+      },
+      "mode": "wifi_audio",
+      "function": "GPIO2/ENC_B",
+      "allowed_functions": [
+        "GPIO2/ENC_B"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "38"
+      },
+      "mode": "display_refresh",
+      "function": "GPIO2/ENC_B",
+      "allowed_functions": [
+        "GPIO2/ENC_B"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "38"
+      },
+      "mode": "nfc_scan",
+      "function": "GPIO2/ENC_B",
+      "allowed_functions": [
+        "GPIO2/ENC_B"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "38"
+      },
+      "mode": "usb_charge_run",
+      "function": "GPIO2/ENC_B",
+      "allowed_functions": [
+        "GPIO2/ENC_B"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "39"
+      },
+      "mode": "idle",
+      "function": "GPIO1/ENC_A",
+      "allowed_functions": [
+        "GPIO1/ENC_A"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "39"
+      },
+      "mode": "wifi_audio",
+      "function": "GPIO1/ENC_A",
+      "allowed_functions": [
+        "GPIO1/ENC_A"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "39"
+      },
+      "mode": "display_refresh",
+      "function": "GPIO1/ENC_A",
+      "allowed_functions": [
+        "GPIO1/ENC_A"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "39"
+      },
+      "mode": "nfc_scan",
+      "function": "GPIO1/ENC_A",
+      "allowed_functions": [
+        "GPIO1/ENC_A"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    },
+    {
+      "pin": {
+        "ref": "U4",
+        "pin": "39"
+      },
+      "mode": "usb_charge_run",
+      "function": "GPIO1/ENC_A",
+      "allowed_functions": [
+        "GPIO1/ENC_A"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/spec/pins.json; GPIO matrix / project assignment"
+    }
+  ],
+  "decoupling": [
+    {
+      "pins": [
+        {
+          "ref": "D1",
+          "pin": "5"
+        }
+      ],
+      "return_net": "GND",
+      "min_count": 1,
+      "min_nf": 100,
+      "capacitors": [
+        "C1"
+      ],
+      "source": "extracted/D1_USBLC6-2SC6/guides/schematic_guide.md",
+      "requirement_ids": [
+        "D1/decoupling/f670d0801b5ceb35"
+      ],
+      "purpose": null,
+      "max_nf": null
+    },
+    {
+      "pins": [
+        {
+          "ref": "U2",
+          "pin": "4"
+        }
+      ],
+      "return_net": "GND",
+      "min_count": 2,
+      "min_nf": 100,
+      "capacitors": [
+        "C2",
+        "C3"
+      ],
+      "source": "extracted/U2_TP4056-42-ESOP8/guides/schematic_guide.md",
+      "requirement_ids": [
+        "U2/decoupling/2a80553ef6a77e54"
+      ],
+      "purpose": null,
+      "max_nf": null
+    },
+    {
+      "pins": [
+        {
+          "ref": "U2",
+          "pin": "5"
+        }
+      ],
+      "return_net": "GND",
+      "min_count": 2,
+      "min_nf": 100,
+      "capacitors": [
+        "C4",
+        "C5"
+      ],
+      "source": "extracted/U2_TP4056-42-ESOP8/guides/schematic_guide.md",
+      "requirement_ids": [
+        "U2/decoupling/99cd8de06307a5f9"
+      ],
+      "purpose": null,
+      "max_nf": null
+    },
+    {
+      "pins": [
+        {
+          "ref": "U3",
+          "pin": "10"
+        },
+        {
+          "ref": "U3",
+          "pin": "11"
+        }
+      ],
+      "return_net": "GND",
+      "min_count": 2,
+      "min_nf": 10000,
+      "capacitors": [
+        "C6",
+        "C7"
+      ],
+      "source": "extracted/U3_TPS63020DSJR/guides/schematic_guide.md",
+      "requirement_ids": [
+        "U3/decoupling/3eb622b6b117fe0f"
+      ],
+      "purpose": null,
+      "max_nf": null
+    },
+    {
+      "pins": [
+        {
+          "ref": "U3",
+          "pin": "4"
+        },
+        {
+          "ref": "U3",
+          "pin": "5"
+        }
+      ],
+      "return_net": "GND",
+      "min_count": 3,
+      "min_nf": 22000,
+      "capacitors": [
+        "C9",
+        "C10",
+        "C11"
+      ],
+      "source": "extracted/U3_TPS63020DSJR/guides/schematic_guide.md",
+      "requirement_ids": [
+        "U3/decoupling/483a3c38d5c65be7"
+      ],
+      "purpose": null,
+      "max_nf": null
+    },
+    {
+      "pins": [
+        {
+          "ref": "U4",
+          "pin": "2"
+        }
+      ],
+      "return_net": "GND",
+      "min_count": 1,
+      "min_nf": 22000,
+      "capacitors": [
+        "C12"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/guides/schematic_guide.md",
+      "requirement_ids": [
+        "U4/decoupling/ae13506ef76970a2"
+      ],
+      "purpose": "bulk",
+      "max_nf": null
+    },
+    {
+      "pins": [
+        {
+          "ref": "U4",
+          "pin": "2"
+        }
+      ],
+      "return_net": "GND",
+      "min_count": 1,
+      "min_nf": 100,
+      "capacitors": [
+        "C13"
+      ],
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/guides/schematic_guide.md",
+      "requirement_ids": [
+        "U4/decoupling/fab922e93e62c118"
+      ],
+      "purpose": "high_frequency",
+      "max_nf": null
+    },
+    {
+      "pins": [
+        {
+          "ref": "U5",
+          "pin": "5"
+        }
+      ],
+      "return_net": "GND",
+      "min_count": 1,
+      "min_nf": 100,
+      "capacitors": [
+        "C15"
+      ],
+      "source": "extracted/U5_QMI8658C/guides/schematic_guide.md",
+      "requirement_ids": [
+        "U5/decoupling/8a89dd9d4310a947"
+      ],
+      "purpose": null,
+      "max_nf": null
+    },
+    {
+      "pins": [
+        {
+          "ref": "U5",
+          "pin": "8"
+        }
+      ],
+      "return_net": "GND",
+      "min_count": 1,
+      "min_nf": 100,
+      "capacitors": [
+        "C16"
+      ],
+      "source": "extracted/U5_QMI8658C/guides/schematic_guide.md",
+      "requirement_ids": [
+        "U5/decoupling/4111f39af7aaa7b6"
+      ]
+    },
+    {
+      "pins": [
+        {
+          "ref": "U7",
+          "pin": "11"
+        }
+      ],
+      "return_net": "GND",
+      "min_count": 1,
+      "min_nf": 1000,
+      "capacitors": [
+        "C17"
+      ],
+      "source": "extracted/U7_ES8311/guides/schematic_guide.md",
+      "requirement_ids": [
+        "U7/decoupling/7173be063d8c63ca"
+      ],
+      "purpose": null,
+      "max_nf": null
+    },
+    {
+      "pins": [
+        {
+          "ref": "U7",
+          "pin": "4"
+        }
+      ],
+      "return_net": "GND",
+      "min_count": 1,
+      "min_nf": 100,
+      "capacitors": [
+        "C18"
+      ],
+      "source": "extracted/U7_ES8311/guides/schematic_guide.md",
+      "requirement_ids": [
+        "U7/decoupling/ce055d28e8105176"
+      ],
+      "purpose": null,
+      "max_nf": null
+    },
+    {
+      "pins": [
+        {
+          "ref": "U7",
+          "pin": "3"
+        }
+      ],
+      "return_net": "GND",
+      "min_count": 1,
+      "min_nf": 100,
+      "capacitors": [
+        "C19"
+      ],
+      "source": "extracted/U7_ES8311/guides/schematic_guide.md",
+      "requirement_ids": [
+        "U7/decoupling/2e4823916c77497d"
+      ],
+      "purpose": null,
+      "max_nf": null
+    },
+    {
+      "pins": [
+        {
+          "ref": "U8",
+          "pin": "6"
+        }
+      ],
+      "return_net": "GND",
+      "min_count": 2,
+      "min_nf": 100,
+      "capacitors": [
+        "C26",
+        "C27"
+      ],
+      "source": "extracted/U8_NS4150B/guides/schematic_guide.md",
+      "requirement_ids": [
+        "U8/decoupling/99e9cc03613bf34d"
+      ],
+      "purpose": null,
+      "max_nf": null
+    },
+    {
+      "pins": [
+        {
+          "ref": "U9",
+          "pin": "6"
+        }
+      ],
+      "return_net": "GND",
+      "min_count": 1,
+      "min_nf": 100,
+      "capacitors": [
+        "C28"
+      ],
+      "source": "extracted/U9_ES7210/guides/schematic_guide.md",
+      "requirement_ids": [
+        "U9/decoupling/594cbd257a1373af"
+      ],
+      "purpose": null,
+      "max_nf": null
+    },
+    {
+      "pins": [
+        {
+          "ref": "U9",
+          "pin": "7"
+        }
+      ],
+      "return_net": "GND",
+      "min_count": 1,
+      "min_nf": 100,
+      "capacitors": [
+        "C29"
+      ],
+      "source": "extracted/U9_ES7210/guides/schematic_guide.md",
+      "requirement_ids": [
+        "U9/decoupling/44c87cbc7cea0be2"
+      ],
+      "purpose": null,
+      "max_nf": null
+    },
+    {
+      "pins": [
+        {
+          "ref": "U9",
+          "pin": "22"
+        }
+      ],
+      "return_net": "GND",
+      "min_count": 1,
+      "min_nf": 1000,
+      "capacitors": [
+        "C30"
+      ],
+      "source": "extracted/U9_ES7210/guides/schematic_guide.md",
+      "requirement_ids": [
+        "U9/decoupling/eb25cf4ec5259865"
+      ],
+      "purpose": null,
+      "max_nf": null
+    },
+    {
+      "pins": [
+        {
+          "ref": "U9",
+          "pin": "23"
+        }
+      ],
+      "return_net": "GND",
+      "min_count": 1,
+      "min_nf": 1000,
+      "capacitors": [
+        "C31"
+      ],
+      "source": "extracted/U9_ES7210/guides/schematic_guide.md",
+      "requirement_ids": [
+        "U9/decoupling/7bea8ce4667dbe94"
+      ],
+      "purpose": null,
+      "max_nf": null
+    },
+    {
+      "pins": [
+        {
+          "ref": "MK1",
+          "pin": "4"
+        }
+      ],
+      "return_net": "GND",
+      "min_count": 1,
+      "min_nf": 100,
+      "capacitors": [
+        "C39"
+      ],
+      "source": "extracted/MK1-MK2_SPU0410LR5H-QB/guides/schematic_guide.md",
+      "requirement_ids": [
+        "MK1/decoupling/9024bda8737bfbca"
+      ],
+      "purpose": null,
+      "max_nf": null
+    },
+    {
+      "pins": [
+        {
+          "ref": "MK2",
+          "pin": "4"
+        }
+      ],
+      "return_net": "GND",
+      "min_count": 1,
+      "min_nf": 100,
+      "capacitors": [
+        "C40"
+      ],
+      "source": "extracted/MK1-MK2_SPU0410LR5H-QB/guides/schematic_guide.md",
+      "requirement_ids": [
+        "MK2/decoupling/9024bda8737bfbca"
+      ],
+      "purpose": null,
+      "max_nf": null
+    },
+    {
+      "pins": [
+        {
+          "ref": "U3",
+          "pin": "1"
+        }
+      ],
+      "return_net": "GND",
+      "min_count": 1,
+      "min_nf": 100,
+      "max_nf": 220,
+      "capacitors": [
+        "C8"
+      ],
+      "source": "extracted/U3_TPS63020DSJR/guides/schematic_guide.md"
+    }
+  ],
+  "reviewed_not_applicable": [
+    {
+      "ref": "U4",
+      "topic": "boot",
+      "reason": "Default eFuse configuration is assumed; no pin JTAG selection in this design.",
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/guides/schematic_guide.md",
+      "requirement_id": "U4/boot/8e01d4d4a85bd9de"
+    },
+    {
+      "ref": "U4",
+      "topic": "i2c",
+      "reason": "The controller is recorded as U4 endpoints in MAIN_I2C and in Pinmux; this rule type models I2C peripheral addresses.",
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/guides/schematic_guide.md",
+      "requirement_id": "U4/i2c/4e80f5b0c7a0655d"
+    }
+  ],
+  "gaps": [
+    {
+      "location": "EPD",
+      "description": "Exact DEPG0420RYF668F38 V2.0 approval specification absent. Verify FPC order, voltage/drive components, BUSY polarity, timing and refresh current.",
+      "source": "Architecture/需求.md"
+    },
+    {
+      "location": "J3",
+      "description": "THD family supplied independently; exact 24-way footprint/contact side and display cable pin orientation require verification.",
+      "source": "https://atta.szlcsc.com/upload/public/pdf/source/20200106/C481216_487420DD4D882055C3B5679410F8A8FC.pdf"
+    },
+    {
+      "location": "NFC",
+      "description": "PN532 is the BOM candidate. Complete host-mode straps, reset/IRQ, supplies and level limits, 27.12 MHz oscillator and 13.56 MHz loop/matching; confirm availability or replace.",
+      "source": "https://www.nxp.com/docs/en/nxp/data-sheets/PN532_C1.pdf"
+    },
+    {
+      "location": "USB_VBUS",
+      "description": "USB source detection, input current limit/inrush and operation on a data-only port are pending. 300 mA charge is a nominal design assumption gated by source capability.",
+      "source": "test/arch_plan.md"
+    },
+    {
+      "location": "VBAT / VSYS",
+      "description": "Confirm protected pack, max charge tolerance, NTC, discharge limit and connector polarity. Verify switchover and charge termination under load.",
+      "source": "test/arch_plan.md"
+    },
+    {
+      "location": "U2 TEMP",
+      "description": "Temperature monitoring bypass is the reference topology for the draft. Freeze requires valid pack thermal management / NTC decision.",
+      "source": "extracted/U2_TP4056-42-ESOP8/guides/schematic_guide.md"
+    },
+    {
+      "location": "3V3 concurrent load",
+      "description": "Power entries are allocations, not measured maxima; add display + NFC loads, verify Wi-Fi+audio and USB run/charge and evaluate lowest battery voltage.",
+      "source": "test/arch_plan.md"
+    },
+    {
+      "location": "Audio",
+      "description": "Verify 3.3 V codec I/O thresholds, amplifier enable margins, gain/clipping and speaker SKU. Confirm ES7210 unused CH3/CH4 termination and dual-channel I2S programming; verify low noise supply and microphone response.",
+      "source": "extracted/U9_ES7210/guides/schematic_guide.md"
+    },
+    {
+      "location": "USB / UART service",
+      "description": "Verify default USB Serial/JTAG/boot behavior. UART debug endpoints are only reserved until test-pad plan is confirmed.",
+      "source": "extracted/U4_ESP32-S3-WROOM-1-N16R8/guides/schematic_guide.md"
+    },
+    {
+      "location": "BOM",
+      "description": "Select exact passives (especially 100 nF C0G), connectors, speaker, protected pack and SMT supply channels before release.",
+      "source": "test/arch_plan.md"
+    }
+  ]
+}

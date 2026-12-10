@@ -1,0 +1,380 @@
+{
+  "schema_version": "1.0",
+  "constraints": [
+    {
+      "kind": "note",
+      "refs": [
+        "U9",
+        "R903"
+      ],
+      "nets": [
+        "U9_AGND",
+        "GND_SYS"
+      ],
+      "pins": [
+        {
+          "ref": "U9",
+          "pin": "8"
+        },
+        {
+          "ref": "U9",
+          "pin": "21"
+        },
+        {
+          "ref": "U9",
+          "pin": "33"
+        }
+      ],
+      "details": "U9 的 GNDD、GNDA、PGND 接本地安静地铜，R903 为单点连到系统地的 0 Ω 跳线。布线与层叠评审时确认数字回流不会跨越地分割。",
+      "source": "extracted/U9_ES7210/guides/pcb_guide.md#7-pcb-layout-rules--soldering--msl"
+    },
+    {
+      "kind": "decoupling",
+      "refs": [
+        "U9",
+        "C901"
+      ],
+      "nets": [
+        "U9_VDDP_3V3",
+        "U9_AGND"
+      ],
+      "pins": [
+        {
+          "ref": "U9",
+          "pin": "6"
+        }
+      ],
+      "max_distance_mm": 2,
+      "details": "电容焊盘到 U9 目标焊盘的布线长度上限为草案布局目标，地端回路尽量短。",
+      "source": "arch_plan.md#pcb-约束"
+    },
+    {
+      "kind": "decoupling",
+      "refs": [
+        "U9",
+        "C902"
+      ],
+      "nets": [
+        "U9_VDDD_3V3",
+        "U9_AGND"
+      ],
+      "pins": [
+        {
+          "ref": "U9",
+          "pin": "7"
+        }
+      ],
+      "max_distance_mm": 2,
+      "details": "电容焊盘到 U9 目标焊盘的布线长度上限为草案布局目标，地端回路尽量短。",
+      "source": "arch_plan.md#pcb-约束"
+    },
+    {
+      "kind": "decoupling",
+      "refs": [
+        "U9",
+        "C903"
+      ],
+      "nets": [
+        "U9_VDDA_3V3",
+        "U9_AGND"
+      ],
+      "pins": [
+        {
+          "ref": "U9",
+          "pin": "22"
+        }
+      ],
+      "max_distance_mm": 2,
+      "details": "电容焊盘到 U9 目标焊盘的布线长度上限为草案布局目标，地端回路尽量短。",
+      "source": "arch_plan.md#pcb-约束"
+    },
+    {
+      "kind": "decoupling",
+      "refs": [
+        "U9",
+        "C904"
+      ],
+      "nets": [
+        "U9_VDDM_3V3",
+        "U9_AGND"
+      ],
+      "pins": [
+        {
+          "ref": "U9",
+          "pin": "23"
+        }
+      ],
+      "max_distance_mm": 2,
+      "details": "电容焊盘到 U9 目标焊盘的布线长度上限为草案布局目标，地端回路尽量短。",
+      "source": "arch_plan.md#pcb-约束"
+    },
+    {
+      "kind": "note",
+      "refs": [
+        "U9",
+        "C905"
+      ],
+      "nets": [
+        "U9_REFP12",
+        "U9_AGND"
+      ],
+      "pins": [
+        {
+          "ref": "U9",
+          "pin": "17"
+        }
+      ],
+      "details": "1 µF 滤波电容靠近对应 U9 焊盘，焊盘间布线长度目标 ≤ 2 mm，地端短回路。",
+      "source": "arch_plan.md#pcb-约束"
+    },
+    {
+      "kind": "note",
+      "refs": [
+        "U9",
+        "C906"
+      ],
+      "nets": [
+        "U9_REFQ12",
+        "U9_AGND"
+      ],
+      "pins": [
+        {
+          "ref": "U9",
+          "pin": "18"
+        }
+      ],
+      "details": "1 µF 滤波电容靠近对应 U9 焊盘，焊盘间布线长度目标 ≤ 2 mm，地端短回路。",
+      "source": "arch_plan.md#pcb-约束"
+    },
+    {
+      "kind": "note",
+      "refs": [
+        "U9",
+        "C907"
+      ],
+      "nets": [
+        "U9_MICBIAS12",
+        "U9_AGND"
+      ],
+      "pins": [
+        {
+          "ref": "U9",
+          "pin": "24"
+        }
+      ],
+      "details": "1 µF 滤波电容靠近对应 U9 焊盘，焊盘间布线长度目标 ≤ 2 mm，地端短回路。",
+      "source": "arch_plan.md#pcb-约束"
+    },
+    {
+      "kind": "note",
+      "refs": [
+        "U9",
+        "C908"
+      ],
+      "nets": [
+        "U9_REFQM",
+        "U9_AGND"
+      ],
+      "pins": [
+        {
+          "ref": "U9",
+          "pin": "25"
+        }
+      ],
+      "details": "1 µF 滤波电容靠近对应 U9 焊盘，焊盘间布线长度目标 ≤ 2 mm，地端短回路。",
+      "source": "arch_plan.md#pcb-约束"
+    },
+    {
+      "kind": "note",
+      "refs": [
+        "U9",
+        "C909"
+      ],
+      "nets": [
+        "U9_MICBIAS34",
+        "U9_AGND"
+      ],
+      "pins": [
+        {
+          "ref": "U9",
+          "pin": "26"
+        }
+      ],
+      "details": "1 µF 滤波电容靠近对应 U9 焊盘，焊盘间布线长度目标 ≤ 2 mm，地端短回路。",
+      "source": "arch_plan.md#pcb-约束"
+    },
+    {
+      "kind": "note",
+      "refs": [
+        "U9",
+        "C910"
+      ],
+      "nets": [
+        "U9_REFP34",
+        "U9_AGND"
+      ],
+      "pins": [
+        {
+          "ref": "U9",
+          "pin": "29"
+        }
+      ],
+      "details": "1 µF 滤波电容靠近对应 U9 焊盘，焊盘间布线长度目标 ≤ 2 mm，地端短回路。",
+      "source": "arch_plan.md#pcb-约束"
+    },
+    {
+      "kind": "note",
+      "refs": [
+        "U9",
+        "C911"
+      ],
+      "nets": [
+        "U9_REFQ34",
+        "U9_AGND"
+      ],
+      "pins": [
+        {
+          "ref": "U9",
+          "pin": "30"
+        }
+      ],
+      "details": "1 µF 滤波电容靠近对应 U9 焊盘，焊盘间布线长度目标 ≤ 2 mm，地端短回路。",
+      "source": "arch_plan.md#pcb-约束"
+    },
+    {
+      "kind": "note",
+      "refs": [
+        "U9",
+        "C912",
+        "C913",
+        "C914",
+        "C915",
+        "C916",
+        "C917",
+        "C918",
+        "C919"
+      ],
+      "nets": [
+        "U9_MIC1N",
+        "U9_MIC1P",
+        "U9_MIC2P",
+        "U9_MIC2N",
+        "U9_MIC4N",
+        "U9_MIC4P",
+        "U9_MIC3P",
+        "U9_MIC3N",
+        "IN_MIC1N",
+        "IN_MIC1P",
+        "IN_MIC2P",
+        "IN_MIC2N",
+        "IN_MIC4N",
+        "IN_MIC4P",
+        "IN_MIC3P",
+        "IN_MIC3N"
+      ],
+      "pins": [
+        {
+          "ref": "U9",
+          "pin": "15"
+        },
+        {
+          "ref": "U9",
+          "pin": "16"
+        },
+        {
+          "ref": "U9",
+          "pin": "19"
+        },
+        {
+          "ref": "U9",
+          "pin": "20"
+        },
+        {
+          "ref": "U9",
+          "pin": "27"
+        },
+        {
+          "ref": "U9",
+          "pin": "28"
+        },
+        {
+          "ref": "U9",
+          "pin": "31"
+        },
+        {
+          "ref": "U9",
+          "pin": "32"
+        }
+      ],
+      "details": "每对差分模拟线紧靠布线并保持一致的走线环境，使用连续 AGND 参考，远离数字时钟。",
+      "source": "extracted/U9_ES7210/guides/pcb_guide.md#7-pcb-layout-rules--soldering--msl"
+    },
+    {
+      "kind": "note",
+      "refs": [
+        "U9"
+      ],
+      "nets": [
+        "U9_MCLK",
+        "U9_BCLK",
+        "U9_FSYNC",
+        "U9_TDM_DOUT",
+        "U9_I2C_SDA",
+        "U9_I2C_SCL"
+      ],
+      "pins": [
+        {
+          "ref": "U9",
+          "pin": "5"
+        },
+        {
+          "ref": "U9",
+          "pin": "9"
+        },
+        {
+          "ref": "U9",
+          "pin": "10"
+        },
+        {
+          "ref": "U9",
+          "pin": "11"
+        }
+      ],
+      "details": "数字线缩短、与模拟差分输入及 REF/MICBIAS 隔离，保持连续参考面。布线前按主控与实际层叠评估串联阻尼。",
+      "source": "extracted/U9_ES7210/guides/pcb_guide.md#7-pcb-layout-rules--soldering--msl"
+    },
+    {
+      "kind": "note",
+      "refs": [
+        "U9"
+      ],
+      "nets": [
+        "U9_AGND"
+      ],
+      "pins": [
+        {
+          "ref": "U9",
+          "pin": "1"
+        },
+        {
+          "ref": "U9",
+          "pin": "33"
+        }
+      ],
+      "details": "QFN-32 体积 4 × 4 mm，节距 0.4 mm，中心 EP 标称 2.8 × 2.8 mm 接 U9_AGND。确认 Pin 1、外围焊盘与 EP 间隙、阻焊桥、分窗钢网与过孔处理。",
+      "source": "extracted/U9_ES7210/guides/pcb_guide.md#6-jlcpcb-嘉立创-dfm-alerts-baseline-2026-q4"
+    }
+  ],
+  "gaps": [
+    {
+      "location": "U9 C365743 符号与封装",
+      "description": "在立创 EDA Pro 复核符号 3/4/33 脚、Pin 1 方向、中心焊盘和外围焊盘映射。",
+      "source": "extracted/U9_ES7210/guides/pcb_guide.md#7-pcb-layout-rules--soldering--msl"
+    },
+    {
+      "location": "U9 QFN 贴装工艺",
+      "description": "对实际焊盘、阻焊桥、EP 钢网、过孔填盖和回流/MSL 条件执行嘉立创 DFM 工艺复核。",
+      "source": "extracted/U9_ES7210/guides/pcb_guide.md#6-jlcpcb-嘉立创-dfm-alerts-baseline-2026-q4"
+    }
+  ]
+}

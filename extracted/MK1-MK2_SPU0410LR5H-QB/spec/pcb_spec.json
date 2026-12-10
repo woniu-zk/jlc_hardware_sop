@@ -1,0 +1,241 @@
+{
+  "schema_version": "3.0",
+  "part_number": "SPU0410LR5H-QB",
+  "package_or_connector_type": "LGA-6 Bottom-Port MEMS Microphone (Zero-Height SiSonic™, 3.76 × 3.00 × 1.10 mm)",
+  "is_polarized": true,
+  "pinout_view": "bottom_view",
+  "land_pattern_view": "top_view",
+  "pin1_location_and_order": "Package Bottom View (p.5 §4 right): Top row L→R = Pin 4 (VDD), Pin 5 (GND), Pin 1 (OUTPUT); Bottom row L→R = Pin 3 (GND), Pin 6 (GND ring around AP), Pin 2 (GND). PCB Top View Land Pattern (p.6 §5): Top row L→R = Pin 1 (OUTPUT), Pin 5 (GND), Pin 4 (VDD); Bottom row L→R = Pin 2 (GND), Pin 6 (GND ring around AP), Pin 3 (GND).",
+  "pin1_and_polarity_marking": "Circular Pin 1 dot marked on the top-left corner of the metal lid in Top View (p.5 §4 left, p.7 §7 Tape & Reel marking detail) adjacent to marking 'A \"JIN NUMBER\"'. Asymmetric pad layout (3 pads on Pin 1/5/4 end, 2 pads + AP ring on Pin 2/6/3 end) enforces unique rotational orientation.",
+  "pitch_mm": "0.966 (Pins 1–5–4 horizontal), 1.015 (Pin 2–6–3 horizontal), 2.103 / 0.634 (vertical to AP center)",
+  "body_size_mm": "3.76 × 3.00 (±0.10)",
+  "max_height_mm": "1.20 (1.10 ± 0.10)",
+  "mating_connector_recommendation": "",
+  "dimensions": [
+    {
+      "source_page": 5,
+      "source_location": "p.5 §4 Mechanical Specifications Table",
+      "feature": "Package Length (L)",
+      "min_val": "",
+      "nominal": "3.76",
+      "max_val": "",
+      "tolerance": "±0.10",
+      "unit": "mm",
+      "alt_unit_note": ""
+    },
+    {
+      "source_page": 5,
+      "source_location": "p.5 §4 Mechanical Specifications Table",
+      "feature": "Package Width (W)",
+      "min_val": "",
+      "nominal": "3.00",
+      "max_val": "",
+      "tolerance": "±0.10",
+      "unit": "mm",
+      "alt_unit_note": ""
+    },
+    {
+      "source_page": 5,
+      "source_location": "p.5 §4 Mechanical Specifications Table",
+      "feature": "Package Height (H)",
+      "min_val": "",
+      "nominal": "1.10",
+      "max_val": "",
+      "tolerance": "±0.10",
+      "unit": "mm",
+      "alt_unit_note": ""
+    },
+    {
+      "source_page": 5,
+      "source_location": "p.5 §4 Mechanical Specifications Table",
+      "feature": "Component Body Acoustic Port (AP) Aperture Diameter",
+      "min_val": "",
+      "nominal": "0.25",
+      "max_val": "",
+      "tolerance": "±0.08",
+      "unit": "mm",
+      "alt_unit_note": "Package body bottom aperture only — distinct from PCB through-hole cutout (p.6)"
+    }
+  ],
+  "pcb_cutouts_and_holes": [
+    {
+      "source_page": 5,
+      "source_location": "p.5 §4 Mechanical Specifications Table & Bottom View",
+      "text": "COMPONENT BODY APERTURE (NOT PCB HOLE): Package bottom acoustic port ('AP') is Ø0.25 ± 0.08 mm, located at X = centered (1.015 mm from Pin 2/3 centers), Y = 2.636 mm from the Pin 1/5/4 top body edge (2.103 mm below Pin 1/5/4 row, 0.634 mm above Pin 2/3 row)."
+    },
+    {
+      "source_page": 6,
+      "source_location": "p.6 §5 Example Land Pattern",
+      "text": "PCB ACOUSTIC PORT THROUGH-HOLE ('AP' SEE NOTE): A through-hole in the PCB MUST be drilled concentric with Pin 6 annular ground ring (pad OD Ø1.224 mm, pad ID Ø0.610 mm) so sound reaches the bottom-port MEMS aperture from the underside of the PCB. Page 6 does not fix a single numeric PCB drill diameter and refers to the Knowles SiSonic™ Design Guide; keep the PCB hole strictly within the Ø0.610 mm Pin 6 inner diameter (never intruding on the solder ring). Note JLCPCB min NPTH drill is 0.50 mm — verify whether an NPTH ≥ Ø0.50 mm leaves adequate solder-mask/ring margin inside Ø0.610 mm ID (only 0.055 mm radial clearance!) or consult Knowles Design Guide / plated acoustic port guidance."
+    }
+  ],
+  "land_pattern_and_pad_notes": [
+    {
+      "source_page": 6,
+      "source_location": "p.6 §5 Example Land Pattern (PCB Top View)",
+      "text": "Pad diameters (1:1 with p.5 package pads): Pin 1 (OUTPUT) & Pin 4 (VDD) = Ø0.723 mm (2×); Pin 5 (GND) = Ø0.612 mm (1×); Pin 2 (GND) & Pin 3 (GND) = Ø0.562 mm (2×); Pin 6 (GND acoustic ring) = annular ring OD Ø1.224 mm / ID Ø0.610 mm."
+    },
+    {
+      "source_page": 6,
+      "source_location": "p.6 §5 Example Land Pattern (PCB Top View); p.5 §4 Bottom View",
+      "text": "Pad center coordinates (PCB Top View, origin at Pin 6 / AP center): Pin 1 = (-0.966, +2.103) mm; Pin 5 = (0.000, +2.103) mm; Pin 4 = (+0.966, +2.103) mm; Pin 2 = (-1.015, -0.634) mm; Pin 6 = (0.000, 0.000) mm; Pin 3 = (+1.015, -0.634) mm. Verify exact pad-to-body offsets from p.5: 0.534 mm from left/right body edges to Pin 1/4 centers (span 1.932 mm); 0.485 mm from left/right body edges to Pin 2/3 centers (span 2.031 mm); 2.636 mm from top body edge to AP center."
+    },
+    {
+      "source_page": 5,
+      "source_location": "p.5 §4 Notes",
+      "text": "Default mechanical tolerance is ±0.15 mm unless otherwise specified; third-angle projection used in Section 4 drawings."
+    }
+  ],
+  "stencil_and_solder_mask_notes": [
+    {
+      "source_page": 6,
+      "source_location": "p.6 §6 Example Solder Stencil Pattern",
+      "text": "Signal/power pads (Pins 1–5): 1:1 circular stencil apertures matching land pattern diameters (Ø0.723 mm 2×, Ø0.612 mm 1×, Ø0.562 mm 2×)."
+    },
+    {
+      "source_page": 6,
+      "source_location": "p.6 §6 Example Solder Stencil Pattern",
+      "text": "Acoustic ring Pin 6 stencil aperture: OD Ø1.224 mm, ID Ø0.610 mm, segmented into 4 equal arc quadrants by 4× 0.150 mm diagonal web bridges (at 45°/135°/225°/315°) to control paste volume, prevent solder collapse/wicking into the acoustic port hole, and still reflow into a continuous 360° acoustic seal."
+    },
+    {
+      "source_page": 6,
+      "source_location": "p.6 §6 Notes",
+      "text": "Datasheet does not specify stencil foil thickness in µm; states 'Further optimizations based on application should be performed' and refers to the Knowles SiSonic™ Design Guide."
+    }
+  ],
+  "thermal_and_via_requirements": [
+    {
+      "source_page": 6,
+      "source_location": "p.6 §5 Example Land Pattern",
+      "text": "Do NOT place open vias inside the Pin 6 acoustic ring or bridging into the acoustic port hole, as air leaks destroy low-frequency response and solder wicking can block the port. Connect Pins 2, 3, 5, and 6 to the ground plane using clean short traces/tent-covered vias outside the acoustic seal ring."
+    }
+  ],
+  "high_speed_or_impedance_rules": [
+    {
+      "source_page": 4,
+      "source_location": "p.4 Interface Circuit",
+      "text": "Route the analog OUTPUT trace (Pin 1) away from noisy digital clocks/switching lines with a solid GND reference beneath; place the 0.1 µF non-Class-2 decoupling capacitor close to VDD (Pin 4)."
+    }
+  ],
+  "keepout_and_mechanical_clearance": [
+    {
+      "source_page": 5,
+      "source_location": "p.5 §4 Mechanical Specifications (Top View & Notes); p.7 §7 Notes",
+      "text": "SMT PICK-AND-PLACE AREA: Vacuum pickup nozzle MUST only contact the hatched Pick Area on the top metal lid (3.324 mm × 2.534 mm; 0.250 mm inset from outer edge, corner radius R0.279 mm / R0.254 mm; lid flange 0.320 mm). Note: 'Pick Area only extends to 0.25 mm of any edge or hole unless otherwise specified.'"
+    },
+    {
+      "source_page": 9,
+      "source_location": "p.9 §9(C) Additional Notes",
+      "text": "ACOUSTIC PORT KEEPOUT: Never pull a vacuum over the microphone port hole, never insert any object into the port hole, and never apply > 30 psi air pressure into the port hole."
+    },
+    {
+      "source_page": 6,
+      "source_location": "p.6 §5 Example Land Pattern",
+      "text": "Keep PCB bottom-side acoustic port hole completely unobstructed (no silkscreen, no solder mask plug, no components, and no enclosure obstruction blocking the acoustic path on the PCB bottom face)."
+    }
+  ],
+  "lceda_footprint_verify_points": [
+    {
+      "source_page": 6,
+      "source_location": "p.6 §5-6 Example Land & Stencil Pattern",
+      "text": "Verify EasyEDA Pro footprint for C2918083 is oriented in PCB TOP VIEW with Pin 1 at Top-Left (Top row L→R = 1, 5, 4; Bottom row L→R = 2, 6, 3) — NOT mirrored from Page 5 Bottom View!"
+    },
+    {
+      "source_page": 6,
+      "source_location": "p.6 §5 Example Land Pattern",
+      "text": "Verify Pin 6 is a full annular ring pad (OD Ø1.224 mm, ID Ø0.610 mm) with an unobstructed through-hole acoustic port inside the Ø0.610 mm inner diameter and NO solder paste covering the hole (4-quadrant segmented paste mask with 0.150 mm gaps per p.6 §6)."
+    },
+    {
+      "source_page": 5,
+      "source_location": "p.5 §4 Mechanical Specifications",
+      "text": "Verify pad diameters (Ø0.723 / Ø0.612 / Ø0.562 / Ø1.224-ID0.610 mm), exact pitches (0.966, 1.015, 2.103, 0.634 mm), courtyard/body outline (3.76 × 3.00 mm), and Pin 1 silkscreen dot at Top-Left."
+    }
+  ],
+  "dfm_facts": {
+    "source_page": 9,
+    "source_location": "p.9 §9 Additional Notes; p.6 §5-6",
+    "min_via_drill_mm": null,
+    "has_via_in_pad": false,
+    "min_npth_drill_mm": null,
+    "recommended_stencil_um": null,
+    "no_wash_or_ultrasonic_ban": true,
+    "msl_level": "MSL 1",
+    "board_edge_overhang": false,
+    "antenna_keepout_required": false
+  },
+  "jlc_dfm_alerts": [],
+  "pcb_layout_rules": [
+    {
+      "source_page": 9,
+      "source_location": "p.9 §9(C) Additional Notes",
+      "severity": "MUST",
+      "topic": "No-Wash & Ultrasonic Cleaning Prohibition",
+      "rule": "Do NOT board wash, clean, brush (with or without solvents), or expose to ultrasonic processing/welding/cleaning after reflow. Specify no-clean solder paste and mark 'NO WASH / NO ULTRASONIC' on JLCPCB/PCBA assembly notes."
+    },
+    {
+      "source_page": 6,
+      "source_location": "p.6 §5 Example Land Pattern; p.5 §4",
+      "severity": "MUST",
+      "topic": "Bottom-Port PCB Acoustic Through-Hole",
+      "rule": "Include an unobstructed PCB through-hole concentric with Pin 6 annular ring (ID Ø0.610 mm) aligned with the package bottom acoustic port (Ø0.25 ± 0.08 mm), and verify hole diameter against JLCPCB NPTH capability and Knowles SiSonic™ Design Guide."
+    },
+    {
+      "source_page": 6,
+      "source_location": "p.6 §6 Example Solder Stencil Pattern",
+      "severity": "MUST",
+      "topic": "Segmented Pin 6 Paste Mask",
+      "rule": "Segment the Pin 6 annular solder paste aperture into 4 quadrants separated by 0.150 mm webs to prevent solder paste from wicking into the acoustic port hole while maintaining a continuous 360° reflowed acoustic seal."
+    },
+    {
+      "source_page": 4,
+      "source_location": "p.4 Interface Circuit Note",
+      "severity": "MUST",
+      "topic": "Avoid Class 2 MLCCs Near Microphone",
+      "rule": "Keep Class 2 dielectric ceramic capacitors (X5R/X7R/Y5V) away from the MEMS microphone to prevent mechanical/piezoelectric coupling into the acoustic sensor; use Class 1 (C0G/NP0) near the mic."
+    },
+    {
+      "source_page": 7,
+      "source_location": "p.7 §7 Notes; p.5 §4; p.9 §9(C)",
+      "severity": "MUST",
+      "topic": "SMT Pick-and-Place & Handling",
+      "rule": "Restrict SMT vacuum pickup strictly to the top-lid Pick Area (p.5); never pull vacuum over the port hole, insert objects into the port, or apply > 30 psi air pressure."
+    }
+  ],
+  "soldering_and_msl_notes": [
+    {
+      "source_page": 9,
+      "source_location": "p.9 §9(A)-(B) Additional Notes",
+      "text": "MSL Class 1 (unlimited floor life at ≤ 30 °C / 85% R.H.; unopened ESD bag shelf life 12 months at ≤ 30 °C, 70% R.H. per p.7). Maximum of 3 reflow cycles is recommended (reliability tested to 5 cycles at +260 °C per p.10)."
+    },
+    {
+      "source_page": 8,
+      "source_location": "p.8 §8 Recommended Reflow Profile",
+      "text": "Pb-Free reflow profile (IPC/JEDEC J-STD-020 Rev C, measured on package top surface): Ramp-up ≤ 3 °C/s; Preheat 150–200 °C for 60–180 s; Time above liquidus 217 °C for 60–150 s; Peak temperature TP = 260 °C (within 5 °C of peak for 20–40 s); Ramp-down ≤ 6 °C/s; Time 25 °C to Peak ≤ 8 min."
+    },
+    {
+      "source_page": 9,
+      "source_location": "p.9 §9(C) Additional Notes",
+      "text": "Strictly NO board washing, solvent brushing, or ultrasonic cleaning/welding after reflow; repacking vacuum rate must not exceed 0.5 atm/sec."
+    }
+  ],
+  "missing_source_data": [
+    {
+      "field": "pcb_acoustic_port_drill_diameter",
+      "reason": "Section 5 Example Land Pattern (p.6) labels the PCB acoustic port through-hole as '\"AP\" SEE NOTE' inside the Ø0.610 mm Pin 6 inner ring and defers exact PCB hole sizing to the external Knowles SiSonic™ Design Guide application note (package body AP is Ø0.25 ± 0.08 mm on p.5).",
+      "checked_pages": [
+        5,
+        6
+      ]
+    },
+    {
+      "field": "stencil_thickness_um",
+      "reason": "Section 6 Example Solder Stencil Pattern (p.6) specifies aperture geometry and 0.150 mm webs on Pin 6, but does not state a recommended stencil foil thickness in µm.",
+      "checked_pages": [
+        6,
+        8,
+        9
+      ]
+    }
+  ],
+  "source_conflicts": []
+}

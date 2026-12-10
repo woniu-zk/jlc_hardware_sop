@@ -1,0 +1,60 @@
+{
+  "schema_version": "3.0",
+  "part_number": "1N5819WS",
+  "manufacturer": "HKT(合科泰) / SHENZHEN HOTTECH ELECTRONICS CO.,LTD",
+  "designator_hint": "D3, D4, D5",
+  "lcsc_id": "C191023",
+  "selected_variant": "1N5819WS",
+  "available_variants_in_source": [
+    "1N5817WS",
+    "1N5818WS",
+    "1N5819WS"
+  ],
+  "device_class": "discrete",
+  "class_override_reason": "",
+  "package_or_connector": "SOD-323",
+  "marking_code": "",
+  "summary": "40 V, 1.0 A surface-mount Schottky barrier diode in SOD-323 package (locked to variant 1N5819WS), VF <= 0.60 V at 1.0 A DC (0.90 V at 3.0 A DC), IFSM = 25 A, CJ = 110 pF typ, PD = 250 mW derating curve.",
+  "pin_count": 2,
+  "has_exposed_pad": false,
+  "omitted_pins": [],
+  "pins": [
+    {
+      "source_page": 1,
+      "source_location": "p.1 SOD-323 Polarity Diagram & p.3 Outline",
+      "pin_number": "K",
+      "pin_name": "CATHODE",
+      "io_type": "Passive",
+      "max_voltage_or_5v_tolerant": "40V (VRRM / VDC)",
+      "unconnected_action": "",
+      "function": "Schottky diode cathode terminal (marked '-' and cathode band on package body)",
+      "schematic_note": "Datasheet labels terminals '-' (Cathode, band end) and '+' (Anode) without numeric 1/2 labels; verify EasyEDA Pro SOD-323 symbol/footprint Cathode mapping (JEDEC/IPC-7351 typically assigns Pin 1 = Cathode)."
+    },
+    {
+      "source_page": 1,
+      "source_location": "p.1 SOD-323 Polarity Diagram & p.3 Outline",
+      "pin_number": "A",
+      "pin_name": "ANODE",
+      "io_type": "Passive",
+      "max_voltage_or_5v_tolerant": "40V (VRRM / VDC)",
+      "unconnected_action": "",
+      "function": "Schottky diode anode terminal (marked '+' on unmarked end opposite cathode band)",
+      "schematic_note": "Datasheet labels terminals '-' (Cathode) and '+' (Anode) without numeric 1/2 labels; verify EasyEDA Pro SOD-323 symbol/footprint Anode mapping (JEDEC/IPC-7351 typically assigns Pin 2 = Anode)."
+    }
+  ],
+  "missing_source_data": [
+    {
+      "field": "marking_code",
+      "reason": "Datasheet specifies the cathode band polarity marking on p.1 and p.3 but does not list an alphanumeric top-marking code for 1N5819WS.",
+      "checked_pages": [1, 3, 4]
+    }
+  ],
+  "source_conflicts": [],
+  "notes": [
+    {
+      "source_page": 1,
+      "source_location": "p.1 MAXIMUM RATINGS AND ELECTRICAL CHARACTERISTICS",
+      "text": "Multi-variant datasheet covering 1N5817WS, 1N5818WS, and 1N5819WS; all specifications are locked to variant 1N5819WS (VRRM=40 V, VRMS=28 V, VDC=40 V, VF=0.60 V max @ 1.0 A)."
+    }
+  ]
+}

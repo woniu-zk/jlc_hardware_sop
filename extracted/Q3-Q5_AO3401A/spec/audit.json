@@ -1,0 +1,167 @@
+{
+  "schema_version": "3.0",
+  "part_number": "AO3401A",
+  "source_filename": "Q3-Q5_AO3401A_C5122001.pdf",
+  "source_sha256": "0f0846a679bfefc2e73eb1b8914e3d93f3398a9f55df92548fbf501f2d2e786c",
+  "expected_device_class": "discrete",
+  "jlc_capability_version": "2026-Q4",
+  "audit_trail": {
+    "total_pages": 6,
+    "repaired": false,
+    "was_encrypted": false,
+    "rendered_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "visually_inspected_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "vector_cad_pages": [],
+    "pua_stats": {
+      "total_pua_chars": 0,
+      "total_symbol_ascii_remapped": 0,
+      "unmapped_pages": [],
+      "untrusted_font_pages": []
+    },
+    "cropped_figures": [
+      {
+        "figure_id": "fig_01",
+        "file_name": "figures/fig_01_p01.png",
+        "source_page": 1,
+        "figure_type": "pinout_diagram",
+        "title": "SOT-23 Pin Configuration and P-MOSFET Circuit Diagram",
+        "mode": "crop",
+        "bbox": [
+          85.0,
+          325.0,
+          835.0,
+          540.0
+        ],
+        "rotate": 0,
+        "dpi": 200,
+        "effective_dpi": 200.0,
+        "dpi_clamped": false,
+        "sha256": "5ddee9439fc1cd75d05fc6ddc1fb123f7518367011aaf3eb4632db6a65da468c",
+        "width_px": 2563,
+        "height_px": 1195
+      },
+      {
+        "figure_id": "fig_03",
+        "file_name": "figures/fig_03_p05.png",
+        "source_page": 5,
+        "figure_type": "other",
+        "title": "Safe Operation Area and Normalized Transient Thermal Impedance",
+        "mode": "crop",
+        "bbox": [
+          60.0,
+          215.0,
+          915.0,
+          735.0
+        ],
+        "rotate": 0,
+        "dpi": 200,
+        "effective_dpi": 200.0,
+        "dpi_clamped": false,
+        "sha256": "3eab221afd66952e3f3723fbdbadfd64044eb9f086941a1265953dfb44acf84d",
+        "width_px": 2939,
+        "height_px": 2592
+      },
+      {
+        "figure_id": "fig_02",
+        "file_name": "figures/fig_02_p06.png",
+        "source_page": 6,
+        "figure_type": "mechanical_outline",
+        "title": "SOT-23 Package Outline Dimensions",
+        "mode": "crop",
+        "bbox": [
+          60.0,
+          182.0,
+          830.0,
+          820.0
+        ],
+        "rotate": 0,
+        "dpi": 200,
+        "effective_dpi": 200.0,
+        "dpi_clamped": false,
+        "sha256": "a9562b6a41649f66f28c333ae8f27cbb951c443ee3023a0b6d0844c18882a5d4",
+        "width_px": 2630,
+        "height_px": 3197
+      }
+    ]
+  },
+  "critical_warnings": [
+    {
+      "code": "W09_VALUE_GROUNDING_UNVERIFIED",
+      "severity": "WARNING",
+      "message": "Page 1 is scanned/unmapped/Type3-font; could not text-verify numeric values: schematic.absolute_maximum_ratings[0].max_val='-30', schematic.absolute_maximum_ratings[1].min_val='-12', schematic.absolute_maximum_ratings[1].max_val='+12', schematic.absolute_maximum_ratings[2].max_val='-4.2', schematic.absolute_maximum_ratings[3].max_val='-30' (+4 more)",
+      "fix_hint": ""
+    },
+    {
+      "code": "W09_VALUE_GROUNDING_UNVERIFIED",
+      "severity": "WARNING",
+      "message": "Page 2 is scanned/unmapped/Type3-font; could not text-verify numeric values: schematic.key_electrical_characteristics[0].min_val='-30', schematic.key_electrical_characteristics[1].max_val='-1', schematic.key_electrical_characteristics[2].max_val='±100', schematic.key_electrical_characteristics[3].min_val='-0.7', schematic.key_electrical_characteristics[3].typ_val='-1' (+19 more)",
+      "fix_hint": ""
+    },
+    {
+      "code": "W09_VALUE_GROUNDING_UNVERIFIED",
+      "severity": "WARNING",
+      "message": "Page 6 is scanned/unmapped/Type3-font; could not text-verify numeric values: pcb.dimensions[0].min_val='0.900', pcb.dimensions[0].max_val='1.150', pcb.dimensions[1].min_val='0.000', pcb.dimensions[1].max_val='0.100', pcb.dimensions[2].min_val='0.900' (+19 more)",
+      "fix_hint": ""
+    },
+    {
+      "code": "W02_MISSING_LAND_PATTERN",
+      "severity": "WARNING",
+      "message": "源手册未附推荐 PCB 焊盘图，在立创EDA Pro 放置系统库后请按 IPC-7351 与实物尺寸复核",
+      "fix_hint": ""
+    },
+    {
+      "code": "W03_SOURCE_CONFLICTS",
+      "severity": "WARNING",
+      "message": "[datasheet_internal] Thermal Resistance Junction-to-Ambient (RθJA): p.1 Thermal Characteristic table: RθJA = 104 °C/W vs p.5 Figure 14 legend: RθJA = 100 °C/W -> Use the more conservative tabular value RθJA = 104 °C/W from p.1, which is algebraically consistent with PD = 1.2 W at TA = 25 °C and TJ(max) = 150 °C ((150 - 25) / 1.2 = 104.2 °C/W).",
+      "fix_hint": ""
+    },
+    {
+      "code": "W08_VIEW_ORIENTATION_MISSING",
+      "severity": "WARNING",
+      "message": "pinout_view='top_view' / land_pattern_view='unspecified' unspecified; verify Top/Bottom view to prevent footprint mirroring",
+      "fix_hint": ""
+    }
+  ],
+  "source_conflicts": [
+    {
+      "conflict_type": "datasheet_internal",
+      "topic": "Thermal Resistance Junction-to-Ambient (RθJA)",
+      "location_a": "p.1 Thermal Characteristic table: RθJA = 104 °C/W",
+      "location_b": "p.5 Figure 14 legend: RθJA = 100 °C/W",
+      "resolution": "Use the more conservative tabular value RθJA = 104 °C/W from p.1, which is algebraically consistent with PD = 1.2 W at TA = 25 °C and TJ(max) = 150 °C ((150 - 25) / 1.2 = 104.2 °C/W)."
+    }
+  ],
+  "jlc_dfm_alerts": [],
+  "validation_history": [],
+  "last_errors": [],
+  "sync_history": [
+    {
+      "timestamp": "2026-12-08T07:22:45.065121+00:00",
+      "reason": "manual_sync",
+      "source_filename": "Q3-Q5_AO3401A_C5122001.pdf",
+      "source_sha256": "0f0846a679bfefc2e73eb1b8914e3d93f3398a9f55df92548fbf501f2d2e786c",
+      "warning_count": 6
+    },
+    {
+      "timestamp": "2026-12-08T08:14:42.844651+00:00",
+      "reason": "manual_sync",
+      "source_filename": "Q3-Q5_AO3401A_C5122001.pdf",
+      "source_sha256": "0f0846a679bfefc2e73eb1b8914e3d93f3398a9f55df92548fbf501f2d2e786c",
+      "warning_count": 6
+    }
+  ]
+}

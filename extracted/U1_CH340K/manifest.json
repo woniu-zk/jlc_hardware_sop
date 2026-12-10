@@ -1,0 +1,39 @@
+{
+  "schema_version": "3.0",
+  "status": "verified",
+  "part_number": "CH340K",
+  "manufacturer": "WCH (南京沁恒微电子 / Nanjing Qinheng Microelectronics)",
+  "designator_hint": "U1",
+  "designators": [
+    "U1"
+  ],
+  "lcsc_id": "C968586",
+  "selected_variant": "CH340K",
+  "device_class": "ic",
+  "package_or_connector": "ESSOP-10",
+  "marking_code": "",
+  "pin_count": 11,
+  "has_exposed_pad": true,
+  "omitted_pins": [],
+  "source_filename": "U1_CH340K_C968586.pdf",
+  "source_sha256": "6a6922d3c4de2d4fc9b7fb2c938985d2bbd73cd381813f10e940b492baebb7c0",
+  "jlc_capability_version": "2026-Q4",
+  "counts": {
+    "warnings": 4,
+    "conflicts": 1,
+    "jlc_dfm_alerts": 0,
+    "figures": 4
+  },
+  "has_critical_dfm": false,
+  "spec_hashes": {
+    "spec/pins.json": "27e602808669273f7f3120a015944311f1ecbfd2c380eedb59d54f251823a6fc",
+    "spec/schematic_spec.json": "bca43b7765c3dc324e7d1131234a21d3e019aebbdd1604ebef9ba6ebdea31e99",
+    "spec/pcb_spec.json": "dab451d2871bc450d9e2c430f336f5766ae09eb09d62c584b6f8bc67f674d98d",
+    "spec/figures.json": "dd40776d0c6f5406fc6e5a6f98fab44f04274a6b8ca5ea6ebdeaae9f67e58085"
+  },
+  "guide_hashes": {
+    "guides/pins.csv": "7825850025caf7f3cf510e04f2c965af5e9b3e547dda205509916d9fcd21657b",
+    "guides/schematic_guide.md": "e1c0b7d6d37b74e59c24da23cb63b00ffe39e72e32575890252c0655adc1cdab",
+    "guides/pcb_guide.md": "857e1672ff09ef77e5af65d123a8d3838bc52e33a956f53b0e594ed2058dc04e"
+  }
+}

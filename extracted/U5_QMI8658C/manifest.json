@@ -1,0 +1,39 @@
+{
+  "schema_version": "3.0",
+  "status": "verified",
+  "part_number": "QMI8658C",
+  "manufacturer": "QST Corporation",
+  "designator_hint": "U5",
+  "designators": [
+    "U5"
+  ],
+  "lcsc_id": "C2842151",
+  "selected_variant": "QMI8658C",
+  "device_class": "ic",
+  "package_or_connector": "LGA-14 (2.5 x 3.0 x 0.86 mm, 0.5 mm pitch)",
+  "marking_code": "Row 1: 8658 (Device code); Row 2: YWLL (Year/Biweekly/Lot); Row 3: ● CR (Pin 1 dot, Assembly location, Revision)",
+  "pin_count": 14,
+  "has_exposed_pad": false,
+  "omitted_pins": [],
+  "source_filename": "U5_QMI8658C_C2842151.pdf",
+  "source_sha256": "9887d8827b1769dff31ad5d5c0c4672458d593af5309aa0ed183d38440f7defd",
+  "jlc_capability_version": "2026-Q4",
+  "counts": {
+    "warnings": 20,
+    "conflicts": 3,
+    "jlc_dfm_alerts": 1,
+    "figures": 7
+  },
+  "has_critical_dfm": true,
+  "spec_hashes": {
+    "spec/pins.json": "b0309fed5bf790d298a209ab63981deda789de7373b7e981312349b9d84bdc6f",
+    "spec/schematic_spec.json": "8e291975d0dafba5f82f2abc50e34f17775940411d496fc47ca9bfecea132548",
+    "spec/pcb_spec.json": "7ac65393776d6653067cf72e32a6c157073cecd1a336d5ab6de1b3e7f90818ee",
+    "spec/figures.json": "344f13e63c5e4e8bfa2bfbf8e70a195eaa45e86d87d2a66fa46ca867059228e4"
+  },
+  "guide_hashes": {
+    "guides/pins.csv": "161a0991bfdc66890e6e82ab6588a51fd6a0a7be3647e077b66c38986723dc46",
+    "guides/schematic_guide.md": "5337c35579ef39e494951da4c90b15f0e7d92113f1791b179f7621346fc63943",
+    "guides/pcb_guide.md": "4d0a3535aa000b379db43d588548baa5bd3bd632099e1931beff2c080b366e41"
+  }
+}

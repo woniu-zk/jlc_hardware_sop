@@ -1,0 +1,39 @@
+{
+  "schema_version": "3.0",
+  "status": "verified",
+  "part_number": "TPS63020DSJR",
+  "manufacturer": "Texas Instruments",
+  "designator_hint": "U3",
+  "designators": [
+    "U3"
+  ],
+  "lcsc_id": "C15483",
+  "selected_variant": "TPS63020DSJR",
+  "device_class": "ic",
+  "package_or_connector": "VSON-14 (DSJ, 3.0 x 4.0 mm, 0.50 mm pitch, 14-Pin QFN PowerPAD)",
+  "marking_code": "PS63020",
+  "pin_count": 15,
+  "has_exposed_pad": true,
+  "omitted_pins": [],
+  "source_filename": "U3_TPS63020DSJR_C15483.pdf",
+  "source_sha256": "dc0810f5fedbc7ab996cc00be2d09e7cb8ac9bd23bc57043f60d30c6d2abc2bf",
+  "jlc_capability_version": "2026-Q4",
+  "counts": {
+    "warnings": 2,
+    "conflicts": 1,
+    "jlc_dfm_alerts": 1,
+    "figures": 7
+  },
+  "has_critical_dfm": true,
+  "spec_hashes": {
+    "spec/pins.json": "ad72bed4862cd00e4811cebac08e15d797ae965b9f87bf952212be603f43b538",
+    "spec/schematic_spec.json": "69a0ffb415ffcf773b6465fc199ffd39b57882b695eb053c2342872247aae3e5",
+    "spec/pcb_spec.json": "bc204d7decbbfb07080fa6ffdebd4b03798061fbb1dee12cf8780be8fd507161",
+    "spec/figures.json": "92d15d8f3ff87516badae8c7df9bb42fce2ab64393e552b33241893feee20e2b"
+  },
+  "guide_hashes": {
+    "guides/pins.csv": "60332caa720b39e0748bb5e1ece119b825f03d1b8065ffc431c78fb190d13c15",
+    "guides/schematic_guide.md": "063e1842d33466b3b876410cec68b875670512eaf679ca8973727dbb45213ab6",
+    "guides/pcb_guide.md": "b30e132cbb261b0233d7774db43e57d286fb1d3806789d31d3c3fb04ce7d69c3"
+  }
+}

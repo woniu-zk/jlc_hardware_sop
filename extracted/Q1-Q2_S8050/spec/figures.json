@@ -1,0 +1,61 @@
+{
+  "schema_version": "3.0",
+  "figures": [
+    {
+      "figure_id": "fig_01",
+      "file_name": "figures/fig_01_p01.png",
+      "source_page": 1,
+      "figure_type": "pinout_diagram",
+      "title": "SOT-23 Pinout Diagram",
+      "summary": "3D top-perspective pinout diagram for JSCJ S8050 in SOT-23 package showing exact pin numbering and terminal assignment.",
+      "key_observations": [
+        "Pin 1 = BASE (bottom-left lead on two-lead edge in top view)",
+        "Pin 2 = EMITTER (bottom-right lead on two-lead edge in top view)",
+        "Pin 3 = COLLECTOR (single top-center lead in top view)",
+        "Package top marking specified on p.1 as 'J3Y'"
+      ]
+    },
+    {
+      "figure_id": "fig_02",
+      "file_name": "figures/fig_02_p03.png",
+      "source_page": 3,
+      "figure_type": "mechanical_outline",
+      "title": "SOT-23 Package Outline Dimensions",
+      "summary": "Orthographic mechanical drawings (top, side, and front views) and complete millimeter/inch dimension table for JSCJ SOT-23 package.",
+      "key_observations": [
+        "Body length D = 2.800-3.000 mm, body width E = 1.200-1.400 mm, overall lead span E1 = 2.250-2.550 mm",
+        "Overall height A = 0.900-1.150 mm (standoff A1 = 0.000-0.100 mm, body thickness A2 = 0.900-1.050 mm)",
+        "Lead pitch e = 0.950 mm TYP, outer lead span e1 = 1.800-2.000 mm, lead width b = 0.300-0.500 mm",
+        "Lead foot contact length L1 = 0.300-0.500 mm, foot angle theta = 0° to 8°, gauge plane = 0.25 mm"
+      ]
+    },
+    {
+      "figure_id": "fig_03",
+      "file_name": "figures/fig_03_p03.png",
+      "source_page": 3,
+      "figure_type": "land_pattern",
+      "title": "SOT-23 Suggested Pad Layout",
+      "summary": "Manufacturer-recommended top-view SMD copper land pattern for SOT-23 with millimeter dimensions and general tolerance notes.",
+      "key_observations": [
+        "Individual pad dimensions: 0.6 mm width x 0.8 mm length",
+        "Bottom two-pad horizontal center-to-center pitch (Pin 1 to Pin 2): 1.9 mm",
+        "Top-to-bottom pad row vertical center-to-center pitch (Pin 3 to Pin 1/2 row): 2.02 mm",
+        "Notes: Controlling dimension in millimeters; general tolerance ±0.05 mm; for reference purposes only"
+      ]
+    },
+    {
+      "figure_id": "fig_04",
+      "file_name": "figures/fig_04_p02.png",
+      "source_page": 2,
+      "figure_type": "other",
+      "title": "Typical Characteristics Curves",
+      "summary": "Eight characteristic graphs for S8050 at Ta = 25 °C and 100 °C: Static IC-VCE, hFE-IC, VCEsat-IC, VBEsat-IC, IC-VBE, Cob/Cib-VCB/VEB, fT-IC, and PC-Ta thermal derating.",
+      "key_observations": [
+        "hFE-IC (VCE = 1 V): flat gain up to ~100 mA (~200 at 25 °C, ~300 at 100 °C), rolling off toward 500 mA",
+        "VCEsat-IC (beta = 10): ~18 mV typical at IC = 10 mA, ~60 mV at 100 mA, rising to ~200 mV typical at 500 mA",
+        "VBEsat-IC (beta = 10): ~0.72 V typical at IC = 10 mA (Ta = 25 °C), ~0.95 V at 500 mA",
+        "PC-Ta curve: flat 300 mW up to Ta = 25 °C, then linear derating to 0 mW at Ta = 150 °C"
+      ]
+    }
+  ]
+}

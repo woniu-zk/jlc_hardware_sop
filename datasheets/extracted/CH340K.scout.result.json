@@ -1,0 +1,50 @@
+{
+  "task_id": "scout",
+  "pdf_sha256": "sha256:6a6922d3c4de2d4fc9b7fb2c938985d2bbd73cd381813f10e940b492baebb7c0",
+  "schema_version": "1.0",
+  "status": "complete",
+  "extracted_at": "2026-12-08T09:37:01.987463+00:00",
+  "model_tier": "B",
+  "model_id": "codex-gpt-6",
+  "data": {
+    "mpn": "CH340K",
+    "metadata": {
+      "manufacturer": "Nanjing Qinheng Microelectronics (WCH)",
+      "datasheet_revision": "3D",
+      "datasheet_date": null,
+      "source_url": "https://wch.cn",
+      "page_count": 10,
+      "is_family_pdf": true,
+      "family_member_mpns": [
+        "CH340G",
+        "CH340C",
+        "CH340B",
+        "CH340N",
+        "CH340K",
+        "CH340E",
+        "CH340X",
+        "CH340T",
+        "CH340R"
+      ]
+    },
+    "categories": [],
+    "extraction_pages": {
+      "base": [
+        1,
+        2,
+        3,
+        5
+      ],
+      "pinout": [
+        2,
+        3,
+        6
+      ]
+    },
+    "quality_verdict": {
+      "verdict": "extractable",
+      "reason": null
+    },
+    "pdf_sha256": "sha256:6a6922d3c4de2d4fc9b7fb2c938985d2bbd73cd381813f10e940b492baebb7c0"
+  }
+}

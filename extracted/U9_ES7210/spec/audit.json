@@ -1,0 +1,221 @@
+{
+  "schema_version": "3.0",
+  "part_number": "ES7210",
+  "source_filename": "U9_ES7210_C365743.pdf",
+  "source_sha256": "909a13dcd8770835914ef0de0cb5a44aba6d4312daf1d99768e0dab65f0e87e6",
+  "expected_device_class": "module",
+  "jlc_capability_version": "2026-Q4",
+  "audit_trail": {
+    "total_pages": 11,
+    "repaired": false,
+    "was_encrypted": false,
+    "rendered_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "visually_inspected_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "vector_cad_pages": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "pua_stats": {
+      "total_pua_chars": 16,
+      "total_symbol_ascii_remapped": 0,
+      "unmapped_pages": [],
+      "untrusted_font_pages": []
+    },
+    "cropped_figures": [
+      {
+        "figure_id": "fig_01",
+        "file_name": "figures/fig_01_p01.png",
+        "source_page": 1,
+        "figure_type": "block_diagram",
+        "title": "ES7210 Block Diagram",
+        "mode": "crop",
+        "bbox": [
+          140.0,
+          505.0,
+          880.0,
+          775.0
+        ],
+        "rotate": 0,
+        "dpi": 250,
+        "effective_dpi": 250.0,
+        "dpi_clamped": false,
+        "sha256": "bab35a14223345c9b5530b1c68dcd1f7f09ac2523d7cc966466f6230d687bddc",
+        "width_px": 1637,
+        "height_px": 826
+      },
+      {
+        "figure_id": "fig_04",
+        "file_name": "figures/fig_04_p10.png",
+        "source_page": 10,
+        "figure_type": "mechanical_outline",
+        "title": "ES7210 QFN-32 Package Mechanical Outline and Dimensions",
+        "mode": "crop",
+        "bbox": [
+          150.0,
+          132.0,
+          855.0,
+          865.0
+        ],
+        "rotate": 270,
+        "dpi": 300,
+        "effective_dpi": 300.0,
+        "dpi_clamped": false,
+        "sha256": "081d4c6d639c3f7c2bf9a1cf34a22ff1764ed9552cbf08e0667fc7654d288546",
+        "width_px": 2518,
+        "height_px": 1875
+      },
+      {
+        "figure_id": "fig_02",
+        "file_name": "figures/fig_02_p02.png",
+        "source_page": 2,
+        "figure_type": "pinout_diagram",
+        "title": "ES7210 QFN-32 Pinout Diagram",
+        "mode": "crop",
+        "bbox": [
+          300.0,
+          135.0,
+          700.0,
+          452.0
+        ],
+        "rotate": 0,
+        "dpi": 300,
+        "effective_dpi": 300.0,
+        "dpi_clamped": false,
+        "sha256": "f71479860dd1c018e3d707311ce0458ba634725523bee79835d594891979ac56",
+        "width_px": 1098,
+        "height_px": 1146
+      },
+      {
+        "figure_id": "fig_03",
+        "file_name": "figures/fig_03_p03.png",
+        "source_page": 3,
+        "figure_type": "typical_application",
+        "title": "ES7210 Typical Application Circuit",
+        "mode": "crop",
+        "bbox": [
+          205.0,
+          125.0,
+          805.0,
+          390.0
+        ],
+        "rotate": 0,
+        "dpi": 300,
+        "effective_dpi": 300.0,
+        "dpi_clamped": false,
+        "sha256": "bc887ccd9e58787fddf661644bee06716148cc28c44dc912e701f0126fb572c9",
+        "width_px": 1607,
+        "height_px": 974
+      }
+    ]
+  },
+  "critical_warnings": [
+    {
+      "code": "W10_DEVICE_CLASS_OVERRIDE",
+      "severity": "WARNING",
+      "message": "device_class 'ic' differs from expected 'module'",
+      "fix_hint": ""
+    },
+    {
+      "code": "W02_MISSING_LAND_PATTERN",
+      "severity": "WARNING",
+      "message": "源手册未附推荐 PCB 焊盘图，在立创EDA Pro 放置系统库后请按 IPC-7351 与实物尺寸复核",
+      "fix_hint": ""
+    },
+    {
+      "code": "W03_SOURCE_CONFLICTS",
+      "severity": "WARNING",
+      "message": "[datasheet_internal] Pin 3 / Pin 4 assignment (CDATA vs CCLK): p.2 §1 Pin Description Table lists 'CCLK, CDATA' paired with '3, 4' (implying CCLK=3, CDATA=4) vs p.2 §1 Pinout Diagram AND p.3 §2 Typical Application Circuit both explicitly assign Pin 3 = CDATA and Pin 4 = CCLK -> Follow p.2 Pinout Diagram and p.3 Typical Application Circuit (2-to-1 agreement): Pin 3 = CDATA, Pin 4 = CCLK. Double-check against EasyEDA Pro symbol before routing I2C.",
+      "fix_hint": ""
+    },
+    {
+      "code": "W03_SOURCE_CONFLICTS",
+      "severity": "WARNING",
+      "message": "[datasheet_internal] Pin 33 Exposed Thermal Pad (PGND) omitted from §1 Pinout: p.2 §1 Pinout Diagram and Pin Description Table list only pins 1-32 and omit the exposed pad vs p.3 §2 Typical Application Circuit explicitly shows Pin 33 (PGND) connected to AGND, and p.10 §7 Package Outline specifies a 2.8 × 2.8 mm Exposed Die Attach Pad -> Include Pin 33 (PGND, io_type='ThermalPad') tied to AGND and verify the EasyEDA Pro QFN-32 footprint includes the 2.8 × 2.8 mm exposed pad.",
+      "fix_hint": ""
+    },
+    {
+      "code": "W08_VIEW_ORIENTATION_MISSING",
+      "severity": "WARNING",
+      "message": "pinout_view='top_view' / land_pattern_view='unspecified' unspecified; verify Top/Bottom view to prevent footprint mirroring",
+      "fix_hint": ""
+    }
+  ],
+  "source_conflicts": [
+    {
+      "conflict_type": "datasheet_internal",
+      "topic": "Pin 3 / Pin 4 assignment (CDATA vs CCLK)",
+      "location_a": "p.2 §1 Pin Description Table lists 'CCLK, CDATA' paired with '3, 4' (implying CCLK=3, CDATA=4)",
+      "location_b": "p.2 §1 Pinout Diagram AND p.3 §2 Typical Application Circuit both explicitly assign Pin 3 = CDATA and Pin 4 = CCLK",
+      "resolution": "Follow p.2 Pinout Diagram and p.3 Typical Application Circuit (2-to-1 agreement): Pin 3 = CDATA, Pin 4 = CCLK. Double-check against EasyEDA Pro symbol before routing I2C."
+    },
+    {
+      "conflict_type": "datasheet_internal",
+      "topic": "Pin 33 Exposed Thermal Pad (PGND) omitted from §1 Pinout",
+      "location_a": "p.2 §1 Pinout Diagram and Pin Description Table list only pins 1-32 and omit the exposed pad",
+      "location_b": "p.3 §2 Typical Application Circuit explicitly shows Pin 33 (PGND) connected to AGND, and p.10 §7 Package Outline specifies a 2.8 × 2.8 mm Exposed Die Attach Pad",
+      "resolution": "Include Pin 33 (PGND, io_type='ThermalPad') tied to AGND and verify the EasyEDA Pro QFN-32 footprint includes the 2.8 × 2.8 mm exposed pad."
+    }
+  ],
+  "jlc_dfm_alerts": [
+    "[JLC-2026-Q4] 细间距引脚 pitch=0.40mm ≤ 0.40mm：嘉立创阻焊桥最小能力受限（绿油约 0.08–0.10mm，黑/白油更宽），请检查相邻焊盘间是否掉桥并控制钢网内缩防连锡。"
+  ],
+  "validation_history": [
+    {
+      "attempt": 1,
+      "error_codes": [
+        "E11_VALUE_GROUNDING"
+      ],
+      "error_count": 29
+    },
+    {
+      "attempt": 2,
+      "error_codes": [
+        "E11_VALUE_GROUNDING"
+      ],
+      "error_count": 29
+    }
+  ],
+  "last_errors": [],
+  "sync_history": [
+    {
+      "timestamp": "2026-12-08T07:23:44.754548+00:00",
+      "reason": "manual_sync",
+      "source_filename": "U9_ES7210_C365743.pdf",
+      "source_sha256": "909a13dcd8770835914ef0de0cb5a44aba6d4312daf1d99768e0dab65f0e87e6",
+      "warning_count": 5
+    },
+    {
+      "timestamp": "2026-12-08T08:15:39.967336+00:00",
+      "reason": "manual_sync",
+      "source_filename": "U9_ES7210_C365743.pdf",
+      "source_sha256": "909a13dcd8770835914ef0de0cb5a44aba6d4312daf1d99768e0dab65f0e87e6",
+      "warning_count": 5
+    }
+  ]
+}

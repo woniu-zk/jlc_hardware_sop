@@ -1,0 +1,691 @@
+{
+  "base": {
+    "absolute_max": {
+      "AVDD_max": [
+        {
+          "condition": null,
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 8,
+            "section": "7. Electrical Characteristics / Absolute Maximum Ratings"
+          },
+          "max": 3.6,
+          "min": -0.3,
+          "notes": "Analog Supply Voltage Level.",
+          "typ": null,
+          "unit": "V"
+        }
+      ],
+      "DVDD_max": [
+        {
+          "condition": null,
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 8,
+            "section": "7. Electrical Characteristics / Absolute Maximum Ratings"
+          },
+          "max": 3.6,
+          "min": -0.3,
+          "notes": "Digital Supply Voltage Level. The datasheet does not split the limit by digital rail.",
+          "typ": null,
+          "unit": "V"
+        }
+      ],
+      "PVDD_max": [
+        {
+          "condition": null,
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 8,
+            "section": "7. Electrical Characteristics / Absolute Maximum Ratings"
+          },
+          "max": 3.6,
+          "min": -0.3,
+          "notes": "Digital Supply Voltage Level. The datasheet does not split the limit by digital rail.",
+          "typ": null,
+          "unit": "V"
+        }
+      ],
+      "TA": [
+        {
+          "condition": null,
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 8,
+            "section": "7. Electrical Characteristics / Absolute Maximum Ratings"
+          },
+          "max": 105,
+          "min": -40,
+          "notes": "Operating Temperature Range.",
+          "typ": null,
+          "unit": "\u00b0C"
+        }
+      ],
+      "Tstg": [
+        {
+          "condition": null,
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 8,
+            "section": "7. Electrical Characteristics / Absolute Maximum Ratings"
+          },
+          "max": 150,
+          "min": -65,
+          "notes": "Storage Temperature.",
+          "typ": null,
+          "unit": "\u00b0C"
+        }
+      ],
+      "analog_input_voltage": [
+        {
+          "condition": null,
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 8,
+            "section": "7. Electrical Characteristics / Absolute Maximum Ratings"
+          },
+          "max": null,
+          "min": null,
+          "notes": "Symbolic limits: min AGND \u2212 0.3 V; max AVDD + 0.3 V.",
+          "typ": null,
+          "unit": "V"
+        }
+      ],
+      "digital_input_voltage": [
+        {
+          "condition": null,
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 8,
+            "section": "7. Electrical Characteristics / Absolute Maximum Ratings"
+          },
+          "max": null,
+          "min": null,
+          "notes": "Symbolic limits: min DGND \u2212 0.3 V; max PVDD + 0.3 V.",
+          "typ": null,
+          "unit": "V"
+        }
+      ]
+    },
+    "compliance": [],
+    "description": "24-bit mono ADC and DAC, 8\u201396 kHz sample rate, I\u00b2S/PCM serial audio and I\u00b2C configuration, 20 perimeter leads plus exposed pad 21.",
+    "family": "low-power monaural audio codec",
+    "moisture_sensitivity": null,
+    "package": {
+      "body_mm": {
+        "height": 0.55,
+        "length": 3.0,
+        "width": 3.0
+      },
+      "code": "QFN-20",
+      "evidence": {
+        "confidence": "high",
+        "method": "table",
+        "page": 11,
+        "section": "8. Package"
+      },
+      "pin_count": 21,
+      "pitch_mm": 0.4,
+      "thermal_pad": true
+    },
+    "pin_relationships": [],
+    "pinout": [
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "I2C configuration clock input",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 3,
+          "section": "2. Pin Out and Description"
+        },
+        "is_5v_tolerant": null,
+        "name": "CCLK",
+        "notes": "Direction follows the p.3 pin table and p.5 I2C description. Clock frequency up to 400 kHz per p.10.",
+        "numbers": [
+          "1"
+        ],
+        "power_domain": "PVDD",
+        "recommended": null,
+        "subtype": "i2c",
+        "type": "input"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "Audio system master clock input",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 3,
+          "section": "2. Pin Out and Description"
+        },
+        "is_5v_tolerant": null,
+        "name": "MCLK",
+        "notes": null,
+        "numbers": [
+          "2"
+        ],
+        "power_domain": "PVDD",
+        "recommended": null,
+        "subtype": "clock",
+        "type": "input"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "Power supply for digital inputs and outputs",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 3,
+          "section": "2. Pin Out and Description"
+        },
+        "is_5v_tolerant": null,
+        "name": "PVDD",
+        "notes": "Typical application on p.4 shows 0.1 uF to AGND.",
+        "numbers": [
+          "3"
+        ],
+        "power_domain": "PVDD",
+        "recommended": null,
+        "subtype": null,
+        "type": "power_in"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "Digital core power supply",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 3,
+          "section": "2. Pin Out and Description"
+        },
+        "is_5v_tolerant": null,
+        "name": "DVDD",
+        "notes": "Typical application on p.4 shows 0.1 uF to AGND.",
+        "numbers": [
+          "4"
+        ],
+        "power_domain": "DVDD",
+        "recommended": null,
+        "subtype": null,
+        "type": "power_in"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "Digital ground",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 3,
+          "section": "2. Pin Out and Description"
+        },
+        "is_5v_tolerant": null,
+        "name": "DGND",
+        "notes": "Typical application on p.4 connects DGND to local AGND.",
+        "numbers": [
+          "5"
+        ],
+        "power_domain": null,
+        "recommended": null,
+        "subtype": null,
+        "type": "power_in"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [
+          {
+            "af_code": null,
+            "name": "DMIC_SCL",
+            "peripheral": "DMIC",
+            "role": "bit clock"
+          }
+        ],
+        "description": "Serial audio bit clock or digital microphone bit clock",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 3,
+          "section": "2. Pin Out and Description"
+        },
+        "is_5v_tolerant": null,
+        "name": "SCLK/DMIC_SCL",
+        "notes": "In serial audio mode, clock is supplied externally in slave mode and derived internally in master mode (p.5).",
+        "numbers": [
+          "6"
+        ],
+        "power_domain": "PVDD",
+        "recommended": null,
+        "subtype": "clock",
+        "type": "bidirectional"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "ADC serial data output",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 3,
+          "section": "2. Pin Out and Description"
+        },
+        "is_5v_tolerant": null,
+        "name": "ASDOUT",
+        "notes": "Updates on the falling edge of SCLK (p.7).",
+        "numbers": [
+          "7"
+        ],
+        "power_domain": "PVDD",
+        "recommended": null,
+        "subtype": "serial_audio",
+        "type": "output"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "Serial audio left/right frame clock",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 3,
+          "section": "2. Pin Out and Description"
+        },
+        "is_5v_tolerant": null,
+        "name": "LRCK",
+        "notes": "Clock is supplied externally in slave mode and derived internally in master mode (p.5).",
+        "numbers": [
+          "8"
+        ],
+        "power_domain": "PVDD",
+        "recommended": null,
+        "subtype": "clock",
+        "type": "bidirectional"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "DAC serial data input",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 3,
+          "section": "2. Pin Out and Description"
+        },
+        "is_5v_tolerant": null,
+        "name": "DSDIN",
+        "notes": "Sampled on the rising edge of SCLK (p.7).",
+        "numbers": [
+          "9"
+        ],
+        "power_domain": "PVDD",
+        "recommended": null,
+        "subtype": "serial_audio",
+        "type": "input"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "Analog ground",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 3,
+          "section": "2. Pin Out and Description"
+        },
+        "is_5v_tolerant": null,
+        "name": "AGND",
+        "notes": "Typical application on p.4 shows a 0 ohm link from AGND to system ground.",
+        "numbers": [
+          "10"
+        ],
+        "power_domain": null,
+        "recommended": null,
+        "subtype": null,
+        "type": "power_in"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "Analog power supply",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 3,
+          "section": "2. Pin Out and Description"
+        },
+        "is_5v_tolerant": null,
+        "name": "AVDD",
+        "notes": "Typical application on p.4 shows 1 uF to AGND.",
+        "numbers": [
+          "11"
+        ],
+        "power_domain": "AVDD",
+        "recommended": null,
+        "subtype": null,
+        "type": "power_in"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "Positive differential analog output",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 3,
+          "section": "2. Pin Out and Description"
+        },
+        "is_5v_tolerant": null,
+        "name": "OUTP",
+        "notes": "Typical application on p.4 shows a 1 uF series coupling capacitor.",
+        "numbers": [
+          "12"
+        ],
+        "power_domain": "AVDD",
+        "recommended": null,
+        "subtype": "analog",
+        "type": "output"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "Negative differential analog output",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 3,
+          "section": "2. Pin Out and Description"
+        },
+        "is_5v_tolerant": null,
+        "name": "OUTN",
+        "notes": "Typical application on p.4 shows a 1 uF series coupling capacitor.",
+        "numbers": [
+          "13"
+        ],
+        "power_domain": "AVDD",
+        "recommended": null,
+        "subtype": "analog",
+        "type": "output"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "DAC reference filtering capacitor connection",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 3,
+          "section": "2. Pin Out and Description"
+        },
+        "is_5v_tolerant": null,
+        "name": "DACVREF",
+        "notes": "Typical application on p.4 shows 1 uF to AGND. Direction is unspecified in the p.3 table.",
+        "numbers": [
+          "14"
+        ],
+        "power_domain": null,
+        "recommended": null,
+        "subtype": "analog",
+        "type": "passive"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "ADC reference filtering capacitor connection",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 3,
+          "section": "2. Pin Out and Description"
+        },
+        "is_5v_tolerant": null,
+        "name": "ADCVREF",
+        "notes": "Typical application on p.4 shows 1 uF to AGND. Direction is unspecified in the p.3 table.",
+        "numbers": [
+          "15"
+        ],
+        "power_domain": null,
+        "recommended": null,
+        "subtype": "analog",
+        "type": "passive"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "Mid-level reference filtering capacitor connection",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 3,
+          "section": "2. Pin Out and Description"
+        },
+        "is_5v_tolerant": null,
+        "name": "VMID",
+        "notes": "Typical application on p.4 shows 1 uF to AGND. Direction is unspecified in the p.3 table.",
+        "numbers": [
+          "16"
+        ],
+        "power_domain": null,
+        "recommended": null,
+        "subtype": "analog",
+        "type": "passive"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "Negative microphone input",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 3,
+          "section": "2. Pin Out and Description"
+        },
+        "is_5v_tolerant": null,
+        "name": "MIC1N",
+        "notes": "Typical analog application on p.4 shows a 1 uF series coupling capacitor.",
+        "numbers": [
+          "17"
+        ],
+        "power_domain": "AVDD",
+        "recommended": null,
+        "subtype": "analog",
+        "type": "input"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [
+          {
+            "af_code": null,
+            "name": "DMIC_SDA",
+            "peripheral": "DMIC",
+            "role": "data input"
+          }
+        ],
+        "description": "Positive analog microphone input or digital microphone data input",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 3,
+          "section": "2. Pin Out and Description"
+        },
+        "is_5v_tolerant": null,
+        "name": "MIC1P/DMIC_SDA",
+        "notes": "Typical analog application on p.4 shows a 1 uF series coupling capacitor.",
+        "numbers": [
+          "18"
+        ],
+        "power_domain": null,
+        "recommended": null,
+        "subtype": "analog",
+        "type": "input"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "I2C configuration data",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 3,
+          "section": "2. Pin Out and Description"
+        },
+        "is_5v_tolerant": null,
+        "name": "CDATA",
+        "notes": "Direction follows the p.3 pin table and p.5 I2C description. The receiver pulls CDATA low during acknowledgement (p.5).",
+        "numbers": [
+          "19"
+        ],
+        "power_domain": "PVDD",
+        "recommended": null,
+        "subtype": "i2c",
+        "type": "bidirectional"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "I2C address selection input",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 3,
+          "section": "2. Pin Out and Description"
+        },
+        "is_5v_tolerant": null,
+        "name": "CE",
+        "notes": "The 7-bit I2C address pattern 001100x uses CE as x: CE low yields 0x18, CE high yields 0x19 (p.5).",
+        "numbers": [
+          "20"
+        ],
+        "power_domain": "PVDD",
+        "recommended": null,
+        "subtype": "i2c_address",
+        "type": "input"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "Exposed die attach pad",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "curve",
+          "page": 4,
+          "section": "3. Typical Application Circuit"
+        },
+        "is_5v_tolerant": null,
+        "name": "PGND",
+        "notes": "p.4 shows pin 21 tied to AGND. The pad is omitted from the p.3 pin table and shown physically in the p.11 bottom view.",
+        "numbers": [
+          "21"
+        ],
+        "power_domain": null,
+        "recommended": null,
+        "subtype": "thermal_pad",
+        "type": "passive"
+      }
+    ],
+    "recommended_operating": {
+      "AVDD": [
+        {
+          "condition": null,
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 8,
+            "section": "7. Electrical Characteristics / Recommended Operating Conditions"
+          },
+          "max": 3.6,
+          "min": 1.7,
+          "notes": null,
+          "typ": 3.3,
+          "unit": "V"
+        }
+      ],
+      "DVDD": [
+        {
+          "condition": null,
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 8,
+            "section": "7. Electrical Characteristics / Recommended Operating Conditions"
+          },
+          "max": 3.6,
+          "min": 1.6,
+          "notes": null,
+          "typ": 3.3,
+          "unit": "V"
+        }
+      ],
+      "PVDD": [
+        {
+          "condition": null,
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 8,
+            "section": "7. Electrical Characteristics / Recommended Operating Conditions"
+          },
+          "max": 3.6,
+          "min": 1.6,
+          "notes": null,
+          "typ": 3.3,
+          "unit": "V"
+        }
+      ]
+    }
+  },
+  "categories": [],
+  "extraction": {
+    "extracted_at": "2026-12-08T09:20:30Z",
+    "extractor_schema_version": "1.0",
+    "extractor_scout": null,
+    "plan_ref": "ES8311.plan.json",
+    "quality_score": 55
+  },
+  "schema_version": {
+    "base": "1.0",
+    "categories": {}
+  },
+  "source": {
+    "datasheet_date": "2019-03",
+    "datasheet_revision": "5.0",
+    "family_ref": null,
+    "local_path": "U7_ES8311_C962342.pdf",
+    "manufacturer": "Everest Semiconductor Co., Ltd.",
+    "mpn": "ES8311",
+    "page_count": 12,
+    "sha256": "sha256:69cc689b6afbd586ecfa97ff8a84566116814beb0f3027f547c2a079714156e4",
+    "source_url": "https://www.everest-semi.com/"
+  }
+}

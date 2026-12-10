@@ -1,0 +1,192 @@
+{
+  "schema_version": "3.0",
+  "part_number": "1N5819WS",
+  "package_or_connector_type": "SOD-323",
+  "is_polarized": true,
+  "pinout_view": "top_view",
+  "land_pattern_view": "top_view",
+  "pin1_location_and_order": "2-terminal polarized SOD-323 diode: Cathode (K) is marked '-' with a cathode band on the molded body (left on p.1, right on p.3); Anode (A) is marked '+' on the unmarked end. Datasheet does not assign numeric pin 1/2.",
+  "pin1_and_polarity_marking": "Dark cathode band at one end of the SOD-323 body indicates Cathode ('-' / K); no alphanumeric marking code is published in this datasheet (p.1, p.3).",
+  "pitch_mm": "2.15 (suggested pad center-to-center)",
+  "body_size_mm": "1.600-1.800 x 1.200-1.400 (overall length E1: 2.250-2.750)",
+  "max_height_mm": "1.000",
+  "mating_connector_recommendation": "",
+  "dimensions": [
+    {
+      "source_page": 3,
+      "source_location": "p.3 SOD-323 Package Outline Dimensions",
+      "feature": "A (Total Package Height)",
+      "max_val": "1.000",
+      "unit": "mm",
+      "alt_unit_note": "max 0.039 inch"
+    },
+    {
+      "source_page": 3,
+      "source_location": "p.3 SOD-323 Package Outline Dimensions",
+      "feature": "A1 (Seating Plane Standoff)",
+      "min_val": "0.000",
+      "max_val": "0.100",
+      "unit": "mm",
+      "alt_unit_note": "0.000-0.004 inch"
+    },
+    {
+      "source_page": 3,
+      "source_location": "p.3 SOD-323 Package Outline Dimensions",
+      "feature": "A2 (Molded Body Thickness)",
+      "min_val": "0.800",
+      "max_val": "0.900",
+      "unit": "mm",
+      "alt_unit_note": "0.031-0.035 inch"
+    },
+    {
+      "source_page": 3,
+      "source_location": "p.3 SOD-323 Package Outline Dimensions",
+      "feature": "b (Lead Width)",
+      "min_val": "0.250",
+      "max_val": "0.350",
+      "unit": "mm",
+      "alt_unit_note": "0.010-0.014 inch"
+    },
+    {
+      "source_page": 3,
+      "source_location": "p.3 SOD-323 Package Outline Dimensions",
+      "feature": "c (Lead Thickness)",
+      "min_val": "0.080",
+      "max_val": "0.150",
+      "unit": "mm",
+      "alt_unit_note": "0.003-0.006 inch"
+    },
+    {
+      "source_page": 3,
+      "source_location": "p.3 SOD-323 Package Outline Dimensions",
+      "feature": "D (Body Width)",
+      "min_val": "1.200",
+      "max_val": "1.400",
+      "unit": "mm",
+      "alt_unit_note": "0.047-0.055 inch"
+    },
+    {
+      "source_page": 3,
+      "source_location": "p.3 SOD-323 Package Outline Dimensions",
+      "feature": "E (Body Length)",
+      "min_val": "1.600",
+      "max_val": "1.800",
+      "unit": "mm",
+      "alt_unit_note": "0.063-0.071 inch"
+    },
+    {
+      "source_page": 3,
+      "source_location": "p.3 SOD-323 Package Outline Dimensions",
+      "feature": "E1 (Overall Lead Tip-to-Tip Length)",
+      "min_val": "2.250",
+      "max_val": "2.750",
+      "unit": "mm",
+      "alt_unit_note": "table prints 0.100-0.108 inch (note 1: mm is controlling dimension)"
+    },
+    {
+      "source_page": 3,
+      "source_location": "p.3 SOD-323 Package Outline Dimensions",
+      "feature": "L (Lead Length)",
+      "nominal": "0.475",
+      "tolerance": "REF",
+      "unit": "mm",
+      "alt_unit_note": "0.019 REF inch"
+    },
+    {
+      "source_page": 3,
+      "source_location": "p.3 SOD-323 Package Outline Dimensions",
+      "feature": "L1 (Lead Foot Length)",
+      "min_val": "0.250",
+      "max_val": "0.400",
+      "unit": "mm",
+      "alt_unit_note": "0.010-0.016 inch"
+    },
+    {
+      "source_page": 3,
+      "source_location": "p.3 SOD-323 Package Outline Dimensions",
+      "feature": "θ (Lead Foot Angle)",
+      "min_val": "0",
+      "max_val": "8",
+      "unit": "°"
+    },
+    {
+      "source_page": null,
+      "source_location": "p.3 SOD-323 Suggested Pad Layout (visually verified via 300 DPI fig_03_p03.png)",
+      "feature": "Suggested Pad Center-to-Center Pitch",
+      "nominal": "2.15",
+      "tolerance": "±0.05",
+      "unit": "mm"
+    },
+    {
+      "source_page": null,
+      "source_location": "p.3 SOD-323 Suggested Pad Layout (visually verified via 300 DPI fig_03_p03.png)",
+      "feature": "Suggested Pad Width",
+      "nominal": "0.7",
+      "tolerance": "±0.05",
+      "unit": "mm"
+    },
+    {
+      "source_page": null,
+      "source_location": "p.3 SOD-323 Suggested Pad Layout (visually verified via 300 DPI fig_03_p03.png)",
+      "feature": "Suggested Pad Length",
+      "nominal": "0.7",
+      "tolerance": "±0.05",
+      "unit": "mm"
+    }
+  ],
+  "pcb_cutouts_and_holes": [],
+  "land_pattern_and_pad_notes": [
+    {
+      "source_page": null,
+      "source_location": "p.3 SOD-323 Suggested Pad Layout (visually verified via 300 DPI fig_03_p03.png)",
+      "text": "Suggested SOD-323 pad layout: two 0.7 mm × 0.7 mm square pads at 2.15 mm center-to-center pitch (general tolerance ±0.05 mm; controlling dimension in mm; for reference purposes only)."
+    }
+  ],
+  "stencil_and_solder_mask_notes": [],
+  "thermal_and_via_requirements": [],
+  "high_speed_or_impedance_rules": [],
+  "keepout_and_mechanical_clearance": [],
+  "lceda_footprint_verify_points": [
+    {
+      "source_page": 3,
+      "source_location": "p.3 SOD-323 Package Outline & Suggested Pad Layout",
+      "text": "Verify EasyEDA Pro SOD-323 footprint matches 0.7×0.7 mm pads at 2.15 mm pitch (overall outer pad span 2.85 mm covering E1 max = 2.750 mm) and displays an unambiguous cathode polarity bar."
+    },
+    {
+      "source_page": 1,
+      "source_location": "p.1 SOD-323 Polarity Diagram",
+      "text": "Because the datasheet uses '-' (Cathode) and '+' (Anode) rather than numeric pins 1/2, verify schematic symbol Cathode/Anode pin numbers match the EasyEDA Pro SOD-323 footprint polarity bar across D3, D4, and D5."
+    }
+  ],
+  "dfm_facts": {
+    "source_page": 1,
+    "source_location": "p.1 MECHANICAL DATA & p.3",
+    "min_via_drill_mm": null,
+    "has_via_in_pad": false,
+    "min_npth_drill_mm": null,
+    "recommended_stencil_um": null,
+    "no_wash_or_ultrasonic_ban": false,
+    "msl_level": "",
+    "board_edge_overhang": false,
+    "antenna_keepout_required": false
+  },
+  "jlc_dfm_alerts": [],
+  "pcb_layout_rules": [
+    {
+      "source_page": 1,
+      "source_location": "p.1 FEATURES & p.3 SOD-323 Outline",
+      "severity": "RECOMMENDED",
+      "topic": "Compact Charge-Pump Switching Loop",
+      "rule": "Place D3, D4, D5 and their associated charge-pump flying/reservoir capacitors tightly around the e-paper driver boost pins to minimize high-frequency switching loop area and voltage overshoot."
+    }
+  ],
+  "soldering_and_msl_notes": [
+    {
+      "source_page": 1,
+      "source_location": "p.1 MECHANICAL DATA",
+      "text": "Molded plastic SOD-323 case, UL 94V-0 flammability rating; supplied on 8 mm embossed carrier tape (7-inch reel, p.4)."
+    }
+  ],
+  "missing_source_data": [],
+  "source_conflicts": []
+}

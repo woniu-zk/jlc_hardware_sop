@@ -1,0 +1,171 @@
+{
+  "schema_version": "3.0",
+  "part_number": "AZ27170001",
+  "source_filename": "Y1_AZ27170001_27.12MHz_C409397.pdf",
+  "source_sha256": "2101e09368538523a6e683924133a78440f27230373b9b8eade27304db489c3e",
+  "expected_device_class": "passive_crystal",
+  "jlc_capability_version": "2026-Q4",
+  "audit_trail": {
+    "total_pages": 8,
+    "repaired": false,
+    "was_encrypted": false,
+    "rendered_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "visually_inspected_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "vector_cad_pages": [
+      5,
+      7
+    ],
+    "pua_stats": {
+      "total_pua_chars": 0,
+      "total_symbol_ascii_remapped": 0,
+      "unmapped_pages": [],
+      "untrusted_font_pages": []
+    },
+    "cropped_figures": [
+      {
+        "figure_id": "fig_01",
+        "file_name": "figures/fig_01_p05.png",
+        "source_page": 5,
+        "figure_type": "pinout_diagram",
+        "title": "Pin Connection and Internal Circuit Diagram",
+        "mode": "crop",
+        "bbox": [
+          605.0,
+          170.0,
+          765.0,
+          274.0
+        ],
+        "rotate": 0,
+        "dpi": 300,
+        "effective_dpi": 300.0,
+        "dpi_clamped": false,
+        "sha256": "44bd344d0ded8fe2b6b4522c1f4503f44b9886ed5e8231d17c712a889c77156e",
+        "width_px": 354,
+        "height_px": 371
+      },
+      {
+        "figure_id": "fig_02",
+        "file_name": "figures/fig_02_p05.png",
+        "source_page": 5,
+        "figure_type": "mechanical_outline",
+        "title": "Package Mechanical Dimensions (Top, Side, Bottom View)",
+        "mode": "crop",
+        "bbox": [
+          95.0,
+          150.0,
+          580.0,
+          418.0
+        ],
+        "rotate": 0,
+        "dpi": 300,
+        "effective_dpi": 300.0,
+        "dpi_clamped": false,
+        "sha256": "0a6283f800aa203ad5dfde7a1dd4730fd2c5f89bf4cb73312fb9d4e958c1aa67",
+        "width_px": 1247,
+        "height_px": 1009
+      },
+      {
+        "figure_id": "fig_04",
+        "file_name": "figures/fig_04_p05.png",
+        "source_page": 5,
+        "figure_type": "other",
+        "title": "Top Marking and Pin 1 Index Specification",
+        "mode": "crop",
+        "bbox": [
+          95.0,
+          438.0,
+          805.0,
+          632.0
+        ],
+        "rotate": 0,
+        "dpi": 300,
+        "effective_dpi": 300.0,
+        "dpi_clamped": false,
+        "sha256": "21b280b3b550b35c7a5067d80f54ca6257b5754414cd7b75372ab879dbcccf3f",
+        "width_px": 1776,
+        "height_px": 765
+      },
+      {
+        "figure_id": "fig_03",
+        "file_name": "figures/fig_03_p05.png",
+        "source_page": 5,
+        "figure_type": "land_pattern",
+        "title": "Suggested PCB Land Pattern (Top View)",
+        "mode": "crop",
+        "bbox": [
+          590.0,
+          297.0,
+          755.0,
+          432.0
+        ],
+        "rotate": 0,
+        "dpi": 300,
+        "effective_dpi": 300.0,
+        "dpi_clamped": false,
+        "sha256": "4386172efeec585a8fbf322a73566fb253788d231d30f38d17b55a25c369ed2c",
+        "width_px": 423,
+        "height_px": 524
+      },
+      {
+        "figure_id": "fig_05",
+        "file_name": "figures/fig_05_p05.png",
+        "source_page": 5,
+        "figure_type": "reflow_profile",
+        "title": "Suggested Reflow Profile and Manual Soldering Conditions",
+        "mode": "crop",
+        "bbox": [
+          95.0,
+          655.0,
+          805.0,
+          850.0
+        ],
+        "rotate": 0,
+        "dpi": 300,
+        "effective_dpi": 300.0,
+        "dpi_clamped": false,
+        "sha256": "0aca85b2e26b63b29d650756e79720d9fd1e55cb4a3f88e2a8f63392b182e535",
+        "width_px": 1764,
+        "height_px": 729
+      }
+    ]
+  },
+  "critical_warnings": [],
+  "source_conflicts": [],
+  "jlc_dfm_alerts": [],
+  "validation_history": [],
+  "last_errors": [],
+  "sync_history": [
+    {
+      "timestamp": "2026-12-08T07:23:46.817249+00:00",
+      "reason": "manual_sync",
+      "source_filename": "Y1_AZ27170001_27.12MHz_C409397.pdf",
+      "source_sha256": "2101e09368538523a6e683924133a78440f27230373b9b8eade27304db489c3e",
+      "warning_count": 0
+    },
+    {
+      "timestamp": "2026-12-08T08:15:41.725141+00:00",
+      "reason": "manual_sync",
+      "source_filename": "Y1_AZ27170001_27.12MHz_C409397.pdf",
+      "source_sha256": "2101e09368538523a6e683924133a78440f27230373b9b8eade27304db489c3e",
+      "warning_count": 0
+    }
+  ]
+}

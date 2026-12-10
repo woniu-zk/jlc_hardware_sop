@@ -1,0 +1,105 @@
+{
+  "schema_version": "3.0",
+  "part_number": "AZ27170001",
+  "manufacturer": "TXC Corporation",
+  "designator_hint": "Y1",
+  "lcsc_id": "C409397",
+  "selected_variant": "AZ27170001",
+  "available_variants_in_source": [
+    "AZ27170001"
+  ],
+  "device_class": "passive_crystal",
+  "class_override_reason": "",
+  "package_or_connector": "SMD-2520-4P (2.50 × 2.00 × 0.55 mm Max Seam-Sealed Ceramic)",
+  "marking_code": "Line 1: T271 (T = TXC Symbol, 271 = 27.120000 MHz); Line 2: ■ + 1-char Production Control Code + 1-char Date Code + 2-char Lot Code (■ = Pin 1 Index)",
+  "summary": "27.120000 MHz fundamental AT-cut SMD seam-sealing passive quartz crystal resonator in a 2.5 × 2.0 mm 4-pad ceramic package with Kovar metal lid (CL = 10 pF, ESR max 60 Ω, ±30 ppm tolerance at 25 °C, ±50 ppm stability over -40 to +125 °C, AEC-Q200 compliant, MSL Level 1).",
+  "pin_count": 4,
+  "has_exposed_pad": false,
+  "omitted_pins": [],
+  "pins": [
+    {
+      "source_page": 5,
+      "source_location": "p.5 (Doc PAGE 3) DIMENSIONS & Connection",
+      "pin_number": "1",
+      "pin_name": "XTAL1",
+      "io_type": "Passive",
+      "driver_type": "",
+      "internal_pull": "",
+      "max_voltage_or_5v_tolerant": "",
+      "unconnected_action": "",
+      "power_domain": "",
+      "default_state": "",
+      "function": "Quartz crystal resonator terminal 1 (connected internally across the AT-cut quartz blank to Pin 3).",
+      "schematic_note": "Non-polarized crystal terminal (interchangeable with Pin 3). Connect to oscillator XTAL_IN/XTAL_OUT and external load capacitor to GND to achieve CL = 10 pF."
+    },
+    {
+      "source_page": 5,
+      "source_location": "p.5 (Doc PAGE 3) DIMENSIONS & Connection",
+      "pin_number": "2",
+      "pin_name": "GND",
+      "io_type": "Ground",
+      "driver_type": "",
+      "internal_pull": "",
+      "max_voltage_or_5v_tolerant": "",
+      "unconnected_action": "tie_to_gnd",
+      "power_domain": "",
+      "default_state": "",
+      "function": "Ground terminal (connected to seam-sealed metal lid / package shield).",
+      "schematic_note": "Tie directly to PCB GND plane for EMI shielding and stable parasitic capacitance."
+    },
+    {
+      "source_page": 5,
+      "source_location": "p.5 (Doc PAGE 3) DIMENSIONS & Connection",
+      "pin_number": "3",
+      "pin_name": "XTAL2",
+      "io_type": "Passive",
+      "driver_type": "",
+      "internal_pull": "",
+      "max_voltage_or_5v_tolerant": "",
+      "unconnected_action": "",
+      "power_domain": "",
+      "default_state": "",
+      "function": "Quartz crystal resonator terminal 2 (connected internally across the AT-cut quartz blank to Pin 1; bottom pad has 45° inner chamfer).",
+      "schematic_note": "Non-polarized crystal terminal (interchangeable with Pin 1). Connect to oscillator XTAL_OUT/XTAL_IN and external load capacitor to GND to achieve CL = 10 pF."
+    },
+    {
+      "source_page": 5,
+      "source_location": "p.5 (Doc PAGE 3) DIMENSIONS & Connection",
+      "pin_number": "4",
+      "pin_name": "GND",
+      "io_type": "Ground",
+      "driver_type": "",
+      "internal_pull": "",
+      "max_voltage_or_5v_tolerant": "",
+      "unconnected_action": "tie_to_gnd",
+      "power_domain": "",
+      "default_state": "",
+      "function": "Ground terminal (connected to seam-sealed metal lid / package shield).",
+      "schematic_note": "Tie directly to PCB GND plane for EMI shielding and stable parasitic capacitance."
+    }
+  ],
+  "missing_source_data": [],
+  "source_conflicts": [],
+  "notes": [
+    {
+      "source_page": 5,
+      "source_location": "p.5 (Doc PAGE 3) Connection",
+      "text": "Diagonal crystal terminals: Pin 1 and Pin 3 connect to the quartz crystal blank; Pin 2 and Pin 4 are labeled GND."
+    },
+    {
+      "source_page": 4,
+      "source_location": "p.4 (Doc PAGE 2) ELECTRICAL SPECIFICATIONS",
+      "text": "AT-cut (thickness shear mode) fundamental quartz crystal; electrical characteristics measured on S&A 250B or equivalent; unit weight 0.009±0.001 g/pcs."
+    },
+    {
+      "source_page": 6,
+      "source_location": "p.6 (Doc PAGE 4) STRUCTURE ILLUSTRATION",
+      "text": "Package construction: Kovar lid, Al2O3 ceramic base with Au-plated pads, SiO2 crystal blank, Ag silicone-resin conductive adhesive, Noble Metal + Cr electrode."
+    },
+    {
+      "source_page": 8,
+      "source_location": "p.8 (Doc PAGE 6) RELIABILITY SPECIFICATIONS",
+      "text": "AEC-Q200 compliant; RoHS compliant and MSL Level 1 (p.1–2)."
+    }
+  ]
+}

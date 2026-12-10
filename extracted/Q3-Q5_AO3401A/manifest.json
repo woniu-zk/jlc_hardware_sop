@@ -1,0 +1,41 @@
+{
+  "schema_version": "3.0",
+  "status": "verified",
+  "part_number": "AO3401A",
+  "manufacturer": "TECH PUBLIC (台舟电子)",
+  "designator_hint": "Q3, Q4, Q5",
+  "designators": [
+    "Q3",
+    "Q4",
+    "Q5"
+  ],
+  "lcsc_id": "C5122001",
+  "selected_variant": "AO3401A (SOT-23)",
+  "device_class": "discrete",
+  "package_or_connector": "SOT-23",
+  "marking_code": "",
+  "pin_count": 3,
+  "has_exposed_pad": false,
+  "omitted_pins": [],
+  "source_filename": "Q3-Q5_AO3401A_C5122001.pdf",
+  "source_sha256": "0f0846a679bfefc2e73eb1b8914e3d93f3398a9f55df92548fbf501f2d2e786c",
+  "jlc_capability_version": "2026-Q4",
+  "counts": {
+    "warnings": 6,
+    "conflicts": 1,
+    "jlc_dfm_alerts": 0,
+    "figures": 3
+  },
+  "has_critical_dfm": false,
+  "spec_hashes": {
+    "spec/pins.json": "4ef8eeac3e3b4421d3ed2a2e234337f41e75b18d214a444606fae1590c2b84e2",
+    "spec/schematic_spec.json": "33f55d2946c8243782b39c9527684ffb7a7dffd4126b81763da10bfb23c9820a",
+    "spec/pcb_spec.json": "e0da5db4799424d217d11414810a3d3adc0091a36f6a87cc757212f433d3db96",
+    "spec/figures.json": "c4e0bf86cc467320332a999eb2b13a63e9bfe93ab87ee8c15b85fe4e4a3b4e1f"
+  },
+  "guide_hashes": {
+    "guides/pins.csv": "b6f961d19fa6991bf8c4986e3dfcbeda0966be6471888913e29130e99fc701d7",
+    "guides/schematic_guide.md": "aade208a6b1a6fb86ba2e7d47a1c836f10b21764a1c5f1fc261c49aa8b53d240",
+    "guides/pcb_guide.md": "98b7b6d5e74afdf5bf5f26d6c74d2463be2884c7bf9ac0ce16b733aca2154f53"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "schema_version": "3.0",
+  "part_number": "SS34",
+  "manufacturer": "MDD(辰达半导体)",
+  "designator_hint": "D2",
+  "lcsc_id": "C8678",
+  "selected_variant": "SS34",
+  "available_variants_in_source": [
+    "SS32",
+    "SS33",
+    "SS34",
+    "SS35",
+    "SS36",
+    "SS38",
+    "SS310",
+    "SS3150",
+    "SS3200"
+  ],
+  "device_class": "discrete",
+  "class_override_reason": "",
+  "package_or_connector": "DO-214AC / SMA",
+  "marking_code": "MDD / SS34 (with color band at cathode end)",
+  "summary": "40 V, 3.0 A surface-mount Schottky barrier rectifier in JEDEC DO-214AC/SMA package (locked to variant SS34), VF <= 0.55 V at 3.0 A, IFSM = 80 A (8.3 ms), RθJA = 70 °C/W.",
+  "pin_count": 2,
+  "has_exposed_pad": false,
+  "omitted_pins": [],
+  "pins": [
+    {
+      "source_page": 1,
+      "source_location": "p.1 Mechanical Data & DO-214AC/SMA Outline",
+      "pin_number": "K",
+      "pin_name": "CATHODE",
+      "io_type": "Passive",
+      "max_voltage_or_5v_tolerant": "40V (VRRM / VDC)",
+      "unconnected_action": "",
+      "function": "Schottky diode cathode terminal (marked by color band on package body; left end in p.1 outline)",
+      "schematic_note": "Datasheet does not assign numeric pin 1/2 labels; verify EasyEDA Pro symbol/footprint Cathode (color band end) mapping (JEDEC/IPC-7351 typically assigns Pin 1 = Cathode)."
+    },
+    {
+      "source_page": 1,
+      "source_location": "p.1 Mechanical Data & DO-214AC/SMA Outline",
+      "pin_number": "A",
+      "pin_name": "ANODE",
+      "io_type": "Passive",
+      "max_voltage_or_5v_tolerant": "40V (VRRM / VDC)",
+      "unconnected_action": "",
+      "function": "Schottky diode anode terminal (unmarked end opposite color band; right end in p.1 outline)",
+      "schematic_note": "Datasheet does not assign numeric pin 1/2 labels; verify EasyEDA Pro symbol/footprint Anode mapping (JEDEC/IPC-7351 typically assigns Pin 2 = Anode)."
+    }
+  ],
+  "missing_source_data": [],
+  "source_conflicts": [],
+  "notes": [
+    {
+      "source_page": 1,
+      "source_location": "p.1 Maximum Ratings And Electrical Characteristics",
+      "text": "Multi-variant datasheet covering SS32 through SS3200; all ratings and characteristics in this spec are strictly locked to variant SS34 (Marking Code: MDD SS34, VRRM=40 V, VF=0.55 V max @ 3.0 A)."
+    }
+  ]
+}

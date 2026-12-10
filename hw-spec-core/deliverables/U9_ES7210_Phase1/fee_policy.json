@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0",
+  "currency": "CNY",
+  "source": "https://m.jlc.com/portal/q1i38538.html",
+  "effective_date": "2022-10-10",
+  "economic": {
+    "basic": 0,
+    "preferred_extended": 0,
+    "extended": 20
+  },
+  "standard": {
+    "basic": 8,
+    "preferred_extended": 8,
+    "extended": 8
+  }
+}

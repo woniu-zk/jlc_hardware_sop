@@ -1,0 +1,143 @@
+{
+  "schema_version": "3.0",
+  "part_number": "S8050",
+  "source_filename": "Q1-Q2_S8050_C2146.pdf",
+  "source_sha256": "02c34a6b6f6840adc94fbea81a7c6a738cc9f4c417dbf4c717df58f5a3e13271",
+  "expected_device_class": "discrete",
+  "jlc_capability_version": "2026-Q4",
+  "audit_trail": {
+    "total_pages": 4,
+    "repaired": false,
+    "was_encrypted": false,
+    "rendered_pages": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "visually_inspected_pages": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "vector_cad_pages": [
+      2,
+      3,
+      4
+    ],
+    "pua_stats": {
+      "total_pua_chars": 0,
+      "total_symbol_ascii_remapped": 0,
+      "unmapped_pages": [],
+      "untrusted_font_pages": []
+    },
+    "cropped_figures": [
+      {
+        "figure_id": "fig_03",
+        "file_name": "figures/fig_03_p03.png",
+        "source_page": 3,
+        "figure_type": "land_pattern",
+        "title": "SOT-23 Suggested Pad Layout",
+        "mode": "crop",
+        "bbox": [
+          55.0,
+          520.0,
+          935.0,
+          745.0
+        ],
+        "rotate": 0,
+        "dpi": 300,
+        "effective_dpi": 300.0,
+        "dpi_clamped": false,
+        "sha256": "de688dcef00fe7db4c9abd25dc862583ca818910cddeb66c0b42a55415d3e2dc",
+        "width_px": 2258,
+        "height_px": 896
+      },
+      {
+        "figure_id": "fig_02",
+        "file_name": "figures/fig_02_p03.png",
+        "source_page": 3,
+        "figure_type": "mechanical_outline",
+        "title": "SOT-23 Package Outline Dimensions",
+        "mode": "crop",
+        "bbox": [
+          55.0,
+          55.0,
+          935.0,
+          475.0
+        ],
+        "rotate": 0,
+        "dpi": 300,
+        "effective_dpi": 300.0,
+        "dpi_clamped": false,
+        "sha256": "bdd3b5f0a3148fb974301638fe7da37c00556dd4e28ffa1f33da13333332ad6a",
+        "width_px": 2258,
+        "height_px": 1580
+      },
+      {
+        "figure_id": "fig_04",
+        "file_name": "figures/fig_04_p02.png",
+        "source_page": 2,
+        "figure_type": "other",
+        "title": "Typical Characteristics Curves",
+        "mode": "crop",
+        "bbox": [
+          55.0,
+          55.0,
+          935.0,
+          960.0
+        ],
+        "rotate": 0,
+        "dpi": 200,
+        "effective_dpi": 200.0,
+        "dpi_clamped": false,
+        "sha256": "3f02d22f81a6790714673ec9455e4e14ef2ab8ad57994a717530e5c9ee1a2028",
+        "width_px": 1505,
+        "height_px": 2188
+      },
+      {
+        "figure_id": "fig_01",
+        "file_name": "figures/fig_01_p01.png",
+        "source_page": 1,
+        "figure_type": "pinout_diagram",
+        "title": "SOT-23 Pinout Diagram",
+        "mode": "crop",
+        "bbox": [
+          637.0,
+          158.0,
+          865.0,
+          338.0
+        ],
+        "rotate": 0,
+        "dpi": 300,
+        "effective_dpi": 300.0,
+        "dpi_clamped": false,
+        "sha256": "46f08375f80e01e0586ca4f53f62b1daa745f217a4120ba06bf634ea5beaa1fd",
+        "width_px": 641,
+        "height_px": 738
+      }
+    ]
+  },
+  "critical_warnings": [],
+  "source_conflicts": [],
+  "jlc_dfm_alerts": [],
+  "validation_history": [],
+  "last_errors": [],
+  "sync_history": [
+    {
+      "timestamp": "2026-12-08T07:22:44.416645+00:00",
+      "reason": "manual_sync",
+      "source_filename": "Q1-Q2_S8050_C2146.pdf",
+      "source_sha256": "02c34a6b6f6840adc94fbea81a7c6a738cc9f4c417dbf4c717df58f5a3e13271",
+      "warning_count": 0
+    },
+    {
+      "timestamp": "2026-12-08T08:14:42.133905+00:00",
+      "reason": "manual_sync",
+      "source_filename": "Q1-Q2_S8050_C2146.pdf",
+      "source_sha256": "02c34a6b6f6840adc94fbea81a7c6a738cc9f4c417dbf4c717df58f5a3e13271",
+      "warning_count": 0
+    }
+  ]
+}

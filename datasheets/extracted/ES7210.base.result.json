@@ -1,0 +1,228 @@
+{
+  "task_id": "base",
+  "pdf_sha256": "sha256:909a13dcd8770835914ef0de0cb5a44aba6d4312daf1d99768e0dab65f0e87e6",
+  "schema_version": "1.0",
+  "status": "complete",
+  "extracted_at": "2026-12-08T09:39:41.980959+00:00",
+  "model_tier": "B",
+  "model_id": "codex-gpt-6",
+  "data": {
+    "family": "four-channel audio ADC",
+    "description": "Four-channel, 24-bit audio ADC with I²C configuration and I²S/PCM/TDM digital audio output.",
+    "package": {
+      "code": "QFN-32",
+      "pin_count": 33,
+      "pitch_mm": 0.4,
+      "body_mm": {
+        "length": 4.0,
+        "width": 4.0,
+        "height": 0.75
+      },
+      "thermal_pad": true,
+      "evidence": {
+        "page": 10,
+        "section": "§7 Package, D, E, e and nominal A",
+        "confidence": "high",
+        "method": "table"
+      }
+    },
+    "absolute_max": {
+      "VDDD_max": [
+        {
+          "min": -0.3,
+          "typ": null,
+          "max": 3.6,
+          "unit": "V",
+          "condition": null,
+          "notes": "Digital supply rating",
+          "evidence": {
+            "page": 7,
+            "section": "§6 Electrical Characteristics / Absolute Maximum Ratings",
+            "confidence": "high",
+            "method": "table"
+          }
+        }
+      ],
+      "VDDP_max": [
+        {
+          "min": -0.3,
+          "typ": null,
+          "max": 3.6,
+          "unit": "V",
+          "condition": null,
+          "notes": "Digital supply rating",
+          "evidence": {
+            "page": 7,
+            "section": "§6 Electrical Characteristics / Absolute Maximum Ratings",
+            "confidence": "high",
+            "method": "table"
+          }
+        }
+      ],
+      "VDDA_max": [
+        {
+          "min": -0.3,
+          "typ": null,
+          "max": 3.6,
+          "unit": "V",
+          "condition": null,
+          "notes": "Analog supply rating",
+          "evidence": {
+            "page": 7,
+            "section": "§6 Electrical Characteristics / Absolute Maximum Ratings",
+            "confidence": "high",
+            "method": "table"
+          }
+        }
+      ],
+      "VDDM_max": [
+        {
+          "min": -0.3,
+          "typ": null,
+          "max": 3.6,
+          "unit": "V",
+          "condition": null,
+          "notes": "Analog supply rating",
+          "evidence": {
+            "page": 7,
+            "section": "§6 Electrical Characteristics / Absolute Maximum Ratings",
+            "confidence": "high",
+            "method": "table"
+          }
+        }
+      ],
+      "analog_input_voltage": [
+        {
+          "min": null,
+          "typ": null,
+          "max": null,
+          "unit": "V",
+          "condition": null,
+          "notes": "Symbolic limits are GNDA − 0.3 V and VDDA + 0.3 V.",
+          "evidence": {
+            "page": 7,
+            "section": "§6 Electrical Characteristics / Absolute Maximum Ratings",
+            "confidence": "high",
+            "method": "table"
+          }
+        }
+      ],
+      "digital_input_voltage": [
+        {
+          "min": null,
+          "typ": null,
+          "max": null,
+          "unit": "V",
+          "condition": null,
+          "notes": "Symbolic limits are GNDD − 0.3 V and VDDP + 0.3 V.",
+          "evidence": {
+            "page": 7,
+            "section": "§6 Electrical Characteristics / Absolute Maximum Ratings",
+            "confidence": "high",
+            "method": "table"
+          }
+        }
+      ],
+      "TA": [
+        {
+          "min": -40,
+          "typ": null,
+          "max": 85,
+          "unit": "°C",
+          "condition": null,
+          "notes": null,
+          "evidence": {
+            "page": 7,
+            "section": "§6 Electrical Characteristics / Absolute Maximum Ratings",
+            "confidence": "high",
+            "method": "table"
+          }
+        }
+      ],
+      "Tstg": [
+        {
+          "min": -65,
+          "typ": null,
+          "max": 150,
+          "unit": "°C",
+          "condition": null,
+          "notes": null,
+          "evidence": {
+            "page": 7,
+            "section": "§6 Electrical Characteristics / Absolute Maximum Ratings",
+            "confidence": "high",
+            "method": "table"
+          }
+        }
+      ]
+    },
+    "recommended_operating": {
+      "VDDD": [
+        {
+          "min": 1.6,
+          "typ": 3.3,
+          "max": 3.6,
+          "unit": "V",
+          "condition": null,
+          "notes": null,
+          "evidence": {
+            "page": 7,
+            "section": "§6 Electrical Characteristics / Recommended Operating Conditions",
+            "confidence": "high",
+            "method": "table"
+          }
+        }
+      ],
+      "VDDP": [
+        {
+          "min": 1.6,
+          "typ": 3.3,
+          "max": 3.6,
+          "unit": "V",
+          "condition": null,
+          "notes": null,
+          "evidence": {
+            "page": 7,
+            "section": "§6 Electrical Characteristics / Recommended Operating Conditions",
+            "confidence": "high",
+            "method": "table"
+          }
+        }
+      ],
+      "VDDA": [
+        {
+          "min": 1.6,
+          "typ": 3.3,
+          "max": 3.6,
+          "unit": "V",
+          "condition": null,
+          "notes": "For VDDA less than 2 V, PGA gain must be set above 30 dB.",
+          "evidence": {
+            "page": 7,
+            "section": "§6 Electrical Characteristics / Recommended Operating Conditions",
+            "confidence": "high",
+            "method": "table"
+          }
+        }
+      ],
+      "VDDM": [
+        {
+          "min": 1.6,
+          "typ": 3.3,
+          "max": 3.6,
+          "unit": "V",
+          "condition": null,
+          "notes": null,
+          "evidence": {
+            "page": 7,
+            "section": "§6 Electrical Characteristics / Recommended Operating Conditions",
+            "confidence": "high",
+            "method": "table"
+          }
+        }
+      ]
+    },
+    "pinout": [],
+    "pin_relationships": []
+  }
+}

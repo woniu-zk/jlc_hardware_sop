@@ -1,0 +1,86 @@
+{
+  "schema_version": "3.0",
+  "figures": [
+    {
+      "figure_id": "fig_01",
+      "file_name": "figures/fig_01_p04.png",
+      "source_page": 4,
+      "figure_type": "typical_application",
+      "title": "Interface Circuit",
+      "summary": "Recommended analog microphone interface circuit showing 0.1 µF VDD bypass capacitor, all four GROUND pins tied to ground, series AC-coupling capacitor on OUTPUT, and optional inverting op-amp gain stage (-RF/RS).",
+      "key_observations": [
+        "All 4 GROUND pins (Pins 2, 3, 5, 6) are shown tied to ground; explicit note requires all Ground pins to be connected.",
+        "VDD bypass capacitor is 0.1 µF ('.1µf') to ground.",
+        "Explicit note forbids Class 2 dielectrics (e.g., X5R/X7R/Y5V) in capacitors placed near the microphone.",
+        "External Gain = -RF / RS (set by user) with non-inverting reference VREF and series DC-blocking cap on OUTPUT."
+      ]
+    },
+    {
+      "figure_id": "fig_02",
+      "file_name": "figures/fig_02_p05.png",
+      "source_page": 5,
+      "figure_type": "mechanical_outline",
+      "title": "Mechanical Specifications and Pinout",
+      "summary": "Complete Section 4 mechanical drawing (Top View with Pick Area & Pin 1 indicator, Side View, Bottom View with pad coordinates and Acoustic Port 'AP'), dimension table, pinout table (Pins 1–6), and tolerance/pick-area notes.",
+      "key_observations": [
+        "Body dimensions: L = 3.76 ± 0.10 mm, W = 3.00 ± 0.10 mm, H = 1.10 ± 0.10 mm; Component Body Acoustic Port (AP) = Ø0.25 ± 0.08 mm on bottom side.",
+        "Top View (left) shows Pin 1 dot at top-left and hatched Pick Area (3.324 × 2.534 mm, 0.250 mm inset from edge).",
+        "Bottom View (right, third-angle projection) shows Top row L→R = Pin 4 (VDD), 5 (GND), 1 (OUTPUT) and Bottom row L→R = Pin 3 (GND), 6 (GND ring around AP), 2 (GND).",
+        "Pad diameters: Ø0.723 mm (2×, Pins 1 & 4), Ø0.612 mm (Pin 5), Ø0.562 mm (2×, Pins 2 & 3), annular ring Pin 6 OD Ø1.224 mm / ID Ø0.610 mm."
+      ]
+    },
+    {
+      "figure_id": "fig_03",
+      "file_name": "figures/fig_03_p06.png",
+      "source_page": 6,
+      "figure_type": "land_pattern",
+      "title": "Example Land Pattern (PCB Top View)",
+      "summary": "Recommended PCB top-view footprint showing pad numbering (1–6), pad diameters, center-to-center pitches, and bottom-port PCB acoustic hole ('AP' SEE NOTE) concentric with Pin 6.",
+      "key_observations": [
+        "PCB Top View orientation: Top row L→R = Pin 1, 5, 4 (pitch 0.966 mm 2×); Bottom row L→R = Pin 2, 6, 3 (pitch 1.015 mm 2×).",
+        "Vertical spacing from AP/Pin 6 center: +2.103 mm to Pin 1/5/4 row, -0.634 mm to Pin 2/3 row.",
+        "Pin 6 annular copper ring is OD Ø1.224 mm, ID Ø0.610 mm; concentric PCB hole labeled '\"AP\" SEE NOTE' (size per Knowles SiSonic™ Design Guide)."
+      ]
+    },
+    {
+      "figure_id": "fig_04",
+      "file_name": "figures/fig_04_p06.png",
+      "source_page": 6,
+      "figure_type": "stencil_pattern",
+      "title": "Example Solder Stencil Pattern (PCB Top View)",
+      "summary": "Recommended PCB top-view solder paste stencil openings with 1:1 circular apertures for Pins 1–5 and 4-quadrant segmented ring aperture for Pin 6.",
+      "key_observations": [
+        "Pin 6 annular stencil aperture (OD Ø1.224 mm, ID Ø0.610 mm) is divided into 4 equal arcs by 4× 0.150 mm diagonal bridges to prevent solder wicking into the acoustic port.",
+        "Pins 1–5 use 1:1 circular apertures (Ø0.723 mm 2×, Ø0.612 mm 1×, Ø0.562 mm 2×).",
+        "Notes refer to the latest SiSonic™ Design Guide for AP size considerations and application-specific stencil optimization."
+      ]
+    },
+    {
+      "figure_id": "fig_05",
+      "file_name": "figures/fig_05_p07.png",
+      "source_page": 7,
+      "figure_type": "pinout_diagram",
+      "title": "Package Marking and Pin 1 Orientation",
+      "summary": "Top-lid marking format (Alpha character A + unique JIN traceability number) and Pin 1 dot location inside EIA-481 carrier tape pocket.",
+      "key_observations": [
+        "Pin 1 is marked by a dot on the top metal lid corner next to the laser marking.",
+        "Alpha Character A: 'S' = SiSonic™ Production, 'E' = Engineering Samples, 'P' = Prototype Samples.",
+        "'JIN NUMBER' is the unique Job Identification Number for traceability."
+      ]
+    },
+    {
+      "figure_id": "fig_06",
+      "file_name": "figures/fig_06_p08.png",
+      "source_page": 8,
+      "figure_type": "reflow_profile",
+      "title": "Recommended Reflow Profile",
+      "summary": "Pb-Free SMD reflow temperature profile and parameter table based on IPC/JEDEC J-STD-020 Revision C (peak 260 °C).",
+      "key_observations": [
+        "Preheat: 150 °C to 200 °C for 60–180 seconds; Ramp-up ≤ 3 °C/s.",
+        "Time above liquidus (217 °C): 60–150 seconds.",
+        "Peak temperature TP = 260 °C, time within 5 °C of peak = 20–40 seconds; Ramp-down ≤ 6 °C/s; Time 25 °C to Peak ≤ 8 minutes.",
+        "All temperatures measured on package topside surface."
+      ]
+    }
+  ]
+}

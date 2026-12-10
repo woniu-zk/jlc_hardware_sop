@@ -1,0 +1,308 @@
+{
+  "task_id": "pinout",
+  "status": "complete",
+  "schema_version": "1.0",
+  "pdf_sha256": "sha256:dc0810f5fedbc7ab996cc00be2d09e7cb8ac9bd23bc57043f60d30c6d2abc2bf",
+  "model_tier": "A",
+  "model_id": "codex-gpt-6",
+  "extracted_at": "2026-12-08T09:40:14.048855+00:00",
+  "data": [
+    {
+      "numbers": [
+        "1"
+      ],
+      "name": "VINA",
+      "type": "power_in",
+      "description": "Supply voltage for control stage",
+      "evidence": {
+        "page": 4,
+        "section": "PIN ASSIGNMENTS — Pin Functions",
+        "confidence": "high",
+        "method": "table"
+      },
+      "subtype": null,
+      "power_domain": "VINA",
+      "notes": "p.18 Bypass Capacitor recommends 0.1 µF ceramic between VINA and GND, not higher than 0.22 µF.",
+      "recommended": null,
+      "alt_functions": [],
+      "is_5v_tolerant": null
+    },
+    {
+      "numbers": [
+        "2"
+      ],
+      "name": "GND",
+      "type": "power_in",
+      "description": "Control or logic ground",
+      "evidence": {
+        "page": 4,
+        "section": "PIN ASSIGNMENTS — Pin Functions",
+        "confidence": "high",
+        "method": "table"
+      },
+      "subtype": null,
+      "power_domain": null,
+      "notes": "p.13 Detailed Description and p.19 Layout Considerations call for separate control/power ground paths joined at one point close to the IC, ideally near GND; place feedback divider close to control GND.",
+      "recommended": null,
+      "alt_functions": [],
+      "is_5v_tolerant": null
+    },
+    {
+      "numbers": [
+        "3"
+      ],
+      "name": "FB",
+      "type": "input",
+      "description": "Feedback input for adjustable TPS63020",
+      "evidence": {
+        "page": 4,
+        "section": "PIN ASSIGNMENTS — Pin Functions",
+        "confidence": "high",
+        "method": "table"
+      },
+      "subtype": "analog",
+      "power_domain": null,
+      "notes": "TPS63020 uses a divider between VOUT, FB and GND. p.18 Setting the Output Voltage: R1 = R2 × (VOUT/VFB − 1), VFB typically 0.5 V; lower resistor about 200 kΩ is recommended. Do not apply the fixed-output TPS63021 direct-to-VOUT instruction to TPS63020.",
+      "recommended": null,
+      "alt_functions": [],
+      "is_5v_tolerant": null
+    },
+    {
+      "numbers": [
+        "4",
+        "5"
+      ],
+      "name": "VOUT",
+      "type": "power_out",
+      "description": "Buck–boost converter output voltage",
+      "evidence": {
+        "page": 4,
+        "section": "PIN ASSIGNMENTS — Pin Functions",
+        "confidence": "high",
+        "method": "table"
+      },
+      "subtype": null,
+      "power_domain": "VOUT",
+      "notes": "p.18 Output Capacitor recommends a ceramic capacitor close to VOUT and PGND, 30 µF typical (no upper limit stated). p.20 Figures 24/25 use 4×22 µF for the 2 A example and 3×22 µF for the 1.5 A example.",
+      "recommended": null,
+      "alt_functions": [],
+      "is_5v_tolerant": null
+    },
+    {
+      "numbers": [
+        "6",
+        "7"
+      ],
+      "name": "L2",
+      "type": "input",
+      "description": "Second switching node for the external inductor; I per Pin Functions table",
+      "evidence": {
+        "page": 4,
+        "section": "PIN ASSIGNMENTS — Pin Functions",
+        "confidence": "high",
+        "method": "table"
+      },
+      "subtype": "switching",
+      "power_domain": null,
+      "notes": "Connect inductor between L1 and L2; p.17 Design Procedure states 1 µH minimum, 1 or 1.5 µH at 1.5–2 A, and 2.2 µH possible at lower load.",
+      "recommended": null,
+      "alt_functions": [],
+      "is_5v_tolerant": null
+    },
+    {
+      "numbers": [
+        "8",
+        "9"
+      ],
+      "name": "L1",
+      "type": "input",
+      "description": "First switching node for the external inductor; I per Pin Functions table",
+      "evidence": {
+        "page": 4,
+        "section": "PIN ASSIGNMENTS — Pin Functions",
+        "confidence": "high",
+        "method": "table"
+      },
+      "subtype": "switching",
+      "power_domain": null,
+      "notes": "Connect inductor between L1 and L2 (p.20 Typical Application).",
+      "recommended": null,
+      "alt_functions": [],
+      "is_5v_tolerant": null
+    },
+    {
+      "numbers": [
+        "10",
+        "11"
+      ],
+      "name": "VIN",
+      "type": "power_in",
+      "description": "Supply voltage for power stage",
+      "evidence": {
+        "page": 4,
+        "section": "PIN ASSIGNMENTS — Pin Functions",
+        "confidence": "high",
+        "method": "table"
+      },
+      "subtype": null,
+      "power_domain": "VIN",
+      "notes": "p.18 Input Capacitor recommends at least 10 µF, ceramic close to VIN and PGND; p.20 Figures 24/25 show 2×10 µF.",
+      "recommended": null,
+      "alt_functions": [],
+      "is_5v_tolerant": null
+    },
+    {
+      "numbers": [
+        "12"
+      ],
+      "name": "EN",
+      "type": "input",
+      "description": "Enable input",
+      "evidence": {
+        "page": 4,
+        "section": "PIN ASSIGNMENTS — Pin Functions",
+        "confidence": "high",
+        "method": "table"
+      },
+      "subtype": "enable",
+      "power_domain": null,
+      "notes": "High enables, low disables. Do not leave floating.",
+      "recommended": [
+        {
+          "min": null,
+          "typ": null,
+          "max": 0.4,
+          "unit": "V",
+          "condition": null,
+          "notes": "Maximum guaranteed input low voltage (VIL).",
+          "evidence": {
+            "page": 3,
+            "section": "ELECTRICAL CHARACTERISTICS — CONTROL STAGE",
+            "confidence": "high",
+            "method": "table"
+          }
+        },
+        {
+          "min": 1.2,
+          "typ": null,
+          "max": null,
+          "unit": "V",
+          "condition": null,
+          "notes": "Minimum guaranteed input high voltage (VIH).",
+          "evidence": {
+            "page": 3,
+            "section": "ELECTRICAL CHARACTERISTICS — CONTROL STAGE",
+            "confidence": "high",
+            "method": "table"
+          }
+        }
+      ],
+      "alt_functions": [],
+      "is_5v_tolerant": null
+    },
+    {
+      "numbers": [
+        "13"
+      ],
+      "name": "PS/SYNC",
+      "type": "input",
+      "description": "Power-save mode control and synchronization",
+      "evidence": {
+        "page": 4,
+        "section": "PIN ASSIGNMENTS — Pin Functions",
+        "confidence": "high",
+        "method": "table"
+      },
+      "subtype": "clock",
+      "power_domain": null,
+      "notes": "High disables power save (forced fixed frequency); low enables it; external clock provides synchronization (p.4 Pin Functions). Do not leave floating. The p.3 Electrical Characteristics synchronization range is 2.2–2.6 MHz.",
+      "recommended": [
+        {
+          "min": null,
+          "typ": null,
+          "max": 0.4,
+          "unit": "V",
+          "condition": null,
+          "notes": "Maximum guaranteed input low voltage (VIL).",
+          "evidence": {
+            "page": 3,
+            "section": "ELECTRICAL CHARACTERISTICS — CONTROL STAGE",
+            "confidence": "high",
+            "method": "table"
+          }
+        },
+        {
+          "min": 1.2,
+          "typ": null,
+          "max": null,
+          "unit": "V",
+          "condition": null,
+          "notes": "Minimum guaranteed input high voltage (VIH).",
+          "evidence": {
+            "page": 3,
+            "section": "ELECTRICAL CHARACTERISTICS — CONTROL STAGE",
+            "confidence": "high",
+            "method": "table"
+          }
+        }
+      ],
+      "alt_functions": [],
+      "is_5v_tolerant": null
+    },
+    {
+      "numbers": [
+        "14"
+      ],
+      "name": "PG",
+      "type": "open_collector",
+      "description": "Power good; 1 good, 0 failure",
+      "evidence": {
+        "page": 4,
+        "section": "PIN ASSIGNMENTS — Pin Functions",
+        "confidence": "high",
+        "method": "table"
+      },
+      "subtype": "open_drain",
+      "power_domain": null,
+      "notes": "Open drain. p.16 Power Good says pull up to the connected logic supply; p.20 Typical Application uses a 1 MΩ pull-up to VOUT.",
+      "recommended": [
+        {
+          "min": null,
+          "typ": 0.04,
+          "max": 0.4,
+          "unit": "V",
+          "condition": "VOUT=3.3 V, IPGL=10 µA",
+          "notes": "Low output level",
+          "evidence": {
+            "page": 3,
+            "section": "ELECTRICAL CHARACTERISTICS — CONTROL STAGE",
+            "confidence": "high",
+            "method": "table"
+          }
+        }
+      ],
+      "alt_functions": [],
+      "is_5v_tolerant": null
+    },
+    {
+      "numbers": [
+        "PowerPAD"
+      ],
+      "name": "PGND",
+      "type": "passive",
+      "description": "Power ground through solderable PowerPAD exposed thermal pad",
+      "evidence": {
+        "page": 4,
+        "section": "PIN ASSIGNMENTS — Pin Functions",
+        "confidence": "high",
+        "method": "table"
+      },
+      "subtype": "thermal_pad",
+      "power_domain": null,
+      "notes": "PowerPAD is the name printed in the pin-number column; there is no additional numeric pin. Connect pad to PGND and solder it to the PCB (p.4 Pin Functions, p.27 Exposed Thermal Pad Dimensions).",
+      "recommended": null,
+      "alt_functions": [],
+      "is_5v_tolerant": null
+    }
+  ]
+}

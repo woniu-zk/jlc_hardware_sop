@@ -1,0 +1,498 @@
+{
+  "base": {
+    "absolute_max": {
+      "BAT": [
+        {
+          "condition": null,
+          "evidence": {
+            "confidence": "high",
+            "method": "prose",
+            "page": 2,
+            "section": "\u7edd\u5bf9\u6700\u5927\u989d\u5b9a\u503c"
+          },
+          "max": 7,
+          "min": -0.3,
+          "notes": null,
+          "typ": null,
+          "unit": "V"
+        }
+      ],
+      "CE": [
+        {
+          "condition": null,
+          "evidence": {
+            "confidence": "high",
+            "method": "prose",
+            "page": 2,
+            "section": "\u7edd\u5bf9\u6700\u5927\u989d\u5b9a\u503c"
+          },
+          "max": 10,
+          "min": -0.3,
+          "notes": null,
+          "typ": null,
+          "unit": "V"
+        }
+      ],
+      "CHRG": [
+        {
+          "condition": null,
+          "evidence": {
+            "confidence": "high",
+            "method": "prose",
+            "page": 2,
+            "section": "\u7edd\u5bf9\u6700\u5927\u989d\u5b9a\u503c"
+          },
+          "max": 10,
+          "min": -0.3,
+          "notes": null,
+          "typ": null,
+          "unit": "V"
+        }
+      ],
+      "I_BAT_pin": [
+        {
+          "condition": null,
+          "evidence": {
+            "confidence": "high",
+            "method": "prose",
+            "page": 2,
+            "section": "\u7edd\u5bf9\u6700\u5927\u989d\u5b9a\u503c"
+          },
+          "max": 1.2,
+          "min": null,
+          "notes": null,
+          "typ": null,
+          "unit": "A"
+        }
+      ],
+      "I_PROG_pin": [
+        {
+          "condition": null,
+          "evidence": {
+            "confidence": "high",
+            "method": "prose",
+            "page": 2,
+            "section": "\u7edd\u5bf9\u6700\u5927\u989d\u5b9a\u503c"
+          },
+          "max": 0.0012,
+          "min": null,
+          "notes": null,
+          "typ": null,
+          "unit": "A"
+        }
+      ],
+      "PROG": [
+        {
+          "condition": null,
+          "evidence": {
+            "confidence": "high",
+            "method": "prose",
+            "page": 2,
+            "section": "\u7edd\u5bf9\u6700\u5927\u989d\u5b9a\u503c"
+          },
+          "max": null,
+          "min": -0.3,
+          "notes": "Maximum is VCC + 0.3 V.",
+          "typ": null,
+          "unit": "V"
+        }
+      ],
+      "STDBY": [
+        {
+          "condition": null,
+          "evidence": {
+            "confidence": "high",
+            "method": "prose",
+            "page": 2,
+            "section": "\u7edd\u5bf9\u6700\u5927\u989d\u5b9a\u503c"
+          },
+          "max": 10,
+          "min": -0.3,
+          "notes": null,
+          "typ": null,
+          "unit": "V"
+        }
+      ],
+      "TEMP": [
+        {
+          "condition": null,
+          "evidence": {
+            "confidence": "high",
+            "method": "prose",
+            "page": 2,
+            "section": "\u7edd\u5bf9\u6700\u5927\u989d\u5b9a\u503c"
+          },
+          "max": 10,
+          "min": -0.3,
+          "notes": null,
+          "typ": null,
+          "unit": "V"
+        }
+      ],
+      "TJ": [
+        {
+          "condition": null,
+          "evidence": {
+            "confidence": "high",
+            "method": "prose",
+            "page": 2,
+            "section": "\u7edd\u5bf9\u6700\u5927\u989d\u5b9a\u503c"
+          },
+          "max": 145,
+          "min": null,
+          "notes": null,
+          "typ": null,
+          "unit": "\u00b0C"
+        }
+      ],
+      "Tlead_soldering": [
+        {
+          "condition": "10 s lead soldering; not an MSL or reflow profile.",
+          "evidence": {
+            "confidence": "high",
+            "method": "prose",
+            "page": 2,
+            "section": "\u7edd\u5bf9\u6700\u5927\u989d\u5b9a\u503c"
+          },
+          "max": 260,
+          "min": null,
+          "notes": null,
+          "typ": null,
+          "unit": "\u00b0C"
+        }
+      ],
+      "Tstg": [
+        {
+          "condition": null,
+          "evidence": {
+            "confidence": "high",
+            "method": "prose",
+            "page": 2,
+            "section": "\u7edd\u5bf9\u6700\u5927\u989d\u5b9a\u503c"
+          },
+          "max": 125,
+          "min": -65,
+          "notes": null,
+          "typ": null,
+          "unit": "\u00b0C"
+        }
+      ],
+      "VCC": [
+        {
+          "condition": null,
+          "evidence": {
+            "confidence": "high",
+            "method": "prose",
+            "page": 2,
+            "section": "\u7edd\u5bf9\u6700\u5927\u989d\u5b9a\u503c"
+          },
+          "max": 8,
+          "min": -0.3,
+          "notes": null,
+          "typ": null,
+          "unit": "V"
+        }
+      ]
+    },
+    "compliance": [],
+    "description": "CC/CV charger with 4.2 V float voltage and programmable charge current up to 1 A (p.2 \u63cf\u8ff0/\u7279\u70b9 and p.7 \u5de5\u4f5c\u539f\u7406).",
+    "esd": null,
+    "family": "single-cell Li-ion/Li-polymer linear battery charger",
+    "moisture_sensitivity": null,
+    "package": {
+      "body_mm": null,
+      "code": "ESOP-8",
+      "evidence": {
+        "confidence": "high",
+        "method": "table",
+        "page": 13,
+        "section": "\u5c01\u88c5\u63cf\u8ff0\uff1a8\u5f15\u811aESOP\u5c01\u88c5\uff1b\u9009\u578b\u9875 p.3\uff1b\u8868\u4e2d\u672c\u4f53\u4e3a\u6700\u5c0f/\u6700\u5927\u503c"
+      },
+      "pin_count": 8,
+      "pitch_mm": 1.27,
+      "thermal_pad": true
+    },
+    "pin_relationships": [],
+    "pinout": [
+      {
+        "alt_functions": [],
+        "description": "Battery temperature sense input for external NTC network",
+        "evidence": {
+          "confidence": "high",
+          "method": "prose",
+          "page": 6,
+          "section": "\u5f15\u811a\u529f\u80fd"
+        },
+        "is_5v_tolerant": null,
+        "name": "TEMP",
+        "notes": "Charge pauses below 45% VCC or above 80% VCC; a direct tie to GND disables battery temperature monitoring (p.6 \u5f15\u811a\u529f\u80fd, p.9 \u7535\u6c60\u6e29\u5ea6\u76d1\u6d4b). The p.4 electrical table lists low trip 43% min/45% typical, high trip 80% typical/82% max.",
+        "numbers": [
+          "1"
+        ],
+        "power_domain": null,
+        "recommended": null,
+        "subtype": "analog",
+        "type": "input"
+      },
+      {
+        "alt_functions": [],
+        "description": "Programs constant-current charge current and monitors the current",
+        "evidence": {
+          "confidence": "high",
+          "method": "prose",
+          "page": 6,
+          "section": "\u5f15\u811a\u529f\u80fd"
+        },
+        "is_5v_tolerant": null,
+        "name": "PROG",
+        "notes": "Connect RPROG between this pin and GND. The p.6 \u5f15\u811a\u529f\u80fd formula is IBAT = 1200 \u00d7 VPROG/RPROG (A, V, ohm); p.8 \u5145\u7535\u7535\u6d41\u7684\u8bbe\u5b9a gives the 1 V constant-current case. At RPROG=1.2 k\u03a9, p.4 \u7535\u7279\u6027 lists 1 A typical with VBAT=4.0 V current mode, p.8's reference table instead lists 900 mA, and p.16's demonstration lists 1000 mA; the table/test entries should remain distinct.",
+        "numbers": [
+          "2"
+        ],
+        "power_domain": null,
+        "recommended": [
+          {
+            "condition": "RPROG=1.2 k\u03a9, current mode",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 4,
+              "section": "\u7535\u7279\u6027"
+            },
+            "max": 1.1,
+            "min": 0.9,
+            "notes": null,
+            "typ": 1,
+            "unit": "V"
+          }
+        ],
+        "subtype": "analog",
+        "type": "input"
+      },
+      {
+        "alt_functions": [],
+        "description": "Charger power ground",
+        "evidence": {
+          "confidence": "high",
+          "method": "prose",
+          "page": 6,
+          "section": "\u5f15\u811a\u529f\u80fd"
+        },
+        "is_5v_tolerant": null,
+        "name": "GND",
+        "notes": "The p.3 circuit ties numeric pin 3 to ground. The package has a separate unnumbered thermal pad; p.16 \u4f7f\u7528\u6ce8\u610f\u4e8b\u9879 specifies soldering the pad well to the PCB and improving heat spreading with large copper and vias.",
+        "numbers": [
+          "3"
+        ],
+        "power_domain": null,
+        "recommended": null,
+        "subtype": null,
+        "type": "power_in"
+      },
+      {
+        "alt_functions": [],
+        "description": "Positive supply input for charger",
+        "evidence": {
+          "confidence": "high",
+          "method": "prose",
+          "page": 6,
+          "section": "\u5f15\u811a\u529f\u80fd"
+        },
+        "is_5v_tolerant": null,
+        "name": "VCC",
+        "notes": "p.3 \u5178\u578b\u5e94\u7528 shows 10 \u00b5F from the input node to GND; p.16 \u4f7f\u7528\u6ce8\u610f\u4e8b\u9879 also recommends a 0.1 \u00b5F ceramic at the supply input close to the IC. p.4 \u7535\u7279\u6027 VUV rising threshold 3.5/3.7/3.9 V.",
+        "numbers": [
+          "4"
+        ],
+        "power_domain": "VCC",
+        "recommended": null,
+        "subtype": null,
+        "type": "power_in"
+      },
+      {
+        "alt_functions": [],
+        "description": "Positive battery terminal and charger current output",
+        "evidence": {
+          "confidence": "high",
+          "method": "prose",
+          "page": 6,
+          "section": "\u5f15\u811a\u529f\u80fd"
+        },
+        "is_5v_tolerant": null,
+        "name": "BAT",
+        "notes": "Connect to cell positive. p.3 \u5178\u578b\u5e94\u7528 and p.16 \u4f7f\u7528\u6ce8\u610f\u4e8b\u9879 show a 10 \u00b5F capacitor close to BAT; p.16 recommends a nearby 0.1 \u00b5F ceramic to suppress spikes. The p.4 \u7535\u7279\u6027 float-voltage range is 4.158\u20134.242 V (typical 4.2 V).",
+        "numbers": [
+          "5"
+        ],
+        "power_domain": null,
+        "recommended": null,
+        "subtype": "battery_charge",
+        "type": "power_out"
+      },
+      {
+        "alt_functions": [],
+        "description": "Active-low charge complete indicator",
+        "evidence": {
+          "confidence": "high",
+          "method": "derived",
+          "page": 3,
+          "section": "\u5c01\u88c5/\u8ba2\u8d2d\u4fe1\u606f\u7684\u5f15\u811a\u56fe"
+        },
+        "is_5v_tolerant": null,
+        "name": "STDBY",
+        "notes": "Pin name and order are shown with a bar on p.3 \u5c01\u88c5/\u8ba2\u8d2d\u4fe1\u606f. p.6 \u5f15\u811a\u529f\u80fd: pulled low at charge completion; otherwise high impedance. p.8 \u5145\u7535\u72b6\u6001\u6307\u793a\u5668 confirms open-drain outputs.",
+        "numbers": [
+          "6"
+        ],
+        "power_domain": null,
+        "recommended": [
+          {
+            "condition": "5 mA output sink current",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 4,
+              "section": "\u7535\u7279\u6027"
+            },
+            "max": 0.6,
+            "min": null,
+            "notes": "Low level voltage.",
+            "typ": 0.3,
+            "unit": "V"
+          }
+        ],
+        "subtype": "open_drain",
+        "type": "open_collector"
+      },
+      {
+        "alt_functions": [],
+        "description": "Active-low charging indicator",
+        "evidence": {
+          "confidence": "high",
+          "method": "derived",
+          "page": 3,
+          "section": "\u5c01\u88c5/\u8ba2\u8d2d\u4fe1\u606f\u7684\u5f15\u811a\u56fe"
+        },
+        "is_5v_tolerant": null,
+        "name": "CHRG",
+        "notes": "Pin name and order shown with a bar on p.3 \u5c01\u88c5/\u8ba2\u8d2d\u4fe1\u606f. p.6 \u5f15\u811a\u529f\u80fd and p.8 \u5145\u7535\u72b6\u6001\u6307\u793a\u5668: sinks during charging, otherwise high impedance under normal battery conditions.",
+        "numbers": [
+          "7"
+        ],
+        "power_domain": null,
+        "recommended": [
+          {
+            "condition": "5 mA output sink current",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 4,
+              "section": "\u7535\u7279\u6027"
+            },
+            "max": 0.6,
+            "min": null,
+            "notes": "Low level voltage.",
+            "typ": 0.3,
+            "unit": "V"
+          }
+        ],
+        "subtype": "open_drain",
+        "type": "open_collector"
+      },
+      {
+        "alt_functions": [],
+        "description": "Active-high charger enable",
+        "evidence": {
+          "confidence": "high",
+          "method": "prose",
+          "page": 6,
+          "section": "\u5f15\u811a\u529f\u80fd"
+        },
+        "is_5v_tolerant": null,
+        "name": "CE",
+        "notes": "High enables operation, low disables charging (p.6 \u5f15\u811a\u529f\u80fd); p.3 \u5178\u578b\u5e94\u7528 ties CE to VCC for automatic enabling.",
+        "numbers": [
+          "8"
+        ],
+        "power_domain": null,
+        "recommended": null,
+        "subtype": "enable",
+        "type": "input"
+      }
+    ],
+    "recommended_operating": {
+      "TA": [
+        {
+          "condition": null,
+          "evidence": {
+            "confidence": "high",
+            "method": "prose",
+            "page": 2,
+            "section": "\u7edd\u5bf9\u6700\u5927\u989d\u5b9a\u503c"
+          },
+          "max": 85,
+          "min": -40,
+          "notes": "Operating ambient temperature range is listed under the absolute maximum heading.",
+          "typ": null,
+          "unit": "\u00b0C"
+        }
+      ],
+      "VCC": [
+        {
+          "condition": "Electrical characteristics VCC row; whole operating temperature range.",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 4,
+            "section": "\u7535\u7279\u6027"
+          },
+          "max": 8,
+          "min": 4,
+          "notes": "The table maximum also equals the absolute maximum printed on p.2.",
+          "typ": 5,
+          "unit": "V"
+        }
+      ],
+      "VFLOAT": [
+        {
+          "condition": "0\u201385 \u00b0C ambient; EC general convention VCC=5 V unless noted.",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 4,
+            "section": "\u7535\u7279\u6027"
+          },
+          "max": 4.242,
+          "min": 4.158,
+          "notes": null,
+          "typ": 4.2,
+          "unit": "V"
+        }
+      ]
+    },
+    "thermal": null
+  },
+  "categories": [],
+  "extraction": {
+    "extracted_at": "2026-12-08T09:40:11Z",
+    "extractor_schema_version": "1.0",
+    "extractor_scout": null,
+    "plan_ref": "TP4056-42-ESOP8.plan.json",
+    "quality_score": 55
+  },
+  "schema_version": {
+    "base": "1.0",
+    "categories": {}
+  },
+  "source": {
+    "datasheet_date": null,
+    "datasheet_revision": null,
+    "family_ref": null,
+    "local_path": "U2_TP4056-42-ESOP8_C16581.pdf",
+    "manufacturer": "NanJing Top Power ASIC Corp. (\u5357\u4eac\u62d3\u5fae\u96c6\u6210\u7535\u8def\u6709\u9650\u516c\u53f8)",
+    "mpn": "TP4056-42-ESOP8",
+    "page_count": 17,
+    "sha256": "sha256:ce58129dd6ad3372a88037a6ef1ab5a438cc4d269e5d06f41418d19e52dbef84",
+    "source_url": null
+  }
+}

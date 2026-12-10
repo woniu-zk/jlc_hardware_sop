@@ -1,0 +1,253 @@
+{
+  "task_id": "pinout",
+  "pdf_sha256": "sha256:6a6922d3c4de2d4fc9b7fb2c938985d2bbd73cd381813f10e940b492baebb7c0",
+  "schema_version": "1.0",
+  "status": "complete",
+  "extracted_at": "2026-12-08T09:39:31.712037+00:00",
+  "model_tier": "A",
+  "model_id": "codex-gpt-6",
+  "data": [
+    {
+      "numbers": [
+        "0"
+      ],
+      "name": "GND",
+      "type": "passive",
+      "subtype": "thermal_pad",
+      "description": "Exposed bottom ground pad",
+      "power_domain": null,
+      "alt_functions": [],
+      "is_5v_tolerant": null,
+      "absolute_max": null,
+      "recommended": null,
+      "drive_strength": null,
+      "notes": "Optional connection. Pin 3 GND is the mandatory ground.",
+      "evidence": {
+        "page": 2,
+        "section": "§3 封装，CH340K package note",
+        "confidence": "high",
+        "method": "prose"
+      }
+    },
+    {
+      "numbers": [
+        "1"
+      ],
+      "name": "UD+",
+      "type": "bidirectional",
+      "subtype": "usb",
+      "description": "USB D+ data line",
+      "power_domain": null,
+      "alt_functions": [],
+      "is_5v_tolerant": null,
+      "absolute_max": null,
+      "recommended": null,
+      "drive_strength": null,
+      "notes": "Connect directly to USB D+ without a series resistor (p.2 §4); internal USB pull-up (p.3 §5.1).",
+      "evidence": {
+        "page": 2,
+        "section": "§4 引脚，ESSOP10 column",
+        "confidence": "high",
+        "method": "table"
+      }
+    },
+    {
+      "numbers": [
+        "2"
+      ],
+      "name": "UD-",
+      "type": "bidirectional",
+      "subtype": "usb",
+      "description": "USB D- data line",
+      "power_domain": null,
+      "alt_functions": [],
+      "is_5v_tolerant": null,
+      "absolute_max": null,
+      "recommended": null,
+      "drive_strength": null,
+      "notes": "Connect directly to USB D- without a series resistor (p.2 §4).",
+      "evidence": {
+        "page": 2,
+        "section": "§4 引脚，ESSOP10 column",
+        "confidence": "high",
+        "method": "table"
+      }
+    },
+    {
+      "numbers": [
+        "3"
+      ],
+      "name": "GND",
+      "type": "power_in",
+      "subtype": null,
+      "description": "Mandatory ground return",
+      "power_domain": null,
+      "alt_functions": [],
+      "is_5v_tolerant": null,
+      "absolute_max": null,
+      "recommended": null,
+      "drive_strength": null,
+      "notes": "Connect directly to USB bus ground. Bottom pad 0 is optional (p.2 §3).",
+      "evidence": {
+        "page": 2,
+        "section": "§4 引脚，ESSOP10 column",
+        "confidence": "high",
+        "method": "table"
+      }
+    },
+    {
+      "numbers": [
+        "4"
+      ],
+      "name": "DTR#",
+      "type": "output",
+      "subtype": null,
+      "description": "Data terminal ready, active low",
+      "power_domain": null,
+      "alt_functions": [],
+      "is_5v_tolerant": null,
+      "absolute_max": null,
+      "recommended": null,
+      "drive_strength": null,
+      "notes": "CH340K uses it as a configuration input before USB configuration; optional 4.7 kΩ pulldown requests larger USB current during enumeration (p.3 §5.1).",
+      "evidence": {
+        "page": 3,
+        "section": "§4 引脚，ESSOP10 column",
+        "confidence": "high",
+        "method": "table"
+      }
+    },
+    {
+      "numbers": [
+        "5"
+      ],
+      "name": "CTS#",
+      "type": "input",
+      "subtype": null,
+      "description": "Clear to send, active low",
+      "power_domain": null,
+      "alt_functions": [],
+      "is_5v_tolerant": null,
+      "absolute_max": null,
+      "recommended": null,
+      "drive_strength": null,
+      "notes": null,
+      "evidence": {
+        "page": 2,
+        "section": "§4 引脚，ESSOP10 column",
+        "confidence": "high",
+        "method": "table"
+      }
+    },
+    {
+      "numbers": [
+        "6"
+      ],
+      "name": "RTS#",
+      "type": "output",
+      "subtype": null,
+      "description": "Request to send, active low",
+      "power_domain": null,
+      "alt_functions": [],
+      "is_5v_tolerant": null,
+      "absolute_max": null,
+      "recommended": null,
+      "drive_strength": null,
+      "notes": null,
+      "evidence": {
+        "page": 3,
+        "section": "§4 引脚，ESSOP10 column",
+        "confidence": "high",
+        "method": "table"
+      }
+    },
+    {
+      "numbers": [
+        "7"
+      ],
+      "name": "VCC",
+      "type": "power_in",
+      "subtype": null,
+      "description": "Positive power-supply input",
+      "power_domain": "VCC",
+      "alt_functions": [],
+      "is_5v_tolerant": null,
+      "absolute_max": null,
+      "recommended": null,
+      "drive_strength": null,
+      "notes": "Fit 0.1 µF supply decoupling; keep it close to the pin (p.2 §4, p.6 §7.1).",
+      "evidence": {
+        "page": 2,
+        "section": "§4 引脚，ESSOP10 column",
+        "confidence": "high",
+        "method": "table"
+      }
+    },
+    {
+      "numbers": [
+        "8"
+      ],
+      "name": "TXD",
+      "type": "output",
+      "subtype": "uart",
+      "description": "UART transmit data",
+      "power_domain": null,
+      "alt_functions": [],
+      "is_5v_tolerant": null,
+      "absolute_max": null,
+      "recommended": null,
+      "drive_strength": null,
+      "notes": "CH340K TXD is weak high when idle (p.3 §5.1).",
+      "evidence": {
+        "page": 2,
+        "section": "§4 引脚，ESSOP10 column",
+        "confidence": "high",
+        "method": "table"
+      }
+    },
+    {
+      "numbers": [
+        "9"
+      ],
+      "name": "RXD",
+      "type": "input",
+      "subtype": "uart",
+      "description": "UART receive data with controllable internal pull-up and pull-down",
+      "power_domain": null,
+      "alt_functions": [],
+      "is_5v_tolerant": null,
+      "absolute_max": null,
+      "recommended": null,
+      "drive_strength": null,
+      "notes": "UART idle should be high (p.3 §5.1).",
+      "evidence": {
+        "page": 2,
+        "section": "§4 引脚，ESSOP10 column",
+        "confidence": "high",
+        "method": "table"
+      }
+    },
+    {
+      "numbers": [
+        "10"
+      ],
+      "name": "V3",
+      "type": "power_in",
+      "subtype": null,
+      "description": "3.3 V supply connection or internal-node decoupling connection",
+      "power_domain": null,
+      "alt_functions": [],
+      "is_5v_tolerant": null,
+      "absolute_max": null,
+      "recommended": null,
+      "drive_strength": null,
+      "notes": "At 3.3 V, tie V3 to VCC; at 5 V, connect only a 0.1 µF capacitor to ground and do not tie V3 to VCC (p.2 §4, p.3 §5.1).",
+      "evidence": {
+        "page": 2,
+        "section": "§4 引脚，ESSOP10 column",
+        "confidence": "high",
+        "method": "table"
+      }
+    }
+  ]
+}

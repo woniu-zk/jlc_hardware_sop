@@ -1,0 +1,985 @@
+{
+  "base": {
+    "absolute_max": {
+      "TA": [
+        {
+          "condition": null,
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 7,
+            "section": "\u00a76 Electrical Characteristics / Absolute Maximum Ratings"
+          },
+          "max": 85,
+          "min": -40,
+          "notes": null,
+          "typ": null,
+          "unit": "\u00b0C"
+        }
+      ],
+      "Tstg": [
+        {
+          "condition": null,
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 7,
+            "section": "\u00a76 Electrical Characteristics / Absolute Maximum Ratings"
+          },
+          "max": 150,
+          "min": -65,
+          "notes": null,
+          "typ": null,
+          "unit": "\u00b0C"
+        }
+      ],
+      "VDDA_max": [
+        {
+          "condition": null,
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 7,
+            "section": "\u00a76 Electrical Characteristics / Absolute Maximum Ratings"
+          },
+          "max": 3.6,
+          "min": -0.3,
+          "notes": "Analog supply rating",
+          "typ": null,
+          "unit": "V"
+        }
+      ],
+      "VDDD_max": [
+        {
+          "condition": null,
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 7,
+            "section": "\u00a76 Electrical Characteristics / Absolute Maximum Ratings"
+          },
+          "max": 3.6,
+          "min": -0.3,
+          "notes": "Digital supply rating",
+          "typ": null,
+          "unit": "V"
+        }
+      ],
+      "VDDM_max": [
+        {
+          "condition": null,
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 7,
+            "section": "\u00a76 Electrical Characteristics / Absolute Maximum Ratings"
+          },
+          "max": 3.6,
+          "min": -0.3,
+          "notes": "Analog supply rating",
+          "typ": null,
+          "unit": "V"
+        }
+      ],
+      "VDDP_max": [
+        {
+          "condition": null,
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 7,
+            "section": "\u00a76 Electrical Characteristics / Absolute Maximum Ratings"
+          },
+          "max": 3.6,
+          "min": -0.3,
+          "notes": "Digital supply rating",
+          "typ": null,
+          "unit": "V"
+        }
+      ],
+      "analog_input_voltage": [
+        {
+          "condition": null,
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 7,
+            "section": "\u00a76 Electrical Characteristics / Absolute Maximum Ratings"
+          },
+          "max": null,
+          "min": null,
+          "notes": "Symbolic limits are GNDA \u2212 0.3 V and VDDA + 0.3 V.",
+          "typ": null,
+          "unit": "V"
+        }
+      ],
+      "digital_input_voltage": [
+        {
+          "condition": null,
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 7,
+            "section": "\u00a76 Electrical Characteristics / Absolute Maximum Ratings"
+          },
+          "max": null,
+          "min": null,
+          "notes": "Symbolic limits are GNDD \u2212 0.3 V and VDDP + 0.3 V.",
+          "typ": null,
+          "unit": "V"
+        }
+      ]
+    },
+    "description": "Four-channel, 24-bit audio ADC with I\u00b2C configuration and I\u00b2S/PCM/TDM digital audio output.",
+    "family": "four-channel audio ADC",
+    "package": {
+      "body_mm": {
+        "height": 0.75,
+        "length": 4.0,
+        "width": 4.0
+      },
+      "code": "QFN-32",
+      "evidence": {
+        "confidence": "high",
+        "method": "table",
+        "page": 10,
+        "section": "\u00a77 Package, D, E, e and nominal A"
+      },
+      "pin_count": 33,
+      "pitch_mm": 0.4,
+      "thermal_pad": true
+    },
+    "pin_relationships": [],
+    "pinout": [
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "I\u00b2C address selection bit 0",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 2,
+          "section": "\u00a71 Pin Out and Description"
+        },
+        "is_5v_tolerant": null,
+        "name": "AD0",
+        "notes": "Seven-bit I\u00b2C address is binary 10000 AD1 AD0 (0x40\u20130x43). See p.4 continuation of \u00a74, explicitly shown in Table 1 and 2.",
+        "numbers": [
+          "1"
+        ],
+        "power_domain": "VDDP",
+        "recommended": null,
+        "subtype": "strap",
+        "type": "input"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "I\u00b2C address selection bit 1",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 2,
+          "section": "\u00a71 Pin Out and Description"
+        },
+        "is_5v_tolerant": null,
+        "name": "AD1",
+        "notes": "Address bit above AD0; see p.4 Tables 1 and 2.",
+        "numbers": [
+          "2"
+        ],
+        "power_domain": "VDDP",
+        "recommended": null,
+        "subtype": "strap",
+        "type": "input"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "I\u00b2C data",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "curve",
+          "page": 2,
+          "section": "\u00a71 Pin Out and Description"
+        },
+        "is_5v_tolerant": null,
+        "name": "CDATA",
+        "notes": "Number is from the p.2 diagram and cross-checked against the p.3 \u00a72 Typical Application Circuit. The p.2 grouped table labels clock before data next to 3,4, suggesting the opposite mapping.",
+        "numbers": [
+          "3"
+        ],
+        "power_domain": "VDDP",
+        "recommended": null,
+        "subtype": "i2c",
+        "type": "bidirectional"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "I\u00b2C clock (I/O classification in grouped pin table)",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "curve",
+          "page": 2,
+          "section": "\u00a71 Pin Out and Description"
+        },
+        "is_5v_tolerant": null,
+        "name": "CCLK",
+        "notes": "Number is from the p.2 diagram and p.3 \u00a72 Typical Application Circuit. The grouped p.2 table ordering conflicts. Clock maximum 400 kHz in p.9 I\u00b2C Switching Specifications.",
+        "numbers": [
+          "4"
+        ],
+        "power_domain": "VDDP",
+        "recommended": null,
+        "subtype": "i2c",
+        "type": "bidirectional"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "Master clock",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 2,
+          "section": "\u00a71 Pin Out and Description"
+        },
+        "is_5v_tolerant": null,
+        "name": "MCLK",
+        "notes": null,
+        "numbers": [
+          "5"
+        ],
+        "power_domain": "VDDP",
+        "recommended": null,
+        "subtype": "clock",
+        "type": "input"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "Supply for digital input/output",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 2,
+          "section": "\u00a71 Pin Out and Description"
+        },
+        "is_5v_tolerant": null,
+        "name": "VDDP",
+        "notes": "p.3 \u00a72 shows 100 nF to AGND.",
+        "numbers": [
+          "6"
+        ],
+        "power_domain": "VDDP",
+        "recommended": null,
+        "subtype": null,
+        "type": "power_in"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "Digital core supply",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 2,
+          "section": "\u00a71 Pin Out and Description"
+        },
+        "is_5v_tolerant": null,
+        "name": "VDDD",
+        "notes": "p.3 \u00a72 shows 100 nF to AGND.",
+        "numbers": [
+          "7"
+        ],
+        "power_domain": "VDDD",
+        "recommended": null,
+        "subtype": null,
+        "type": "power_in"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "Digital ground",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 2,
+          "section": "\u00a71 Pin Out and Description"
+        },
+        "is_5v_tolerant": null,
+        "name": "GNDD",
+        "notes": "Typical application joins GNDD to local AGND, which is connected to system ground through 0 \u03a9 (p.3 \u00a72).",
+        "numbers": [
+          "8"
+        ],
+        "power_domain": null,
+        "recommended": null,
+        "subtype": null,
+        "type": "power_in"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "Serial-audio bit clock",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 2,
+          "section": "\u00a71 Pin Out and Description"
+        },
+        "is_5v_tolerant": null,
+        "name": "SCLK",
+        "notes": "Externally supplied in slave mode; internally derived from the master clock in master mode (p.3 \u00a73).",
+        "numbers": [
+          "9"
+        ],
+        "power_domain": "VDDP",
+        "recommended": null,
+        "subtype": "clock",
+        "type": "bidirectional"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "Serial-audio left/right frame clock",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 2,
+          "section": "\u00a71 Pin Out and Description"
+        },
+        "is_5v_tolerant": null,
+        "name": "LRCK",
+        "notes": "Externally supplied in slave mode; internally derived from the master clock in master mode (p.3 \u00a73).",
+        "numbers": [
+          "10"
+        ],
+        "power_domain": "VDDP",
+        "recommended": null,
+        "subtype": "clock",
+        "type": "bidirectional"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [
+          {
+            "af_code": null,
+            "name": "TDMOUT",
+            "peripheral": "TDM",
+            "role": "output"
+          }
+        ],
+        "description": "Serial-audio output 1 or TDM output",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 2,
+          "section": "\u00a71 Pin Out and Description"
+        },
+        "is_5v_tolerant": null,
+        "name": "SDOUT1/TDMOUT",
+        "notes": "ADC data is output on a falling SCLK edge (p.5 \u00a75).",
+        "numbers": [
+          "11"
+        ],
+        "power_domain": "VDDP",
+        "recommended": null,
+        "subtype": "serial_audio",
+        "type": "output"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [
+          {
+            "af_code": null,
+            "name": "TDMIN",
+            "peripheral": "TDM",
+            "role": "input"
+          }
+        ],
+        "description": "Serial-audio output 2 or TDM input",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 2,
+          "section": "\u00a71 Pin Out and Description"
+        },
+        "is_5v_tolerant": null,
+        "name": "SDOUT2/TDMIN",
+        "notes": null,
+        "numbers": [
+          "12"
+        ],
+        "power_domain": "VDDP",
+        "recommended": null,
+        "subtype": "serial_audio",
+        "type": "bidirectional"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "Interrupt output",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 2,
+          "section": "\u00a71 Pin Out and Description"
+        },
+        "is_5v_tolerant": null,
+        "name": "INT",
+        "notes": "p.3 \u00a72 shows a 100 k\u03a9 pull-up to VDDP. Output stage technology is not described in the table.",
+        "numbers": [
+          "13"
+        ],
+        "power_domain": "VDDP",
+        "recommended": null,
+        "subtype": "interrupt",
+        "type": "output"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "Digital microphone clock",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 2,
+          "section": "\u00a71 Pin Out and Description"
+        },
+        "is_5v_tolerant": null,
+        "name": "DMIC_CLK",
+        "notes": null,
+        "numbers": [
+          "14"
+        ],
+        "power_domain": "VDDP",
+        "recommended": null,
+        "subtype": "clock",
+        "type": "output"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "Channel 1 negative microphone input",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 2,
+          "section": "\u00a71 Pin Out and Description"
+        },
+        "is_5v_tolerant": null,
+        "name": "MIC1N",
+        "notes": null,
+        "numbers": [
+          "15"
+        ],
+        "power_domain": "VDDA",
+        "recommended": null,
+        "subtype": "analog",
+        "type": "input"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "Channel 1 positive microphone input",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 2,
+          "section": "\u00a71 Pin Out and Description"
+        },
+        "is_5v_tolerant": null,
+        "name": "MIC1P",
+        "notes": null,
+        "numbers": [
+          "16"
+        ],
+        "power_domain": "VDDA",
+        "recommended": null,
+        "subtype": "analog",
+        "type": "input"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "Filter-capacitor connection for channels 1 and 2",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 2,
+          "section": "\u00a71 Pin Out and Description"
+        },
+        "is_5v_tolerant": null,
+        "name": "REFP12",
+        "notes": "p.3 \u00a72 shows 1 \u00b5F to AGND.",
+        "numbers": [
+          "17"
+        ],
+        "power_domain": null,
+        "recommended": null,
+        "subtype": "analog",
+        "type": "passive"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "Filter-capacitor connection for channels 1 and 2",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 2,
+          "section": "\u00a71 Pin Out and Description"
+        },
+        "is_5v_tolerant": null,
+        "name": "REFQ12",
+        "notes": "p.3 \u00a72 shows 1 \u00b5F to AGND.",
+        "numbers": [
+          "18"
+        ],
+        "power_domain": null,
+        "recommended": null,
+        "subtype": "analog",
+        "type": "passive"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "Channel 2 positive microphone input",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 2,
+          "section": "\u00a71 Pin Out and Description"
+        },
+        "is_5v_tolerant": null,
+        "name": "MIC2P",
+        "notes": null,
+        "numbers": [
+          "19"
+        ],
+        "power_domain": "VDDA",
+        "recommended": null,
+        "subtype": "analog",
+        "type": "input"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "Channel 2 negative microphone input",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 2,
+          "section": "\u00a71 Pin Out and Description"
+        },
+        "is_5v_tolerant": null,
+        "name": "MIC2N",
+        "notes": null,
+        "numbers": [
+          "20"
+        ],
+        "power_domain": "VDDA",
+        "recommended": null,
+        "subtype": "analog",
+        "type": "input"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "Analog ground",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 2,
+          "section": "\u00a71 Pin Out and Description"
+        },
+        "is_5v_tolerant": null,
+        "name": "GNDA",
+        "notes": "p.3 \u00a72 joins local AGND to GND(SYS) through 0 \u03a9.",
+        "numbers": [
+          "21"
+        ],
+        "power_domain": null,
+        "recommended": null,
+        "subtype": null,
+        "type": "power_in"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "Analog supply",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 2,
+          "section": "\u00a71 Pin Out and Description"
+        },
+        "is_5v_tolerant": null,
+        "name": "VDDA",
+        "notes": "p.3 \u00a72 shows 1 \u00b5F to AGND; p.7 recommends PGA gain above 30 dB if VDDA is below 2 V.",
+        "numbers": [
+          "22"
+        ],
+        "power_domain": "VDDA",
+        "recommended": null,
+        "subtype": null,
+        "type": "power_in"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "Analog supply for microphone circuit",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 2,
+          "section": "\u00a71 Pin Out and Description"
+        },
+        "is_5v_tolerant": null,
+        "name": "VDDM",
+        "notes": "p.3 \u00a72 shows 1 \u00b5F to AGND.",
+        "numbers": [
+          "23"
+        ],
+        "power_domain": "VDDM",
+        "recommended": null,
+        "subtype": null,
+        "type": "power_in"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "Microphone bias output for channels 1 and 2",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 2,
+          "section": "\u00a71 Pin Out and Description"
+        },
+        "is_5v_tolerant": null,
+        "name": "MICBIAS12",
+        "notes": "p.3 \u00a72 shows 1 \u00b5F to AGND.",
+        "numbers": [
+          "24"
+        ],
+        "power_domain": null,
+        "recommended": null,
+        "subtype": "analog",
+        "type": "power_out"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "Filter-capacitor connection",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 2,
+          "section": "\u00a71 Pin Out and Description"
+        },
+        "is_5v_tolerant": null,
+        "name": "REFQM",
+        "notes": "p.3 \u00a72 shows 1 \u00b5F to AGND.",
+        "numbers": [
+          "25"
+        ],
+        "power_domain": null,
+        "recommended": null,
+        "subtype": "analog",
+        "type": "passive"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "Microphone bias output for channels 3 and 4",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 2,
+          "section": "\u00a71 Pin Out and Description"
+        },
+        "is_5v_tolerant": null,
+        "name": "MICBIAS34",
+        "notes": "p.3 \u00a72 shows 1 \u00b5F to AGND.",
+        "numbers": [
+          "26"
+        ],
+        "power_domain": null,
+        "recommended": null,
+        "subtype": "analog",
+        "type": "power_out"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "Channel 4 negative microphone input",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 2,
+          "section": "\u00a71 Pin Out and Description"
+        },
+        "is_5v_tolerant": null,
+        "name": "MIC4N",
+        "notes": null,
+        "numbers": [
+          "27"
+        ],
+        "power_domain": "VDDA",
+        "recommended": null,
+        "subtype": "analog",
+        "type": "input"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "Channel 4 positive microphone input",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 2,
+          "section": "\u00a71 Pin Out and Description"
+        },
+        "is_5v_tolerant": null,
+        "name": "MIC4P",
+        "notes": null,
+        "numbers": [
+          "28"
+        ],
+        "power_domain": "VDDA",
+        "recommended": null,
+        "subtype": "analog",
+        "type": "input"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "Filter-capacitor connection for channels 3 and 4",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 2,
+          "section": "\u00a71 Pin Out and Description"
+        },
+        "is_5v_tolerant": null,
+        "name": "REFP34",
+        "notes": "p.3 \u00a72 shows 1 \u00b5F to AGND.",
+        "numbers": [
+          "29"
+        ],
+        "power_domain": null,
+        "recommended": null,
+        "subtype": "analog",
+        "type": "passive"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "Filter-capacitor connection for channels 3 and 4",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 2,
+          "section": "\u00a71 Pin Out and Description"
+        },
+        "is_5v_tolerant": null,
+        "name": "REFQ34",
+        "notes": "p.3 \u00a72 shows 1 \u00b5F to AGND.",
+        "numbers": [
+          "30"
+        ],
+        "power_domain": null,
+        "recommended": null,
+        "subtype": "analog",
+        "type": "passive"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "Channel 3 positive microphone input",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 2,
+          "section": "\u00a71 Pin Out and Description"
+        },
+        "is_5v_tolerant": null,
+        "name": "MIC3P",
+        "notes": null,
+        "numbers": [
+          "31"
+        ],
+        "power_domain": "VDDA",
+        "recommended": null,
+        "subtype": "analog",
+        "type": "input"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "Channel 3 negative microphone input",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 2,
+          "section": "\u00a71 Pin Out and Description"
+        },
+        "is_5v_tolerant": null,
+        "name": "MIC3N",
+        "notes": null,
+        "numbers": [
+          "32"
+        ],
+        "power_domain": "VDDA",
+        "recommended": null,
+        "subtype": "analog",
+        "type": "input"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "Exposed die attach pad / ground",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "curve",
+          "page": 3,
+          "section": "\u00a72 Typical Application Circuit"
+        },
+        "is_5v_tolerant": null,
+        "name": "PGND",
+        "notes": "Pin 33 goes to local AGND in the application figure; absent from the p.2 pin table. The exposed die attach pad appears in the p.10 \u00a77 bottom view.",
+        "numbers": [
+          "33"
+        ],
+        "power_domain": null,
+        "recommended": null,
+        "subtype": "thermal_pad",
+        "type": "passive"
+      }
+    ],
+    "recommended_operating": {
+      "VDDA": [
+        {
+          "condition": null,
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 7,
+            "section": "\u00a76 Electrical Characteristics / Recommended Operating Conditions"
+          },
+          "max": 3.6,
+          "min": 1.6,
+          "notes": "For VDDA less than 2 V, PGA gain must be set above 30 dB.",
+          "typ": 3.3,
+          "unit": "V"
+        }
+      ],
+      "VDDD": [
+        {
+          "condition": null,
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 7,
+            "section": "\u00a76 Electrical Characteristics / Recommended Operating Conditions"
+          },
+          "max": 3.6,
+          "min": 1.6,
+          "notes": null,
+          "typ": 3.3,
+          "unit": "V"
+        }
+      ],
+      "VDDM": [
+        {
+          "condition": null,
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 7,
+            "section": "\u00a76 Electrical Characteristics / Recommended Operating Conditions"
+          },
+          "max": 3.6,
+          "min": 1.6,
+          "notes": null,
+          "typ": 3.3,
+          "unit": "V"
+        }
+      ],
+      "VDDP": [
+        {
+          "condition": null,
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 7,
+            "section": "\u00a76 Electrical Characteristics / Recommended Operating Conditions"
+          },
+          "max": 3.6,
+          "min": 1.6,
+          "notes": null,
+          "typ": 3.3,
+          "unit": "V"
+        }
+      ]
+    }
+  },
+  "categories": [],
+  "extraction": {
+    "extracted_at": "2026-12-08T09:39:47Z",
+    "extractor_schema_version": "1.0",
+    "extractor_scout": null,
+    "plan_ref": "ES7210.plan.json",
+    "quality_score": 55
+  },
+  "schema_version": {
+    "base": "1.0",
+    "categories": {}
+  },
+  "source": {
+    "datasheet_date": "2019-01",
+    "datasheet_revision": "9.1",
+    "family_ref": null,
+    "local_path": "U9_ES7210_C365743.pdf",
+    "manufacturer": "Everest Semiconductor",
+    "mpn": "ES7210",
+    "page_count": 11,
+    "sha256": "sha256:909a13dcd8770835914ef0de0cb5a44aba6d4312daf1d99768e0dab65f0e87e6",
+    "source_url": "https://www.everest-semi.com"
+  }
+}

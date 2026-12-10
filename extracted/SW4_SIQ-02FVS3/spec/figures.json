@@ -1,0 +1,43 @@
+{
+  "schema_version": "3.0",
+  "figures": [
+    {
+      "figure_id": "fig_01",
+      "file_name": "figures/fig_01_p03.png",
+      "source_page": 3,
+      "figure_type": "mechanical_outline",
+      "title": "SIQ-02FVS3 Mechanical Outline, Terminals & Equivalent Circuit",
+      "summary": "Multi-view mechanical outline of reflow SMT SIQ-02FVS3 (ø14.5±0.1 mm black dial knob, 4 mm height, 10.3 mm width, 2-ø1.55 mm bosses), terminal legend (A/B=ENCODER, S=SLIDE SW, C=COM), and internal equivalent circuit.",
+      "key_observations": [
+        "Top view with terminals at bottom shows electrical terminals left-to-right: A, S, C, B (outer span 8 mm, inner span 2.95 mm, terminal width 1 +0/-0.1 mm).",
+        "Dial knob is ø14.5±0.1 mm (2 mm thick) mounted 2 mm above PCB seating plane (4 mm total height); housing is 10.3 mm wide × 11.1 mm (3.85 + 7.25 mm).",
+        "Bottom view shows 2 locating bosses ø1.55 +0/-0.05 mm (0.5 mm tall) spaced 6 mm apart at 4.5±0.05 mm below dial center."
+      ]
+    },
+    {
+      "figure_id": "fig_02",
+      "file_name": "figures/fig_02_p03.png",
+      "source_page": 3,
+      "figure_type": "land_pattern",
+      "title": "SIQ-02FVS3 Recommended PCB Land Dimensions & Metal Mask",
+      "summary": "Recommended SMT PCB land pattern for SIQ-02FVS3 showing 4 electrical pads, 4 side anchor pads, 2 angled 45° anchor pads, 2× ø1.6 +0.05/-0 mm NPTH holes, and 150 µm stencil specification.",
+      "key_observations": [
+        "2× ø1.6 +0.05/-0 mm NPTH locator holes at 6±0.05 mm horizontal pitch, 4.5 mm below dial center.",
+        "4 electrical pads (1.3 × 1.2 mm, y=7.1..8.3 mm) plus 4 side pads (1.2 × 1.3 mm, span 9.6 mm, y=1.3 & 5.4 mm) and 2 angled 45° pads (0.85 × 1.2 mm at R=4 mm).",
+        "Explicitly specifies Metal_Mask: t=150 µm, Aperture Rate: 100%."
+      ]
+    },
+    {
+      "figure_id": "fig_03",
+      "file_name": "figures/fig_03_p03.png",
+      "source_page": 3,
+      "figure_type": "timing_diagram",
+      "title": "SIQ Series Rotary Encoder Quadrature Output Waveform (15 Detents)",
+      "summary": "Quadrature ON/OFF switching waveform for Terminal-A and Terminal-B across 15 detents (24°±3° per detent) for CW and CCW rotation.",
+      "key_observations": [
+        "15 detents per revolution (24°±3° spacing); both Terminal-A and Terminal-B are OFF at the detent/delivery position.",
+        "In CW rotation, Terminal-A transitions ON before Terminal-B; in CCW rotation, Terminal-B transitions ON before Terminal-A."
+      ]
+    }
+  ]
+}

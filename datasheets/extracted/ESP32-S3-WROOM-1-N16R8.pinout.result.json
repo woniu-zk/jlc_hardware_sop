@@ -1,0 +1,1326 @@
+{
+  "task_id": "pinout",
+  "pdf_sha256": "sha256:d053da7fbeb6896bff4bd973239d1512924867d58e6ef6317fd678f7bf881ebe",
+  "schema_version": "1.0",
+  "status": "complete",
+  "extracted_at": "2026-12-08T09:40:22.705152+00:00",
+  "model_tier": "A",
+  "model_id": "gpt-6-codex",
+  "data": [
+    {
+      "numbers": [
+        "1",
+        "40"
+      ],
+      "name": "GND",
+      "type": "power_in",
+      "evidence": {
+        "page": 12,
+        "section": "§3.2 Table 3 Pin Definitions (continuation and variant footnotes)",
+        "confidence": "high",
+        "method": "table"
+      },
+      "description": "Ground; pin 1 begins p.11 Table 3, pin 40 is p.12 Table 3.",
+      "power_domain": null,
+      "alt_functions": [],
+      "is_5v_tolerant": null,
+      "subtype": null,
+      "notes": null,
+      "recommended": null
+    },
+    {
+      "numbers": [
+        "2"
+      ],
+      "name": "3V3",
+      "type": "power_in",
+      "evidence": {
+        "page": 11,
+        "section": "§3.2 Table 3 Pin Definitions",
+        "confidence": "high",
+        "method": "table"
+      },
+      "description": "Module supply input",
+      "power_domain": "VDD33",
+      "alt_functions": [],
+      "is_5v_tolerant": null,
+      "subtype": null,
+      "notes": "External power source rated at least 0.5 A (p.16 §4.2 Table 10).",
+      "recommended": null
+    },
+    {
+      "numbers": [
+        "3"
+      ],
+      "name": "EN",
+      "type": "input",
+      "evidence": {
+        "page": 11,
+        "section": "§3.2 Table 3 Pin Definitions",
+        "confidence": "high",
+        "method": "table"
+      },
+      "description": "Module enable and reset",
+      "power_domain": "VDD33",
+      "alt_functions": [],
+      "is_5v_tolerant": null,
+      "subtype": "reset",
+      "notes": "High enables; low disables; never float. The module reference circuit recommends 10 kΩ and 1 µF RC, adjust for actual power-on timing (p.28 §6 Fig. 7).",
+      "recommended": [
+        {
+          "unit": "V",
+          "evidence": {
+            "page": 16,
+            "section": "§4.3 Table 11 DC Characteristics; continuing on p.17",
+            "confidence": "high",
+            "method": "table"
+          },
+          "min": null,
+          "typ": null,
+          "max": null,
+          "condition": "EN release state, 3.3 V/25 °C table",
+          "notes": "VIH_nRST min 0.75×VDD, max VDD+0.3 V; VDD is I/O supply."
+        },
+        {
+          "unit": "V",
+          "evidence": {
+            "page": 17,
+            "section": "§4.3 Table 11 DC Characteristics continuation",
+            "confidence": "high",
+            "method": "table"
+          },
+          "min": -0.3,
+          "typ": null,
+          "max": null,
+          "condition": "EN reset state, 3.3 V/25 °C table",
+          "notes": "VIL_nRST max 0.25×VDD."
+        }
+      ]
+    },
+    {
+      "numbers": [
+        "4"
+      ],
+      "name": "IO4",
+      "type": "bidirectional",
+      "evidence": {
+        "page": 11,
+        "section": "§3.2 Table 3 Pin Definitions",
+        "confidence": "high",
+        "method": "table"
+      },
+      "description": "GPIO4",
+      "power_domain": "VDD33",
+      "alt_functions": [
+        {
+          "name": "RTC_GPIO4",
+          "peripheral": "rtc_gpio"
+        },
+        {
+          "name": "TOUCH4",
+          "peripheral": "touch"
+        },
+        {
+          "name": "ADC1_CH3",
+          "peripheral": "adc1"
+        }
+      ],
+      "is_5v_tolerant": null,
+      "subtype": "gpio",
+      "notes": null,
+      "recommended": null
+    },
+    {
+      "numbers": [
+        "5"
+      ],
+      "name": "IO5",
+      "type": "bidirectional",
+      "evidence": {
+        "page": 11,
+        "section": "§3.2 Table 3 Pin Definitions",
+        "confidence": "high",
+        "method": "table"
+      },
+      "description": "GPIO5",
+      "power_domain": "VDD33",
+      "alt_functions": [
+        {
+          "name": "RTC_GPIO5",
+          "peripheral": "rtc_gpio"
+        },
+        {
+          "name": "TOUCH5",
+          "peripheral": "touch"
+        },
+        {
+          "name": "ADC1_CH4",
+          "peripheral": "adc1"
+        }
+      ],
+      "is_5v_tolerant": null,
+      "subtype": "gpio",
+      "notes": null,
+      "recommended": null
+    },
+    {
+      "numbers": [
+        "6"
+      ],
+      "name": "IO6",
+      "type": "bidirectional",
+      "evidence": {
+        "page": 11,
+        "section": "§3.2 Table 3 Pin Definitions",
+        "confidence": "high",
+        "method": "table"
+      },
+      "description": "GPIO6",
+      "power_domain": "VDD33",
+      "alt_functions": [
+        {
+          "name": "RTC_GPIO6",
+          "peripheral": "rtc_gpio"
+        },
+        {
+          "name": "TOUCH6",
+          "peripheral": "touch"
+        },
+        {
+          "name": "ADC1_CH5",
+          "peripheral": "adc1"
+        }
+      ],
+      "is_5v_tolerant": null,
+      "subtype": "gpio",
+      "notes": null,
+      "recommended": null
+    },
+    {
+      "numbers": [
+        "7"
+      ],
+      "name": "IO7",
+      "type": "bidirectional",
+      "evidence": {
+        "page": 11,
+        "section": "§3.2 Table 3 Pin Definitions",
+        "confidence": "high",
+        "method": "table"
+      },
+      "description": "GPIO7",
+      "power_domain": "VDD33",
+      "alt_functions": [
+        {
+          "name": "RTC_GPIO7",
+          "peripheral": "rtc_gpio"
+        },
+        {
+          "name": "TOUCH7",
+          "peripheral": "touch"
+        },
+        {
+          "name": "ADC1_CH6",
+          "peripheral": "adc1"
+        }
+      ],
+      "is_5v_tolerant": null,
+      "subtype": "gpio",
+      "notes": null,
+      "recommended": null
+    },
+    {
+      "numbers": [
+        "8"
+      ],
+      "name": "IO15",
+      "type": "bidirectional",
+      "evidence": {
+        "page": 11,
+        "section": "§3.2 Table 3 Pin Definitions",
+        "confidence": "high",
+        "method": "table"
+      },
+      "description": "GPIO15",
+      "power_domain": "VDD33",
+      "alt_functions": [
+        {
+          "name": "RTC_GPIO15",
+          "peripheral": "rtc_gpio"
+        },
+        {
+          "name": "U0RTS",
+          "peripheral": "uart0"
+        },
+        {
+          "name": "ADC2_CH4",
+          "peripheral": "adc2"
+        },
+        {
+          "name": "XTAL_32K_P",
+          "peripheral": "rtc_crystal"
+        }
+      ],
+      "is_5v_tolerant": null,
+      "subtype": "gpio",
+      "notes": null,
+      "recommended": null
+    },
+    {
+      "numbers": [
+        "9"
+      ],
+      "name": "IO16",
+      "type": "bidirectional",
+      "evidence": {
+        "page": 11,
+        "section": "§3.2 Table 3 Pin Definitions",
+        "confidence": "high",
+        "method": "table"
+      },
+      "description": "GPIO16",
+      "power_domain": "VDD33",
+      "alt_functions": [
+        {
+          "name": "RTC_GPIO16",
+          "peripheral": "rtc_gpio"
+        },
+        {
+          "name": "U0CTS",
+          "peripheral": "uart0"
+        },
+        {
+          "name": "ADC2_CH5",
+          "peripheral": "adc2"
+        },
+        {
+          "name": "XTAL_32K_N",
+          "peripheral": "rtc_crystal"
+        }
+      ],
+      "is_5v_tolerant": null,
+      "subtype": "gpio",
+      "notes": null,
+      "recommended": null
+    },
+    {
+      "numbers": [
+        "10"
+      ],
+      "name": "IO17",
+      "type": "bidirectional",
+      "evidence": {
+        "page": 11,
+        "section": "§3.2 Table 3 Pin Definitions",
+        "confidence": "high",
+        "method": "table"
+      },
+      "description": "GPIO17",
+      "power_domain": "VDD33",
+      "alt_functions": [
+        {
+          "name": "RTC_GPIO17",
+          "peripheral": "rtc_gpio"
+        },
+        {
+          "name": "U1TXD",
+          "peripheral": "uart1"
+        },
+        {
+          "name": "ADC2_CH6",
+          "peripheral": "adc2"
+        }
+      ],
+      "is_5v_tolerant": null,
+      "subtype": "gpio",
+      "notes": null,
+      "recommended": null
+    },
+    {
+      "numbers": [
+        "11"
+      ],
+      "name": "IO18",
+      "type": "bidirectional",
+      "evidence": {
+        "page": 11,
+        "section": "§3.2 Table 3 Pin Definitions",
+        "confidence": "high",
+        "method": "table"
+      },
+      "description": "GPIO18",
+      "power_domain": "VDD33",
+      "alt_functions": [
+        {
+          "name": "RTC_GPIO18",
+          "peripheral": "rtc_gpio"
+        },
+        {
+          "name": "U1RXD",
+          "peripheral": "uart1"
+        },
+        {
+          "name": "ADC2_CH7",
+          "peripheral": "adc2"
+        },
+        {
+          "name": "CLK_OUT3",
+          "peripheral": "clock_output"
+        }
+      ],
+      "is_5v_tolerant": null,
+      "subtype": "gpio",
+      "notes": null,
+      "recommended": null
+    },
+    {
+      "numbers": [
+        "12"
+      ],
+      "name": "IO8",
+      "type": "bidirectional",
+      "evidence": {
+        "page": 11,
+        "section": "§3.2 Table 3 Pin Definitions",
+        "confidence": "high",
+        "method": "table"
+      },
+      "description": "GPIO8",
+      "power_domain": "VDD33",
+      "alt_functions": [
+        {
+          "name": "RTC_GPIO8",
+          "peripheral": "rtc_gpio"
+        },
+        {
+          "name": "TOUCH8",
+          "peripheral": "touch"
+        },
+        {
+          "name": "ADC1_CH7",
+          "peripheral": "adc1"
+        },
+        {
+          "name": "SUBSPICS1",
+          "peripheral": "subspi"
+        }
+      ],
+      "is_5v_tolerant": null,
+      "subtype": "gpio",
+      "notes": null,
+      "recommended": null
+    },
+    {
+      "numbers": [
+        "13"
+      ],
+      "name": "IO19",
+      "type": "bidirectional",
+      "evidence": {
+        "page": 11,
+        "section": "§3.2 Table 3 Pin Definitions",
+        "confidence": "high",
+        "method": "table"
+      },
+      "description": "GPIO19",
+      "power_domain": "VDD33",
+      "alt_functions": [
+        {
+          "name": "RTC_GPIO19",
+          "peripheral": "rtc_gpio"
+        },
+        {
+          "name": "U1RTS",
+          "peripheral": "uart1"
+        },
+        {
+          "name": "ADC2_CH8",
+          "peripheral": "adc2"
+        },
+        {
+          "name": "CLK_OUT2",
+          "peripheral": "clock_output"
+        },
+        {
+          "name": "USB_D-",
+          "peripheral": "usb"
+        }
+      ],
+      "is_5v_tolerant": null,
+      "subtype": "gpio",
+      "notes": "Full-speed USB 2.0 OTG / USB Serial-JTAG capability is listed in p.2 §1.1. USB peripheral wiring is illustrated in p.28 §6 Fig. 7.",
+      "recommended": null
+    },
+    {
+      "numbers": [
+        "14"
+      ],
+      "name": "IO20",
+      "type": "bidirectional",
+      "evidence": {
+        "page": 11,
+        "section": "§3.2 Table 3 Pin Definitions",
+        "confidence": "high",
+        "method": "table"
+      },
+      "description": "GPIO20",
+      "power_domain": "VDD33",
+      "alt_functions": [
+        {
+          "name": "RTC_GPIO20",
+          "peripheral": "rtc_gpio"
+        },
+        {
+          "name": "U1CTS",
+          "peripheral": "uart1"
+        },
+        {
+          "name": "ADC2_CH9",
+          "peripheral": "adc2"
+        },
+        {
+          "name": "CLK_OUT1",
+          "peripheral": "clock_output"
+        },
+        {
+          "name": "USB_D+",
+          "peripheral": "usb"
+        }
+      ],
+      "is_5v_tolerant": null,
+      "subtype": "gpio",
+      "notes": "Full-speed USB 2.0 OTG / USB Serial-JTAG capability is listed in p.2 §1.1. USB peripheral wiring is illustrated in p.28 §6 Fig. 7.",
+      "recommended": null
+    },
+    {
+      "numbers": [
+        "15"
+      ],
+      "name": "IO3",
+      "type": "bidirectional",
+      "evidence": {
+        "page": 11,
+        "section": "§3.2 Table 3 Pin Definitions",
+        "confidence": "high",
+        "method": "table"
+      },
+      "description": "GPIO3",
+      "power_domain": "VDD33",
+      "alt_functions": [
+        {
+          "name": "RTC_GPIO3",
+          "peripheral": "rtc_gpio"
+        },
+        {
+          "name": "TOUCH3",
+          "peripheral": "touch"
+        },
+        {
+          "name": "ADC1_CH2",
+          "peripheral": "adc1"
+        }
+      ],
+      "is_5v_tolerant": null,
+      "subtype": "gpio",
+      "notes": "Strapping input GPIO3 selects JTAG signal source with applicable eFuses. No internal pull resistor. See p.13 §3.3 Table 4 and p.15 §3.3.4 Table 8.",
+      "recommended": null
+    },
+    {
+      "numbers": [
+        "16"
+      ],
+      "name": "IO46",
+      "type": "bidirectional",
+      "evidence": {
+        "page": 11,
+        "section": "§3.2 Table 3 Pin Definitions",
+        "confidence": "high",
+        "method": "table"
+      },
+      "description": "GPIO46",
+      "power_domain": "VDD33",
+      "alt_functions": [],
+      "is_5v_tolerant": null,
+      "subtype": "gpio",
+      "notes": "GPIO46 defaults weak pull-down. Together with GPIO0 sets boot mode; Joint Download Boot requires both low. It also controls ROM logging. See p.13 §3.3 Table 4 and p.14 §3.3.1 Table 6.",
+      "recommended": null
+    },
+    {
+      "numbers": [
+        "17"
+      ],
+      "name": "IO9",
+      "type": "bidirectional",
+      "evidence": {
+        "page": 11,
+        "section": "§3.2 Table 3 Pin Definitions",
+        "confidence": "high",
+        "method": "table"
+      },
+      "description": "GPIO9",
+      "power_domain": "VDD33",
+      "alt_functions": [
+        {
+          "name": "RTC_GPIO9",
+          "peripheral": "rtc_gpio"
+        },
+        {
+          "name": "TOUCH9",
+          "peripheral": "touch"
+        },
+        {
+          "name": "ADC1_CH8",
+          "peripheral": "adc1"
+        },
+        {
+          "name": "FSPIHD",
+          "peripheral": "fspi"
+        },
+        {
+          "name": "SUBSPIHD",
+          "peripheral": "subspi"
+        }
+      ],
+      "is_5v_tolerant": null,
+      "subtype": "gpio",
+      "notes": null,
+      "recommended": null
+    },
+    {
+      "numbers": [
+        "18"
+      ],
+      "name": "IO10",
+      "type": "bidirectional",
+      "evidence": {
+        "page": 11,
+        "section": "§3.2 Table 3 Pin Definitions",
+        "confidence": "high",
+        "method": "table"
+      },
+      "description": "GPIO10",
+      "power_domain": "VDD33",
+      "alt_functions": [
+        {
+          "name": "RTC_GPIO10",
+          "peripheral": "rtc_gpio"
+        },
+        {
+          "name": "TOUCH10",
+          "peripheral": "touch"
+        },
+        {
+          "name": "ADC1_CH9",
+          "peripheral": "adc1"
+        },
+        {
+          "name": "FSPICS0",
+          "peripheral": "fspi"
+        },
+        {
+          "name": "FSPIIO4",
+          "peripheral": "fspi"
+        },
+        {
+          "name": "SUBSPICS0",
+          "peripheral": "subspi"
+        }
+      ],
+      "is_5v_tolerant": null,
+      "subtype": "gpio",
+      "notes": null,
+      "recommended": null
+    },
+    {
+      "numbers": [
+        "19"
+      ],
+      "name": "IO11",
+      "type": "bidirectional",
+      "evidence": {
+        "page": 11,
+        "section": "§3.2 Table 3 Pin Definitions",
+        "confidence": "high",
+        "method": "table"
+      },
+      "description": "GPIO11",
+      "power_domain": "VDD33",
+      "alt_functions": [
+        {
+          "name": "RTC_GPIO11",
+          "peripheral": "rtc_gpio"
+        },
+        {
+          "name": "TOUCH11",
+          "peripheral": "touch"
+        },
+        {
+          "name": "ADC2_CH0",
+          "peripheral": "adc2"
+        },
+        {
+          "name": "FSPID",
+          "peripheral": "fspi"
+        },
+        {
+          "name": "FSPIIO5",
+          "peripheral": "fspi"
+        },
+        {
+          "name": "SUBSPID",
+          "peripheral": "subspi"
+        }
+      ],
+      "is_5v_tolerant": null,
+      "subtype": "gpio",
+      "notes": null,
+      "recommended": null
+    },
+    {
+      "numbers": [
+        "20"
+      ],
+      "name": "IO12",
+      "type": "bidirectional",
+      "evidence": {
+        "page": 11,
+        "section": "§3.2 Table 3 Pin Definitions",
+        "confidence": "high",
+        "method": "table"
+      },
+      "description": "GPIO12",
+      "power_domain": "VDD33",
+      "alt_functions": [
+        {
+          "name": "RTC_GPIO12",
+          "peripheral": "rtc_gpio"
+        },
+        {
+          "name": "TOUCH12",
+          "peripheral": "touch"
+        },
+        {
+          "name": "ADC2_CH1",
+          "peripheral": "adc2"
+        },
+        {
+          "name": "FSPICLK",
+          "peripheral": "fspi"
+        },
+        {
+          "name": "FSPIIO6",
+          "peripheral": "fspi"
+        },
+        {
+          "name": "SUBSPICLK",
+          "peripheral": "subspi"
+        }
+      ],
+      "is_5v_tolerant": null,
+      "subtype": "gpio",
+      "notes": null,
+      "recommended": null
+    },
+    {
+      "numbers": [
+        "21"
+      ],
+      "name": "IO13",
+      "type": "bidirectional",
+      "evidence": {
+        "page": 11,
+        "section": "§3.2 Table 3 Pin Definitions",
+        "confidence": "high",
+        "method": "table"
+      },
+      "description": "GPIO13",
+      "power_domain": "VDD33",
+      "alt_functions": [
+        {
+          "name": "RTC_GPIO13",
+          "peripheral": "rtc_gpio"
+        },
+        {
+          "name": "TOUCH13",
+          "peripheral": "touch"
+        },
+        {
+          "name": "ADC2_CH2",
+          "peripheral": "adc2"
+        },
+        {
+          "name": "FSPIQ",
+          "peripheral": "fspi"
+        },
+        {
+          "name": "FSPIIO7",
+          "peripheral": "fspi"
+        },
+        {
+          "name": "SUBSPIQ",
+          "peripheral": "subspi"
+        }
+      ],
+      "is_5v_tolerant": null,
+      "subtype": "gpio",
+      "notes": null,
+      "recommended": null
+    },
+    {
+      "numbers": [
+        "22"
+      ],
+      "name": "IO14",
+      "type": "bidirectional",
+      "evidence": {
+        "page": 11,
+        "section": "§3.2 Table 3 Pin Definitions",
+        "confidence": "high",
+        "method": "table"
+      },
+      "description": "GPIO14",
+      "power_domain": "VDD33",
+      "alt_functions": [
+        {
+          "name": "RTC_GPIO14",
+          "peripheral": "rtc_gpio"
+        },
+        {
+          "name": "TOUCH14",
+          "peripheral": "touch"
+        },
+        {
+          "name": "ADC2_CH3",
+          "peripheral": "adc2"
+        },
+        {
+          "name": "FSPIWP",
+          "peripheral": "fspi"
+        },
+        {
+          "name": "FSPIDQS",
+          "peripheral": "fspi"
+        },
+        {
+          "name": "SUBSPIWP",
+          "peripheral": "subspi"
+        }
+      ],
+      "is_5v_tolerant": null,
+      "subtype": "gpio",
+      "notes": null,
+      "recommended": null
+    },
+    {
+      "numbers": [
+        "23"
+      ],
+      "name": "IO21",
+      "type": "bidirectional",
+      "evidence": {
+        "page": 11,
+        "section": "§3.2 Table 3 Pin Definitions",
+        "confidence": "high",
+        "method": "table"
+      },
+      "description": "GPIO21",
+      "power_domain": "VDD33",
+      "alt_functions": [],
+      "is_5v_tolerant": null,
+      "subtype": "gpio",
+      "notes": null,
+      "recommended": null
+    },
+    {
+      "numbers": [
+        "24"
+      ],
+      "name": "IO47",
+      "type": "bidirectional",
+      "evidence": {
+        "page": 11,
+        "section": "§3.2 Table 3 Pin Definitions",
+        "confidence": "high",
+        "method": "table"
+      },
+      "description": "GPIO47",
+      "power_domain": "VDD33",
+      "alt_functions": [
+        {
+          "name": "SPICLK_P_DIFF",
+          "peripheral": "spi"
+        },
+        {
+          "name": "SUBSPICLK_P_DIFF",
+          "peripheral": "subspi"
+        }
+      ],
+      "is_5v_tolerant": null,
+      "subtype": "gpio",
+      "notes": "The 1.8 V exception in p.12 Table 3 footnote c applies to ESP32-S3R16V modules; N16R8 uses the ESP32-S3R8 variant.",
+      "recommended": null
+    },
+    {
+      "numbers": [
+        "25"
+      ],
+      "name": "IO48",
+      "type": "bidirectional",
+      "evidence": {
+        "page": 11,
+        "section": "§3.2 Table 3 Pin Definitions",
+        "confidence": "high",
+        "method": "table"
+      },
+      "description": "GPIO48",
+      "power_domain": "VDD33",
+      "alt_functions": [
+        {
+          "name": "SPICLK_N_DIFF",
+          "peripheral": "spi"
+        },
+        {
+          "name": "SUBSPICLK_N_DIFF",
+          "peripheral": "subspi"
+        }
+      ],
+      "is_5v_tolerant": null,
+      "subtype": "gpio",
+      "notes": "The 1.8 V exception in p.12 Table 3 footnote c applies to ESP32-S3R16V modules; N16R8 uses the ESP32-S3R8 variant.",
+      "recommended": null
+    },
+    {
+      "numbers": [
+        "26"
+      ],
+      "name": "IO45",
+      "type": "bidirectional",
+      "evidence": {
+        "page": 11,
+        "section": "§3.2 Table 3 Pin Definitions",
+        "confidence": "high",
+        "method": "table"
+      },
+      "description": "GPIO45",
+      "power_domain": "VDD33",
+      "alt_functions": [],
+      "is_5v_tolerant": null,
+      "subtype": "gpio",
+      "notes": "GPIO45 defaults weak pull-down; VDD_SPI voltage selection also depends on eFuse override. See p.13 Table 4 and p.15 §3.3.2 Table 7.",
+      "recommended": null
+    },
+    {
+      "numbers": [
+        "27"
+      ],
+      "name": "IO0",
+      "type": "bidirectional",
+      "evidence": {
+        "page": 11,
+        "section": "§3.2 Table 3 Pin Definitions",
+        "confidence": "high",
+        "method": "table"
+      },
+      "description": "GPIO0",
+      "power_domain": "VDD33",
+      "alt_functions": [
+        {
+          "name": "RTC_GPIO0",
+          "peripheral": "rtc_gpio"
+        }
+      ],
+      "is_5v_tolerant": null,
+      "subtype": "gpio",
+      "notes": "GPIO0 defaults weak pull-up. GPIO0 high selects SPI Boot; GPIO0 low plus GPIO46 low selects Joint Download Boot, via USB or UART0. See p.13 Table 4 and p.14 §3.3.1 Table 6.",
+      "recommended": null
+    },
+    {
+      "numbers": [
+        "28"
+      ],
+      "name": "IO35",
+      "type": "bidirectional",
+      "evidence": {
+        "page": 11,
+        "section": "§3.2 Table 3 Pin Definitions",
+        "confidence": "high",
+        "method": "table"
+      },
+      "description": "GPIO35",
+      "power_domain": null,
+      "alt_functions": [
+        {
+          "name": "SPIIO6",
+          "peripheral": "spi"
+        },
+        {
+          "name": "FSPID",
+          "peripheral": "fspi"
+        },
+        {
+          "name": "SUBSPID",
+          "peripheral": "subspi"
+        }
+      ],
+      "is_5v_tolerant": null,
+      "subtype": "gpio",
+      "notes": "N16R8 incorporates Octal SPI PSRAM (p.3 Table 1); IO35–IO37 are internally connected to it and cannot be used for other functions (p.12 Table 3 footnote b).",
+      "recommended": null
+    },
+    {
+      "numbers": [
+        "29"
+      ],
+      "name": "IO36",
+      "type": "bidirectional",
+      "evidence": {
+        "page": 11,
+        "section": "§3.2 Table 3 Pin Definitions",
+        "confidence": "high",
+        "method": "table"
+      },
+      "description": "GPIO36",
+      "power_domain": null,
+      "alt_functions": [
+        {
+          "name": "SPIIO7",
+          "peripheral": "spi"
+        },
+        {
+          "name": "FSPICLK",
+          "peripheral": "fspi"
+        },
+        {
+          "name": "SUBSPICLK",
+          "peripheral": "subspi"
+        }
+      ],
+      "is_5v_tolerant": null,
+      "subtype": "gpio",
+      "notes": "N16R8 incorporates Octal SPI PSRAM (p.3 Table 1); IO35–IO37 are internally connected to it and cannot be used for other functions (p.12 Table 3 footnote b).",
+      "recommended": null
+    },
+    {
+      "numbers": [
+        "30"
+      ],
+      "name": "IO37",
+      "type": "bidirectional",
+      "evidence": {
+        "page": 11,
+        "section": "§3.2 Table 3 Pin Definitions",
+        "confidence": "high",
+        "method": "table"
+      },
+      "description": "GPIO37",
+      "power_domain": null,
+      "alt_functions": [
+        {
+          "name": "SPIDQS",
+          "peripheral": "spi"
+        },
+        {
+          "name": "FSPIQ",
+          "peripheral": "fspi"
+        },
+        {
+          "name": "SUBSPIQ",
+          "peripheral": "subspi"
+        }
+      ],
+      "is_5v_tolerant": null,
+      "subtype": "gpio",
+      "notes": "N16R8 incorporates Octal SPI PSRAM (p.3 Table 1); IO35–IO37 are internally connected to it and cannot be used for other functions (p.12 Table 3 footnote b).",
+      "recommended": null
+    },
+    {
+      "numbers": [
+        "31"
+      ],
+      "name": "IO38",
+      "type": "bidirectional",
+      "evidence": {
+        "page": 11,
+        "section": "§3.2 Table 3 Pin Definitions",
+        "confidence": "high",
+        "method": "table"
+      },
+      "description": "GPIO38",
+      "power_domain": "VDD33",
+      "alt_functions": [
+        {
+          "name": "FSPIWP",
+          "peripheral": "fspi"
+        },
+        {
+          "name": "SUBSPIWP",
+          "peripheral": "subspi"
+        }
+      ],
+      "is_5v_tolerant": null,
+      "subtype": "gpio",
+      "notes": null,
+      "recommended": null
+    },
+    {
+      "numbers": [
+        "32"
+      ],
+      "name": "IO39",
+      "type": "bidirectional",
+      "evidence": {
+        "page": 11,
+        "section": "§3.2 Table 3 Pin Definitions",
+        "confidence": "high",
+        "method": "table"
+      },
+      "description": "GPIO39",
+      "power_domain": "VDD33",
+      "alt_functions": [
+        {
+          "name": "MTCK",
+          "peripheral": "jtag"
+        },
+        {
+          "name": "CLK_OUT3",
+          "peripheral": "clock_output"
+        },
+        {
+          "name": "SUBSPICS1",
+          "peripheral": "subspi"
+        }
+      ],
+      "is_5v_tolerant": null,
+      "subtype": "gpio",
+      "notes": null,
+      "recommended": null
+    },
+    {
+      "numbers": [
+        "33"
+      ],
+      "name": "IO40",
+      "type": "bidirectional",
+      "evidence": {
+        "page": 11,
+        "section": "§3.2 Table 3 Pin Definitions",
+        "confidence": "high",
+        "method": "table"
+      },
+      "description": "GPIO40",
+      "power_domain": "VDD33",
+      "alt_functions": [
+        {
+          "name": "MTDO",
+          "peripheral": "jtag"
+        },
+        {
+          "name": "CLK_OUT2",
+          "peripheral": "clock_output"
+        }
+      ],
+      "is_5v_tolerant": null,
+      "subtype": "gpio",
+      "notes": null,
+      "recommended": null
+    },
+    {
+      "numbers": [
+        "34"
+      ],
+      "name": "IO41",
+      "type": "bidirectional",
+      "evidence": {
+        "page": 11,
+        "section": "§3.2 Table 3 Pin Definitions",
+        "confidence": "high",
+        "method": "table"
+      },
+      "description": "GPIO41",
+      "power_domain": "VDD33",
+      "alt_functions": [
+        {
+          "name": "MTDI",
+          "peripheral": "jtag"
+        },
+        {
+          "name": "CLK_OUT1",
+          "peripheral": "clock_output"
+        }
+      ],
+      "is_5v_tolerant": null,
+      "subtype": "gpio",
+      "notes": null,
+      "recommended": null
+    },
+    {
+      "numbers": [
+        "35"
+      ],
+      "name": "IO42",
+      "type": "bidirectional",
+      "evidence": {
+        "page": 12,
+        "section": "§3.2 Table 3 Pin Definitions (continuation and variant footnotes)",
+        "confidence": "high",
+        "method": "table"
+      },
+      "description": "GPIO42",
+      "power_domain": "VDD33",
+      "alt_functions": [
+        {
+          "name": "MTMS",
+          "peripheral": "jtag"
+        }
+      ],
+      "is_5v_tolerant": null,
+      "subtype": "gpio",
+      "notes": null,
+      "recommended": null
+    },
+    {
+      "numbers": [
+        "36"
+      ],
+      "name": "RXD0",
+      "type": "bidirectional",
+      "evidence": {
+        "page": 12,
+        "section": "§3.2 Table 3 Pin Definitions (continuation and variant footnotes)",
+        "confidence": "high",
+        "method": "table"
+      },
+      "description": "GPIO44",
+      "power_domain": "VDD33",
+      "alt_functions": [
+        {
+          "name": "U0RXD",
+          "peripheral": "uart0"
+        },
+        {
+          "name": "CLK_OUT2",
+          "peripheral": "clock_output"
+        }
+      ],
+      "is_5v_tolerant": null,
+      "subtype": "gpio",
+      "notes": null,
+      "recommended": null
+    },
+    {
+      "numbers": [
+        "37"
+      ],
+      "name": "TXD0",
+      "type": "bidirectional",
+      "evidence": {
+        "page": 12,
+        "section": "§3.2 Table 3 Pin Definitions (continuation and variant footnotes)",
+        "confidence": "high",
+        "method": "table"
+      },
+      "description": "GPIO43",
+      "power_domain": "VDD33",
+      "alt_functions": [
+        {
+          "name": "U0TXD",
+          "peripheral": "uart0"
+        },
+        {
+          "name": "CLK_OUT1",
+          "peripheral": "clock_output"
+        }
+      ],
+      "is_5v_tolerant": null,
+      "subtype": "gpio",
+      "notes": null,
+      "recommended": null
+    },
+    {
+      "numbers": [
+        "38"
+      ],
+      "name": "IO2",
+      "type": "bidirectional",
+      "evidence": {
+        "page": 12,
+        "section": "§3.2 Table 3 Pin Definitions (continuation and variant footnotes)",
+        "confidence": "high",
+        "method": "table"
+      },
+      "description": "GPIO2",
+      "power_domain": "VDD33",
+      "alt_functions": [
+        {
+          "name": "RTC_GPIO2",
+          "peripheral": "rtc_gpio"
+        },
+        {
+          "name": "TOUCH2",
+          "peripheral": "touch"
+        },
+        {
+          "name": "ADC1_CH1",
+          "peripheral": "adc1"
+        }
+      ],
+      "is_5v_tolerant": null,
+      "subtype": "gpio",
+      "notes": null,
+      "recommended": null
+    },
+    {
+      "numbers": [
+        "39"
+      ],
+      "name": "IO1",
+      "type": "bidirectional",
+      "evidence": {
+        "page": 12,
+        "section": "§3.2 Table 3 Pin Definitions (continuation and variant footnotes)",
+        "confidence": "high",
+        "method": "table"
+      },
+      "description": "GPIO1",
+      "power_domain": "VDD33",
+      "alt_functions": [
+        {
+          "name": "RTC_GPIO1",
+          "peripheral": "rtc_gpio"
+        },
+        {
+          "name": "TOUCH1",
+          "peripheral": "touch"
+        },
+        {
+          "name": "ADC1_CH0",
+          "peripheral": "adc1"
+        }
+      ],
+      "is_5v_tolerant": null,
+      "subtype": "gpio",
+      "notes": null,
+      "recommended": null
+    },
+    {
+      "numbers": [
+        "41"
+      ],
+      "name": "EPAD",
+      "type": "passive",
+      "evidence": {
+        "page": 12,
+        "section": "§3.2 Table 3 Pin Definitions (continuation and variant footnotes)",
+        "confidence": "high",
+        "method": "table"
+      },
+      "description": "Exposed ground pad",
+      "power_domain": null,
+      "alt_functions": [],
+      "is_5v_tolerant": null,
+      "subtype": "thermal_pad",
+      "notes": "May be left unsoldered; connecting it to host-board ground improves thermal performance. Use appropriate paste volume if soldered (p.28 §6 Fig. 7 notes).",
+      "recommended": null
+    }
+  ]
+}

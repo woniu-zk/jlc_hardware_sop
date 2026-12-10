@@ -1,0 +1,197 @@
+{
+  "task_id": "base",
+  "pdf_sha256": "sha256:d053da7fbeb6896bff4bd973239d1512924867d58e6ef6317fd678f7bf881ebe",
+  "schema_version": "1.0",
+  "status": "complete",
+  "extracted_at": "2026-12-08T09:40:22.694372+00:00",
+  "model_tier": "B",
+  "model_id": "gpt-6-codex",
+  "data": {
+    "family": "Wi-Fi and Bluetooth LE microcontroller module",
+    "description": "ESP32-S3-WROOM-1-N16R8 with integrated PCB antenna, 16 MB Quad SPI flash and 8 MB Octal SPI PSRAM (p.3 §1.2 Table 1).",
+    "package": {
+      "code": "ESP32-S3-WROOM-1",
+      "pin_count": 41,
+      "pitch_mm": 1.27,
+      "body_mm": {
+        "length": 25.5,
+        "width": 18.0,
+        "height": 3.1
+      },
+      "thermal_pad": true,
+      "evidence": {
+        "page": 29,
+        "section": "§7.1 Fig. 8 ESP32-S3-WROOM-1 Module Dimensions",
+        "confidence": "high",
+        "method": "curve"
+      }
+    },
+    "thermal": null,
+    "absolute_max": {
+      "VDD33_max": [
+        {
+          "unit": "V",
+          "evidence": {
+            "page": 16,
+            "section": "§4.1 Table 9 Absolute Maximum Ratings",
+            "confidence": "high",
+            "method": "table"
+          },
+          "min": -0.3,
+          "typ": null,
+          "max": 3.6,
+          "condition": null,
+          "notes": null
+        }
+      ],
+      "TSTORE": [
+        {
+          "unit": "°C",
+          "evidence": {
+            "page": 16,
+            "section": "§4.1 Table 9 Absolute Maximum Ratings",
+            "confidence": "high",
+            "method": "table"
+          },
+          "min": -40,
+          "typ": null,
+          "max": 105,
+          "condition": null,
+          "notes": null
+        }
+      ]
+    },
+    "recommended_operating": {
+      "VDD33": [
+        {
+          "unit": "V",
+          "evidence": {
+            "page": 16,
+            "section": "§4.2 Table 10 Recommended Operating Conditions",
+            "confidence": "high",
+            "method": "table"
+          },
+          "min": 3.0,
+          "typ": 3.3,
+          "max": 3.6,
+          "condition": null,
+          "notes": null
+        }
+      ],
+      "IVDD": [
+        {
+          "unit": "A",
+          "evidence": {
+            "page": 16,
+            "section": "§4.2 Table 10 Recommended Operating Conditions",
+            "confidence": "high",
+            "method": "table"
+          },
+          "min": 0.5,
+          "typ": null,
+          "max": null,
+          "condition": null,
+          "notes": "Minimum external power supply capability, not typical module consumption."
+        }
+      ],
+      "TA": [
+        {
+          "unit": "°C",
+          "evidence": {
+            "page": 3,
+            "section": "§1.2 Table 1 ESP32-S3-WROOM-1 Series Comparison",
+            "confidence": "high",
+            "method": "table"
+          },
+          "min": -40,
+          "typ": null,
+          "max": 65,
+          "condition": "N16R8, PSRAM ECC disabled",
+          "notes": "Section 1.2: PSRAM ECC can increase maximum ambient temperature to 85 °C with 1/16 reduction in usable PSRAM."
+        },
+        {
+          "unit": "°C",
+          "evidence": {
+            "page": 3,
+            "section": "§1.2 Module Description",
+            "confidence": "high",
+            "method": "prose"
+          },
+          "min": -40,
+          "typ": null,
+          "max": 85,
+          "condition": "N16R8, PSRAM ECC enabled",
+          "notes": "Usable PSRAM is reduced by 1/16."
+        }
+      ]
+    },
+    "esd": {
+      "HBM": [
+        {
+          "unit": "V",
+          "evidence": {
+            "page": 33,
+            "section": "§8.2 Electrostatic Discharge",
+            "confidence": "high",
+            "method": "prose"
+          },
+          "min": -2000,
+          "typ": null,
+          "max": 2000,
+          "condition": null,
+          "notes": null
+        }
+      ],
+      "CDM": [
+        {
+          "unit": "V",
+          "evidence": {
+            "page": 33,
+            "section": "§8.2 Electrostatic Discharge",
+            "confidence": "high",
+            "method": "prose"
+          },
+          "min": -500,
+          "typ": null,
+          "max": 500,
+          "condition": null,
+          "notes": null
+        }
+      ]
+    },
+    "moisture_sensitivity": {
+      "msl": 3,
+      "peak_reflow_c": 250,
+      "evidence": {
+        "page": 33,
+        "section": "§8.1 Storage Conditions and §8.3.1 Fig. 13 Reflow Profile",
+        "confidence": "high",
+        "method": "curve"
+      }
+    },
+    "compliance": [
+      {
+        "mark": "RoHS",
+        "rating": null,
+        "evidence": {
+          "page": 2,
+          "section": "§1.1 Features / Certifications",
+          "confidence": "high",
+          "method": "prose"
+        }
+      },
+      {
+        "mark": "REACH",
+        "rating": null,
+        "evidence": {
+          "page": 2,
+          "section": "§1.1 Features / Certifications",
+          "confidence": "high",
+          "method": "prose"
+        }
+      }
+    ],
+    "pinout": [],
+    "pin_relationships": []
+  }
+}

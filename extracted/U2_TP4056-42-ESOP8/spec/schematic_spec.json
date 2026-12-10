@@ -1,0 +1,856 @@
+{
+  "schema_version": "3.0",
+  "part_number": "TP4056-42-ESOP8",
+  "absolute_maximum_ratings": [
+    {
+      "source_page": 2,
+      "source_location": "p.2 绝对最大额定值",
+      "parameter": "输入电源电压 (VCC)",
+      "symbol": "VCC",
+      "min_val": "-0.3",
+      "max_val": "8",
+      "unit": "V",
+      "condition": ""
+    },
+    {
+      "source_page": 2,
+      "source_location": "p.2 绝对最大额定值",
+      "parameter": "PROG 引脚电压",
+      "symbol": "VPROG",
+      "min_val": "-0.3",
+      "max_val": "VCC+0.3",
+      "unit": "V",
+      "condition": ""
+    },
+    {
+      "source_page": 2,
+      "source_location": "p.2 绝对最大额定值",
+      "parameter": "BAT 引脚电压",
+      "symbol": "VBAT",
+      "min_val": "-0.3",
+      "max_val": "7",
+      "unit": "V",
+      "condition": ""
+    },
+    {
+      "source_page": 2,
+      "source_location": "p.2 绝对最大额定值",
+      "parameter": "/CHRG 引脚电压",
+      "symbol": "V_CHRG",
+      "min_val": "-0.3",
+      "max_val": "10",
+      "unit": "V",
+      "condition": ""
+    },
+    {
+      "source_page": 2,
+      "source_location": "p.2 绝对最大额定值",
+      "parameter": "/STDBY 引脚电压",
+      "symbol": "V_STDBY",
+      "min_val": "-0.3",
+      "max_val": "10",
+      "unit": "V",
+      "condition": ""
+    },
+    {
+      "source_page": 2,
+      "source_location": "p.2 绝对最大额定值",
+      "parameter": "TEMP 引脚电压",
+      "symbol": "VTEMP",
+      "min_val": "-0.3",
+      "max_val": "10",
+      "unit": "V",
+      "condition": ""
+    },
+    {
+      "source_page": 2,
+      "source_location": "p.2 绝对最大额定值",
+      "parameter": "CE 引脚电压",
+      "symbol": "VCE",
+      "min_val": "-0.3",
+      "max_val": "10",
+      "unit": "V",
+      "condition": ""
+    },
+    {
+      "source_page": 2,
+      "source_location": "p.2 绝对最大额定值",
+      "parameter": "BAT 短路持续时间",
+      "symbol": "",
+      "min_val": "",
+      "max_val": "连续",
+      "unit": "continuous",
+      "condition": ""
+    },
+    {
+      "source_page": 2,
+      "source_location": "p.2 绝对最大额定值",
+      "parameter": "BAT 引脚电流",
+      "symbol": "IBAT",
+      "min_val": "",
+      "max_val": "1200",
+      "unit": "mA",
+      "condition": ""
+    },
+    {
+      "source_page": 2,
+      "source_location": "p.2 绝对最大额定值",
+      "parameter": "PROG 引脚电流",
+      "symbol": "IPROG",
+      "min_val": "",
+      "max_val": "1200",
+      "unit": "µA",
+      "condition": ""
+    },
+    {
+      "source_page": 2,
+      "source_location": "p.2 绝对最大额定值",
+      "parameter": "最大结温",
+      "symbol": "TJmax",
+      "min_val": "",
+      "max_val": "145",
+      "unit": "°C",
+      "condition": ""
+    },
+    {
+      "source_page": 2,
+      "source_location": "p.2 绝对最大额定值",
+      "parameter": "工作环境温度范围",
+      "symbol": "TA",
+      "min_val": "-40",
+      "max_val": "85",
+      "unit": "°C",
+      "condition": ""
+    },
+    {
+      "source_page": 2,
+      "source_location": "p.2 绝对最大额定值",
+      "parameter": "贮存温度范围",
+      "symbol": "Tstg",
+      "min_val": "-65",
+      "max_val": "125",
+      "unit": "°C",
+      "condition": ""
+    },
+    {
+      "source_page": 2,
+      "source_location": "p.2 绝对最大额定值",
+      "parameter": "引脚温度 (焊接时间 10 秒)",
+      "symbol": "Tlead",
+      "min_val": "",
+      "max_val": "260",
+      "unit": "°C",
+      "condition": "焊接时间 10 秒"
+    }
+  ],
+  "power_rails": [
+    {
+      "source_page": 4,
+      "source_location": "p.4 电特性, p.3 典型应用, p.16 使用注意事项",
+      "rail_name": "VCC (输入电源)",
+      "voltage_min": "4.0V",
+      "voltage_typ": "5V",
+      "voltage_max": "8.0V",
+      "abs_max": "8.0V",
+      "max_current": "1000mA",
+      "decoupling_requirement": "10µF + 0.1µF ceramic capacitor close to VCC pin (p.3, p.16); optional 0.2–0.5Ω series thermal dissipation resistor for >700mA charging (p.16); optional 1.5Ω series resistor with X5R MLCC to damp hot-plug transients (p.11)."
+    },
+    {
+      "source_page": 4,
+      "source_location": "p.4 电特性, p.3 典型应用, p.16 使用注意事项",
+      "rail_name": "BAT (单节锂电池输出)",
+      "voltage_min": "4.158V",
+      "voltage_typ": "4.2V",
+      "voltage_max": "4.242V",
+      "abs_max": "",
+      "max_current": "1000mA",
+      "decoupling_requirement": "10µF + 0.1µF ceramic capacitor placed close to BAT pin (p.3, p.16); connect battery directly without series ammeter."
+    }
+  ],
+  "key_electrical_characteristics": [
+    {
+      "source_page": 4,
+      "source_location": "p.4 电特性",
+      "parameter": "输入电源电压",
+      "symbol": "VCC",
+      "condition": "全工作温度范围 (-40°C~85°C)",
+      "min_val": "4.0",
+      "typ_val": "5",
+      "max_val": "8.0",
+      "unit": "V",
+      "notes": ""
+    },
+    {
+      "source_page": 4,
+      "source_location": "p.4 电特性",
+      "parameter": "输入电源电流 (充电模式)",
+      "symbol": "ICC",
+      "condition": "充电模式, RPROG=1.2kΩ, 全工作温度范围",
+      "min_val": "",
+      "typ_val": "150",
+      "max_val": "500",
+      "unit": "µA",
+      "notes": ""
+    },
+    {
+      "source_page": 4,
+      "source_location": "p.4 电特性",
+      "parameter": "输入电源电流 (待机模式)",
+      "symbol": "ICC",
+      "condition": "待机模式 (充电终止), 全工作温度范围",
+      "min_val": "",
+      "typ_val": "55",
+      "max_val": "100",
+      "unit": "µA",
+      "notes": ""
+    },
+    {
+      "source_page": 4,
+      "source_location": "p.4 电特性",
+      "parameter": "输入电源电流 (停机模式)",
+      "symbol": "ICC",
+      "condition": "停机模式 (RPROG 未连接, VCC<VBAT 或 VCC<VUV)",
+      "min_val": "",
+      "typ_val": "55",
+      "max_val": "100",
+      "unit": "µA",
+      "notes": ""
+    },
+    {
+      "source_page": 4,
+      "source_location": "p.4 电特性",
+      "parameter": "稳定输出 (浮充) 电压",
+      "symbol": "VFLOAT",
+      "condition": "0°C ≤ TA ≤ 85°C",
+      "min_val": "4.158",
+      "typ_val": "4.2",
+      "max_val": "4.242",
+      "unit": "V",
+      "notes": "±1% preset float voltage (printed as VFLOAL in p.4 table)."
+    },
+    {
+      "source_page": 4,
+      "source_location": "p.4 电特性",
+      "parameter": "BAT 引脚电流 (500mA 档)",
+      "symbol": "IBAT",
+      "condition": "RPROG=2.4kΩ, 电流模式, VBAT=4.0V, 全工作温度范围",
+      "min_val": "450",
+      "typ_val": "500",
+      "max_val": "550",
+      "unit": "mA",
+      "notes": ""
+    },
+    {
+      "source_page": 4,
+      "source_location": "p.4 电特性",
+      "parameter": "BAT 引脚电流 (1000mA 档)",
+      "symbol": "IBAT",
+      "condition": "RPROG=1.2kΩ, 电流模式, VBAT=4.0V, 全工作温度范围",
+      "min_val": "950",
+      "typ_val": "1000",
+      "max_val": "1050",
+      "unit": "mA",
+      "notes": "See SourceConflict regarding p.8 empirical lookup table (1.2kΩ → 900mA, 1.1kΩ → 1000mA)."
+    },
+    {
+      "source_page": 4,
+      "source_location": "p.4 电特性",
+      "parameter": "BAT 引脚电流 (待机模式)",
+      "symbol": "IBAT",
+      "condition": "待机模式, VBAT=4.2V, 全工作温度范围",
+      "min_val": "0",
+      "typ_val": "-2.5",
+      "max_val": "-6",
+      "unit": "µA",
+      "notes": "Negative sign denotes current drawn from battery."
+    },
+    {
+      "source_page": 4,
+      "source_location": "p.4 电特性",
+      "parameter": "BAT 引脚电流 (停机模式)",
+      "symbol": "IBAT",
+      "condition": "停机模式 (RPROG 未连接)",
+      "min_val": "",
+      "typ_val": "±1",
+      "max_val": "±2",
+      "unit": "µA",
+      "notes": ""
+    },
+    {
+      "source_page": 4,
+      "source_location": "p.4 电特性",
+      "parameter": "BAT 引脚电流 (睡眠模式)",
+      "symbol": "IBAT",
+      "condition": "睡眠模式, VCC=0V",
+      "min_val": "",
+      "typ_val": "-1",
+      "max_val": "-2",
+      "unit": "µA",
+      "notes": "Negative sign denotes current drawn from battery."
+    },
+    {
+      "source_page": 4,
+      "source_location": "p.4 电特性",
+      "parameter": "涓流充电电流",
+      "symbol": "ITRIKL",
+      "condition": "VBAT<VTRIKL, RPROG=1.2kΩ, 全工作温度范围",
+      "min_val": "120",
+      "typ_val": "130",
+      "max_val": "140",
+      "unit": "mA",
+      "notes": ""
+    },
+    {
+      "source_page": 4,
+      "source_location": "p.4 电特性",
+      "parameter": "涓流充电门限电压",
+      "symbol": "VTRIKL",
+      "condition": "RPROG=1.2kΩ, VBAT 上升",
+      "min_val": "2.8",
+      "typ_val": "2.9",
+      "max_val": "3.0",
+      "unit": "V",
+      "notes": ""
+    },
+    {
+      "source_page": 4,
+      "source_location": "p.4 电特性",
+      "parameter": "涓流充电迟滞电压",
+      "symbol": "VTRHYS",
+      "condition": "RPROG=1.2kΩ",
+      "min_val": "60",
+      "typ_val": "80",
+      "max_val": "100",
+      "unit": "mV",
+      "notes": ""
+    },
+    {
+      "source_page": 4,
+      "source_location": "p.4 电特性",
+      "parameter": "VCC 欠压闭锁门限",
+      "symbol": "VUV",
+      "condition": "从 VCC 低至高, 全工作温度范围",
+      "min_val": "3.5",
+      "typ_val": "3.7",
+      "max_val": "3.9",
+      "unit": "V",
+      "notes": ""
+    },
+    {
+      "source_page": 4,
+      "source_location": "p.4 电特性",
+      "parameter": "VCC 欠压闭锁迟滞",
+      "symbol": "VUVHYS",
+      "condition": "全工作温度范围",
+      "min_val": "150",
+      "typ_val": "200",
+      "max_val": "300",
+      "unit": "mV",
+      "notes": ""
+    },
+    {
+      "source_page": 4,
+      "source_location": "p.4 电特性",
+      "parameter": "VCC-VBAT 闭锁门限电压 (上升)",
+      "symbol": "VASD",
+      "condition": "VCC 从低到高",
+      "min_val": "60",
+      "typ_val": "100",
+      "max_val": "140",
+      "unit": "mV",
+      "notes": ""
+    },
+    {
+      "source_page": 4,
+      "source_location": "p.4 电特性",
+      "parameter": "VCC-VBAT 闭锁门限电压 (下降)",
+      "symbol": "VASD",
+      "condition": "VCC 从高到低",
+      "min_val": "5",
+      "typ_val": "30",
+      "max_val": "50",
+      "unit": "mV",
+      "notes": ""
+    },
+    {
+      "source_page": 4,
+      "source_location": "p.4 电特性",
+      "parameter": "C/10 终止电流门限 (RPROG=2.4kΩ)",
+      "symbol": "ITERM",
+      "condition": "RPROG=2.4kΩ, 全工作温度范围",
+      "min_val": "60",
+      "typ_val": "70",
+      "max_val": "80",
+      "unit": "mA",
+      "notes": ""
+    },
+    {
+      "source_page": 4,
+      "source_location": "p.4 电特性",
+      "parameter": "C/10 终止电流门限 (RPROG=1.2kΩ)",
+      "symbol": "ITERM",
+      "condition": "RPROG=1.2kΩ, 全工作温度范围",
+      "min_val": "120",
+      "typ_val": "130",
+      "max_val": "140",
+      "unit": "mA",
+      "notes": ""
+    },
+    {
+      "source_page": 4,
+      "source_location": "p.4 电特性",
+      "parameter": "PROG 引脚电压",
+      "symbol": "VPROG",
+      "condition": "RPROG=1.2kΩ, 电流模式, 全工作温度范围",
+      "min_val": "0.9",
+      "typ_val": "1.0",
+      "max_val": "1.1",
+      "unit": "V",
+      "notes": ""
+    },
+    {
+      "source_page": 4,
+      "source_location": "p.4 电特性",
+      "parameter": "/CHRG 引脚输出低电压",
+      "symbol": "V_CHRG",
+      "condition": "I_CHRG=5mA",
+      "min_val": "",
+      "typ_val": "0.3",
+      "max_val": "0.6",
+      "unit": "V",
+      "notes": ""
+    },
+    {
+      "source_page": 4,
+      "source_location": "p.4 电特性",
+      "parameter": "/STDBY 引脚输出低电平",
+      "symbol": "V_STDBY",
+      "condition": "I_STDBY=5mA",
+      "min_val": "",
+      "typ_val": "0.3",
+      "max_val": "0.6",
+      "unit": "V",
+      "notes": ""
+    },
+    {
+      "source_page": 4,
+      "source_location": "p.4 电特性",
+      "parameter": "TEMP 引脚高端翻转电压",
+      "symbol": "VTEMP-H",
+      "condition": "",
+      "min_val": "",
+      "typ_val": "80",
+      "max_val": "82",
+      "unit": "%Vcc",
+      "notes": "Exceeding 80% VCC pauses charging (low-temperature fault for NTC)."
+    },
+    {
+      "source_page": 4,
+      "source_location": "p.4 电特性",
+      "parameter": "TEMP 引脚低端翻转电压",
+      "symbol": "VTEMP-L",
+      "condition": "",
+      "min_val": "43",
+      "typ_val": "45",
+      "max_val": "",
+      "unit": "%Vcc",
+      "notes": "Below 45% VCC pauses charging (high-temperature fault for NTC), unless TEMP is tied directly to GND."
+    },
+    {
+      "source_page": 4,
+      "source_location": "p.4 电特性",
+      "parameter": "再充电电池门限电压",
+      "symbol": "ΔVRECHRG",
+      "condition": "VFLOAT - VRECHRG",
+      "min_val": "100",
+      "typ_val": "150",
+      "max_val": "200",
+      "unit": "mV",
+      "notes": "Triggers auto-recharge when VBAT drops to ~4.05V."
+    },
+    {
+      "source_page": 4,
+      "source_location": "p.4 电特性",
+      "parameter": "功率 FET 导通电阻",
+      "symbol": "RON",
+      "condition": "VCC 与 BAT 之间",
+      "min_val": "",
+      "typ_val": "650",
+      "max_val": "",
+      "unit": "mΩ",
+      "notes": ""
+    },
+    {
+      "source_page": 4,
+      "source_location": "p.4 电特性",
+      "parameter": "软启动时间",
+      "symbol": "tss",
+      "condition": "IBAT=0 至 IBAT=1200V/RPROG",
+      "min_val": "",
+      "typ_val": "20",
+      "max_val": "",
+      "unit": "µs",
+      "notes": ""
+    },
+    {
+      "source_page": 4,
+      "source_location": "p.4 电特性",
+      "parameter": "再充电比较器滤波时间",
+      "symbol": "tRECHARGE",
+      "condition": "VBAT 高至低",
+      "min_val": "0.8",
+      "typ_val": "1.8",
+      "max_val": "4",
+      "unit": "ms",
+      "notes": ""
+    },
+    {
+      "source_page": 4,
+      "source_location": "p.4 电特性",
+      "parameter": "终止比较器滤波时间",
+      "symbol": "tTERM",
+      "condition": "IBAT 降至 ICHG/10 以下",
+      "min_val": "0.8",
+      "typ_val": "1.8",
+      "max_val": "4",
+      "unit": "ms",
+      "notes": ""
+    },
+    {
+      "source_page": 4,
+      "source_location": "p.4 电特性",
+      "parameter": "PROG 引脚上拉电流",
+      "symbol": "IPROG",
+      "condition": "",
+      "min_val": "",
+      "typ_val": "2.0",
+      "max_val": "",
+      "unit": "µA",
+      "notes": ""
+    }
+  ],
+  "thermal_parameters": [
+    {
+      "source_page": 4,
+      "source_location": "p.4 电特性",
+      "parameter": "限定温度模式中的结温 (热调节门限)",
+      "symbol": "TLIM",
+      "condition": "Thermal feedback reduces charge current around TLIM",
+      "min_val": "",
+      "typ_val": "145",
+      "max_val": "",
+      "unit": "°C",
+      "notes": ""
+    },
+    {
+      "source_page": 8,
+      "source_location": "p.8 热限制",
+      "parameter": "热反馈限流区间",
+      "symbol": "T_FOLD",
+      "condition": "Starts reducing charge current above ~140°C, drops to 0 above 150°C",
+      "min_val": "140",
+      "typ_val": "",
+      "max_val": "150",
+      "unit": "°C",
+      "notes": ""
+    },
+    {
+      "source_page": 10,
+      "source_location": "p.10 功率损耗",
+      "parameter": "示例结到环境热阻 (计算假设值)",
+      "symbol": "θJA",
+      "condition": "Application example assumption (p.10 uses 150°C/W; p.11 uses 125°C/W; p.2 plot shows 130°C/W)",
+      "min_val": "",
+      "typ_val": "150",
+      "max_val": "",
+      "unit": "°C/W",
+      "notes": "Datasheet provides no formal JEDEC θJA/θJC specification table; actual θJA depends strongly on PCB copper area and thermal vias under ESOP-8 exposed pad."
+    }
+  ],
+  "design_formulas": [
+    {
+      "source_page": 8,
+      "source_location": "p.6 引脚功能, p.8 充电电流的设定",
+      "name": "Constant-Current Charge Current Setting (R_PROG)",
+      "formula": "I_BAT = (V_PROG / R_PROG) × 1200;  R_PROG = 1200 / I_BAT  (±10%)",
+      "variables_and_constraints": "V_PROG = 1.0V typ in CC mode (0.1V in trickle mode); R_PROG in Ω (or kΩ if I_BAT in mA, i.e., I_BAT[mA] = 1200 / R_PROG[kΩ]). Maximum continuous charge current 1000mA (abs max 1200mA).",
+      "example": "R_PROG = 1.2 kΩ → 1000 mA nominal per p.4 (900 mA in p.8 empirical table; 1.1 kΩ → 1000 mA in p.8 table); R_PROG = 2.4 kΩ → 500 mA."
+    },
+    {
+      "source_page": 9,
+      "source_location": "p.9 确定R1和R2的值",
+      "name": "Battery Temperature Monitoring Divider (NTC R1 & R2)",
+      "formula": "R1 = (R_TL × R_TH × (K2 - K1)) / ((R_TL - R_TH) × K1 × K2);  R2 = (R_TL × R_TH × (K2 - K1)) / (R_TL × (K1 - K1×K2) - R_TH × (K2 - K1×K2))",
+      "variables_and_constraints": "K1 = 0.45 (V_LOW = 45% VCC), K2 = 0.8 (V_HIGH = 80% VCC). R_TL and R_TH are NTC resistance values at low/high temperature limits T_L < T_H (R_TL > R_TH). Independent of VCC. For single-threshold over-temperature protection only, omit R2 and use R1 only. For PTC (R_TH > R_TL), swap R_TL and R_TH in denominators.",
+      "example": "Tie TEMP directly to GND if NTC monitoring is not required."
+    },
+    {
+      "source_page": 10,
+      "source_location": "p.10 稳定性的考虑",
+      "name": "PROG Pin Stability Maximum Resistance Limit",
+      "formula": "R_PROG ≤ 1 / (2π × 10^5 × C_PROG)",
+      "variables_and_constraints": "C_PROG is total capacitance on PROG pin. Exceeding the capacitive load reduces stability margin in CC mode. Insert a 10kΩ series isolation resistor between PROG and external RC filter capacitor C_FILTER when monitoring average current (p.10 Fig. 2).",
+      "example": ""
+    },
+    {
+      "source_page": 10,
+      "source_location": "p.10 功率损耗, p.11 增加热调节电流",
+      "name": "On-Chip Power Dissipation & Thermal-Regulated Charge Current",
+      "formula": "P_D = (V_CC - V_BAT) × I_BAT;  T_A = 145°C - (V_CC - V_BAT) × I_BAT × θ_JA;  I_BAT = (145°C - T_A) / ((V_CC - V_BAT) × θ_JA)",
+      "variables_and_constraints": "With external series power dissipation resistor R_CC between V_S and V_CC (p.11): I_BAT = [(V_S - V_BAT) - sqrt((V_S - V_BAT)^2 - 4 × R_CC × (145°C - T_A) / θ_JA)] / (2 × R_CC). Choose R_CC power rating for worst-case I_BAT^2 × R_CC.",
+      "example": "V_S=5V, V_BAT=3.75V, T_A=25°C, θ_JA=125°C/W: without R_CC → I_BAT=768mA; with R_CC=0.25Ω → I_BAT=948mA (allows full 800mA without thermal foldback)."
+    }
+  ],
+  "power_sequence": [
+    {
+      "source_page": 7,
+      "source_location": "p.7 工作原理, p.9 欠压闭锁, p.10 图1",
+      "text": "Charging starts only when VCC > VUV (3.7V typ), VCC - VBAT > VASD (100mV typ rising), CE is High, R_PROG is connected, and TEMP is within 45%–80% VCC (or tied to GND). Soft-start ramps charge current from 0 to full programmed I_BAT in ~20µs."
+    },
+    {
+      "source_page": 10,
+      "source_location": "p.7 工作原理, p.8 充电终止, p.10 图1",
+      "text": "Charge cycle progression: Trickle charge (1/10 I_BAT when V_BAT < 2.9V) → Constant Current (I_BAT when V_BAT > 2.9V) → Constant Voltage (4.2V) → Charge Termination (when I_BAT < 1/10 I_BAT for > t_TERM 1.8ms typ) → Auto-Recharge when V_BAT drops below 4.05V (ΔV_RECHRG = 150mV typ) for > t_RECHARGE 1.8ms typ."
+    }
+  ],
+  "external_components": [
+    {
+      "source_page": 3,
+      "source_location": "p.3 典型应用, p.11 VCC旁路电容器, p.16 使用注意事项",
+      "ref_or_role": "C_IN (Input bypass capacitors)",
+      "value_spec": "10µF + 0.1µF ceramic (parallel)",
+      "package_and_rating_hint": "≥10V–16V rated ceramic (X5R/X7R); add optional 1.5Ω series resistor with X5R MLCC if hot-plug voltage transients are a concern (p.11)",
+      "connected_pins": [
+        "VCC",
+        "GND"
+      ],
+      "purpose": "Input power bypassing and spike/glitch suppression on VCC.",
+      "formula_or_selection_rule": "Place 0.1µF and 10µF as close as possible to VCC and GND pins (p.16 item 5)."
+    },
+    {
+      "source_page": 3,
+      "source_location": "p.3 典型应用, p.16 使用注意事项",
+      "ref_or_role": "C_BAT (Battery output capacitors)",
+      "value_spec": "10µF + 0.1µF ceramic (parallel)",
+      "package_and_rating_hint": "≥10V rated ceramic (X5R/X7R)",
+      "connected_pins": [
+        "BAT",
+        "GND"
+      ],
+      "purpose": "Output stabilization and voltage spike protection at BAT terminal.",
+      "formula_or_selection_rule": "Place 10µF and 0.1µF very close to BAT pin (p.16 items 3 & 5). Note: with TEMP=GND and 10µF on BAT, /CHRG flashes every 1–4s when no battery is connected."
+    },
+    {
+      "source_page": 8,
+      "source_location": "p.3 典型应用, p.8 充电电流的设定",
+      "ref_or_role": "R_PROG (Charge current setting resistor)",
+      "value_spec": "1.1kΩ to 30kΩ (e.g., 1.2kΩ for ~900–1000mA, 2.4kΩ for 500mA)",
+      "package_and_rating_hint": "1% tolerance SMD resistor (0402/0603)",
+      "connected_pins": [
+        "PROG",
+        "GND"
+      ],
+      "purpose": "Programs constant-current charging rate I_BAT.",
+      "formula_or_selection_rule": "R_PROG = 1200 / I_BAT (p.8 table: 30k→50mA, 10k→130mA, 5k→250mA, 3k→400mA, 2k→580mA, 1.2k→900mA, 1.1k→1000mA). Do not set I_BAT > 1000mA continuous / 1200mA abs max."
+    },
+    {
+      "source_page": 16,
+      "source_location": "p.3 典型应用, p.11 增加热调节电流, p.15 典型应用, p.16 使用注意事项",
+      "ref_or_role": "R_CC (Optional series thermal dissipation resistor)",
+      "value_spec": "0.2Ω to 0.5Ω (0.4Ω shown in typical app)",
+      "package_and_rating_hint": "≥0.5W–1W power resistor (e.g., 1206/1210 or two parallel 0805 resistors) depending on I_BAT^2 × R_CC",
+      "connected_pins": [
+        "VCC"
+      ],
+      "purpose": "Offloads power dissipation from internal MOSFET during high-current charging (>700mA) to avoid thermal foldback and shorten charge time.",
+      "formula_or_selection_rule": "Recommended whenever charging current exceeds 700mA (p.16 item 2); keep value small enough to avoid premature dropout in CV mode (p.11 Fig. 4)."
+    },
+    {
+      "source_page": 3,
+      "source_location": "p.3 典型应用, p.8 充电状态指示器, p.15 典型应用",
+      "ref_or_role": "LED_RED + R_CHRG (Charging indicator)",
+      "value_spec": "Red LED + 1kΩ series resistor",
+      "package_and_rating_hint": "0603/0805 LED & resistor; I_CHRG sink ~2–5mA",
+      "connected_pins": [
+        "VCC",
+        "CHRG"
+      ],
+      "purpose": "Indicates active charging (Red ON) vs standby/fault (Red OFF); flashes 1–4s when no battery and TEMP=GND.",
+      "formula_or_selection_rule": "Optional; if unused, omit LED/resistor and tie CHRG directly to GND (p.8, p.15)."
+    },
+    {
+      "source_page": 3,
+      "source_location": "p.3 典型应用, p.8 充电状态指示器, p.15 典型应用",
+      "ref_or_role": "LED_GREEN + R_STDBY (Charge complete indicator)",
+      "value_spec": "Green LED + 1kΩ series resistor",
+      "package_and_rating_hint": "0603/0805 LED & resistor; I_STDBY sink ~2–5mA",
+      "connected_pins": [
+        "VCC",
+        "STDBY"
+      ],
+      "purpose": "Indicates charge termination / battery full (Green ON).",
+      "formula_or_selection_rule": "Optional; if unused, omit LED/resistor and tie STDBY directly to GND (p.8, p.15)."
+    },
+    {
+      "source_page": 9,
+      "source_location": "p.3 典型应用, p.9 确定R1和R2的值",
+      "ref_or_role": "R1, R2, NTC (Optional battery temperature divider)",
+      "value_spec": "Sized to battery NTC R_TL and R_TH for 45%–80% VCC window",
+      "package_and_rating_hint": "1% resistors (0402/0603) + battery pack NTC",
+      "connected_pins": [
+        "VCC",
+        "TEMP",
+        "GND"
+      ],
+      "purpose": "Pauses charging if battery temperature goes outside T_L..T_H window.",
+      "formula_or_selection_rule": "Use p.9 formulas for R1/R2; omit and tie TEMP directly to GND if NTC is not installed."
+    }
+  ],
+  "interfaces": [
+    {
+      "source_page": 8,
+      "source_location": "p.6 引脚功能, p.8 充电状态指示器",
+      "interface_name": "Charge Status & Control Discrete I/O",
+      "signals": [
+        "CE",
+        "CHRG",
+        "STDBY"
+      ],
+      "logic_voltage": "CE: TTL/CMOS compatible (up to 10V abs max); /CHRG & /STDBY: Open-Drain (up to 10V abs max, V_OL = 0.3V typ @ 5mA)",
+      "max_frequency_or_rate": "DC / 1–4s blink period when no battery (TEMP=GND)",
+      "address_or_id_config": "",
+      "pull_up_down_or_termination": "External pull-up (to MCU VDD or via LED+1kΩ to VCC) required for open-drain /CHRG and /STDBY when used; tie unused /CHRG or /STDBY directly to GND (p.8, p.15).",
+      "timing_constraints": [
+        "t_TERM = 1.8ms typ (0.8–4ms) deglitch filter before charge termination",
+        "t_RECHARGE = 1.8ms typ (0.8–4ms) deglitch filter before auto-recharge"
+      ]
+    }
+  ],
+  "strapping_and_boot_pins": [],
+  "unused_pin_handling": [
+    {
+      "source_page": 6,
+      "source_location": "p.6 引脚功能, p.8 充电状态指示器, p.9 电池温度监测, p.15 典型应用",
+      "text": "TEMP (Pin 1): Tie directly to GND when battery NTC temperature sensing is unused."
+    },
+    {
+      "source_page": 8,
+      "source_location": "p.8 充电状态指示器, p.15 典型应用",
+      "text": "STDBY (Pin 6) and CHRG (Pin 7): Tie unused status indicator output pins directly to GND."
+    },
+    {
+      "source_page": 3,
+      "source_location": "p.3 典型应用, p.6 引脚功能, p.15 典型应用",
+      "text": "CE (Pin 8): Tie directly to VCC if software/external enable control is unused."
+    }
+  ],
+  "schematic_rules": [
+    {
+      "source_page": 6,
+      "source_location": "p.6 引脚功能, p.9 电池温度监测",
+      "severity": "MUST",
+      "topic": "TEMP pin termination when NTC is absent",
+      "rule": "Never leave TEMP (Pin 1) floating when no NTC thermistor is present; tie Pin 1 directly to GND to disable temperature monitoring and allow charging."
+    },
+    {
+      "source_page": 16,
+      "source_location": "p.16 使用注意事项",
+      "severity": "RECOMMENDED",
+      "topic": "High-current thermal dissipation resistor (>700mA)",
+      "rule": "For charging currents above 700mA from a 5V source, insert a 0.2–0.5Ω power resistor (e.g. 0.4Ω) in series with VCC to reduce on-chip power dissipation and prevent thermal foldback."
+    },
+    {
+      "source_page": 16,
+      "source_location": "p.16 使用注意事项",
+      "severity": "RECOMMENDED",
+      "topic": "Spike protection ceramic decoupling",
+      "rule": "Place both a 10µF capacitor and a 0.1µF ceramic capacitor close to VCC (Pin 4) and close to BAT (Pin 5) to suppress voltage spikes and glitches."
+    },
+    {
+      "source_page": 11,
+      "source_location": "p.11 VCC旁路电容器",
+      "severity": "WARNING",
+      "topic": "Input MLCC hot-plug voltage transient",
+      "rule": "High-Q multilayer ceramic capacitors on VCC can resonate during hot-plugging into a live adapter and cause overvoltage transients (>8V abs max). Add a 1.5Ω resistor in series with an X5R ceramic input cap (or use bulk + damped bypass) if hot-plug transients occur."
+    },
+    {
+      "source_page": 16,
+      "source_location": "p.16 使用注意事项",
+      "severity": "WARNING",
+      "topic": "Testing current measurement placement",
+      "rule": "Do NOT place an ammeter in series with the BAT pin when testing; connect the battery directly to BAT and measure charging current in series with VCC instead."
+    },
+    {
+      "source_page": 8,
+      "source_location": "p.8 充电状态指示器, p.17 DEMO板说明书",
+      "severity": "RECOMMENDED",
+      "topic": "Unused open-drain status outputs & no-battery LED blink",
+      "rule": "Tie unused /CHRG or /STDBY pins to GND. When TEMP=GND with 10µF on BAT and no battery attached, /CHRG flashes every 1–4s; to suppress flashing and hold standby (Green ON) without a battery, a 100kΩ pull-up from BAT to VDD may be added (p.17 item 7)."
+    },
+    {
+      "source_page": 12,
+      "source_location": "p.12 反向极性输入电压保护",
+      "severity": "RECOMMENDED",
+      "topic": "Reverse polarity protection on VCC",
+      "rule": "TP4056 lacks built-in input reverse-polarity protection (abs max VCC min is -0.3V). Add a series blocking diode (if headroom permits) or a low-drop P-channel MOSFET reverse-polarity circuit (p.12 Fig. 5) when reverse input connection is possible."
+    }
+  ],
+  "missing_source_data": [
+    {
+      "field": "ce_logic_thresholds",
+      "reason": "Datasheet states CE (Pin 8) is TTL/CMOS compatible with a Schmitt trigger (p.6, p.7) and abs max -0.3V to 10V (p.2), but omits exact V_IH and V_IL voltage thresholds in the Electrical Characteristics table.",
+      "checked_pages": [
+        2,
+        4,
+        6,
+        7,
+        9
+      ]
+    },
+    {
+      "field": "jedec_thermal_resistance_table",
+      "reason": "No formal JEDEC θJA / θJC package thermal resistance table is given; only illustrative values (150°C/W p.10, 125°C/W p.11, 130°C/W p.2 plot) appear in application examples.",
+      "checked_pages": [
+        2,
+        4,
+        10,
+        11,
+        13,
+        16
+      ]
+    }
+  ],
+  "source_conflicts": [
+    {
+      "conflict_type": "datasheet_internal",
+      "topic": "R_PROG = 1.2kΩ charging current (1000mA vs 900mA) and p.16 1300mA exceeding 1200mA abs max",
+      "location_a": "p.4 电特性 (RPROG=1.2kΩ → IBAT min 950 / typ 1000 / max 1050 mA) and p.8 formula R_PROG = 1200 / I_BAT (±10%)",
+      "location_b": "p.8 lookup table (RPROG=1.2kΩ → 900mA, 1.1kΩ → 1000mA) and p.16 Demo Board (RPROG=1kΩ → 1300mA, exceeding p.2 abs max 1200mA BAT pin current)",
+      "resolution": "Use R_PROG = 1200 / I_BAT (±10%) and p.4 Electrical Characteristics as primary spec (1.2kΩ for nominal 1A; p.8 table reflects typical empirical derating to ~900mA). Never use R_PROG < 1.1kΩ or allow continuous I_BAT > 1000mA (abs max 1200mA on p.2)."
+    }
+  ],
+  "cross_check": {
+    "pinout_vs_schematic_status": "conflict_found",
+    "dimensions_vs_drawing_status": "passed",
+    "units_and_magnitude_status": "passed",
+    "na_reasons": {},
+    "pages_visually_inspected": [
+      2,
+      3,
+      4,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+    ],
+    "notes": "Verified pinout across p.3, p.6, p.7, p.15 (consistent 8 pins + exposed thermal pad); caught p.12 Fig. 6 pin-numbering error (BAT=3/PROG=5 instead of BAT=5/PROG=2) and R_PROG=1.2kΩ (1000mA p.4 vs 900mA p.8) / p.16 1300mA > 1200mA abs max discrepancies. Verified ESOP-8 dimensions on p.13 visually via p013.png and 300-DPI fig_05_p13.png (p.13 dimension table is an embedded raster image with only 39 header chars in PDF text, so pcb.dimensions uses concrete source_location 'p.13 ...' with source_page=null) and confirmed no recommended land pattern exists in the 17-page PDF."
+  }
+}

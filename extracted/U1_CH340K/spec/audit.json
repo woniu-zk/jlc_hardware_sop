@@ -1,0 +1,184 @@
+{
+  "schema_version": "3.0",
+  "part_number": "CH340K",
+  "source_filename": "U1_CH340K_C968586.pdf",
+  "source_sha256": "6a6922d3c4de2d4fc9b7fb2c938985d2bbd73cd381813f10e940b492baebb7c0",
+  "expected_device_class": "module",
+  "jlc_capability_version": "2026-Q4",
+  "audit_trail": {
+    "total_pages": 10,
+    "repaired": false,
+    "was_encrypted": true,
+    "rendered_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "visually_inspected_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "vector_cad_pages": [],
+    "pua_stats": {
+      "total_pua_chars": 0,
+      "total_symbol_ascii_remapped": 0,
+      "unmapped_pages": [],
+      "untrusted_font_pages": []
+    },
+    "cropped_figures": [
+      {
+        "figure_id": "fig_03",
+        "file_name": "figures/fig_03_p08.png",
+        "source_page": 8,
+        "figure_type": "typical_application",
+        "title": "CH340K Dual-Supply MCU Circuit (Bidirectional Anti-Backflow)",
+        "mode": "crop",
+        "bbox": [
+          110.0,
+          710.0,
+          890.0,
+          930.0
+        ],
+        "rotate": 0,
+        "dpi": 300,
+        "effective_dpi": 300.0,
+        "dpi_clamped": false,
+        "sha256": "fa72fa65c60429a28961e0510651943c0b7cd8481c9ee5308e4196468e9420f9",
+        "width_px": 1918,
+        "height_px": 758
+      },
+      {
+        "figure_id": "fig_02",
+        "file_name": "figures/fig_02_p09.png",
+        "source_page": 9,
+        "figure_type": "typical_application",
+        "title": "CH340K Dual-Supply MCU UART Circuit (Inward Anti-Backflow)",
+        "mode": "crop",
+        "bbox": [
+          110.0,
+          480.0,
+          890.0,
+          662.0
+        ],
+        "rotate": 0,
+        "dpi": 300,
+        "effective_dpi": 300.0,
+        "dpi_clamped": false,
+        "sha256": "2c72c1434dca2abecf9a3a8a5dfe75e7e077c112828cd1255e861f83f4630a48",
+        "width_px": 1936,
+        "height_px": 698
+      },
+      {
+        "figure_id": "fig_04",
+        "file_name": "figures/fig_04_p10.png",
+        "source_page": 10,
+        "figure_type": "typical_application",
+        "title": "CH340K DTR# Power Switch Control Options",
+        "mode": "crop",
+        "bbox": [
+          110.0,
+          130.0,
+          890.0,
+          290.0
+        ],
+        "rotate": 0,
+        "dpi": 300,
+        "effective_dpi": 300.0,
+        "dpi_clamped": false,
+        "sha256": "25aff48a59c5b0bbb023ef8eeb97948c4520619fe25757f986cca24c6f30ed5f",
+        "width_px": 1929,
+        "height_px": 568
+      },
+      {
+        "figure_id": "fig_01",
+        "file_name": "figures/fig_01_p01.png",
+        "source_page": 1,
+        "figure_type": "pinout_diagram",
+        "title": "CH340K (ESSOP-10) Pinout Diagram",
+        "mode": "crop",
+        "bbox": [
+          105.0,
+          809.0,
+          288.0,
+          895.0
+        ],
+        "rotate": 0,
+        "dpi": 300,
+        "effective_dpi": 300.0,
+        "dpi_clamped": false,
+        "sha256": "79937db1d3996c1901a1ba3e8cd6ecdb773dab0cad7e581ab8af97585a54c4dd",
+        "width_px": 526,
+        "height_px": 381
+      }
+    ]
+  },
+  "critical_warnings": [
+    {
+      "code": "W10_DEVICE_CLASS_OVERRIDE",
+      "severity": "WARNING",
+      "message": "device_class 'ic' differs from expected 'module'",
+      "fix_hint": ""
+    },
+    {
+      "code": "W02_MISSING_LAND_PATTERN",
+      "severity": "WARNING",
+      "message": "源手册未附推荐 PCB 焊盘图，在立创EDA Pro 放置系统库后请按 IPC-7351 与实物尺寸复核",
+      "fix_hint": ""
+    },
+    {
+      "code": "W03_SOURCE_CONFLICTS",
+      "severity": "WARNING",
+      "message": "[bom_vs_datasheet] Package designation (ESOP-10 vs ESSOP-10): BOM role_hint: 'USB 转串口烧录/调试芯片 (ESOP-10)' vs Datasheet p.1 §2 & p.2 §3 Package Table: 'ESSOP-10' (body width 3.9mm / 150mil, pin pitch 1.00mm / 39mil, '带底板的窄距 10 脚贴片') -> Follow datasheet package ESSOP-10 (1.00mm pitch, 3.9mm body width, exposed bottom pad 0# GND); verify EasyEDA Pro / LCSC C968586 footprint uses 1.00mm pitch (NOT 1.27mm standard ESOP pitch).",
+      "fix_hint": ""
+    },
+    {
+      "code": "W08_VIEW_ORIENTATION_MISSING",
+      "severity": "WARNING",
+      "message": "pinout_view='top_view' / land_pattern_view='unspecified' unspecified; verify Top/Bottom view to prevent footprint mirroring",
+      "fix_hint": ""
+    }
+  ],
+  "source_conflicts": [
+    {
+      "conflict_type": "bom_vs_datasheet",
+      "topic": "Package designation (ESOP-10 vs ESSOP-10)",
+      "location_a": "BOM role_hint: 'USB 转串口烧录/调试芯片 (ESOP-10)'",
+      "location_b": "Datasheet p.1 §2 & p.2 §3 Package Table: 'ESSOP-10' (body width 3.9mm / 150mil, pin pitch 1.00mm / 39mil, '带底板的窄距 10 脚贴片')",
+      "resolution": "Follow datasheet package ESSOP-10 (1.00mm pitch, 3.9mm body width, exposed bottom pad 0# GND); verify EasyEDA Pro / LCSC C968586 footprint uses 1.00mm pitch (NOT 1.27mm standard ESOP pitch)."
+    }
+  ],
+  "jlc_dfm_alerts": [],
+  "validation_history": [],
+  "last_errors": [],
+  "sync_history": [
+    {
+      "timestamp": "2026-12-08T07:22:50.804873+00:00",
+      "reason": "manual_sync",
+      "source_filename": "U1_CH340K_C968586.pdf",
+      "source_sha256": "6a6922d3c4de2d4fc9b7fb2c938985d2bbd73cd381813f10e940b492baebb7c0",
+      "warning_count": 4
+    },
+    {
+      "timestamp": "2026-12-08T08:14:48.717001+00:00",
+      "reason": "manual_sync",
+      "source_filename": "U1_CH340K_C968586.pdf",
+      "source_sha256": "6a6922d3c4de2d4fc9b7fb2c938985d2bbd73cd381813f10e940b492baebb7c0",
+      "warning_count": 4
+    }
+  ]
+}

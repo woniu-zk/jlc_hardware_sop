@@ -1,0 +1,399 @@
+{
+  "base": {
+    "absolute_max": {
+      "TA": [
+        {
+          "condition": "CH340C/N/K/E/X/B row",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 5,
+            "section": "\u00a76.1 \u7edd\u5bf9\u6700\u5927\u503c"
+          },
+          "max": 70,
+          "min": -20,
+          "notes": null,
+          "typ": null,
+          "unit": "\u00b0C"
+        }
+      ],
+      "Tstg": [
+        {
+          "condition": null,
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 5,
+            "section": "\u00a76.1 \u7edd\u5bf9\u6700\u5927\u503c"
+          },
+          "max": 125,
+          "min": -55,
+          "notes": null,
+          "typ": null,
+          "unit": "\u00b0C"
+        }
+      ],
+      "VCC_max": [
+        {
+          "condition": null,
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 5,
+            "section": "\u00a76.1 \u7edd\u5bf9\u6700\u5927\u503c"
+          },
+          "max": 6.0,
+          "min": -0.5,
+          "notes": null,
+          "typ": null,
+          "unit": "V"
+        }
+      ],
+      "VIO": [
+        {
+          "condition": null,
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 5,
+            "section": "\u00a76.1 \u7edd\u5bf9\u6700\u5927\u503c"
+          },
+          "max": null,
+          "min": -0.5,
+          "notes": "Maximum is VCC + 0.5 V; applies to input or output pins.",
+          "typ": null,
+          "unit": "V"
+        }
+      ]
+    },
+    "compliance": [
+      {
+        "evidence": {
+          "confidence": "high",
+          "method": "prose",
+          "page": 1,
+          "section": "\u00a72 \u7279\u70b9"
+        },
+        "mark": "RoHS",
+        "rating": null
+      }
+    ],
+    "description": "Full-speed USB to asynchronous serial bridge, with internal clock and CH340K anti-backfeed circuitry.",
+    "family": "USB-to-UART bridge",
+    "package": {
+      "body_mm": {
+        "width": 3.9
+      },
+      "code": "ESSOP-10",
+      "evidence": {
+        "confidence": "high",
+        "method": "table",
+        "page": 2,
+        "section": "\u00a73 \u5c01\u88c5\uff0cCH340K ordering row and note for pad 0"
+      },
+      "pin_count": 11,
+      "pitch_mm": 1.0,
+      "thermal_pad": true
+    },
+    "pin_relationships": [],
+    "pinout": [
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "Exposed bottom ground pad",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "prose",
+          "page": 2,
+          "section": "\u00a73 \u5c01\u88c5\uff0cCH340K package note"
+        },
+        "is_5v_tolerant": null,
+        "name": "GND",
+        "notes": "Optional connection. Pin 3 GND is the mandatory ground.",
+        "numbers": [
+          "0"
+        ],
+        "power_domain": null,
+        "recommended": null,
+        "subtype": "thermal_pad",
+        "type": "passive"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "USB D+ data line",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 2,
+          "section": "\u00a74 \u5f15\u811a\uff0cESSOP10 column"
+        },
+        "is_5v_tolerant": null,
+        "name": "UD+",
+        "notes": "Connect directly to USB D+ without a series resistor (p.2 \u00a74); internal USB pull-up (p.3 \u00a75.1).",
+        "numbers": [
+          "1"
+        ],
+        "power_domain": null,
+        "recommended": null,
+        "subtype": "usb",
+        "type": "bidirectional"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "USB D- data line",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 2,
+          "section": "\u00a74 \u5f15\u811a\uff0cESSOP10 column"
+        },
+        "is_5v_tolerant": null,
+        "name": "UD-",
+        "notes": "Connect directly to USB D- without a series resistor (p.2 \u00a74).",
+        "numbers": [
+          "2"
+        ],
+        "power_domain": null,
+        "recommended": null,
+        "subtype": "usb",
+        "type": "bidirectional"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "Mandatory ground return",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 2,
+          "section": "\u00a74 \u5f15\u811a\uff0cESSOP10 column"
+        },
+        "is_5v_tolerant": null,
+        "name": "GND",
+        "notes": "Connect directly to USB bus ground. Bottom pad 0 is optional (p.2 \u00a73).",
+        "numbers": [
+          "3"
+        ],
+        "power_domain": null,
+        "recommended": null,
+        "subtype": null,
+        "type": "power_in"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "Data terminal ready, active low",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 3,
+          "section": "\u00a74 \u5f15\u811a\uff0cESSOP10 column"
+        },
+        "is_5v_tolerant": null,
+        "name": "DTR#",
+        "notes": "CH340K uses it as a configuration input before USB configuration; optional 4.7 k\u03a9 pulldown requests larger USB current during enumeration (p.3 \u00a75.1).",
+        "numbers": [
+          "4"
+        ],
+        "power_domain": null,
+        "recommended": null,
+        "subtype": null,
+        "type": "output"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "Clear to send, active low",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 2,
+          "section": "\u00a74 \u5f15\u811a\uff0cESSOP10 column"
+        },
+        "is_5v_tolerant": null,
+        "name": "CTS#",
+        "notes": null,
+        "numbers": [
+          "5"
+        ],
+        "power_domain": null,
+        "recommended": null,
+        "subtype": null,
+        "type": "input"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "Request to send, active low",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 3,
+          "section": "\u00a74 \u5f15\u811a\uff0cESSOP10 column"
+        },
+        "is_5v_tolerant": null,
+        "name": "RTS#",
+        "notes": null,
+        "numbers": [
+          "6"
+        ],
+        "power_domain": null,
+        "recommended": null,
+        "subtype": null,
+        "type": "output"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "Positive power-supply input",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 2,
+          "section": "\u00a74 \u5f15\u811a\uff0cESSOP10 column"
+        },
+        "is_5v_tolerant": null,
+        "name": "VCC",
+        "notes": "Fit 0.1 \u00b5F supply decoupling; keep it close to the pin (p.2 \u00a74, p.6 \u00a77.1).",
+        "numbers": [
+          "7"
+        ],
+        "power_domain": "VCC",
+        "recommended": null,
+        "subtype": null,
+        "type": "power_in"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "UART transmit data",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 2,
+          "section": "\u00a74 \u5f15\u811a\uff0cESSOP10 column"
+        },
+        "is_5v_tolerant": null,
+        "name": "TXD",
+        "notes": "CH340K TXD is weak high when idle (p.3 \u00a75.1).",
+        "numbers": [
+          "8"
+        ],
+        "power_domain": null,
+        "recommended": null,
+        "subtype": "uart",
+        "type": "output"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "UART receive data with controllable internal pull-up and pull-down",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 2,
+          "section": "\u00a74 \u5f15\u811a\uff0cESSOP10 column"
+        },
+        "is_5v_tolerant": null,
+        "name": "RXD",
+        "notes": "UART idle should be high (p.3 \u00a75.1).",
+        "numbers": [
+          "9"
+        ],
+        "power_domain": null,
+        "recommended": null,
+        "subtype": "uart",
+        "type": "input"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "3.3 V supply connection or internal-node decoupling connection",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 2,
+          "section": "\u00a74 \u5f15\u811a\uff0cESSOP10 column"
+        },
+        "is_5v_tolerant": null,
+        "name": "V3",
+        "notes": "At 3.3 V, tie V3 to VCC; at 5 V, connect only a 0.1 \u00b5F capacitor to ground and do not tie V3 to VCC (p.2 \u00a74, p.3 \u00a75.1).",
+        "numbers": [
+          "10"
+        ],
+        "power_domain": null,
+        "recommended": null,
+        "subtype": null,
+        "type": "power_in"
+      }
+    ],
+    "recommended_operating": {
+      "VCC": [
+        {
+          "condition": "V3 has a capacitor and is not tied to VCC",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 5,
+            "section": "\u00a76.2 5V \u7535\u6c14\u53c2\u6570"
+          },
+          "max": 5.3,
+          "min": 4.0,
+          "notes": null,
+          "typ": 5.0,
+          "unit": "V"
+        },
+        {
+          "condition": "CH340C/N/K/E/X/B; V3 tied to VCC",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 5,
+            "section": "\u00a76.3 3.3V \u7535\u6c14\u53c2\u6570"
+          },
+          "max": 3.6,
+          "min": 3.1,
+          "notes": null,
+          "typ": 3.3,
+          "unit": "V"
+        }
+      ]
+    }
+  },
+  "categories": [],
+  "extraction": {
+    "extracted_at": "2026-12-08T09:39:35Z",
+    "extractor_schema_version": "1.0",
+    "extractor_scout": null,
+    "plan_ref": "CH340K.plan.json",
+    "quality_score": 52
+  },
+  "schema_version": {
+    "base": "1.0",
+    "categories": {}
+  },
+  "source": {
+    "datasheet_date": null,
+    "datasheet_revision": "3D",
+    "family_ref": null,
+    "local_path": "U1_CH340K_C968586.pdf",
+    "manufacturer": "Nanjing Qinheng Microelectronics (WCH)",
+    "mpn": "CH340K",
+    "page_count": 10,
+    "sha256": "sha256:6a6922d3c4de2d4fc9b7fb2c938985d2bbd73cd381813f10e940b492baebb7c0",
+    "source_url": "https://wch.cn"
+  }
+}

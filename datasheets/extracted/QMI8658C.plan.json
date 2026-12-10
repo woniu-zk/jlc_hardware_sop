@@ -1,0 +1,72 @@
+{
+  "cache_dir": "datasheets\\extracted",
+  "created_at": "2026-12-08T09:38:18Z",
+  "execution": {
+    "completed_at": "2026-12-08T09:40:26Z",
+    "outcomes": [
+      {
+        "attempts": 1,
+        "final_status": "complete",
+        "last_error": null,
+        "task_id": "base"
+      },
+      {
+        "attempts": 1,
+        "final_status": "complete",
+        "last_error": null,
+        "task_id": "pinout"
+      }
+    ],
+    "started_at": "2026-12-08T09:40:26Z"
+  },
+  "mpn": "QMI8658C",
+  "pdf_path": "datasheets\\U5_QMI8658C_C2842151.pdf",
+  "pdf_sha256": "sha256:9887d8827b1769dff31ad5d5c0c4672458d593af5309aa0ed183d38440f7defd",
+  "plan_version": "1.0",
+  "scout_ref": "QMI8658C.scout.json",
+  "tasks": [
+    {
+      "depends_on": [],
+      "pages": [
+        2,
+        6,
+        11,
+        15,
+        16,
+        17,
+        86,
+        87
+      ],
+      "prompt_template": "skills/datasheets/prompts/base.md",
+      "result_ref": "QMI8658C.base.result.json",
+      "schema": "skills/datasheets/schemas/base.schema.json",
+      "status": "complete",
+      "subagent_role": "base",
+      "task_id": "base",
+      "tier": "B"
+    },
+    {
+      "depends_on": [],
+      "pages": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        15,
+        16,
+        17,
+        84,
+        85,
+        86
+      ],
+      "prompt_template": "skills/datasheets/prompts/pinout.md",
+      "result_ref": "QMI8658C.pinout.result.json",
+      "schema": "skills/datasheets/schemas/pinout.schema.json",
+      "status": "complete",
+      "subagent_role": "pinout",
+      "task_id": "pinout",
+      "tier": "A"
+    }
+  ]
+}

@@ -1,0 +1,276 @@
+{
+  "task_id": "base",
+  "status": "complete",
+  "schema_version": "1.0",
+  "pdf_sha256": "sha256:ce58129dd6ad3372a88037a6ef1ab5a438cc4d269e5d06f41418d19e52dbef84",
+  "model_tier": "B",
+  "model_id": "codex-gpt-6",
+  "extracted_at": "2026-12-08T09:40:06.102509+00:00",
+  "data": {
+    "family": "single-cell Li-ion/Li-polymer linear battery charger",
+    "description": "CC/CV charger with 4.2 V float voltage and programmable charge current up to 1 A (p.2 描述/特点 and p.7 工作原理).",
+    "package": {
+      "code": "ESOP-8",
+      "pin_count": 8,
+      "pitch_mm": 1.27,
+      "body_mm": null,
+      "thermal_pad": true,
+      "evidence": {
+        "page": 13,
+        "section": "封装描述：8引脚ESOP封装；选型页 p.3；表中本体为最小/最大值",
+        "confidence": "high",
+        "method": "table"
+      }
+    },
+    "thermal": null,
+    "absolute_max": {
+      "VCC": [
+        {
+          "min": -0.3,
+          "typ": null,
+          "max": 8,
+          "unit": "V",
+          "condition": null,
+          "notes": null,
+          "evidence": {
+            "page": 2,
+            "section": "绝对最大额定值",
+            "confidence": "high",
+            "method": "prose"
+          }
+        }
+      ],
+      "BAT": [
+        {
+          "min": -0.3,
+          "typ": null,
+          "max": 7,
+          "unit": "V",
+          "condition": null,
+          "notes": null,
+          "evidence": {
+            "page": 2,
+            "section": "绝对最大额定值",
+            "confidence": "high",
+            "method": "prose"
+          }
+        }
+      ],
+      "CHRG": [
+        {
+          "min": -0.3,
+          "typ": null,
+          "max": 10,
+          "unit": "V",
+          "condition": null,
+          "notes": null,
+          "evidence": {
+            "page": 2,
+            "section": "绝对最大额定值",
+            "confidence": "high",
+            "method": "prose"
+          }
+        }
+      ],
+      "STDBY": [
+        {
+          "min": -0.3,
+          "typ": null,
+          "max": 10,
+          "unit": "V",
+          "condition": null,
+          "notes": null,
+          "evidence": {
+            "page": 2,
+            "section": "绝对最大额定值",
+            "confidence": "high",
+            "method": "prose"
+          }
+        }
+      ],
+      "TEMP": [
+        {
+          "min": -0.3,
+          "typ": null,
+          "max": 10,
+          "unit": "V",
+          "condition": null,
+          "notes": null,
+          "evidence": {
+            "page": 2,
+            "section": "绝对最大额定值",
+            "confidence": "high",
+            "method": "prose"
+          }
+        }
+      ],
+      "CE": [
+        {
+          "min": -0.3,
+          "typ": null,
+          "max": 10,
+          "unit": "V",
+          "condition": null,
+          "notes": null,
+          "evidence": {
+            "page": 2,
+            "section": "绝对最大额定值",
+            "confidence": "high",
+            "method": "prose"
+          }
+        }
+      ],
+      "PROG": [
+        {
+          "min": -0.3,
+          "typ": null,
+          "max": null,
+          "unit": "V",
+          "condition": null,
+          "notes": "Maximum is VCC + 0.3 V.",
+          "evidence": {
+            "page": 2,
+            "section": "绝对最大额定值",
+            "confidence": "high",
+            "method": "prose"
+          }
+        }
+      ],
+      "I_BAT_pin": [
+        {
+          "min": null,
+          "typ": null,
+          "max": 1.2,
+          "unit": "A",
+          "condition": null,
+          "notes": null,
+          "evidence": {
+            "page": 2,
+            "section": "绝对最大额定值",
+            "confidence": "high",
+            "method": "prose"
+          }
+        }
+      ],
+      "I_PROG_pin": [
+        {
+          "min": null,
+          "typ": null,
+          "max": 0.0012,
+          "unit": "A",
+          "condition": null,
+          "notes": null,
+          "evidence": {
+            "page": 2,
+            "section": "绝对最大额定值",
+            "confidence": "high",
+            "method": "prose"
+          }
+        }
+      ],
+      "TJ": [
+        {
+          "min": null,
+          "typ": null,
+          "max": 145,
+          "unit": "°C",
+          "condition": null,
+          "notes": null,
+          "evidence": {
+            "page": 2,
+            "section": "绝对最大额定值",
+            "confidence": "high",
+            "method": "prose"
+          }
+        }
+      ],
+      "Tstg": [
+        {
+          "min": -65,
+          "typ": null,
+          "max": 125,
+          "unit": "°C",
+          "condition": null,
+          "notes": null,
+          "evidence": {
+            "page": 2,
+            "section": "绝对最大额定值",
+            "confidence": "high",
+            "method": "prose"
+          }
+        }
+      ],
+      "Tlead_soldering": [
+        {
+          "min": null,
+          "typ": null,
+          "max": 260,
+          "unit": "°C",
+          "condition": "10 s lead soldering; not an MSL or reflow profile.",
+          "notes": null,
+          "evidence": {
+            "page": 2,
+            "section": "绝对最大额定值",
+            "confidence": "high",
+            "method": "prose"
+          }
+        }
+      ]
+    },
+    "recommended_operating": {
+      "VCC": [
+        {
+          "min": 4,
+          "typ": 5,
+          "max": 8,
+          "unit": "V",
+          "condition": "Electrical characteristics VCC row; whole operating temperature range.",
+          "notes": "The table maximum also equals the absolute maximum printed on p.2.",
+          "evidence": {
+            "page": 4,
+            "section": "电特性",
+            "confidence": "high",
+            "method": "table"
+          }
+        }
+      ],
+      "TA": [
+        {
+          "min": -40,
+          "typ": null,
+          "max": 85,
+          "unit": "°C",
+          "condition": null,
+          "notes": "Operating ambient temperature range is listed under the absolute maximum heading.",
+          "evidence": {
+            "page": 2,
+            "section": "绝对最大额定值",
+            "confidence": "high",
+            "method": "prose"
+          }
+        }
+      ],
+      "VFLOAT": [
+        {
+          "min": 4.158,
+          "typ": 4.2,
+          "max": 4.242,
+          "unit": "V",
+          "condition": "0–85 °C ambient; EC general convention VCC=5 V unless noted.",
+          "notes": null,
+          "evidence": {
+            "page": 4,
+            "section": "电特性",
+            "confidence": "high",
+            "method": "table"
+          }
+        }
+      ]
+    },
+    "esd": null,
+    "moisture_sensitivity": null,
+    "compliance": [],
+    "pinout": [],
+    "pin_relationships": []
+  }
+}

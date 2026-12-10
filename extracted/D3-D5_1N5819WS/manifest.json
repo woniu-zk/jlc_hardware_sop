@@ -1,0 +1,41 @@
+{
+  "schema_version": "3.0",
+  "status": "verified",
+  "part_number": "1N5819WS",
+  "manufacturer": "HKT(合科泰) / SHENZHEN HOTTECH ELECTRONICS CO.,LTD",
+  "designator_hint": "D3, D4, D5",
+  "designators": [
+    "D3",
+    "D4",
+    "D5"
+  ],
+  "lcsc_id": "C191023",
+  "selected_variant": "1N5819WS",
+  "device_class": "discrete",
+  "package_or_connector": "SOD-323",
+  "marking_code": "",
+  "pin_count": 2,
+  "has_exposed_pad": false,
+  "omitted_pins": [],
+  "source_filename": "D3-D5_1N5819WS_C191023.pdf",
+  "source_sha256": "609a5bc2fcd5bbb36f47f802b11102f1e140eae519c74b067cb615b4d52d0a4f",
+  "jlc_capability_version": "2026-Q4",
+  "counts": {
+    "warnings": 1,
+    "conflicts": 1,
+    "jlc_dfm_alerts": 0,
+    "figures": 3
+  },
+  "has_critical_dfm": false,
+  "spec_hashes": {
+    "spec/pins.json": "f9642e313553cc38f8bffd568207278ebe3e66d563414995d0fa5817758d0f3d",
+    "spec/schematic_spec.json": "24bfdd4cd2e8736ea3e4fb680f38d0e2cfe1b546b1d8660d5308b9eec0cd56b7",
+    "spec/pcb_spec.json": "46f72ba0482d614f804661d8def30236be6a875ef71ccc3af708dc707047f2d0",
+    "spec/figures.json": "f35cb5551bd83e29647e594e2b11a463a2ecd8f16f0fc106a8e1cb0f26b2de77"
+  },
+  "guide_hashes": {
+    "guides/pins.csv": "c3ba412f80fa85ed5750d04daeeaaa83213e94a54a509b6982cf11a95d1928cf",
+    "guides/schematic_guide.md": "2064b479c509ca0852504d26688e633c72f2bce27c6c0f71805e5694563c641b",
+    "guides/pcb_guide.md": "fa111b6d4c6e7115c05a3ff707d0c6efe831398c795aca28b35da4d4768180e0"
+  }
+}

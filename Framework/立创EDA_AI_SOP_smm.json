@@ -1,0 +1,855 @@
+{
+  "layout": "logicalStructure",
+  "theme": {
+    "template": "default",
+    "config": {}
+  },
+  "root": {
+    "data": {
+      "text": "立创EDA AI 硬件设计全流程 SOP（原理图 + PCB）",
+      "expand": true,
+      "tag": ["Spec-Driven", "双轨架构"],
+      "note": "核心设计哲学：\n1. 规格驱动（Intent Spec → Compiler → EDA）：LLM 只输出结构化工程规格，确定性小工具负责坐标编译、节流写入与回读校验。\n2. 双轨制品 + 确定性门禁：阶段间通过不可变契约文件衔接，硬校验 0 Error 后放行。\n3. 主上下文零污染：截图视觉验收统一交由独立多模态子 Agent 执行，只返回精简缺陷清单。"
+    },
+    "children": [
+      {
+        "data": {
+          "text": "Phase 0：资料与手册抽取（前置基座）",
+          "expand": true,
+          "tag": ["已完成", "资料输入"],
+          "note": "单源真相原则（防权威倒挂）：当 BOM/清单元数据与原厂 Datasheet 冲突时，一律以原厂手册为准并记录冲突。"
+        },
+        "children": [
+          {
+            "data": {
+              "text": "核心动作",
+              "expand": true
+            },
+            "children": [
+              {
+                "data": {
+                  "text": "批量规划待抽取器件目录与并发分组（batch-plan）",
+                  "expand": true
+                },
+                "children": []
+              },
+              {
+                "data": {
+                  "text": "多模态子 Agent 视觉优先抽取引脚表、典型应用图、供电极限参数与 PCB/DFM 要点",
+                  "expand": true
+                },
+                "children": []
+              },
+              {
+                "data": {
+                  "text": "执行 E01-E12 确定性校验门禁与 SHA-256 防漂移校验（render / sync）",
+                  "expand": true
+                },
+                "children": []
+              },
+              {
+                "data": {
+                  "text": "汇总生成板级索引与 4 张硬件设计总表（build-project-index）",
+                  "expand": true
+                },
+                "children": []
+              }
+            ]
+          },
+          {
+            "data": {
+              "text": "工具与 Skill：hw-ds（v3.0 双轨 CLI + Skill）",
+              "expand": true,
+              "tag": ["Tool", "Skill", "已完成"]
+            },
+            "children": []
+          },
+          {
+            "data": {
+              "text": "阶段交付物",
+              "expand": true,
+              "tag": ["交付物"]
+            },
+            "children": [
+              {
+                "data": {
+                  "text": "spec/*.json（机器校验轨 + audit.json）",
+                  "expand": true
+                },
+                "children": []
+              },
+              {
+                "data": {
+                  "text": "guides/（pins.csv / schematic_guide.md / pcb_guide.md）+ figures/*.png",
+                  "expand": true
+                },
+                "children": []
+              },
+              {
+                "data": {
+                  "text": "project_index.json + bom_hardware_summary.md",
+                  "expand": true
+                },
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "data": {
+          "text": "Phase 1：需求拆解与逻辑规格冻结",
+          "expand": true,
+          "tag": ["离线设计", "原理图前置"],
+          "note": "严禁边读手册边往立创 EDA 里写图元！必须先在本地冻结逻辑网表与约束，0 Error 且人工拍板后再落图。"
+        },
+        "children": [
+          {
+            "data": {
+              "text": "核心动作",
+              "expand": true
+            },
+            "children": [
+              {
+                "data": {
+                  "text": "阅读 bom_hardware_summary.md 与 project_index.json，排查手册冲突与缺失料号",
+                  "expand": true
+                },
+                "children": []
+              },
+              {
+                "data": {
+                  "text": "系统架构规划：功能框图、电源树/电流预算、MCU Pinmux 与 Strapping 引脚分配、I2C/SPI/I2S 总线分配",
+                  "expand": true
+                },
+                "children": []
+              },
+              {
+                "data": {
+                  "text": "原理图分页与分区规划（按功能模块划分 Sheet 与区域坐标框）",
+                  "expand": true
+                },
+                "children": []
+              },
+              {
+                "data": {
+                  "text": "编写期望逻辑网表（netlist_spec.json）与跨阶段 PCB 约束（pcb_constraints.json）",
+                  "expand": true
+                },
+                "children": []
+              },
+              {
+                "data": {
+                  "text": "离线硬校验：电压域匹配、I2C 地址碰撞、Strapping 冲突、去耦/上拉/NC 完整度与立创现货/基础库核查",
+                  "expand": true
+                },
+                "children": []
+              }
+            ]
+          },
+          {
+            "data": {
+              "text": "可复用小工具",
+              "expand": true,
+              "tag": ["Tool"]
+            },
+            "children": [
+              {
+                "data": {
+                  "text": "hw-spec-lint：离线网表与电气意图校验器（电源/电平域/I2C/Strapping/NC/去耦）",
+                  "expand": true,
+                  "tag": ["Tool"]
+                },
+                "children": []
+              },
+              {
+                "data": {
+                  "text": "lcsc-bom-audit：校验 Cxxxxxx 现货、基础库/扩展库换料费评估、封装一致性",
+                  "expand": true,
+                  "tag": ["Tool"]
+                },
+                "children": []
+              }
+            ]
+          },
+          {
+            "data": {
+              "text": "对应 Skill：hw-arch-planner",
+              "expand": true,
+              "tag": ["Skill"]
+            },
+            "children": []
+          },
+          {
+            "data": {
+              "text": "阶段交付物",
+              "expand": true,
+              "tag": ["交付物"]
+            },
+            "children": [
+              {
+                "data": {
+                  "text": "arch_plan.md（架构/电源树/Pinmux/分页方案）",
+                  "expand": true
+                },
+                "children": []
+              },
+              {
+                "data": {
+                  "text": "netlist_spec.json（期望原理图网表契约）",
+                  "expand": true
+                },
+                "children": []
+              },
+              {
+                "data": {
+                  "text": "pcb_constraints.json（大电流/高速差分/模拟隔离/开孔与净空约束）",
+                  "expand": true
+                },
+                "children": []
+              }
+            ]
+          },
+          {
+            "data": {
+              "text": "人工门禁 G1：确认功能需求、BOM 选型、Pinmux 与逻辑网表规格",
+              "expand": true,
+              "tag": ["人工门禁"]
+            },
+            "children": []
+          }
+        ]
+      },
+      {
+        "data": {
+          "text": "Phase 2：LCEDA 环境连通、门禁锁定与器件库差分审计",
+          "expand": true,
+          "tag": ["基础设施", "安全门禁"],
+          "note": "连接 hw-ds 与立创系统库的关键防翻车层：防止写错工程/页面，防止立创系统库符号或封装与原厂手册不一致。"
+        },
+        "children": [
+          {
+            "data": {
+              "text": "核心动作",
+              "expand": true
+            },
+            "children": [
+              {
+                "data": {
+                  "text": "探测 49620..49629/health → 未启动则后台拉起 bridge-server.mjs → edaConnected=false 自动激活窗口并点击重新连接",
+                  "expand": true
+                },
+                "children": []
+              },
+              {
+                "data": {
+                  "text": "按工程名选中 windowId，串行拉取工程/板卡/页面 UUID",
+                  "expand": true
+                },
+                "children": []
+              },
+              {
+                "data": {
+                  "text": "自动复制工程备份 → 按 documentUuid 打开并激活目标页 → 校验 UUID 白名单 → 导出改前基线 .enet 快照",
+                  "expand": true
+                },
+                "children": []
+              },
+              {
+                "data": {
+                  "text": "按 Cxxxxxx 放置核心器件并拉取符号引脚表，与 hw-ds 的 guides/pins.csv 与 pcb_guide.md 做差分核验",
+                  "expand": true
+                },
+                "children": []
+              }
+            ]
+          },
+          {
+            "data": {
+              "text": "可复用小工具",
+              "expand": true,
+              "tag": ["Tool"]
+            },
+            "children": [
+              {
+                "data": {
+                  "text": "lceda-connect：启动 Bridge + 探测端口 + 自动重连 + 窗口选择 + UUID 拉取",
+                  "expand": true,
+                  "tag": ["Tool"]
+                },
+                "children": []
+              },
+              {
+                "data": {
+                  "text": "lceda-lock-target：自动备份工程 + open/activateDocument + UUID 白名单校验 + 导基线网表",
+                  "expand": true,
+                  "tag": ["Tool"]
+                },
+                "children": []
+              },
+              {
+                "data": {
+                  "text": "sch-lib-diff：立创系统库符号引脚 vs hw-ds pins.csv 自动差分比对（查错脚/漏隐藏电源脚/封装视图偏差）",
+                  "expand": true,
+                  "tag": ["Tool"]
+                },
+                "children": []
+              }
+            ]
+          },
+          {
+            "data": {
+              "text": "阶段交付物",
+              "expand": true,
+              "tag": ["交付物"]
+            },
+            "children": [
+              {
+                "data": {
+                  "text": "session_lock.json（窗口与白名单 UUID 锁）",
+                  "expand": true
+                },
+                "children": []
+              },
+              {
+                "data": {
+                  "text": "baseline.enet（改前网表基线快照）",
+                  "expand": true
+                },
+                "children": []
+              },
+              {
+                "data": {
+                  "text": "lib_diff_report.json（立创器件库核验报告）",
+                  "expand": true
+                },
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "data": {
+          "text": "Phase 3：原理图分模块编译、节流落图与校验闭环",
+          "expand": true,
+          "tag": ["原理图", "高自动化 85-95%"],
+          "note": "分模块小步快跑：每完成一个功能模块即执行节流写入 + 网表 Diff + 压字检测，不堆积整板错误。"
+        },
+        "children": [
+          {
+            "data": {
+              "text": "核心动作",
+              "expand": true
+            },
+            "children": [
+              {
+                "data": {
+                  "text": "按功能模块循环：探测已放置器件真实引脚坐标 → 编译局部几何排版（短线+NetLabel / 去耦簇 / 阵列 / 分区框）",
+                  "expand": true
+                },
+                "children": []
+              },
+              {
+                "data": {
+                  "text": "统一节流幂等写入：每步 650-1000ms 节流、拦截误改封装、遇 HTTP 500 停写/重连/回读防重、异常自动回滚",
+                  "expand": true
+                },
+                "children": []
+              },
+              {
+                "data": {
+                  "text": "自动化电气与版面审计：抓取 ERC + 导出实际 .enet 与 netlist_spec.json 做 Diff + 包围盒压字/重叠检测",
+                  "expand": true
+                },
+                "children": []
+              },
+              {
+                "data": {
+                  "text": "独立多模态子 Agent 视觉验收：检查走线整洁度、文字遮挡、流向可读性与标注规范",
+                  "expand": true
+                },
+                "children": []
+              }
+            ]
+          },
+          {
+            "data": {
+              "text": "可复用小工具",
+              "expand": true,
+              "tag": ["Tool"]
+            },
+            "children": [
+              {
+                "data": {
+                  "text": "sch-layout-micro（拆小刚需工具）：stub-labels（短线+网标）/ decouple-cluster（去耦上下拉簇）/ array-clone（多通道阵列）/ sheet-frame（分区框）",
+                  "expand": true,
+                  "tag": ["Tool"]
+                },
+                "children": []
+              },
+              {
+                "data": {
+                  "text": "lceda-tx-apply：统一执行队列 + 650-1000ms 节流 + 拦截封装修改 + HTTP 500 停写回读防重 + 回滚",
+                  "expand": true,
+                  "tag": ["Tool"]
+                },
+                "children": []
+              },
+              {
+                "data": {
+                  "text": "sch-audit（增强版 lceda-audit）：ERC 汇总 + 期望网表 Spec vs 实际 .enet Diff + 单端网络检测 + 坐标包围盒压字重叠检测",
+                  "expand": true,
+                  "tag": ["Tool"]
+                },
+                "children": []
+              }
+            ]
+          },
+          {
+            "data": {
+              "text": "对应 Skills",
+              "expand": true,
+              "tag": ["Skill"]
+            },
+            "children": [
+              {
+                "data": {
+                  "text": "lceda-sch-builder：原理图分模块编排与异常修复闭环",
+                  "expand": true,
+                  "tag": ["Skill"]
+                },
+                "children": []
+              },
+              {
+                "data": {
+                  "text": "hw-visual-inspector：独立多模态视觉验收子 Agent（仅返回结构化缺陷单）",
+                  "expand": true,
+                  "tag": ["Skill", "子Agent"]
+                },
+                "children": []
+              }
+            ]
+          },
+          {
+            "data": {
+              "text": "阶段交付物",
+              "expand": true,
+              "tag": ["交付物"]
+            },
+            "children": [
+              {
+                "data": {
+                  "text": "final.enet（与 netlist_spec.json 零差异的终版网表）",
+                  "expand": true
+                },
+                "children": []
+              },
+              {
+                "data": {
+                  "text": "sch_audit_report.json + 视觉验收记录",
+                  "expand": true
+                },
+                "children": []
+              }
+            ]
+          },
+          {
+            "data": {
+              "text": "人工门禁 G2：原理图 ERC、网表 Diff 与视觉签收确认",
+              "expand": true,
+              "tag": ["人工门禁"]
+            },
+            "children": []
+          }
+        ]
+      },
+      {
+        "data": {
+          "text": "Phase 4：ECO 转 PCB、板框结构与叠层规则初始化",
+          "expand": true,
+          "tag": ["PCB", "规则前置"],
+          "note": "先把结构硬边界和嘉立创工艺规则写死，再开始摆器件，避免后期推倒重来。"
+        },
+        "children": [
+          {
+            "data": {
+              "text": "核心动作",
+              "expand": true
+            },
+            "children": [
+              {
+                "data": {
+                  "text": "执行原理图转 PCB（ECO），校验封装完整性与飞线网络零漏项",
+                  "expand": true
+                },
+                "children": []
+              },
+              {
+                "data": {
+                  "text": "绘制/导入板框、NPTH 安装定位孔、外壳限高区与结构禁布区",
+                  "expand": true
+                },
+                "children": []
+              },
+              {
+                "data": {
+                  "text": "配置嘉立创 2/4 层叠层参数与规则（线宽/线距/过孔/焊环/差分阻抗/安全间距）",
+                  "expand": true
+                },
+                "children": []
+              },
+              {
+                "data": {
+                  "text": "对照 hw-ds pcb_guide.md 补全系统库常缺失的封装特型（底部声学孔、散热过孔阵列、天线全层净空、板边伸出）",
+                  "expand": true
+                },
+                "children": []
+              }
+            ]
+          },
+          {
+            "data": {
+              "text": "可复用小工具",
+              "expand": true,
+              "tag": ["Tool"]
+            },
+            "children": [
+              {
+                "data": {
+                  "text": "lceda-lock-target + lceda-tx-apply（复用基础设施层锁定 PCB 文档并节流写入）",
+                  "expand": true,
+                  "tag": ["Tool", "复用"]
+                },
+                "children": []
+              },
+              {
+                "data": {
+                  "text": "pcb-rule-compiler：将 pcb_constraints.json + 嘉立创 2/4 层工艺参数编译为 LCEDA 设计规则",
+                  "expand": true,
+                  "tag": ["Tool"]
+                },
+                "children": []
+              }
+            ]
+          },
+          {
+            "data": {
+              "text": "对应 Skill：lceda-pcb-architect",
+              "expand": true,
+              "tag": ["Skill"]
+            },
+            "children": []
+          },
+          {
+            "data": {
+              "text": "阶段交付物",
+              "expand": true,
+              "tag": ["交付物"]
+            },
+            "children": [
+              {
+                "data": {
+                  "text": "pcb_baseline.json + jlc_rules_applied.json",
+                  "expand": true
+                },
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "data": {
+          "text": "Phase 5：PCB 功能分区、关键器件锁定与模块预布局",
+          "expand": true,
+          "tag": ["PCB", "高 ROI 自动化"],
+          "note": "布局决定布线 80% 的成败。先锁结构强约束件，再按模块聚拢，最后自动把去耦/ESD/晶振贴放到目标引脚。"
+        },
+        "children": [
+          {
+            "data": {
+              "text": "核心动作",
+              "expand": true
+            },
+            "children": [
+              {
+                "data": {
+                  "text": "优先锁定结构强约束件（USB/按键/开关/屏幕排线/无线天线/麦克风/定位孔）",
+                  "expand": true
+                },
+                "children": []
+              },
+              {
+                "data": {
+                  "text": "按原理图模块划分 Room 分区，隔离模拟音频、开关电源噪声与高速数字区",
+                  "expand": true
+                },
+                "children": []
+              },
+              {
+                "data": {
+                  "text": "自动将去耦电容、ESD 保护管、晶振与匹配电容贴近对应 IC 引脚摆放",
+                  "expand": true
+                },
+                "children": []
+              },
+              {
+                "data": {
+                  "text": "检查器件间距、极性方向一致性、高度干涉与热源分布（配合视觉子 Agent 检查 2D/3D 视图）",
+                  "expand": true
+                },
+                "children": []
+              }
+            ]
+          },
+          {
+            "data": {
+              "text": "可复用小工具",
+              "expand": true,
+              "tag": ["Tool"]
+            },
+            "children": [
+              {
+                "data": {
+                  "text": "pcb-place-helper：按模块聚拢 Room + 去耦/ESD 自动贴引脚 + 自动生成定位孔/天线净空/散热过孔阵",
+                  "expand": true,
+                  "tag": ["Tool"]
+                },
+                "children": []
+              }
+            ]
+          },
+          {
+            "data": {
+              "text": "对应 Skills：lceda-pcb-architect + hw-visual-inspector",
+              "expand": true,
+              "tag": ["Skill"]
+            },
+            "children": []
+          },
+          {
+            "data": {
+              "text": "阶段交付物：placement_audit.json",
+              "expand": true,
+              "tag": ["交付物"]
+            },
+            "children": []
+          },
+          {
+            "data": {
+              "text": "人工门禁 G3：布局评审（接口朝向/结构干涉/射频净空/模拟与电源隔离）",
+              "expand": true,
+              "tag": ["人工门禁"]
+            },
+            "children": []
+          }
+        ]
+      },
+      {
+        "data": {
+          "text": "Phase 6：PCB 关键布线、电源地平面与丝印整理",
+          "expand": true,
+          "tag": ["PCB", "人机协同"],
+          "note": "务实边界：不要硬让 LLM 手写高密度复杂板子的 500 条走线坐标。采用「约束驱动 + 简单模块/自动布线器（内置/Freerouting）+ 关键信号人工精修」的混合策略。"
+        },
+        "children": [
+          {
+            "data": {
+              "text": "布线优先级顺序",
+              "expand": true
+            },
+            "children": [
+              {
+                "data": {
+                  "text": "① 晶振、射频馈线与天线净空保护（最短路径、包地、禁止跨分割）",
+                  "expand": true
+                },
+                "children": []
+              },
+              {
+                "data": {
+                  "text": "② 电源大电流主干（DCDC 功率环路最小化、足够线宽/铺铜与回流地）",
+                  "expand": true
+                },
+                "children": []
+              },
+              {
+                "data": {
+                  "text": "③ 高速差分与关键总线（USB 90Ω 差分、SPI、I2S 音频时钟与模拟输入隔离）",
+                  "expand": true
+                },
+                "children": []
+              },
+              {
+                "data": {
+                  "text": "④ 普通 GPIO 与低速控制线（可结合 LCEDA 内置自动布线或 Specctra DSN/Freerouting）",
+                  "expand": true
+                },
+                "children": []
+              },
+              {
+                "data": {
+                  "text": "⑤ 铺铜、缝合过孔（Stitching Vias）、泪滴与丝印避让整理",
+                  "expand": true
+                },
+                "children": []
+              }
+            ]
+          },
+          {
+            "data": {
+              "text": "可复用小工具",
+              "expand": true,
+              "tag": ["Tool"]
+            },
+            "children": [
+              {
+                "data": {
+                  "text": "pcb-silk-clean：统一丝印字号/线宽，自动挪开压在焊盘/过孔上的位号，保留 Pin 1 与极性点",
+                  "expand": true,
+                  "tag": ["Tool"]
+                },
+                "children": []
+              },
+              {
+                "data": {
+                  "text": "外部/内置布线器桥接（可选）：Specctra DSN 导出对接 Freerouting 或调用 LCEDA 自动布线",
+                  "expand": true,
+                  "tag": ["Tool", "可选"]
+                },
+                "children": []
+              }
+            ]
+          },
+          {
+            "data": {
+              "text": "对应 Skill：lceda-pcb-router-review",
+              "expand": true,
+              "tag": ["Skill"]
+            },
+            "children": []
+          },
+          {
+            "data": {
+              "text": "阶段交付物：routing_checkpoint.json（100% 连通、关键约束达标）",
+              "expand": true,
+              "tag": ["交付物"]
+            },
+            "children": []
+          }
+        ]
+      },
+      {
+        "data": {
+          "text": "Phase 7：DRC、嘉立创 DFM/SMT 审单与生产包校验",
+          "expand": true,
+          "tag": ["PCB", "DFM/SMT", "发板交付"],
+          "note": "打板前最后一道确定性防线，把 90% 的贴片错方向、漏件、盘中孔加价、丝印压盘全部拦在发板前。"
+        },
+        "children": [
+          {
+            "data": {
+              "text": "核心动作",
+              "expand": true
+            },
+            "children": [
+              {
+                "data": {
+                  "text": "抓取全量 DRC 错误并按根因逐条闭环修复至 0 Error",
+                  "expand": true
+                },
+                "children": []
+              },
+              {
+                "data": {
+                  "text": "执行嘉立创 DFM/SMT 工艺核验（最小线宽/间距、孔径/焊环、盘中孔加价告警、器件距板边 ≥0.5mm、开孔/净空复查）",
+                  "expand": true
+                },
+                "children": []
+              },
+              {
+                "data": {
+                  "text": "导出 Gerber + BOM + CPL 坐标文件，执行三表交叉校验（位号 100% 对齐、无缺失 Cxxxxxx、SMT 旋转偏置预警）",
+                  "expand": true
+                },
+                "children": []
+              },
+              {
+                "data": {
+                  "text": "独立视觉子 Agent 终审 2D/3D 渲染图与顶底层丝印/极性标注",
+                  "expand": true
+                },
+                "children": []
+              }
+            ]
+          },
+          {
+            "data": {
+              "text": "可复用小工具",
+              "expand": true,
+              "tag": ["Tool"]
+            },
+            "children": [
+              {
+                "data": {
+                  "text": "pcb-audit：DRC 结构化汇总 + 嘉立创免费/标准工艺 DFM 规则自动复查",
+                  "expand": true,
+                  "tag": ["Tool"]
+                },
+                "children": []
+              },
+              {
+                "data": {
+                  "text": "jlc-fab-pack：Gerber + BOM + CPL 交叉核验、贴片旋转角度预警、基础/扩展库成本清单生成",
+                  "expand": true,
+                  "tag": ["Tool"]
+                },
+                "children": []
+              }
+            ]
+          },
+          {
+            "data": {
+              "text": "对应 Skills：lceda-pcb-router-review + hw-visual-inspector",
+              "expand": true,
+              "tag": ["Skill"]
+            },
+            "children": []
+          },
+          {
+            "data": {
+              "text": "阶段交付物",
+              "expand": true,
+              "tag": ["交付物"]
+            },
+            "children": [
+              {
+                "data": {
+                  "text": "dfm_report.json + fab_package_check.json",
+                  "expand": true
+                },
+                "children": []
+              },
+              {
+                "data": {
+                  "text": "可下单制造包（Gerber.zip + BOM.xlsx/csv + CPL.csv）",
+                  "expand": true
+                },
+                "children": []
+              }
+            ]
+          },
+          {
+            "data": {
+              "text": "人工门禁 G4：终版 Gerber / BOM / CPL 核对与嘉立创下单确认",
+              "expand": true,
+              "tag": ["人工门禁"]
+            },
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

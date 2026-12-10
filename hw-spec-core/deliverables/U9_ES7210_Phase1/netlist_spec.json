@@ -1,0 +1,1677 @@
+{
+  "schema_version": "1.0",
+  "components": [
+    {
+      "ref": "U9",
+      "mpn": "ES7210",
+      "manufacturer": "Everest Semiconductor (顺芯)",
+      "variant": "ES7210 (QFN-32)",
+      "lcsc_id": "C365743",
+      "assembly": "jlc_smt",
+      "part_slug": "U9_ES7210",
+      "package": {
+        "name": "QFN-32 (4.0 × 4.0 × 0.75 mm, 0.4 mm pitch, 2.8 × 2.8 mm Exposed Pad)",
+        "pin_count": 33,
+        "pitch_mm": 0.4,
+        "exposed_pad": true
+      },
+      "pinout": [
+        {
+          "pin": "1",
+          "role": "input",
+          "disposition": "ground",
+          "source": "extracted/U9_ES7210/spec/schematic_spec.json#/strapping_and_boot_pins/0"
+        },
+        {
+          "pin": "2",
+          "role": "input",
+          "disposition": "ground",
+          "source": "extracted/U9_ES7210/spec/schematic_spec.json#/strapping_and_boot_pins/0"
+        },
+        {
+          "pin": "12",
+          "role": "bidirectional",
+          "disposition": "nc",
+          "source": "arch_plan.md#控制与音频接口"
+        },
+        {
+          "pin": "15",
+          "role": "other",
+          "disposition": "signal",
+          "source": "extracted/U9_ES7210/guides/schematic_guide.md#fig_03"
+        },
+        {
+          "pin": "16",
+          "role": "other",
+          "disposition": "signal",
+          "source": "extracted/U9_ES7210/guides/schematic_guide.md#fig_03"
+        },
+        {
+          "pin": "19",
+          "role": "other",
+          "disposition": "signal",
+          "source": "extracted/U9_ES7210/guides/schematic_guide.md#fig_03"
+        },
+        {
+          "pin": "20",
+          "role": "other",
+          "disposition": "signal",
+          "source": "extracted/U9_ES7210/guides/schematic_guide.md#fig_03"
+        },
+        {
+          "pin": "24",
+          "role": "other",
+          "disposition": "signal",
+          "source": "extracted/U9_ES7210/guides/schematic_guide.md#fig_03"
+        },
+        {
+          "pin": "26",
+          "role": "other",
+          "disposition": "signal",
+          "source": "extracted/U9_ES7210/guides/schematic_guide.md#fig_03"
+        },
+        {
+          "pin": "27",
+          "role": "other",
+          "disposition": "signal",
+          "source": "extracted/U9_ES7210/guides/schematic_guide.md#fig_03"
+        },
+        {
+          "pin": "28",
+          "role": "other",
+          "disposition": "signal",
+          "source": "extracted/U9_ES7210/guides/schematic_guide.md#fig_03"
+        },
+        {
+          "pin": "31",
+          "role": "other",
+          "disposition": "signal",
+          "source": "extracted/U9_ES7210/guides/schematic_guide.md#fig_03"
+        },
+        {
+          "pin": "32",
+          "role": "other",
+          "disposition": "signal",
+          "source": "extracted/U9_ES7210/guides/schematic_guide.md#fig_03"
+        },
+        {
+          "pin": "33",
+          "role": "thermal",
+          "disposition": "ground",
+          "source": "extracted/U9_ES7210/guides/schematic_guide.md#fig_03"
+        }
+      ]
+    },
+    {
+      "ref": "R903",
+      "assembly": "jlc_smt",
+      "lcsc_id": "C21189",
+      "mpn": "0603WAF0000T5E",
+      "manufacturer": "UNI-ROYAL",
+      "kind": "resistor",
+      "package": {
+        "name": "0603",
+        "pin_count": 2
+      },
+      "evidence": "https://www.lcsc.com/product-detail/C21189.html",
+      "pinout": [
+        {
+          "pin": "1",
+          "role": "passive",
+          "source": "https://www.lcsc.com/product-detail/C21189.html"
+        },
+        {
+          "pin": "2",
+          "role": "passive",
+          "source": "https://www.lcsc.com/product-detail/C21189.html"
+        }
+      ]
+    },
+    {
+      "ref": "C901",
+      "assembly": "jlc_smt",
+      "lcsc_id": "C346189",
+      "mpn": "CL10B104KA8NFNC",
+      "manufacturer": "Samsung Electro-Mechanics",
+      "kind": "capacitor",
+      "package": {
+        "name": "0603",
+        "pin_count": 2
+      },
+      "evidence": "https://www.lcsc.com/product-detail/C346189.html",
+      "pinout": [
+        {
+          "pin": "1",
+          "role": "passive",
+          "source": "https://www.lcsc.com/product-detail/C346189.html"
+        },
+        {
+          "pin": "2",
+          "role": "passive",
+          "source": "https://www.lcsc.com/product-detail/C346189.html"
+        }
+      ],
+      "capacitance_nf": 100
+    },
+    {
+      "ref": "C902",
+      "assembly": "jlc_smt",
+      "lcsc_id": "C346189",
+      "mpn": "CL10B104KA8NFNC",
+      "manufacturer": "Samsung Electro-Mechanics",
+      "kind": "capacitor",
+      "package": {
+        "name": "0603",
+        "pin_count": 2
+      },
+      "evidence": "https://www.lcsc.com/product-detail/C346189.html",
+      "pinout": [
+        {
+          "pin": "1",
+          "role": "passive",
+          "source": "https://www.lcsc.com/product-detail/C346189.html"
+        },
+        {
+          "pin": "2",
+          "role": "passive",
+          "source": "https://www.lcsc.com/product-detail/C346189.html"
+        }
+      ],
+      "capacitance_nf": 100
+    },
+    {
+      "ref": "C903",
+      "assembly": "jlc_smt",
+      "lcsc_id": "C59782",
+      "mpn": "CL10B105KO8NNNC",
+      "manufacturer": "Samsung Electro-Mechanics",
+      "kind": "capacitor",
+      "package": {
+        "name": "0603",
+        "pin_count": 2
+      },
+      "evidence": "https://www.lcsc.com/product-detail/C59782.html",
+      "pinout": [
+        {
+          "pin": "1",
+          "role": "passive",
+          "source": "https://www.lcsc.com/product-detail/C59782.html"
+        },
+        {
+          "pin": "2",
+          "role": "passive",
+          "source": "https://www.lcsc.com/product-detail/C59782.html"
+        }
+      ],
+      "capacitance_nf": 1000
+    },
+    {
+      "ref": "C904",
+      "assembly": "jlc_smt",
+      "lcsc_id": "C59782",
+      "mpn": "CL10B105KO8NNNC",
+      "manufacturer": "Samsung Electro-Mechanics",
+      "kind": "capacitor",
+      "package": {
+        "name": "0603",
+        "pin_count": 2
+      },
+      "evidence": "https://www.lcsc.com/product-detail/C59782.html",
+      "pinout": [
+        {
+          "pin": "1",
+          "role": "passive",
+          "source": "https://www.lcsc.com/product-detail/C59782.html"
+        },
+        {
+          "pin": "2",
+          "role": "passive",
+          "source": "https://www.lcsc.com/product-detail/C59782.html"
+        }
+      ],
+      "capacitance_nf": 1000
+    },
+    {
+      "ref": "C905",
+      "assembly": "jlc_smt",
+      "lcsc_id": "C59782",
+      "mpn": "CL10B105KO8NNNC",
+      "manufacturer": "Samsung Electro-Mechanics",
+      "kind": "capacitor",
+      "package": {
+        "name": "0603",
+        "pin_count": 2
+      },
+      "evidence": "https://www.lcsc.com/product-detail/C59782.html",
+      "pinout": [
+        {
+          "pin": "1",
+          "role": "passive",
+          "source": "https://www.lcsc.com/product-detail/C59782.html"
+        },
+        {
+          "pin": "2",
+          "role": "passive",
+          "source": "https://www.lcsc.com/product-detail/C59782.html"
+        }
+      ],
+      "capacitance_nf": 1000
+    },
+    {
+      "ref": "C906",
+      "assembly": "jlc_smt",
+      "lcsc_id": "C59782",
+      "mpn": "CL10B105KO8NNNC",
+      "manufacturer": "Samsung Electro-Mechanics",
+      "kind": "capacitor",
+      "package": {
+        "name": "0603",
+        "pin_count": 2
+      },
+      "evidence": "https://www.lcsc.com/product-detail/C59782.html",
+      "pinout": [
+        {
+          "pin": "1",
+          "role": "passive",
+          "source": "https://www.lcsc.com/product-detail/C59782.html"
+        },
+        {
+          "pin": "2",
+          "role": "passive",
+          "source": "https://www.lcsc.com/product-detail/C59782.html"
+        }
+      ],
+      "capacitance_nf": 1000
+    },
+    {
+      "ref": "C907",
+      "assembly": "jlc_smt",
+      "lcsc_id": "C59782",
+      "mpn": "CL10B105KO8NNNC",
+      "manufacturer": "Samsung Electro-Mechanics",
+      "kind": "capacitor",
+      "package": {
+        "name": "0603",
+        "pin_count": 2
+      },
+      "evidence": "https://www.lcsc.com/product-detail/C59782.html",
+      "pinout": [
+        {
+          "pin": "1",
+          "role": "passive",
+          "source": "https://www.lcsc.com/product-detail/C59782.html"
+        },
+        {
+          "pin": "2",
+          "role": "passive",
+          "source": "https://www.lcsc.com/product-detail/C59782.html"
+        }
+      ],
+      "capacitance_nf": 1000
+    },
+    {
+      "ref": "C908",
+      "assembly": "jlc_smt",
+      "lcsc_id": "C59782",
+      "mpn": "CL10B105KO8NNNC",
+      "manufacturer": "Samsung Electro-Mechanics",
+      "kind": "capacitor",
+      "package": {
+        "name": "0603",
+        "pin_count": 2
+      },
+      "evidence": "https://www.lcsc.com/product-detail/C59782.html",
+      "pinout": [
+        {
+          "pin": "1",
+          "role": "passive",
+          "source": "https://www.lcsc.com/product-detail/C59782.html"
+        },
+        {
+          "pin": "2",
+          "role": "passive",
+          "source": "https://www.lcsc.com/product-detail/C59782.html"
+        }
+      ],
+      "capacitance_nf": 1000
+    },
+    {
+      "ref": "C909",
+      "assembly": "jlc_smt",
+      "lcsc_id": "C59782",
+      "mpn": "CL10B105KO8NNNC",
+      "manufacturer": "Samsung Electro-Mechanics",
+      "kind": "capacitor",
+      "package": {
+        "name": "0603",
+        "pin_count": 2
+      },
+      "evidence": "https://www.lcsc.com/product-detail/C59782.html",
+      "pinout": [
+        {
+          "pin": "1",
+          "role": "passive",
+          "source": "https://www.lcsc.com/product-detail/C59782.html"
+        },
+        {
+          "pin": "2",
+          "role": "passive",
+          "source": "https://www.lcsc.com/product-detail/C59782.html"
+        }
+      ],
+      "capacitance_nf": 1000
+    },
+    {
+      "ref": "C910",
+      "assembly": "jlc_smt",
+      "lcsc_id": "C59782",
+      "mpn": "CL10B105KO8NNNC",
+      "manufacturer": "Samsung Electro-Mechanics",
+      "kind": "capacitor",
+      "package": {
+        "name": "0603",
+        "pin_count": 2
+      },
+      "evidence": "https://www.lcsc.com/product-detail/C59782.html",
+      "pinout": [
+        {
+          "pin": "1",
+          "role": "passive",
+          "source": "https://www.lcsc.com/product-detail/C59782.html"
+        },
+        {
+          "pin": "2",
+          "role": "passive",
+          "source": "https://www.lcsc.com/product-detail/C59782.html"
+        }
+      ],
+      "capacitance_nf": 1000
+    },
+    {
+      "ref": "C911",
+      "assembly": "jlc_smt",
+      "lcsc_id": "C59782",
+      "mpn": "CL10B105KO8NNNC",
+      "manufacturer": "Samsung Electro-Mechanics",
+      "kind": "capacitor",
+      "package": {
+        "name": "0603",
+        "pin_count": 2
+      },
+      "evidence": "https://www.lcsc.com/product-detail/C59782.html",
+      "pinout": [
+        {
+          "pin": "1",
+          "role": "passive",
+          "source": "https://www.lcsc.com/product-detail/C59782.html"
+        },
+        {
+          "pin": "2",
+          "role": "passive",
+          "source": "https://www.lcsc.com/product-detail/C59782.html"
+        }
+      ],
+      "capacitance_nf": 1000
+    },
+    {
+      "ref": "C912",
+      "assembly": "jlc_smt",
+      "lcsc_id": "C59782",
+      "mpn": "CL10B105KO8NNNC",
+      "manufacturer": "Samsung Electro-Mechanics",
+      "kind": "capacitor",
+      "package": {
+        "name": "0603",
+        "pin_count": 2
+      },
+      "evidence": "https://www.lcsc.com/product-detail/C59782.html",
+      "pinout": [
+        {
+          "pin": "1",
+          "role": "passive",
+          "source": "https://www.lcsc.com/product-detail/C59782.html"
+        },
+        {
+          "pin": "2",
+          "role": "passive",
+          "source": "https://www.lcsc.com/product-detail/C59782.html"
+        }
+      ],
+      "capacitance_nf": 1000
+    },
+    {
+      "ref": "C913",
+      "assembly": "jlc_smt",
+      "lcsc_id": "C59782",
+      "mpn": "CL10B105KO8NNNC",
+      "manufacturer": "Samsung Electro-Mechanics",
+      "kind": "capacitor",
+      "package": {
+        "name": "0603",
+        "pin_count": 2
+      },
+      "evidence": "https://www.lcsc.com/product-detail/C59782.html",
+      "pinout": [
+        {
+          "pin": "1",
+          "role": "passive",
+          "source": "https://www.lcsc.com/product-detail/C59782.html"
+        },
+        {
+          "pin": "2",
+          "role": "passive",
+          "source": "https://www.lcsc.com/product-detail/C59782.html"
+        }
+      ],
+      "capacitance_nf": 1000
+    },
+    {
+      "ref": "C914",
+      "assembly": "jlc_smt",
+      "lcsc_id": "C59782",
+      "mpn": "CL10B105KO8NNNC",
+      "manufacturer": "Samsung Electro-Mechanics",
+      "kind": "capacitor",
+      "package": {
+        "name": "0603",
+        "pin_count": 2
+      },
+      "evidence": "https://www.lcsc.com/product-detail/C59782.html",
+      "pinout": [
+        {
+          "pin": "1",
+          "role": "passive",
+          "source": "https://www.lcsc.com/product-detail/C59782.html"
+        },
+        {
+          "pin": "2",
+          "role": "passive",
+          "source": "https://www.lcsc.com/product-detail/C59782.html"
+        }
+      ],
+      "capacitance_nf": 1000
+    },
+    {
+      "ref": "C915",
+      "assembly": "jlc_smt",
+      "lcsc_id": "C59782",
+      "mpn": "CL10B105KO8NNNC",
+      "manufacturer": "Samsung Electro-Mechanics",
+      "kind": "capacitor",
+      "package": {
+        "name": "0603",
+        "pin_count": 2
+      },
+      "evidence": "https://www.lcsc.com/product-detail/C59782.html",
+      "pinout": [
+        {
+          "pin": "1",
+          "role": "passive",
+          "source": "https://www.lcsc.com/product-detail/C59782.html"
+        },
+        {
+          "pin": "2",
+          "role": "passive",
+          "source": "https://www.lcsc.com/product-detail/C59782.html"
+        }
+      ],
+      "capacitance_nf": 1000
+    },
+    {
+      "ref": "C916",
+      "assembly": "jlc_smt",
+      "lcsc_id": "C59782",
+      "mpn": "CL10B105KO8NNNC",
+      "manufacturer": "Samsung Electro-Mechanics",
+      "kind": "capacitor",
+      "package": {
+        "name": "0603",
+        "pin_count": 2
+      },
+      "evidence": "https://www.lcsc.com/product-detail/C59782.html",
+      "pinout": [
+        {
+          "pin": "1",
+          "role": "passive",
+          "source": "https://www.lcsc.com/product-detail/C59782.html"
+        },
+        {
+          "pin": "2",
+          "role": "passive",
+          "source": "https://www.lcsc.com/product-detail/C59782.html"
+        }
+      ],
+      "capacitance_nf": 1000
+    },
+    {
+      "ref": "C917",
+      "assembly": "jlc_smt",
+      "lcsc_id": "C59782",
+      "mpn": "CL10B105KO8NNNC",
+      "manufacturer": "Samsung Electro-Mechanics",
+      "kind": "capacitor",
+      "package": {
+        "name": "0603",
+        "pin_count": 2
+      },
+      "evidence": "https://www.lcsc.com/product-detail/C59782.html",
+      "pinout": [
+        {
+          "pin": "1",
+          "role": "passive",
+          "source": "https://www.lcsc.com/product-detail/C59782.html"
+        },
+        {
+          "pin": "2",
+          "role": "passive",
+          "source": "https://www.lcsc.com/product-detail/C59782.html"
+        }
+      ],
+      "capacitance_nf": 1000
+    },
+    {
+      "ref": "C918",
+      "assembly": "jlc_smt",
+      "lcsc_id": "C59782",
+      "mpn": "CL10B105KO8NNNC",
+      "manufacturer": "Samsung Electro-Mechanics",
+      "kind": "capacitor",
+      "package": {
+        "name": "0603",
+        "pin_count": 2
+      },
+      "evidence": "https://www.lcsc.com/product-detail/C59782.html",
+      "pinout": [
+        {
+          "pin": "1",
+          "role": "passive",
+          "source": "https://www.lcsc.com/product-detail/C59782.html"
+        },
+        {
+          "pin": "2",
+          "role": "passive",
+          "source": "https://www.lcsc.com/product-detail/C59782.html"
+        }
+      ],
+      "capacitance_nf": 1000
+    },
+    {
+      "ref": "C919",
+      "assembly": "jlc_smt",
+      "lcsc_id": "C59782",
+      "mpn": "CL10B105KO8NNNC",
+      "manufacturer": "Samsung Electro-Mechanics",
+      "kind": "capacitor",
+      "package": {
+        "name": "0603",
+        "pin_count": 2
+      },
+      "evidence": "https://www.lcsc.com/product-detail/C59782.html",
+      "pinout": [
+        {
+          "pin": "1",
+          "role": "passive",
+          "source": "https://www.lcsc.com/product-detail/C59782.html"
+        },
+        {
+          "pin": "2",
+          "role": "passive",
+          "source": "https://www.lcsc.com/product-detail/C59782.html"
+        }
+      ],
+      "capacitance_nf": 1000
+    },
+    {
+      "ref": "R901",
+      "assembly": "jlc_smt",
+      "lcsc_id": "C23162",
+      "mpn": "0603WAF4701T5E",
+      "manufacturer": "UNI-ROYAL",
+      "kind": "resistor",
+      "package": {
+        "name": "0603",
+        "pin_count": 2
+      },
+      "evidence": "https://www.lcsc.com/product-detail/C23162.html",
+      "pinout": [
+        {
+          "pin": "1",
+          "role": "passive",
+          "source": "https://www.lcsc.com/product-detail/C23162.html"
+        },
+        {
+          "pin": "2",
+          "role": "passive",
+          "source": "https://www.lcsc.com/product-detail/C23162.html"
+        }
+      ],
+      "resistance_ohm": 4700
+    },
+    {
+      "ref": "R902",
+      "assembly": "jlc_smt",
+      "lcsc_id": "C23162",
+      "mpn": "0603WAF4701T5E",
+      "manufacturer": "UNI-ROYAL",
+      "kind": "resistor",
+      "package": {
+        "name": "0603",
+        "pin_count": 2
+      },
+      "evidence": "https://www.lcsc.com/product-detail/C23162.html",
+      "pinout": [
+        {
+          "pin": "1",
+          "role": "passive",
+          "source": "https://www.lcsc.com/product-detail/C23162.html"
+        },
+        {
+          "pin": "2",
+          "role": "passive",
+          "source": "https://www.lcsc.com/product-detail/C23162.html"
+        }
+      ],
+      "resistance_ohm": 4700
+    }
+  ],
+  "nets": [
+    {
+      "name": "U9_AGND",
+      "kind": "ground",
+      "pins": [
+        {
+          "ref": "U9",
+          "pin": "1"
+        },
+        {
+          "ref": "U9",
+          "pin": "2"
+        },
+        {
+          "ref": "U9",
+          "pin": "8"
+        },
+        {
+          "ref": "U9",
+          "pin": "21"
+        },
+        {
+          "ref": "U9",
+          "pin": "33"
+        },
+        {
+          "ref": "R903",
+          "pin": "1"
+        },
+        {
+          "ref": "C901",
+          "pin": "2"
+        },
+        {
+          "ref": "C902",
+          "pin": "2"
+        },
+        {
+          "ref": "C903",
+          "pin": "2"
+        },
+        {
+          "ref": "C904",
+          "pin": "2"
+        },
+        {
+          "ref": "C905",
+          "pin": "2"
+        },
+        {
+          "ref": "C906",
+          "pin": "2"
+        },
+        {
+          "ref": "C907",
+          "pin": "2"
+        },
+        {
+          "ref": "C908",
+          "pin": "2"
+        },
+        {
+          "ref": "C909",
+          "pin": "2"
+        },
+        {
+          "ref": "C910",
+          "pin": "2"
+        },
+        {
+          "ref": "C911",
+          "pin": "2"
+        }
+      ]
+    },
+    {
+      "name": "GND_SYS",
+      "kind": "ground",
+      "pins": [
+        {
+          "ref": "R903",
+          "pin": "2"
+        }
+      ]
+    },
+    {
+      "name": "U9_VDDP_3V3",
+      "kind": "power",
+      "pins": [
+        {
+          "ref": "U9",
+          "pin": "6"
+        },
+        {
+          "ref": "C901",
+          "pin": "1"
+        },
+        {
+          "ref": "R901",
+          "pin": "2"
+        },
+        {
+          "ref": "R902",
+          "pin": "2"
+        }
+      ]
+    },
+    {
+      "name": "U9_VDDD_3V3",
+      "kind": "power",
+      "pins": [
+        {
+          "ref": "U9",
+          "pin": "7"
+        },
+        {
+          "ref": "C902",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "U9_VDDA_3V3",
+      "kind": "power",
+      "pins": [
+        {
+          "ref": "U9",
+          "pin": "22"
+        },
+        {
+          "ref": "C903",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "U9_VDDM_3V3",
+      "kind": "power",
+      "pins": [
+        {
+          "ref": "U9",
+          "pin": "23"
+        },
+        {
+          "ref": "C904",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "U9_REFP12",
+      "kind": "signal",
+      "pins": [
+        {
+          "ref": "U9",
+          "pin": "17"
+        },
+        {
+          "ref": "C905",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "U9_REFQ12",
+      "kind": "signal",
+      "pins": [
+        {
+          "ref": "U9",
+          "pin": "18"
+        },
+        {
+          "ref": "C906",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "U9_MICBIAS12",
+      "kind": "signal",
+      "pins": [
+        {
+          "ref": "U9",
+          "pin": "24"
+        },
+        {
+          "ref": "C907",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "U9_REFQM",
+      "kind": "signal",
+      "pins": [
+        {
+          "ref": "U9",
+          "pin": "25"
+        },
+        {
+          "ref": "C908",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "U9_MICBIAS34",
+      "kind": "signal",
+      "pins": [
+        {
+          "ref": "U9",
+          "pin": "26"
+        },
+        {
+          "ref": "C909",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "U9_REFP34",
+      "kind": "signal",
+      "pins": [
+        {
+          "ref": "U9",
+          "pin": "29"
+        },
+        {
+          "ref": "C910",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "U9_REFQ34",
+      "kind": "signal",
+      "pins": [
+        {
+          "ref": "U9",
+          "pin": "30"
+        },
+        {
+          "ref": "C911",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "U9_MIC1N",
+      "kind": "signal",
+      "pins": [
+        {
+          "ref": "U9",
+          "pin": "15"
+        },
+        {
+          "ref": "C912",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "IN_MIC1N",
+      "kind": "signal",
+      "pins": [
+        {
+          "ref": "C912",
+          "pin": "2"
+        }
+      ]
+    },
+    {
+      "name": "U9_MIC1P",
+      "kind": "signal",
+      "pins": [
+        {
+          "ref": "U9",
+          "pin": "16"
+        },
+        {
+          "ref": "C913",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "IN_MIC1P",
+      "kind": "signal",
+      "pins": [
+        {
+          "ref": "C913",
+          "pin": "2"
+        }
+      ]
+    },
+    {
+      "name": "U9_MIC2P",
+      "kind": "signal",
+      "pins": [
+        {
+          "ref": "U9",
+          "pin": "19"
+        },
+        {
+          "ref": "C914",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "IN_MIC2P",
+      "kind": "signal",
+      "pins": [
+        {
+          "ref": "C914",
+          "pin": "2"
+        }
+      ]
+    },
+    {
+      "name": "U9_MIC2N",
+      "kind": "signal",
+      "pins": [
+        {
+          "ref": "U9",
+          "pin": "20"
+        },
+        {
+          "ref": "C915",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "IN_MIC2N",
+      "kind": "signal",
+      "pins": [
+        {
+          "ref": "C915",
+          "pin": "2"
+        }
+      ]
+    },
+    {
+      "name": "U9_MIC4N",
+      "kind": "signal",
+      "pins": [
+        {
+          "ref": "U9",
+          "pin": "27"
+        },
+        {
+          "ref": "C916",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "IN_MIC4N",
+      "kind": "signal",
+      "pins": [
+        {
+          "ref": "C916",
+          "pin": "2"
+        }
+      ]
+    },
+    {
+      "name": "U9_MIC4P",
+      "kind": "signal",
+      "pins": [
+        {
+          "ref": "U9",
+          "pin": "28"
+        },
+        {
+          "ref": "C917",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "IN_MIC4P",
+      "kind": "signal",
+      "pins": [
+        {
+          "ref": "C917",
+          "pin": "2"
+        }
+      ]
+    },
+    {
+      "name": "U9_MIC3P",
+      "kind": "signal",
+      "pins": [
+        {
+          "ref": "U9",
+          "pin": "31"
+        },
+        {
+          "ref": "C918",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "IN_MIC3P",
+      "kind": "signal",
+      "pins": [
+        {
+          "ref": "C918",
+          "pin": "2"
+        }
+      ]
+    },
+    {
+      "name": "U9_MIC3N",
+      "kind": "signal",
+      "pins": [
+        {
+          "ref": "U9",
+          "pin": "32"
+        },
+        {
+          "ref": "C919",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "IN_MIC3N",
+      "kind": "signal",
+      "pins": [
+        {
+          "ref": "C919",
+          "pin": "2"
+        }
+      ]
+    },
+    {
+      "name": "U9_I2C_SDA",
+      "kind": "signal",
+      "pins": [
+        {
+          "ref": "U9",
+          "pin": "3"
+        },
+        {
+          "ref": "R901",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "U9_I2C_SCL",
+      "kind": "signal",
+      "pins": [
+        {
+          "ref": "U9",
+          "pin": "4"
+        },
+        {
+          "ref": "R902",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "U9_MCLK",
+      "kind": "signal",
+      "pins": [
+        {
+          "ref": "U9",
+          "pin": "5"
+        }
+      ]
+    },
+    {
+      "name": "U9_BCLK",
+      "kind": "signal",
+      "pins": [
+        {
+          "ref": "U9",
+          "pin": "9"
+        }
+      ]
+    },
+    {
+      "name": "U9_FSYNC",
+      "kind": "signal",
+      "pins": [
+        {
+          "ref": "U9",
+          "pin": "10"
+        }
+      ]
+    },
+    {
+      "name": "U9_TDM_DOUT",
+      "kind": "signal",
+      "pins": [
+        {
+          "ref": "U9",
+          "pin": "11"
+        }
+      ]
+    }
+  ],
+  "nc": [
+    {
+      "ref": "U9",
+      "pin": "12"
+    },
+    {
+      "ref": "U9",
+      "pin": "13"
+    },
+    {
+      "ref": "U9",
+      "pin": "14"
+    }
+  ],
+  "modes": [
+    "analog_4ch_capture"
+  ],
+  "rails": [
+    {
+      "net": "U9_VDDP_3V3",
+      "ground_net": "U9_AGND",
+      "voltage": {
+        "min_v": 3.2,
+        "max_v": 3.4
+      },
+      "source": "arch_plan.md#电源与模拟参考"
+    },
+    {
+      "net": "U9_VDDD_3V3",
+      "ground_net": "U9_AGND",
+      "voltage": {
+        "min_v": 3.2,
+        "max_v": 3.4
+      },
+      "source": "arch_plan.md#电源与模拟参考"
+    },
+    {
+      "net": "U9_VDDA_3V3",
+      "ground_net": "U9_AGND",
+      "voltage": {
+        "min_v": 3.2,
+        "max_v": 3.4
+      },
+      "source": "arch_plan.md#电源与模拟参考"
+    },
+    {
+      "net": "U9_VDDM_3V3",
+      "ground_net": "U9_AGND",
+      "voltage": {
+        "min_v": 3.2,
+        "max_v": 3.4
+      },
+      "source": "arch_plan.md#电源与模拟参考"
+    }
+  ],
+  "loads": [
+    {
+      "pin": {
+        "ref": "U9",
+        "pin": "6"
+      },
+      "operating": {
+        "min_v": 1.6,
+        "max_v": 3.6
+      },
+      "source": "extracted/U9_ES7210/spec/schematic_spec.json#/power_rails/3"
+    },
+    {
+      "pin": {
+        "ref": "U9",
+        "pin": "7"
+      },
+      "operating": {
+        "min_v": 1.6,
+        "max_v": 3.6
+      },
+      "source": "extracted/U9_ES7210/spec/schematic_spec.json#/power_rails/2"
+    },
+    {
+      "pin": {
+        "ref": "U9",
+        "pin": "22"
+      },
+      "operating": {
+        "min_v": 1.6,
+        "max_v": 3.6
+      },
+      "source": "extracted/U9_ES7210/spec/schematic_spec.json#/power_rails/0"
+    },
+    {
+      "pin": {
+        "ref": "U9",
+        "pin": "23"
+      },
+      "operating": {
+        "min_v": 1.6,
+        "max_v": 3.6
+      },
+      "source": "extracted/U9_ES7210/spec/schematic_spec.json#/power_rails/1"
+    }
+  ],
+  "signals": [
+    {
+      "net": "U9_I2C_SDA",
+      "kind": "open_drain",
+      "receivers": [
+        {
+          "pin": {
+            "ref": "U9",
+            "pin": "3"
+          },
+          "vil_max_v": 0.5,
+          "vih_min_v": 2.38,
+          "input_range": {
+            "min_v": 0,
+            "max_v": 3.4
+          },
+          "source": "extracted/U9_ES7210/guides/schematic_guide.md#4-key-electrical-characteristics"
+        }
+      ],
+      "drivers": [
+        {
+          "pin": {
+            "ref": "U9",
+            "pin": "3"
+          },
+          "source": "extracted/U9_ES7210/spec/schematic_spec.json#/interfaces/0"
+        }
+      ],
+      "pullups": [
+        {
+          "ref": "R901",
+          "to_net": "U9_VDDP_3V3",
+          "source": "arch_plan.md#控制与音频接口"
+        }
+      ],
+      "source": "extracted/U9_ES7210/spec/schematic_spec.json#/interfaces/0"
+    },
+    {
+      "net": "U9_I2C_SCL",
+      "kind": "open_drain",
+      "receivers": [
+        {
+          "pin": {
+            "ref": "U9",
+            "pin": "4"
+          },
+          "vil_max_v": 0.5,
+          "vih_min_v": 2.38,
+          "input_range": {
+            "min_v": 0,
+            "max_v": 3.4
+          },
+          "source": "extracted/U9_ES7210/guides/schematic_guide.md#4-key-electrical-characteristics"
+        }
+      ],
+      "drivers": [],
+      "pullups": [
+        {
+          "ref": "R902",
+          "to_net": "U9_VDDP_3V3",
+          "source": "arch_plan.md#控制与音频接口"
+        }
+      ],
+      "source": "extracted/U9_ES7210/spec/schematic_spec.json#/interfaces/0"
+    },
+    {
+      "net": "U9_MCLK",
+      "kind": "push_pull",
+      "receivers": [
+        {
+          "pin": {
+            "ref": "U9",
+            "pin": "5"
+          },
+          "vil_max_v": 0.5,
+          "vih_min_v": 2.38,
+          "input_range": {
+            "min_v": 0,
+            "max_v": 3.4
+          },
+          "source": "extracted/U9_ES7210/guides/schematic_guide.md#4-key-electrical-characteristics"
+        }
+      ],
+      "drivers": [],
+      "source": "extracted/U9_ES7210/guides/schematic_guide.md#4-key-electrical-characteristics"
+    },
+    {
+      "net": "U9_BCLK",
+      "kind": "push_pull",
+      "receivers": [
+        {
+          "pin": {
+            "ref": "U9",
+            "pin": "9"
+          },
+          "vil_max_v": 0.5,
+          "vih_min_v": 2.38,
+          "input_range": {
+            "min_v": 0,
+            "max_v": 3.4
+          },
+          "source": "extracted/U9_ES7210/guides/schematic_guide.md#4-key-electrical-characteristics"
+        }
+      ],
+      "drivers": [],
+      "source": "extracted/U9_ES7210/guides/schematic_guide.md#4-key-electrical-characteristics"
+    },
+    {
+      "net": "U9_FSYNC",
+      "kind": "push_pull",
+      "receivers": [
+        {
+          "pin": {
+            "ref": "U9",
+            "pin": "10"
+          },
+          "vil_max_v": 0.5,
+          "vih_min_v": 2.38,
+          "input_range": {
+            "min_v": 0,
+            "max_v": 3.4
+          },
+          "source": "extracted/U9_ES7210/guides/schematic_guide.md#4-key-electrical-characteristics"
+        }
+      ],
+      "drivers": [],
+      "source": "extracted/U9_ES7210/guides/schematic_guide.md#4-key-electrical-characteristics"
+    },
+    {
+      "net": "U9_TDM_DOUT",
+      "kind": "push_pull",
+      "receivers": [],
+      "drivers": [
+        {
+          "pin": {
+            "ref": "U9",
+            "pin": "11"
+          },
+          "source": "extracted/U9_ES7210/guides/schematic_guide.md#4-key-electrical-characteristics"
+        }
+      ],
+      "source": "extracted/U9_ES7210/guides/schematic_guide.md#4-key-electrical-characteristics"
+    }
+  ],
+  "decoupling": [
+    {
+      "pins": [
+        {
+          "ref": "U9",
+          "pin": "6"
+        }
+      ],
+      "return_net": "U9_AGND",
+      "min_count": 1,
+      "min_nf": 100,
+      "capacitors": [
+        "C901"
+      ],
+      "requirement_ids": [
+        "U9/decoupling/594cbd257a1373af"
+      ],
+      "source": "extracted/U9_ES7210/spec/schematic_spec.json#/power_rails/3/decoupling_requirement"
+    },
+    {
+      "pins": [
+        {
+          "ref": "U9",
+          "pin": "7"
+        }
+      ],
+      "return_net": "U9_AGND",
+      "min_count": 1,
+      "min_nf": 100,
+      "capacitors": [
+        "C902"
+      ],
+      "requirement_ids": [
+        "U9/decoupling/44c87cbc7cea0be2"
+      ],
+      "source": "extracted/U9_ES7210/spec/schematic_spec.json#/power_rails/2/decoupling_requirement"
+    },
+    {
+      "pins": [
+        {
+          "ref": "U9",
+          "pin": "22"
+        }
+      ],
+      "return_net": "U9_AGND",
+      "min_count": 1,
+      "min_nf": 1000,
+      "capacitors": [
+        "C903"
+      ],
+      "requirement_ids": [
+        "U9/decoupling/eb25cf4ec5259865"
+      ],
+      "source": "extracted/U9_ES7210/spec/schematic_spec.json#/power_rails/0/decoupling_requirement"
+    },
+    {
+      "pins": [
+        {
+          "ref": "U9",
+          "pin": "23"
+        }
+      ],
+      "return_net": "U9_AGND",
+      "min_count": 1,
+      "min_nf": 1000,
+      "capacitors": [
+        "C904"
+      ],
+      "requirement_ids": [
+        "U9/decoupling/7bea8ce4667dbe94"
+      ],
+      "source": "extracted/U9_ES7210/spec/schematic_spec.json#/power_rails/1/decoupling_requirement"
+    }
+  ],
+  "boot_straps": [
+    {
+      "pin": {
+        "ref": "U9",
+        "pin": "1"
+      },
+      "expected": "low",
+      "requirement_ids": [
+        "U9/boot/64fbb97f7010a9c4"
+      ],
+      "source": "extracted/U9_ES7210/spec/schematic_spec.json#/strapping_and_boot_pins/0"
+    },
+    {
+      "pin": {
+        "ref": "U9",
+        "pin": "2"
+      },
+      "expected": "low",
+      "requirement_ids": [
+        "U9/boot/64fbb97f7010a9c4"
+      ],
+      "source": "extracted/U9_ES7210/spec/schematic_spec.json#/strapping_and_boot_pins/0"
+    }
+  ],
+  "i2c_segments": [
+    {
+      "name": "U9_CTRL",
+      "sda": "U9_I2C_SDA",
+      "scl": "U9_I2C_SCL",
+      "source": "extracted/U9_ES7210/spec/schematic_spec.json#/interfaces/0",
+      "devices": [
+        {
+          "ref": "U9",
+          "sda_pin": "3",
+          "scl_pin": "4",
+          "address": 64,
+          "source": "extracted/U9_ES7210/spec/schematic_spec.json#/interfaces/0",
+          "requirement_ids": [
+            "U9/i2c/d5d61049f3c500c8"
+          ],
+          "address_options": [
+            {
+              "address": 64,
+              "source": "extracted/U9_ES7210/spec/schematic_spec.json#/interfaces/0",
+              "straps": [
+                {
+                  "pin": "1",
+                  "level": "low",
+                  "source": "extracted/U9_ES7210/spec/schematic_spec.json#/strapping_and_boot_pins/0"
+                },
+                {
+                  "pin": "2",
+                  "level": "low",
+                  "source": "extracted/U9_ES7210/spec/schematic_spec.json#/strapping_and_boot_pins/0"
+                }
+              ]
+            },
+            {
+              "address": 65,
+              "source": "extracted/U9_ES7210/spec/schematic_spec.json#/interfaces/0",
+              "straps": [
+                {
+                  "pin": "1",
+                  "level": "high",
+                  "source": "extracted/U9_ES7210/spec/schematic_spec.json#/strapping_and_boot_pins/0"
+                },
+                {
+                  "pin": "2",
+                  "level": "low",
+                  "source": "extracted/U9_ES7210/spec/schematic_spec.json#/strapping_and_boot_pins/0"
+                }
+              ]
+            },
+            {
+              "address": 66,
+              "source": "extracted/U9_ES7210/spec/schematic_spec.json#/interfaces/0",
+              "straps": [
+                {
+                  "pin": "1",
+                  "level": "low",
+                  "source": "extracted/U9_ES7210/spec/schematic_spec.json#/strapping_and_boot_pins/0"
+                },
+                {
+                  "pin": "2",
+                  "level": "high",
+                  "source": "extracted/U9_ES7210/spec/schematic_spec.json#/strapping_and_boot_pins/0"
+                }
+              ]
+            },
+            {
+              "address": 67,
+              "source": "extracted/U9_ES7210/spec/schematic_spec.json#/interfaces/0",
+              "straps": [
+                {
+                  "pin": "1",
+                  "level": "high",
+                  "source": "extracted/U9_ES7210/spec/schematic_spec.json#/strapping_and_boot_pins/0"
+                },
+                {
+                  "pin": "2",
+                  "level": "high",
+                  "source": "extracted/U9_ES7210/spec/schematic_spec.json#/strapping_and_boot_pins/0"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pinmux": [
+    {
+      "pin": {
+        "ref": "U9",
+        "pin": "9"
+      },
+      "mode": "analog_4ch_capture",
+      "function": "SCLK_IN",
+      "allowed_functions": [
+        "SCLK_IN",
+        "SCLK_OUT"
+      ],
+      "source": "extracted/U9_ES7210/spec/pins.json#p2"
+    },
+    {
+      "pin": {
+        "ref": "U9",
+        "pin": "10"
+      },
+      "mode": "analog_4ch_capture",
+      "function": "LRCK_IN",
+      "allowed_functions": [
+        "LRCK_IN",
+        "LRCK_OUT"
+      ],
+      "source": "extracted/U9_ES7210/spec/pins.json#p2"
+    },
+    {
+      "pin": {
+        "ref": "U9",
+        "pin": "11"
+      },
+      "mode": "analog_4ch_capture",
+      "function": "TDMOUT",
+      "allowed_functions": [
+        "TDMOUT",
+        "SDOUT1"
+      ],
+      "source": "extracted/U9_ES7210/spec/pins.json#p2"
+    }
+  ],
+  "gaps": [
+    {
+      "location": "电源输入",
+      "description": "确认四个电源网络的上游驱动端、工作容差与持续/峰值供电能力，按实际录音模式测量或取得各供电脚的峰值与持续电流及上电顺序。",
+      "source": "arch_plan.md#待补证据"
+    },
+    {
+      "location": "主控 I2C 与 TDM",
+      "description": "确认主控物理引脚、I2C 总线上拉负载/上升时间和地址计划，闭合双向 I2C 电平及 TDM 数据/时钟端点和时序。",
+      "source": "arch_plan.md#待补证据"
+    },
+    {
+      "location": "U9.12",
+      "description": "在选定单芯片 TDM 寄存器模式下，验证 TDMIN/SDOUT2 的 NC 处理和时隙分配。",
+      "source": "arch_plan.md#待补证据"
+    },
+    {
+      "location": "模拟麦克风前端",
+      "description": "确认外部音源型号、偏置接入、共模/幅度和增益，以确定耦合电容和量产工况。",
+      "source": "arch_plan.md#待补证据"
+    }
+  ]
+}

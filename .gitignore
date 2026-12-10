@@ -1,0 +1,16 @@
+# Nested Git repositories
+/archify/
+/hardware-datasheet-skill/
+
+# Python environments, caches, and build output
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+*.egg-info/
+build/
+dist/

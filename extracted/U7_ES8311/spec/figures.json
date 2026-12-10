@@ -1,0 +1,55 @@
+{
+  "schema_version": "3.0",
+  "figures": [
+    {
+      "figure_id": "fig_01",
+      "file_name": "figures/fig_01_p02.png",
+      "source_page": 2,
+      "figure_type": "block_diagram",
+      "title": "ES8311 Functional Block Diagram",
+      "summary": "Internal signal flow of ES8311 showing Clock Mgr (MCLK), I2C control (CE, CCLK, CDATA), I2S/PCM serial port (LRCK, SCLK, ASDOUT, DSDIN), analog input PGA + Mono ADC, digital DSP block (ADC ALC, DAC DRC, Noise Filter), Mono DAC + HP Driver (OUTP/OUTN), Analog Reference (VMID, DACVREF, ADCVREF), and Power Supply (AGND, AVDD, DGND, PVDD, DVDD).",
+      "key_observations": [
+        "Mono signal chain: MIC1P/MIC1N differential input -> PGA -> Mono ADC -> ADC ALC / DAC DRC / Noise Filter -> Mono DAC -> HP Driver -> OUTP/OUTN differential output.",
+        "Note drawing error on I2C block arrows: CCLK is drawn bidirectional and CDATA input-only; p.3 pinout table and p.5 text confirm CCLK is Input and CDATA is Bidirectional."
+      ]
+    },
+    {
+      "figure_id": "fig_02",
+      "file_name": "figures/fig_02_p03.png",
+      "source_page": 3,
+      "figure_type": "pinout_diagram",
+      "title": "ES8311 QFN-20 Pinout Diagram (Top View)",
+      "summary": "Top-view 20-pin QFN pinout diagram showing counter-clockwise numbering: Left (1–5: CCLK, MCLK, PVDD, DVDD, DGND), Bottom (6–10: SCLK/DMIC_SCL, ASDOUT, LRCK, DSDIN, AGND), Right (11–15: AVDD, OUTP, OUTN, DACVREF, ADCVREF), Top (16–20: VMID, MIC1N, MIC1P/DMIC_SDA, CDATA, CE).",
+      "key_observations": [
+        "Digital I/O and clock pins are grouped along Left and Bottom edges; analog power, references, outputs, and mic inputs are grouped along Right and Top edges.",
+        "Exposed thermal pad (Pin 21 PGND) is omitted from this p.3 diagram but confirmed on p.4 Typical Application Circuit and p.11 Bottom View."
+      ]
+    },
+    {
+      "figure_id": "fig_03",
+      "file_name": "figures/fig_03_p04.png",
+      "source_page": 4,
+      "figure_type": "typical_application",
+      "title": "ES8311 Typical Application Circuit",
+      "summary": "Reference application schematic connecting ES8311 to an MCU/DSP, showing mandatory supply decoupling (0.1 µF on DVDD/PVDD, 1 µF on AVDD), reference filtering (1 µF each on DACVREF, ADCVREF, VMID), 1 µF AC coupling capacitors on MIC1P/MIC1N and OUTP/OUTN, Pin 21 PGND tied to AGND, and AGND bridged to GND(SYS) via a 0 Ω resistor.",
+      "key_observations": [
+        "Explicitly labels Pin 21 as PGND connected directly to AGND alongside Pin 10 (AGND) and Pin 5 (DGND).",
+        "Explicit layout note: 'In the layout, chip is treated as a analog device' with single-point 0 Ω bridge between AGND and GND(SYS).",
+        "Asterisk (*) note on decoupling/reference capacitors recommends placing caps as close to package as possible, with optional parallel 0.1 µF and larger 10 µF capacitors."
+      ]
+    },
+    {
+      "figure_id": "fig_04",
+      "file_name": "figures/fig_04_p11.png",
+      "source_page": 11,
+      "figure_type": "mechanical_outline",
+      "title": "ES8311 QFN-20 Package Mechanical Outline and Dimensions",
+      "summary": "Rotated upright 300 DPI crop of Section 8 QFN-20 mechanical drawing (Top View, Side View, Bottom View) and complete 17-parameter dimension table (3.0 x 3.0 mm BSC body, 0.4 mm BSC pitch, 0.55 mm nom / 0.60 mm max height, 1.7 x 1.7 mm exposed die attach pad).",
+      "key_observations": [
+        "Top View confirms Pin 1 corner at top-left (Pin 1 on left edge, Pin 20 on top edge); Bottom View confirms chamfered Pin 1 I.D. on the Exposed Die Attach Pad.",
+        "Geometric consistency verified: Body 3.0 mm, EP 1.7 mm nom (1.6–1.8 mm), Lead Length L 0.3 mm nom (0.2–0.4 mm) -> Lead tip to EP edge K = 0.35 mm REF.",
+        "No recommended PCB land pattern or stencil opening drawing is provided in the datasheet; verify EasyEDA Pro QFN-20 footprint against IPC-7351."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1303 @@
+{
+  "schema_version": "3.0",
+  "out_dir": "E:\\my_prj\\HardWare_AI_Demo\\jlc_hardware_sop\\extracted",
+  "stats": {
+    "verified_parts": 17,
+    "failed_or_unverified_count": 0,
+    "stale_guides_count": 0,
+    "missing_datasheets_count": 2,
+    "total_designators": 23,
+    "total_lcsc_ids": 17,
+    "critical_alerts_count": 51
+  },
+  "parts": {
+    "D1_USBLC6-2SC6": {
+      "part_slug": "D1_USBLC6-2SC6",
+      "part_dir": "E:\\my_prj\\HardWare_AI_Demo\\jlc_hardware_sop\\extracted\\D1_USBLC6-2SC6",
+      "guides_dir": "D1_USBLC6-2SC6/guides",
+      "part_number": "USBLC6-2SC6",
+      "manufacturer": "UMW(友台半导体) / UTD Semiconductor Co.,Limited",
+      "designator_hint": "D1",
+      "designators": [
+        "D1"
+      ],
+      "lcsc_id": "C2687116",
+      "selected_variant": "",
+      "device_class": "discrete",
+      "package_or_connector": "SOT-23-6 (SOT23-6)",
+      "pin_count": 6,
+      "has_exposed_pad": false,
+      "has_critical_dfm": false,
+      "status": "verified",
+      "warning_count": 2,
+      "conflict_count": 0,
+      "jlc_dfm_alert_count": 0,
+      "figures_count": 3
+    },
+    "D2_SS34": {
+      "part_slug": "D2_SS34",
+      "part_dir": "E:\\my_prj\\HardWare_AI_Demo\\jlc_hardware_sop\\extracted\\D2_SS34",
+      "guides_dir": "D2_SS34/guides",
+      "part_number": "SS34",
+      "manufacturer": "MDD(辰达半导体)",
+      "designator_hint": "D2",
+      "designators": [
+        "D2"
+      ],
+      "lcsc_id": "C8678",
+      "selected_variant": "SS34",
+      "device_class": "discrete",
+      "package_or_connector": "DO-214AC / SMA",
+      "pin_count": 2,
+      "has_exposed_pad": false,
+      "has_critical_dfm": false,
+      "status": "verified",
+      "warning_count": 0,
+      "conflict_count": 0,
+      "jlc_dfm_alert_count": 0,
+      "figures_count": 2
+    },
+    "D3-D5_1N5819WS": {
+      "part_slug": "D3-D5_1N5819WS",
+      "part_dir": "E:\\my_prj\\HardWare_AI_Demo\\jlc_hardware_sop\\extracted\\D3-D5_1N5819WS",
+      "guides_dir": "D3-D5_1N5819WS/guides",
+      "part_number": "1N5819WS",
+      "manufacturer": "HKT(合科泰) / SHENZHEN HOTTECH ELECTRONICS CO.,LTD",
+      "designator_hint": "D3, D4, D5",
+      "designators": [
+        "D3",
+        "D4",
+        "D5"
+      ],
+      "lcsc_id": "C191023",
+      "selected_variant": "1N5819WS",
+      "device_class": "discrete",
+      "package_or_connector": "SOD-323",
+      "pin_count": 2,
+      "has_exposed_pad": false,
+      "has_critical_dfm": false,
+      "status": "verified",
+      "warning_count": 1,
+      "conflict_count": 1,
+      "jlc_dfm_alert_count": 0,
+      "figures_count": 3
+    },
+    "MK1-MK2_SPU0410LR5H-QB": {
+      "part_slug": "MK1-MK2_SPU0410LR5H-QB",
+      "part_dir": "E:\\my_prj\\HardWare_AI_Demo\\jlc_hardware_sop\\extracted\\MK1-MK2_SPU0410LR5H-QB",
+      "guides_dir": "MK1-MK2_SPU0410LR5H-QB/guides",
+      "part_number": "SPU0410LR5H-QB",
+      "manufacturer": "Knowles",
+      "designator_hint": "MK1, MK2",
+      "designators": [
+        "MK1",
+        "MK2"
+      ],
+      "lcsc_id": "C2918083",
+      "selected_variant": "SPU0410LR5H-QB-7",
+      "device_class": "electromechanical",
+      "package_or_connector": "LGA-6 Bottom-Port MEMS Microphone (3.76 × 3.00 × 1.10 mm)",
+      "pin_count": 6,
+      "has_exposed_pad": false,
+      "has_critical_dfm": true,
+      "status": "verified",
+      "warning_count": 1,
+      "conflict_count": 1,
+      "jlc_dfm_alert_count": 1,
+      "figures_count": 6
+    },
+    "Q1-Q2_S8050": {
+      "part_slug": "Q1-Q2_S8050",
+      "part_dir": "E:\\my_prj\\HardWare_AI_Demo\\jlc_hardware_sop\\extracted\\Q1-Q2_S8050",
+      "guides_dir": "Q1-Q2_S8050/guides",
+      "part_number": "S8050",
+      "manufacturer": "JIANGSU CHANGJING ELECTRONICS TECHNOLOGY CO., LTD (JSCJ)",
+      "designator_hint": "Q1, Q2",
+      "designators": [
+        "Q1",
+        "Q2"
+      ],
+      "lcsc_id": "C2146",
+      "selected_variant": "S8050 (SOT-23, Marking: J3Y, LCSC C2146)",
+      "device_class": "discrete",
+      "package_or_connector": "SOT-23",
+      "pin_count": 3,
+      "has_exposed_pad": false,
+      "has_critical_dfm": false,
+      "status": "verified",
+      "warning_count": 0,
+      "conflict_count": 0,
+      "jlc_dfm_alert_count": 0,
+      "figures_count": 4
+    },
+    "Q3-Q5_AO3401A": {
+      "part_slug": "Q3-Q5_AO3401A",
+      "part_dir": "E:\\my_prj\\HardWare_AI_Demo\\jlc_hardware_sop\\extracted\\Q3-Q5_AO3401A",
+      "guides_dir": "Q3-Q5_AO3401A/guides",
+      "part_number": "AO3401A",
+      "manufacturer": "TECH PUBLIC (台舟电子)",
+      "designator_hint": "Q3, Q4, Q5",
+      "designators": [
+        "Q3",
+        "Q4",
+        "Q5"
+      ],
+      "lcsc_id": "C5122001",
+      "selected_variant": "AO3401A (SOT-23)",
+      "device_class": "discrete",
+      "package_or_connector": "SOT-23",
+      "pin_count": 3,
+      "has_exposed_pad": false,
+      "has_critical_dfm": false,
+      "status": "verified",
+      "warning_count": 6,
+      "conflict_count": 1,
+      "jlc_dfm_alert_count": 0,
+      "figures_count": 3
+    },
+    "Q6_AO3400A": {
+      "part_slug": "Q6_AO3400A",
+      "part_dir": "E:\\my_prj\\HardWare_AI_Demo\\jlc_hardware_sop\\extracted\\Q6_AO3400A",
+      "guides_dir": "Q6_AO3400A/guides",
+      "part_number": "AO3400A",
+      "manufacturer": "Alpha & Omega Semiconductor",
+      "designator_hint": "Q6",
+      "designators": [
+        "Q6"
+      ],
+      "lcsc_id": "C20917",
+      "selected_variant": "AO3400A (SOT23)",
+      "device_class": "discrete",
+      "package_or_connector": "SOT23",
+      "pin_count": 3,
+      "has_exposed_pad": false,
+      "has_critical_dfm": false,
+      "status": "verified",
+      "warning_count": 2,
+      "conflict_count": 0,
+      "jlc_dfm_alert_count": 0,
+      "figures_count": 3
+    },
+    "SW4_SIQ-02FVS3": {
+      "part_slug": "SW4_SIQ-02FVS3",
+      "part_dir": "E:\\my_prj\\HardWare_AI_Demo\\jlc_hardware_sop\\extracted\\SW4_SIQ-02FVS3",
+      "guides_dir": "SW4_SIQ-02FVS3/guides",
+      "part_number": "SIQ-02FVS3",
+      "manufacturer": "MITSUMI(美上美)",
+      "designator_hint": "SW4",
+      "designators": [
+        "SW4"
+      ],
+      "lcsc_id": "C2925423",
+      "selected_variant": "SIQ-02FVS3",
+      "device_class": "electromechanical",
+      "package_or_connector": "SMT Reflow Side/Dial Rotary Encoder + Slide/Push Switch (11.1×10.3 mm frame, ø14.5 mm black dial knob, 4 mm height)",
+      "pin_count": 10,
+      "has_exposed_pad": false,
+      "has_critical_dfm": true,
+      "status": "verified",
+      "warning_count": 0,
+      "conflict_count": 0,
+      "jlc_dfm_alert_count": 1,
+      "figures_count": 3
+    },
+    "U1_CH340K": {
+      "part_slug": "U1_CH340K",
+      "part_dir": "E:\\my_prj\\HardWare_AI_Demo\\jlc_hardware_sop\\extracted\\U1_CH340K",
+      "guides_dir": "U1_CH340K/guides",
+      "part_number": "CH340K",
+      "manufacturer": "WCH (南京沁恒微电子 / Nanjing Qinheng Microelectronics)",
+      "designator_hint": "U1",
+      "designators": [
+        "U1"
+      ],
+      "lcsc_id": "C968586",
+      "selected_variant": "CH340K",
+      "device_class": "ic",
+      "package_or_connector": "ESSOP-10",
+      "pin_count": 11,
+      "has_exposed_pad": true,
+      "has_critical_dfm": false,
+      "status": "verified",
+      "warning_count": 4,
+      "conflict_count": 1,
+      "jlc_dfm_alert_count": 0,
+      "figures_count": 4
+    },
+    "U2_TP4056-42-ESOP8": {
+      "part_slug": "U2_TP4056-42-ESOP8",
+      "part_dir": "E:\\my_prj\\HardWare_AI_Demo\\jlc_hardware_sop\\extracted\\U2_TP4056-42-ESOP8",
+      "guides_dir": "U2_TP4056-42-ESOP8/guides",
+      "part_number": "TP4056-42-ESOP8",
+      "manufacturer": "南京拓微集成电路有限公司 (TOPPOWER / NanJing Top Power ASIC Corp.)",
+      "designator_hint": "U2",
+      "designators": [
+        "U2"
+      ],
+      "lcsc_id": "C16581",
+      "selected_variant": "TP4056-42-ESOP8",
+      "device_class": "ic",
+      "package_or_connector": "ESOP-8 (Exposed Thermal Pad)",
+      "pin_count": 9,
+      "has_exposed_pad": true,
+      "has_critical_dfm": false,
+      "status": "verified",
+      "warning_count": 5,
+      "conflict_count": 2,
+      "jlc_dfm_alert_count": 0,
+      "figures_count": 6
+    },
+    "U3_TPS63020DSJR": {
+      "part_slug": "U3_TPS63020DSJR",
+      "part_dir": "E:\\my_prj\\HardWare_AI_Demo\\jlc_hardware_sop\\extracted\\U3_TPS63020DSJR",
+      "guides_dir": "U3_TPS63020DSJR/guides",
+      "part_number": "TPS63020DSJR",
+      "manufacturer": "Texas Instruments",
+      "designator_hint": "U3",
+      "designators": [
+        "U3"
+      ],
+      "lcsc_id": "C15483",
+      "selected_variant": "TPS63020DSJR",
+      "device_class": "ic",
+      "package_or_connector": "VSON-14 (DSJ, 3.0 x 4.0 mm, 0.50 mm pitch, 14-Pin QFN PowerPAD)",
+      "pin_count": 15,
+      "has_exposed_pad": true,
+      "has_critical_dfm": true,
+      "status": "verified",
+      "warning_count": 2,
+      "conflict_count": 1,
+      "jlc_dfm_alert_count": 1,
+      "figures_count": 7
+    },
+    "U4_ESP32-S3-WROOM-1-N16R8": {
+      "part_slug": "U4_ESP32-S3-WROOM-1-N16R8",
+      "part_dir": "E:\\my_prj\\HardWare_AI_Demo\\jlc_hardware_sop\\extracted\\U4_ESP32-S3-WROOM-1-N16R8",
+      "guides_dir": "U4_ESP32-S3-WROOM-1-N16R8/guides",
+      "part_number": "ESP32-S3-WROOM-1-N16R8",
+      "manufacturer": "Espressif Systems (乐鑫信息科技)",
+      "designator_hint": "U4",
+      "designators": [
+        "U4"
+      ],
+      "lcsc_id": "C2913202",
+      "selected_variant": "ESP32-S3-WROOM-1-N16R8",
+      "device_class": "module",
+      "package_or_connector": "SMD-41P Castellated Module (18.0 × 25.5 × 3.1 mm, 1.27 mm pitch, 3×3 EPAD)",
+      "pin_count": 41,
+      "has_exposed_pad": true,
+      "has_critical_dfm": true,
+      "status": "verified",
+      "warning_count": 0,
+      "conflict_count": 0,
+      "jlc_dfm_alert_count": 3,
+      "figures_count": 7
+    },
+    "U5_QMI8658C": {
+      "part_slug": "U5_QMI8658C",
+      "part_dir": "E:\\my_prj\\HardWare_AI_Demo\\jlc_hardware_sop\\extracted\\U5_QMI8658C",
+      "guides_dir": "U5_QMI8658C/guides",
+      "part_number": "QMI8658C",
+      "manufacturer": "QST Corporation",
+      "designator_hint": "U5",
+      "designators": [
+        "U5"
+      ],
+      "lcsc_id": "C2842151",
+      "selected_variant": "QMI8658C",
+      "device_class": "ic",
+      "package_or_connector": "LGA-14 (2.5 x 3.0 x 0.86 mm, 0.5 mm pitch)",
+      "pin_count": 14,
+      "has_exposed_pad": false,
+      "has_critical_dfm": true,
+      "status": "verified",
+      "warning_count": 20,
+      "conflict_count": 3,
+      "jlc_dfm_alert_count": 1,
+      "figures_count": 7
+    },
+    "U7_ES8311": {
+      "part_slug": "U7_ES8311",
+      "part_dir": "E:\\my_prj\\HardWare_AI_Demo\\jlc_hardware_sop\\extracted\\U7_ES8311",
+      "guides_dir": "U7_ES8311/guides",
+      "part_number": "ES8311",
+      "manufacturer": "Everest Semiconductor (顺芯)",
+      "designator_hint": "U7",
+      "designators": [
+        "U7"
+      ],
+      "lcsc_id": "C962342",
+      "selected_variant": "ES8311 (QFN-20)",
+      "device_class": "ic",
+      "package_or_connector": "QFN-20 (3.0 x 3.0 x 0.55 mm, 0.4 mm pitch, EP 1.7 x 1.7 mm)",
+      "pin_count": 21,
+      "has_exposed_pad": true,
+      "has_critical_dfm": true,
+      "status": "verified",
+      "warning_count": 6,
+      "conflict_count": 3,
+      "jlc_dfm_alert_count": 1,
+      "figures_count": 4
+    },
+    "U8_NS4150B": {
+      "part_slug": "U8_NS4150B",
+      "part_dir": "E:\\my_prj\\HardWare_AI_Demo\\jlc_hardware_sop\\extracted\\U8_NS4150B",
+      "guides_dir": "U8_NS4150B/guides",
+      "part_number": "NS4150B",
+      "manufacturer": "Shenzhen Nsiway Technology Co., Ltd. (深圳市纳芯威科技有限公司)",
+      "designator_hint": "U8",
+      "designators": [
+        "U8"
+      ],
+      "lcsc_id": "C189961",
+      "selected_variant": "MSOP-8",
+      "device_class": "ic",
+      "package_or_connector": "MSOP-8",
+      "pin_count": 8,
+      "has_exposed_pad": false,
+      "has_critical_dfm": false,
+      "status": "verified",
+      "warning_count": 7,
+      "conflict_count": 4,
+      "jlc_dfm_alert_count": 0,
+      "figures_count": 6
+    },
+    "U9_ES7210": {
+      "part_slug": "U9_ES7210",
+      "part_dir": "E:\\my_prj\\HardWare_AI_Demo\\jlc_hardware_sop\\extracted\\U9_ES7210",
+      "guides_dir": "U9_ES7210/guides",
+      "part_number": "ES7210",
+      "manufacturer": "Everest Semiconductor (顺芯)",
+      "designator_hint": "U9",
+      "designators": [
+        "U9"
+      ],
+      "lcsc_id": "C365743",
+      "selected_variant": "ES7210 (QFN-32)",
+      "device_class": "ic",
+      "package_or_connector": "QFN-32 (4.0 × 4.0 mm, 0.4 mm pitch, 2.8 × 2.8 mm EP)",
+      "pin_count": 33,
+      "has_exposed_pad": true,
+      "has_critical_dfm": true,
+      "status": "verified",
+      "warning_count": 5,
+      "conflict_count": 2,
+      "jlc_dfm_alert_count": 1,
+      "figures_count": 4
+    },
+    "Y1_AZ27170001_27.12MHz": {
+      "part_slug": "Y1_AZ27170001_27.12MHz",
+      "part_dir": "E:\\my_prj\\HardWare_AI_Demo\\jlc_hardware_sop\\extracted\\Y1_AZ27170001_27.12MHz",
+      "guides_dir": "Y1_AZ27170001_27.12MHz/guides",
+      "part_number": "AZ27170001",
+      "manufacturer": "TXC Corporation",
+      "designator_hint": "Y1",
+      "designators": [
+        "Y1"
+      ],
+      "lcsc_id": "C409397",
+      "selected_variant": "AZ27170001",
+      "device_class": "passive_crystal",
+      "package_or_connector": "SMD-2520-4P (2.50 × 2.00 × 0.55 mm Max Seam-Sealed Ceramic)",
+      "pin_count": 4,
+      "has_exposed_pad": false,
+      "has_critical_dfm": false,
+      "status": "verified",
+      "warning_count": 0,
+      "conflict_count": 0,
+      "jlc_dfm_alert_count": 0,
+      "figures_count": 5
+    }
+  },
+  "by_designator": {
+    "D1": {
+      "part_slug": "D1_USBLC6-2SC6",
+      "part_dir": "E:\\my_prj\\HardWare_AI_Demo\\jlc_hardware_sop\\extracted\\D1_USBLC6-2SC6",
+      "guides_dir": "D1_USBLC6-2SC6/guides",
+      "part_number": "USBLC6-2SC6",
+      "lcsc_id": "C2687116",
+      "package_or_connector": "SOT-23-6 (SOT23-6)",
+      "device_class": "discrete",
+      "status": "verified"
+    },
+    "D2": {
+      "part_slug": "D2_SS34",
+      "part_dir": "E:\\my_prj\\HardWare_AI_Demo\\jlc_hardware_sop\\extracted\\D2_SS34",
+      "guides_dir": "D2_SS34/guides",
+      "part_number": "SS34",
+      "lcsc_id": "C8678",
+      "package_or_connector": "DO-214AC / SMA",
+      "device_class": "discrete",
+      "status": "verified"
+    },
+    "D3": {
+      "part_slug": "D3-D5_1N5819WS",
+      "part_dir": "E:\\my_prj\\HardWare_AI_Demo\\jlc_hardware_sop\\extracted\\D3-D5_1N5819WS",
+      "guides_dir": "D3-D5_1N5819WS/guides",
+      "part_number": "1N5819WS",
+      "lcsc_id": "C191023",
+      "package_or_connector": "SOD-323",
+      "device_class": "discrete",
+      "status": "verified"
+    },
+    "D4": {
+      "part_slug": "D3-D5_1N5819WS",
+      "part_dir": "E:\\my_prj\\HardWare_AI_Demo\\jlc_hardware_sop\\extracted\\D3-D5_1N5819WS",
+      "guides_dir": "D3-D5_1N5819WS/guides",
+      "part_number": "1N5819WS",
+      "lcsc_id": "C191023",
+      "package_or_connector": "SOD-323",
+      "device_class": "discrete",
+      "status": "verified"
+    },
+    "D5": {
+      "part_slug": "D3-D5_1N5819WS",
+      "part_dir": "E:\\my_prj\\HardWare_AI_Demo\\jlc_hardware_sop\\extracted\\D3-D5_1N5819WS",
+      "guides_dir": "D3-D5_1N5819WS/guides",
+      "part_number": "1N5819WS",
+      "lcsc_id": "C191023",
+      "package_or_connector": "SOD-323",
+      "device_class": "discrete",
+      "status": "verified"
+    },
+    "MK1": {
+      "part_slug": "MK1-MK2_SPU0410LR5H-QB",
+      "part_dir": "E:\\my_prj\\HardWare_AI_Demo\\jlc_hardware_sop\\extracted\\MK1-MK2_SPU0410LR5H-QB",
+      "guides_dir": "MK1-MK2_SPU0410LR5H-QB/guides",
+      "part_number": "SPU0410LR5H-QB",
+      "lcsc_id": "C2918083",
+      "package_or_connector": "LGA-6 Bottom-Port MEMS Microphone (3.76 × 3.00 × 1.10 mm)",
+      "device_class": "electromechanical",
+      "status": "verified"
+    },
+    "MK2": {
+      "part_slug": "MK1-MK2_SPU0410LR5H-QB",
+      "part_dir": "E:\\my_prj\\HardWare_AI_Demo\\jlc_hardware_sop\\extracted\\MK1-MK2_SPU0410LR5H-QB",
+      "guides_dir": "MK1-MK2_SPU0410LR5H-QB/guides",
+      "part_number": "SPU0410LR5H-QB",
+      "lcsc_id": "C2918083",
+      "package_or_connector": "LGA-6 Bottom-Port MEMS Microphone (3.76 × 3.00 × 1.10 mm)",
+      "device_class": "electromechanical",
+      "status": "verified"
+    },
+    "Q1": {
+      "part_slug": "Q1-Q2_S8050",
+      "part_dir": "E:\\my_prj\\HardWare_AI_Demo\\jlc_hardware_sop\\extracted\\Q1-Q2_S8050",
+      "guides_dir": "Q1-Q2_S8050/guides",
+      "part_number": "S8050",
+      "lcsc_id": "C2146",
+      "package_or_connector": "SOT-23",
+      "device_class": "discrete",
+      "status": "verified"
+    },
+    "Q2": {
+      "part_slug": "Q1-Q2_S8050",
+      "part_dir": "E:\\my_prj\\HardWare_AI_Demo\\jlc_hardware_sop\\extracted\\Q1-Q2_S8050",
+      "guides_dir": "Q1-Q2_S8050/guides",
+      "part_number": "S8050",
+      "lcsc_id": "C2146",
+      "package_or_connector": "SOT-23",
+      "device_class": "discrete",
+      "status": "verified"
+    },
+    "Q3": {
+      "part_slug": "Q3-Q5_AO3401A",
+      "part_dir": "E:\\my_prj\\HardWare_AI_Demo\\jlc_hardware_sop\\extracted\\Q3-Q5_AO3401A",
+      "guides_dir": "Q3-Q5_AO3401A/guides",
+      "part_number": "AO3401A",
+      "lcsc_id": "C5122001",
+      "package_or_connector": "SOT-23",
+      "device_class": "discrete",
+      "status": "verified"
+    },
+    "Q4": {
+      "part_slug": "Q3-Q5_AO3401A",
+      "part_dir": "E:\\my_prj\\HardWare_AI_Demo\\jlc_hardware_sop\\extracted\\Q3-Q5_AO3401A",
+      "guides_dir": "Q3-Q5_AO3401A/guides",
+      "part_number": "AO3401A",
+      "lcsc_id": "C5122001",
+      "package_or_connector": "SOT-23",
+      "device_class": "discrete",
+      "status": "verified"
+    },
+    "Q5": {
+      "part_slug": "Q3-Q5_AO3401A",
+      "part_dir": "E:\\my_prj\\HardWare_AI_Demo\\jlc_hardware_sop\\extracted\\Q3-Q5_AO3401A",
+      "guides_dir": "Q3-Q5_AO3401A/guides",
+      "part_number": "AO3401A",
+      "lcsc_id": "C5122001",
+      "package_or_connector": "SOT-23",
+      "device_class": "discrete",
+      "status": "verified"
+    },
+    "Q6": {
+      "part_slug": "Q6_AO3400A",
+      "part_dir": "E:\\my_prj\\HardWare_AI_Demo\\jlc_hardware_sop\\extracted\\Q6_AO3400A",
+      "guides_dir": "Q6_AO3400A/guides",
+      "part_number": "AO3400A",
+      "lcsc_id": "C20917",
+      "package_or_connector": "SOT23",
+      "device_class": "discrete",
+      "status": "verified"
+    },
+    "SW4": {
+      "part_slug": "SW4_SIQ-02FVS3",
+      "part_dir": "E:\\my_prj\\HardWare_AI_Demo\\jlc_hardware_sop\\extracted\\SW4_SIQ-02FVS3",
+      "guides_dir": "SW4_SIQ-02FVS3/guides",
+      "part_number": "SIQ-02FVS3",
+      "lcsc_id": "C2925423",
+      "package_or_connector": "SMT Reflow Side/Dial Rotary Encoder + Slide/Push Switch (11.1×10.3 mm frame, ø14.5 mm black dial knob, 4 mm height)",
+      "device_class": "electromechanical",
+      "status": "verified"
+    },
+    "U1": {
+      "part_slug": "U1_CH340K",
+      "part_dir": "E:\\my_prj\\HardWare_AI_Demo\\jlc_hardware_sop\\extracted\\U1_CH340K",
+      "guides_dir": "U1_CH340K/guides",
+      "part_number": "CH340K",
+      "lcsc_id": "C968586",
+      "package_or_connector": "ESSOP-10",
+      "device_class": "ic",
+      "status": "verified"
+    },
+    "U2": {
+      "part_slug": "U2_TP4056-42-ESOP8",
+      "part_dir": "E:\\my_prj\\HardWare_AI_Demo\\jlc_hardware_sop\\extracted\\U2_TP4056-42-ESOP8",
+      "guides_dir": "U2_TP4056-42-ESOP8/guides",
+      "part_number": "TP4056-42-ESOP8",
+      "lcsc_id": "C16581",
+      "package_or_connector": "ESOP-8 (Exposed Thermal Pad)",
+      "device_class": "ic",
+      "status": "verified"
+    },
+    "U3": {
+      "part_slug": "U3_TPS63020DSJR",
+      "part_dir": "E:\\my_prj\\HardWare_AI_Demo\\jlc_hardware_sop\\extracted\\U3_TPS63020DSJR",
+      "guides_dir": "U3_TPS63020DSJR/guides",
+      "part_number": "TPS63020DSJR",
+      "lcsc_id": "C15483",
+      "package_or_connector": "VSON-14 (DSJ, 3.0 x 4.0 mm, 0.50 mm pitch, 14-Pin QFN PowerPAD)",
+      "device_class": "ic",
+      "status": "verified"
+    },
+    "U4": {
+      "part_slug": "U4_ESP32-S3-WROOM-1-N16R8",
+      "part_dir": "E:\\my_prj\\HardWare_AI_Demo\\jlc_hardware_sop\\extracted\\U4_ESP32-S3-WROOM-1-N16R8",
+      "guides_dir": "U4_ESP32-S3-WROOM-1-N16R8/guides",
+      "part_number": "ESP32-S3-WROOM-1-N16R8",
+      "lcsc_id": "C2913202",
+      "package_or_connector": "SMD-41P Castellated Module (18.0 × 25.5 × 3.1 mm, 1.27 mm pitch, 3×3 EPAD)",
+      "device_class": "module",
+      "status": "verified"
+    },
+    "U5": {
+      "part_slug": "U5_QMI8658C",
+      "part_dir": "E:\\my_prj\\HardWare_AI_Demo\\jlc_hardware_sop\\extracted\\U5_QMI8658C",
+      "guides_dir": "U5_QMI8658C/guides",
+      "part_number": "QMI8658C",
+      "lcsc_id": "C2842151",
+      "package_or_connector": "LGA-14 (2.5 x 3.0 x 0.86 mm, 0.5 mm pitch)",
+      "device_class": "ic",
+      "status": "verified"
+    },
+    "U7": {
+      "part_slug": "U7_ES8311",
+      "part_dir": "E:\\my_prj\\HardWare_AI_Demo\\jlc_hardware_sop\\extracted\\U7_ES8311",
+      "guides_dir": "U7_ES8311/guides",
+      "part_number": "ES8311",
+      "lcsc_id": "C962342",
+      "package_or_connector": "QFN-20 (3.0 x 3.0 x 0.55 mm, 0.4 mm pitch, EP 1.7 x 1.7 mm)",
+      "device_class": "ic",
+      "status": "verified"
+    },
+    "U8": {
+      "part_slug": "U8_NS4150B",
+      "part_dir": "E:\\my_prj\\HardWare_AI_Demo\\jlc_hardware_sop\\extracted\\U8_NS4150B",
+      "guides_dir": "U8_NS4150B/guides",
+      "part_number": "NS4150B",
+      "lcsc_id": "C189961",
+      "package_or_connector": "MSOP-8",
+      "device_class": "ic",
+      "status": "verified"
+    },
+    "U9": {
+      "part_slug": "U9_ES7210",
+      "part_dir": "E:\\my_prj\\HardWare_AI_Demo\\jlc_hardware_sop\\extracted\\U9_ES7210",
+      "guides_dir": "U9_ES7210/guides",
+      "part_number": "ES7210",
+      "lcsc_id": "C365743",
+      "package_or_connector": "QFN-32 (4.0 × 4.0 mm, 0.4 mm pitch, 2.8 × 2.8 mm EP)",
+      "device_class": "ic",
+      "status": "verified"
+    },
+    "Y1": {
+      "part_slug": "Y1_AZ27170001_27.12MHz",
+      "part_dir": "E:\\my_prj\\HardWare_AI_Demo\\jlc_hardware_sop\\extracted\\Y1_AZ27170001_27.12MHz",
+      "guides_dir": "Y1_AZ27170001_27.12MHz/guides",
+      "part_number": "AZ27170001",
+      "lcsc_id": "C409397",
+      "package_or_connector": "SMD-2520-4P (2.50 × 2.00 × 0.55 mm Max Seam-Sealed Ceramic)",
+      "device_class": "passive_crystal",
+      "status": "verified"
+    }
+  },
+  "by_lcsc_id": {
+    "C2687116": {
+      "part_slug": "D1_USBLC6-2SC6",
+      "part_dir": "E:\\my_prj\\HardWare_AI_Demo\\jlc_hardware_sop\\extracted\\D1_USBLC6-2SC6",
+      "guides_dir": "D1_USBLC6-2SC6/guides",
+      "part_number": "USBLC6-2SC6",
+      "designators": [
+        "D1"
+      ],
+      "package_or_connector": "SOT-23-6 (SOT23-6)",
+      "device_class": "discrete",
+      "status": "verified"
+    },
+    "C8678": {
+      "part_slug": "D2_SS34",
+      "part_dir": "E:\\my_prj\\HardWare_AI_Demo\\jlc_hardware_sop\\extracted\\D2_SS34",
+      "guides_dir": "D2_SS34/guides",
+      "part_number": "SS34",
+      "designators": [
+        "D2"
+      ],
+      "package_or_connector": "DO-214AC / SMA",
+      "device_class": "discrete",
+      "status": "verified"
+    },
+    "C191023": {
+      "part_slug": "D3-D5_1N5819WS",
+      "part_dir": "E:\\my_prj\\HardWare_AI_Demo\\jlc_hardware_sop\\extracted\\D3-D5_1N5819WS",
+      "guides_dir": "D3-D5_1N5819WS/guides",
+      "part_number": "1N5819WS",
+      "designators": [
+        "D3",
+        "D4",
+        "D5"
+      ],
+      "package_or_connector": "SOD-323",
+      "device_class": "discrete",
+      "status": "verified"
+    },
+    "C2918083": {
+      "part_slug": "MK1-MK2_SPU0410LR5H-QB",
+      "part_dir": "E:\\my_prj\\HardWare_AI_Demo\\jlc_hardware_sop\\extracted\\MK1-MK2_SPU0410LR5H-QB",
+      "guides_dir": "MK1-MK2_SPU0410LR5H-QB/guides",
+      "part_number": "SPU0410LR5H-QB",
+      "designators": [
+        "MK1",
+        "MK2"
+      ],
+      "package_or_connector": "LGA-6 Bottom-Port MEMS Microphone (3.76 × 3.00 × 1.10 mm)",
+      "device_class": "electromechanical",
+      "status": "verified"
+    },
+    "C2146": {
+      "part_slug": "Q1-Q2_S8050",
+      "part_dir": "E:\\my_prj\\HardWare_AI_Demo\\jlc_hardware_sop\\extracted\\Q1-Q2_S8050",
+      "guides_dir": "Q1-Q2_S8050/guides",
+      "part_number": "S8050",
+      "designators": [
+        "Q1",
+        "Q2"
+      ],
+      "package_or_connector": "SOT-23",
+      "device_class": "discrete",
+      "status": "verified"
+    },
+    "C5122001": {
+      "part_slug": "Q3-Q5_AO3401A",
+      "part_dir": "E:\\my_prj\\HardWare_AI_Demo\\jlc_hardware_sop\\extracted\\Q3-Q5_AO3401A",
+      "guides_dir": "Q3-Q5_AO3401A/guides",
+      "part_number": "AO3401A",
+      "designators": [
+        "Q3",
+        "Q4",
+        "Q5"
+      ],
+      "package_or_connector": "SOT-23",
+      "device_class": "discrete",
+      "status": "verified"
+    },
+    "C20917": {
+      "part_slug": "Q6_AO3400A",
+      "part_dir": "E:\\my_prj\\HardWare_AI_Demo\\jlc_hardware_sop\\extracted\\Q6_AO3400A",
+      "guides_dir": "Q6_AO3400A/guides",
+      "part_number": "AO3400A",
+      "designators": [
+        "Q6"
+      ],
+      "package_or_connector": "SOT23",
+      "device_class": "discrete",
+      "status": "verified"
+    },
+    "C2925423": {
+      "part_slug": "SW4_SIQ-02FVS3",
+      "part_dir": "E:\\my_prj\\HardWare_AI_Demo\\jlc_hardware_sop\\extracted\\SW4_SIQ-02FVS3",
+      "guides_dir": "SW4_SIQ-02FVS3/guides",
+      "part_number": "SIQ-02FVS3",
+      "designators": [
+        "SW4"
+      ],
+      "package_or_connector": "SMT Reflow Side/Dial Rotary Encoder + Slide/Push Switch (11.1×10.3 mm frame, ø14.5 mm black dial knob, 4 mm height)",
+      "device_class": "electromechanical",
+      "status": "verified"
+    },
+    "C968586": {
+      "part_slug": "U1_CH340K",
+      "part_dir": "E:\\my_prj\\HardWare_AI_Demo\\jlc_hardware_sop\\extracted\\U1_CH340K",
+      "guides_dir": "U1_CH340K/guides",
+      "part_number": "CH340K",
+      "designators": [
+        "U1"
+      ],
+      "package_or_connector": "ESSOP-10",
+      "device_class": "ic",
+      "status": "verified"
+    },
+    "C16581": {
+      "part_slug": "U2_TP4056-42-ESOP8",
+      "part_dir": "E:\\my_prj\\HardWare_AI_Demo\\jlc_hardware_sop\\extracted\\U2_TP4056-42-ESOP8",
+      "guides_dir": "U2_TP4056-42-ESOP8/guides",
+      "part_number": "TP4056-42-ESOP8",
+      "designators": [
+        "U2"
+      ],
+      "package_or_connector": "ESOP-8 (Exposed Thermal Pad)",
+      "device_class": "ic",
+      "status": "verified"
+    },
+    "C15483": {
+      "part_slug": "U3_TPS63020DSJR",
+      "part_dir": "E:\\my_prj\\HardWare_AI_Demo\\jlc_hardware_sop\\extracted\\U3_TPS63020DSJR",
+      "guides_dir": "U3_TPS63020DSJR/guides",
+      "part_number": "TPS63020DSJR",
+      "designators": [
+        "U3"
+      ],
+      "package_or_connector": "VSON-14 (DSJ, 3.0 x 4.0 mm, 0.50 mm pitch, 14-Pin QFN PowerPAD)",
+      "device_class": "ic",
+      "status": "verified"
+    },
+    "C2913202": {
+      "part_slug": "U4_ESP32-S3-WROOM-1-N16R8",
+      "part_dir": "E:\\my_prj\\HardWare_AI_Demo\\jlc_hardware_sop\\extracted\\U4_ESP32-S3-WROOM-1-N16R8",
+      "guides_dir": "U4_ESP32-S3-WROOM-1-N16R8/guides",
+      "part_number": "ESP32-S3-WROOM-1-N16R8",
+      "designators": [
+        "U4"
+      ],
+      "package_or_connector": "SMD-41P Castellated Module (18.0 × 25.5 × 3.1 mm, 1.27 mm pitch, 3×3 EPAD)",
+      "device_class": "module",
+      "status": "verified"
+    },
+    "C2842151": {
+      "part_slug": "U5_QMI8658C",
+      "part_dir": "E:\\my_prj\\HardWare_AI_Demo\\jlc_hardware_sop\\extracted\\U5_QMI8658C",
+      "guides_dir": "U5_QMI8658C/guides",
+      "part_number": "QMI8658C",
+      "designators": [
+        "U5"
+      ],
+      "package_or_connector": "LGA-14 (2.5 x 3.0 x 0.86 mm, 0.5 mm pitch)",
+      "device_class": "ic",
+      "status": "verified"
+    },
+    "C962342": {
+      "part_slug": "U7_ES8311",
+      "part_dir": "E:\\my_prj\\HardWare_AI_Demo\\jlc_hardware_sop\\extracted\\U7_ES8311",
+      "guides_dir": "U7_ES8311/guides",
+      "part_number": "ES8311",
+      "designators": [
+        "U7"
+      ],
+      "package_or_connector": "QFN-20 (3.0 x 3.0 x 0.55 mm, 0.4 mm pitch, EP 1.7 x 1.7 mm)",
+      "device_class": "ic",
+      "status": "verified"
+    },
+    "C189961": {
+      "part_slug": "U8_NS4150B",
+      "part_dir": "E:\\my_prj\\HardWare_AI_Demo\\jlc_hardware_sop\\extracted\\U8_NS4150B",
+      "guides_dir": "U8_NS4150B/guides",
+      "part_number": "NS4150B",
+      "designators": [
+        "U8"
+      ],
+      "package_or_connector": "MSOP-8",
+      "device_class": "ic",
+      "status": "verified"
+    },
+    "C365743": {
+      "part_slug": "U9_ES7210",
+      "part_dir": "E:\\my_prj\\HardWare_AI_Demo\\jlc_hardware_sop\\extracted\\U9_ES7210",
+      "guides_dir": "U9_ES7210/guides",
+      "part_number": "ES7210",
+      "designators": [
+        "U9"
+      ],
+      "package_or_connector": "QFN-32 (4.0 × 4.0 mm, 0.4 mm pitch, 2.8 × 2.8 mm EP)",
+      "device_class": "ic",
+      "status": "verified"
+    },
+    "C409397": {
+      "part_slug": "Y1_AZ27170001_27.12MHz",
+      "part_dir": "E:\\my_prj\\HardWare_AI_Demo\\jlc_hardware_sop\\extracted\\Y1_AZ27170001_27.12MHz",
+      "guides_dir": "Y1_AZ27170001_27.12MHz/guides",
+      "part_number": "AZ27170001",
+      "designators": [
+        "Y1"
+      ],
+      "package_or_connector": "SMD-2520-4P (2.50 × 2.00 × 0.55 mm Max Seam-Sealed Ceramic)",
+      "device_class": "passive_crystal",
+      "status": "verified"
+    }
+  },
+  "missing_datasheets": [
+    {
+      "designator": "U6",
+      "designator_list": [
+        "U6"
+      ],
+      "lcsc_id": "C28925",
+      "model": "PN5321A3HN/C106,55",
+      "manufacturer": "NXP(恩智浦)",
+      "role": "13.56MHz NFC 读写芯片 (QFN-40)",
+      "filename": "",
+      "error": "HTTP error https://www.nxp.com/docs/en/nxp/data-sheets/PN532_C1.pdf: HTTP Error 404: Not Found"
+    },
+    {
+      "designator": "J3",
+      "designator_list": [
+        "J3"
+      ],
+      "lcsc_id": "C40520172",
+      "model": "THD05175-24CL-GF",
+      "manufacturer": "LCSC",
+      "role": "24P 0.5mm 墨水屏 FPC 连接器",
+      "filename": "",
+      "error": "No datasheet URL found on LCSC"
+    }
+  ],
+  "failed_or_unverified": [],
+  "critical_alerts": [
+    {
+      "type": "warning",
+      "code": "W02_MISSING_LAND_PATTERN",
+      "designator": "D1",
+      "part_number": "USBLC6-2SC6",
+      "lcsc_id": "C2687116",
+      "detail": "源手册未附推荐 PCB 焊盘图，在立创EDA Pro 放置系统库后请按 IPC-7351 与实物尺寸复核"
+    },
+    {
+      "type": "source_conflict",
+      "conflict_type": "datasheet_internal",
+      "designator": "D3, D4, D5",
+      "part_number": "1N5819WS",
+      "lcsc_id": "C191023",
+      "topic": "RθJA (80 °C/W) vs Power Derating Curve (PD = 250 mW at 25°C to 0 mW at 125°C)",
+      "detail": "p.1 MAXIMUM RATINGS table: Typical Thermal Resistance (Note 2: Junction to Ambient) = 80 °C/W vs p.2 Power Derating Curve: PD = 250 mW at Ta=25°C derating linearly to 0 mW at Ta=125°C (implies RθJA = (125-25)/0.25 = 400 °C/W) -> Adopt the conservative p.2 Power Derating Curve (PD <= 250 mW at 25°C, ~400 °C/W effective RθJA, consistent with standard SOD-323 thermal capability) for thermal sign-off."
+    },
+    {
+      "type": "source_conflict",
+      "conflict_type": "bom_vs_datasheet",
+      "designator": "MK1, MK2",
+      "part_number": "SPU0410LR5H-QB",
+      "lcsc_id": "C2918083",
+      "topic": "Acoustic port orientation (Top-Port vs Bottom-Port)",
+      "detail": "BOM / role_hint: '模拟 MEMS 麦克风 (顶进音, ×2)' (claims Top-Port) vs Knowles SPU0410LR5H-QB Datasheet Rev H (p.1 description 'bottom port silicon microphone', p.1 product photo, p.5 §4 Bottom View 'AP', p.6 §5 PCB Land Pattern 'AP') -> Follow manufacturer datasheet: SPU0410LR5H-QB is a BOTTOM-PORT MEMS microphone. PCB MUST include an acoustic port through-hole concentric with Pin 6 (inside Ø0.610 mm ID ring) and enclosure sound entry must route to the PCB bottom side — or replace the BOM part with a genuine top-port MEMS mic if top-side sound entry is required."
+    },
+    {
+      "type": "jlc_dfm_alert",
+      "designator": "MK1, MK2",
+      "part_number": "SPU0410LR5H-QB",
+      "lcsc_id": "C2918083",
+      "detail": "[JLC-2026-Q4] 器件禁止水洗/超声波清洗（含声孔或敏感腔体）：嘉立创 SMT 下单须备注免洗焊膏工艺并禁止板级超声波清洗。"
+    },
+    {
+      "type": "source_conflict",
+      "conflict_type": "datasheet_internal",
+      "designator": "Q3, Q4, Q5",
+      "part_number": "AO3401A",
+      "lcsc_id": "C5122001",
+      "topic": "Thermal Resistance Junction-to-Ambient (RθJA)",
+      "detail": "p.1 Thermal Characteristic table: RθJA = 104 °C/W vs p.5 Figure 14 legend: RθJA = 100 °C/W -> Use the more conservative tabular value RθJA = 104 °C/W from p.1, which is algebraically consistent with PD = 1.2 W at TA = 25 °C and TJ(max) = 150 °C ((150 - 25) / 1.2 = 104.2 °C/W)."
+    },
+    {
+      "type": "warning",
+      "code": "W02_MISSING_LAND_PATTERN",
+      "designator": "Q3, Q4, Q5",
+      "part_number": "AO3401A",
+      "lcsc_id": "C5122001",
+      "detail": "源手册未附推荐 PCB 焊盘图，在立创EDA Pro 放置系统库后请按 IPC-7351 与实物尺寸复核"
+    },
+    {
+      "type": "warning",
+      "code": "W02_MISSING_LAND_PATTERN",
+      "designator": "Q6",
+      "part_number": "AO3400A",
+      "lcsc_id": "C20917",
+      "detail": "源手册未附推荐 PCB 焊盘图，在立创EDA Pro 放置系统库后请按 IPC-7351 与实物尺寸复核"
+    },
+    {
+      "type": "jlc_dfm_alert",
+      "designator": "SW4",
+      "part_number": "SIQ-02FVS3",
+      "lcsc_id": "C2925423",
+      "detail": "[JLC-2026-Q4] 原厂推荐钢网厚度 150µm 与嘉立创 SMT 整板默认 120µm 存在差异：请评估局部阶梯钢网、调整开口面积比或核对整板细间距器件锡量平衡。"
+    },
+    {
+      "type": "source_conflict",
+      "conflict_type": "bom_vs_datasheet",
+      "designator": "U1",
+      "part_number": "CH340K",
+      "lcsc_id": "C968586",
+      "topic": "Package designation (ESOP-10 vs ESSOP-10)",
+      "detail": "BOM role_hint: 'USB 转串口烧录/调试芯片 (ESOP-10)' vs Datasheet p.1 §2 & p.2 §3 Package Table: 'ESSOP-10' (body width 3.9mm / 150mil, pin pitch 1.00mm / 39mil, '带底板的窄距 10 脚贴片') -> Follow datasheet package ESSOP-10 (1.00mm pitch, 3.9mm body width, exposed bottom pad 0# GND); verify EasyEDA Pro / LCSC C968586 footprint uses 1.00mm pitch (NOT 1.27mm standard ESOP pitch)."
+    },
+    {
+      "type": "warning",
+      "code": "W02_MISSING_LAND_PATTERN",
+      "designator": "U1",
+      "part_number": "CH340K",
+      "lcsc_id": "C968586",
+      "detail": "源手册未附推荐 PCB 焊盘图，在立创EDA Pro 放置系统库后请按 IPC-7351 与实物尺寸复核"
+    },
+    {
+      "type": "source_conflict",
+      "conflict_type": "datasheet_internal",
+      "designator": "U2",
+      "part_number": "TP4056-42-ESOP8",
+      "lcsc_id": "C16581",
+      "topic": "Pin numbering error in p.12 Fig. 6 (USB + AC adapter dual-input circuit)",
+      "detail": "p.3 封装/订购信息, p.6 引脚功能, p.7 方框图, p.15 典型应用 (Pin 2=PROG, Pin 3=GND, Pin 4=VCC, Pin 5=BAT) vs p.12 图6 (labels BAT as Pin 3 and PROG as Pin 5) -> Follow the official ESOP-8 pinout on p.3, p.6, p.7, and p.15 (Pin 2=PROG, Pin 3=GND, Pin 4=VCC, Pin 5=BAT). Page 12 Fig. 6 contains a diagram labeling error inherited from a 5-pin SOT-23 charger reference."
+    },
+    {
+      "type": "source_conflict",
+      "conflict_type": "datasheet_internal",
+      "designator": "U2",
+      "part_number": "TP4056-42-ESOP8",
+      "lcsc_id": "C16581",
+      "topic": "R_PROG = 1.2kΩ charging current (1000mA vs 900mA) and p.16 1300mA exceeding 1200mA abs max",
+      "detail": "p.4 电特性 (RPROG=1.2kΩ → IBAT min 950 / typ 1000 / max 1050 mA) and p.8 formula R_PROG = 1200 / I_BAT (±10%) vs p.8 lookup table (RPROG=1.2kΩ → 900mA, 1.1kΩ → 1000mA) and p.16 Demo Board (RPROG=1kΩ → 1300mA, exceeding p.2 abs max 1200mA BAT pin current) -> Use R_PROG = 1200 / I_BAT (±10%) and p.4 Electrical Characteristics as primary spec (1.2kΩ for nominal 1A; p.8 table reflects typical empirical derating to ~900mA). Never use R_PROG < 1.1kΩ or allow continuous I_BAT > 1000mA (abs max 1200mA on p.2)."
+    },
+    {
+      "type": "warning",
+      "code": "W02_MISSING_LAND_PATTERN",
+      "designator": "U2",
+      "part_number": "TP4056-42-ESOP8",
+      "lcsc_id": "C16581",
+      "detail": "源手册未附推荐 PCB 焊盘图，在立创EDA Pro 放置系统库后请按 IPC-7351 与实物尺寸复核"
+    },
+    {
+      "type": "source_conflict",
+      "conflict_type": "datasheet_internal",
+      "designator": "U3",
+      "part_number": "TPS63020DSJR",
+      "lcsc_id": "C15483",
+      "topic": "Maximum recommended output voltage (VOUT) text error on p.18 vs p.2-p.3 tables",
+      "detail": "p.18 Setting the Output Voltage: text states 'The maximum recommended value for the output voltage is 8V.' vs p.2 Absolute Maximum Ratings (VOUT max = 7 V) and p.3 Electrical Characteristics (TPS63020 VOUT range = 1.2 V to 5.5 V; Output OVP = 5.5 V to 7 V) -> Follow p.2-p.3 authoritative tables: maximum recommended operating VOUT is 5.5 V (OVP triggers between 5.5 V and 7 V; absolute maximum rating is 7 V). Treat '8V' on p.18 as a datasheet typographical error."
+    },
+    {
+      "type": "jlc_dfm_alert",
+      "designator": "U3",
+      "part_number": "TPS63020DSJR",
+      "lcsc_id": "C15483",
+      "detail": "[JLC-2026-Q4] 热焊盘/盘中孔钻径 Ø0.20mm ≤ 0.20mm：嘉立创 2/4 层标准免费工艺最小过孔为 Ø0.30mm 且不含免费树脂塞孔，盘中孔需确认加价盘中孔工艺（或改用 6 层免费盘中孔 / 适当放宽至 Ø0.30mm 并做背面阻焊盖油防漏锡）。"
+    },
+    {
+      "type": "jlc_dfm_alert",
+      "designator": "U4",
+      "part_number": "ESP32-S3-WROOM-1-N16R8",
+      "lcsc_id": "C2913202",
+      "detail": "[JLC-2026-Q4] 器件禁止水洗/超声波清洗（含声孔或敏感腔体）：嘉立创 SMT 下单须备注免洗焊膏工艺并禁止板级超声波清洗。"
+    },
+    {
+      "type": "jlc_dfm_alert",
+      "designator": "U4",
+      "part_number": "ESP32-S3-WROOM-1-N16R8",
+      "lcsc_id": "C2913202",
+      "detail": "[JLC-2026-Q4] 器件湿敏等级 MSL 3（≥ MSL 3）：SMT 贴片前须确认防潮袋密封状态及车间寿命，超期须按 IPC/JEDEC J-STD-033 烘烤。"
+    },
+    {
+      "type": "jlc_dfm_alert",
+      "designator": "U4",
+      "part_number": "ESP32-S3-WROOM-1-N16R8",
+      "lcsc_id": "C2913202",
+      "detail": "[JLC-2026-Q4] 板载天线全层净空要求：天线区域所有铜层禁止铺铜/走线且优先伸出板边，投板前核对铺铜挖空区。"
+    },
+    {
+      "type": "source_conflict",
+      "conflict_type": "datasheet_internal",
+      "designator": "U5",
+      "part_number": "QMI8658C",
+      "lcsc_id": "C2842151",
+      "topic": "Pin 10 and Pin 11 naming mismatch between pinout diagram and Table 3 / Application Diagrams",
+      "detail": "p.11 Figure 7 & Figure 8: Pin 10 labeled CS-AUX, Pin 11 labeled SDO-AUX vs p.9-10 Figures 4–6, p.12 Table 3, p.88 Rev 1.0 History: Pin 10 named RESV, Pin 11 named RESV-NC -> Use Rev 1.0 updated pin names RESV (Pin 10) and RESV-NC (Pin 11); CS-AUX/SDO-AUX in Figures 7–8 are legacy un-updated labels."
+    },
+    {
+      "type": "source_conflict",
+      "conflict_type": "datasheet_internal",
+      "designator": "U5",
+      "part_number": "QMI8658C",
+      "lcsc_id": "C2842151",
+      "topic": "Pin 11 (RESV-NC) pin direction and termination guidance conflict",
+      "detail": "p.10 §1.5 & Figures 4–6: Pin 11 (RESV-NC) is an output pin by default and should be left floating (Float); connecting High/Low requires Pin 10 (RESV) firmly tied to VDDIO first to disable Pin 11 output. vs p.12 Table 3: Lists Pin 11 Type as 'I' and states 'Connect to VDDIO or Logic High, GND or Logic Low. Refer to 1.5 Application Diagrams.' -> Follow p.10 §1.5 and Figures 4–6: leave Pin 11 (RESV-NC) floating (must_leave_floating / EasyEDA Pro X) and connect Pin 10 (RESV) firmly to VDDIO to prevent output contention and leakage."
+    },
+    {
+      "type": "source_conflict",
+      "conflict_type": "datasheet_internal",
+      "designator": "U5",
+      "part_number": "QMI8658C",
+      "lcsc_id": "C2842151",
+      "topic": "Pin 13 (SCL) function description typo in Table 3",
+      "detail": "p.12 Table 3: Pin 13 (SCL) function prints 'I2C/I3C-UI Data (SDA) in I2C/I3C mode' vs p.10 Table 2, p.10 Figure 6, p.84 §16.3: Pin 13 is I2C/I3C Serial Clock (SCL) and SPI Serial Clock (SPC) -> Table 3 contains a copy-paste typo; Pin 13 is definitively Serial Clock (SCL in I2C/I3C mode, SPC in SPI mode)."
+    },
+    {
+      "type": "jlc_dfm_alert",
+      "designator": "U5",
+      "part_number": "QMI8658C",
+      "lcsc_id": "C2842151",
+      "detail": "[JLC-2026-Q4] 器件湿敏等级 MSL 3（≥ MSL 3）：SMT 贴片前须确认防潮袋密封状态及车间寿命，超期须按 IPC/JEDEC J-STD-033 烘烤。"
+    },
+    {
+      "type": "warning",
+      "code": "W01_UNINSPECTED_CAD_PAGE",
+      "designator": "U5",
+      "part_number": "QMI8658C",
+      "lcsc_id": "C2842151",
+      "detail": "Vector CAD page 20 was neither visually inspected nor cited in source_page"
+    },
+    {
+      "type": "warning",
+      "code": "W01_UNINSPECTED_CAD_PAGE",
+      "designator": "U5",
+      "part_number": "QMI8658C",
+      "lcsc_id": "C2842151",
+      "detail": "Vector CAD page 21 was neither visually inspected nor cited in source_page"
+    },
+    {
+      "type": "warning",
+      "code": "W01_UNINSPECTED_CAD_PAGE",
+      "designator": "U5",
+      "part_number": "QMI8658C",
+      "lcsc_id": "C2842151",
+      "detail": "Vector CAD page 22 was neither visually inspected nor cited in source_page"
+    },
+    {
+      "type": "warning",
+      "code": "W01_UNINSPECTED_CAD_PAGE",
+      "designator": "U5",
+      "part_number": "QMI8658C",
+      "lcsc_id": "C2842151",
+      "detail": "Vector CAD page 26 was neither visually inspected nor cited in source_page"
+    },
+    {
+      "type": "warning",
+      "code": "W01_UNINSPECTED_CAD_PAGE",
+      "designator": "U5",
+      "part_number": "QMI8658C",
+      "lcsc_id": "C2842151",
+      "detail": "Vector CAD page 27 was neither visually inspected nor cited in source_page"
+    },
+    {
+      "type": "warning",
+      "code": "W01_UNINSPECTED_CAD_PAGE",
+      "designator": "U5",
+      "part_number": "QMI8658C",
+      "lcsc_id": "C2842151",
+      "detail": "Vector CAD page 28 was neither visually inspected nor cited in source_page"
+    },
+    {
+      "type": "warning",
+      "code": "W01_UNINSPECTED_CAD_PAGE",
+      "designator": "U5",
+      "part_number": "QMI8658C",
+      "lcsc_id": "C2842151",
+      "detail": "Vector CAD page 31 was neither visually inspected nor cited in source_page"
+    },
+    {
+      "type": "warning",
+      "code": "W01_UNINSPECTED_CAD_PAGE",
+      "designator": "U5",
+      "part_number": "QMI8658C",
+      "lcsc_id": "C2842151",
+      "detail": "Vector CAD page 32 was neither visually inspected nor cited in source_page"
+    },
+    {
+      "type": "warning",
+      "code": "W01_UNINSPECTED_CAD_PAGE",
+      "designator": "U5",
+      "part_number": "QMI8658C",
+      "lcsc_id": "C2842151",
+      "detail": "Vector CAD page 34 was neither visually inspected nor cited in source_page"
+    },
+    {
+      "type": "warning",
+      "code": "W01_UNINSPECTED_CAD_PAGE",
+      "designator": "U5",
+      "part_number": "QMI8658C",
+      "lcsc_id": "C2842151",
+      "detail": "Vector CAD page 35 was neither visually inspected nor cited in source_page"
+    },
+    {
+      "type": "warning",
+      "code": "W01_UNINSPECTED_CAD_PAGE",
+      "designator": "U5",
+      "part_number": "QMI8658C",
+      "lcsc_id": "C2842151",
+      "detail": "Vector CAD page 36 was neither visually inspected nor cited in source_page"
+    },
+    {
+      "type": "warning",
+      "code": "W01_UNINSPECTED_CAD_PAGE",
+      "designator": "U5",
+      "part_number": "QMI8658C",
+      "lcsc_id": "C2842151",
+      "detail": "Vector CAD page 38 was neither visually inspected nor cited in source_page"
+    },
+    {
+      "type": "warning",
+      "code": "W01_UNINSPECTED_CAD_PAGE",
+      "designator": "U5",
+      "part_number": "QMI8658C",
+      "lcsc_id": "C2842151",
+      "detail": "Vector CAD page 43 was neither visually inspected nor cited in source_page"
+    },
+    {
+      "type": "warning",
+      "code": "W01_UNINSPECTED_CAD_PAGE",
+      "designator": "U5",
+      "part_number": "QMI8658C",
+      "lcsc_id": "C2842151",
+      "detail": "Vector CAD page 51 was neither visually inspected nor cited in source_page"
+    },
+    {
+      "type": "warning",
+      "code": "W02_MISSING_LAND_PATTERN",
+      "designator": "U5",
+      "part_number": "QMI8658C",
+      "lcsc_id": "C2842151",
+      "detail": "源手册未附推荐 PCB 焊盘图，在立创EDA Pro 放置系统库后请按 IPC-7351 与实物尺寸复核"
+    },
+    {
+      "type": "source_conflict",
+      "conflict_type": "datasheet_internal",
+      "designator": "U7",
+      "part_number": "ES8311",
+      "lcsc_id": "C962342",
+      "topic": "Exposed Thermal Pad (Pin 21 PGND) omitted in Section 2 Pinout",
+      "detail": "p.3 §2 Pin Out and Description (lists only Pins 1–20 with no exposed pad) vs p.4 §3 Typical Application Circuit (explicitly shows Pin 21 PGND tied to AGND) & p.11 §8 Package Bottom View (shows 1.7 x 1.7 mm EXPOSED DIE ATTACH PAD) -> Include Pin 21 (PGND, io_type='ThermalPad', has_exposed_pad=true) and connect directly to AGND per p.4 schematic and p.11 mechanical drawing."
+    },
+    {
+      "type": "source_conflict",
+      "conflict_type": "datasheet_internal",
+      "designator": "U7",
+      "part_number": "ES8311",
+      "lcsc_id": "C962342",
+      "topic": "I2C signal direction arrows on Block Diagram vs Pinout Table",
+      "detail": "p.2 §1 Block Diagram (CCLK drawn bidirectional, CDATA drawn input-only) vs p.3 §2 Pin Out Table & p.5 §5 I2C Description (CCLK is Input 'I', CDATA is Bidirectional 'I/O') -> Follow p.3 Pin Out Table and p.5 I2C specification: CCLK (Pin 1) is Input and CDATA (Pin 19) is Bidirectional."
+    },
+    {
+      "type": "source_conflict",
+      "conflict_type": "bom_vs_datasheet",
+      "designator": "U7",
+      "part_number": "ES8311",
+      "lcsc_id": "C962342",
+      "topic": "Package naming WQFN-20 vs datasheet QFN-20 (0.55 mm nominal thickness)",
+      "detail": "BOM role_hint: 'WQFN-20' (LCSC C962342) vs p.1 Ordering Information ('QFN-20') & p.11 §8 Package Table (A = 0.50–0.60 mm, 0.55 mm nom) -> Use datasheet QFN-20 mechanical outline (3.0 x 3.0 x 0.60 mm max, 0.4 mm pitch, 1.7 x 1.7 mm EP) for PCB footprint and 3D clearance checks."
+    },
+    {
+      "type": "jlc_dfm_alert",
+      "designator": "U7",
+      "part_number": "ES8311",
+      "lcsc_id": "C962342",
+      "detail": "[JLC-2026-Q4] 细间距引脚 pitch=0.40mm ≤ 0.40mm：嘉立创阻焊桥最小能力受限（绿油约 0.08–0.10mm，黑/白油更宽），请检查相邻焊盘间是否掉桥并控制钢网内缩防连锡。"
+    },
+    {
+      "type": "warning",
+      "code": "W02_MISSING_LAND_PATTERN",
+      "designator": "U7",
+      "part_number": "ES8311",
+      "lcsc_id": "C962342",
+      "detail": "源手册未附推荐 PCB 焊盘图，在立创EDA Pro 放置系统库后请按 IPC-7351 与实物尺寸复核"
+    },
+    {
+      "type": "source_conflict",
+      "conflict_type": "datasheet_internal",
+      "designator": "U8",
+      "part_number": "NS4150B",
+      "lcsc_id": "C189961",
+      "topic": "Power supply pin naming (VCC vs VDD)",
+      "detail": "p.2 §5 Pinout Diagram and Pin Table (Pin 6 named 'VCC') vs p.1 §4 Typical Application Circuit, p.2 §6 Abs Max, p.3 §7 Electrical Characteristics, p.6 §9.1 Block Diagram, and p.7 §9.8 Decoupling (supply pin/rail named 'VDD') -> Retain canonical Pin 6 name 'VCC' from p.2 §5 Pinout Table and cross-reference 'VDD' as an alias; both refer to the single Pin 6 power supply."
+    },
+    {
+      "type": "source_conflict",
+      "conflict_type": "datasheet_internal",
+      "designator": "U8",
+      "part_number": "NS4150B",
+      "lcsc_id": "C189961",
+      "topic": "Minimum recommended operating voltage (2.2 V vs 3.0 V)",
+      "detail": "p.2 §6 极限工作参数 ('推荐工作电压' listed as 2.2 to 5.0) vs p.1 §1 特性 ('工作电压范围：3.0V～5.0V') and p.3 §7 电气特性 (VDD = 3.0 V min to 5.0 V max) -> Follow the stricter, fully characterized 3.0 V to 5.0 V operating range from §1 and §7 for circuit design."
+    },
+    {
+      "type": "source_conflict",
+      "conflict_type": "datasheet_internal",
+      "designator": "U8",
+      "part_number": "NS4150B",
+      "lcsc_id": "C189961",
+      "topic": "Quiescent supply current IDD at 3.6 V No Load (4 mA vs 3.0 mA)",
+      "detail": "p.1 §1 特性 ('低静态电流：4mA（3.6V 电源、No load）') vs p.3 §7 电气特性 (IDD = 3.0 mA typ at VIN=0V, VDD=3.6V, No Load) -> Use §7 Electrical Characteristics (3.0 mA typ) as primary spec and note 4 mA from §1 as a conservative budget value."
+    },
+    {
+      "type": "source_conflict",
+      "conflict_type": "datasheet_internal",
+      "designator": "U8",
+      "part_number": "NS4150B",
+      "lcsc_id": "C189961",
+      "topic": "Maximum efficiency claim (88% vs 90%)",
+      "detail": "p.1 §1 特性 and p.7 §9.6 效率 ('高达 88%' / '最高可达 88%') vs p.1 §3 说明, p.3 §7 电气特性 (90% typ at Po=0.6W, VDD=3.6V, RL=8Ω), and p.6 §9.1 ('高达 90%') -> Typical efficiency reaches ~90% with an 8 Ω load (3.6 V, 0.6 W per §7) and ~88% with a 4 Ω load (consistent with p.4 characteristic curves)."
+    },
+    {
+      "type": "warning",
+      "code": "W02_MISSING_LAND_PATTERN",
+      "designator": "U8",
+      "part_number": "NS4150B",
+      "lcsc_id": "C189961",
+      "detail": "源手册未附推荐 PCB 焊盘图，在立创EDA Pro 放置系统库后请按 IPC-7351 与实物尺寸复核"
+    },
+    {
+      "type": "source_conflict",
+      "conflict_type": "datasheet_internal",
+      "designator": "U9",
+      "part_number": "ES7210",
+      "lcsc_id": "C365743",
+      "topic": "Pin 3 / Pin 4 assignment (CDATA vs CCLK)",
+      "detail": "p.2 §1 Pin Description Table lists 'CCLK, CDATA' paired with '3, 4' (implying CCLK=3, CDATA=4) vs p.2 §1 Pinout Diagram AND p.3 §2 Typical Application Circuit both explicitly assign Pin 3 = CDATA and Pin 4 = CCLK -> Follow p.2 Pinout Diagram and p.3 Typical Application Circuit (2-to-1 agreement): Pin 3 = CDATA, Pin 4 = CCLK. Double-check against EasyEDA Pro symbol before routing I2C."
+    },
+    {
+      "type": "source_conflict",
+      "conflict_type": "datasheet_internal",
+      "designator": "U9",
+      "part_number": "ES7210",
+      "lcsc_id": "C365743",
+      "topic": "Pin 33 Exposed Thermal Pad (PGND) omitted from §1 Pinout",
+      "detail": "p.2 §1 Pinout Diagram and Pin Description Table list only pins 1-32 and omit the exposed pad vs p.3 §2 Typical Application Circuit explicitly shows Pin 33 (PGND) connected to AGND, and p.10 §7 Package Outline specifies a 2.8 × 2.8 mm Exposed Die Attach Pad -> Include Pin 33 (PGND, io_type='ThermalPad') tied to AGND and verify the EasyEDA Pro QFN-32 footprint includes the 2.8 × 2.8 mm exposed pad."
+    },
+    {
+      "type": "jlc_dfm_alert",
+      "designator": "U9",
+      "part_number": "ES7210",
+      "lcsc_id": "C365743",
+      "detail": "[JLC-2026-Q4] 细间距引脚 pitch=0.40mm ≤ 0.40mm：嘉立创阻焊桥最小能力受限（绿油约 0.08–0.10mm，黑/白油更宽），请检查相邻焊盘间是否掉桥并控制钢网内缩防连锡。"
+    },
+    {
+      "type": "warning",
+      "code": "W02_MISSING_LAND_PATTERN",
+      "designator": "U9",
+      "part_number": "ES7210",
+      "lcsc_id": "C365743",
+      "detail": "源手册未附推荐 PCB 焊盘图，在立创EDA Pro 放置系统库后请按 IPC-7351 与实物尺寸复核"
+    }
+  ]
+}

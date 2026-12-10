@@ -1,0 +1,306 @@
+{
+  "schema_version": "3.0",
+  "part_number": "NS4150B",
+  "source_filename": "U8_NS4150B_C189961.pdf",
+  "source_sha256": "8f26ce641fd0ead96cc949a23e7ebc8d3d51d066ed7de7f958ac6327a9fbb7c5",
+  "expected_device_class": "module",
+  "jlc_capability_version": "2026-Q4",
+  "audit_trail": {
+    "total_pages": 9,
+    "repaired": false,
+    "was_encrypted": false,
+    "rendered_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "visually_inspected_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "vector_cad_pages": [],
+    "pua_stats": {
+      "total_pua_chars": 21,
+      "total_symbol_ascii_remapped": 0,
+      "unmapped_pages": [],
+      "untrusted_font_pages": []
+    },
+    "cropped_figures": [
+      {
+        "figure_id": "fig_03",
+        "file_name": "figures/fig_03_p06.png",
+        "source_page": 6,
+        "figure_type": "block_diagram",
+        "title": "Functional Block Diagram",
+        "mode": "crop",
+        "bbox": [
+          155.0,
+          315.0,
+          875.0,
+          635.0
+        ],
+        "rotate": 0,
+        "dpi": 300,
+        "effective_dpi": 300.0,
+        "dpi_clamped": false,
+        "sha256": "447f6d5d39784d0a367895c20b4045fec0eb5787560482d99b088f2bdb2c1927",
+        "width_px": 1787,
+        "height_px": 1229
+      },
+      {
+        "figure_id": "fig_04",
+        "file_name": "figures/fig_04_p08.png",
+        "source_page": 8,
+        "figure_type": "typical_application",
+        "title": "Differential and Single-Ended Input Configurations",
+        "mode": "crop",
+        "bbox": [
+          140.0,
+          200.0,
+          875.0,
+          325.0
+        ],
+        "rotate": 0,
+        "dpi": 300,
+        "effective_dpi": 300.0,
+        "dpi_clamped": false,
+        "sha256": "b5ad793b63be8303f58ed663a48a9ac6cdfe6c229c6f561c6cf9d76914049e5f",
+        "width_px": 1872,
+        "height_px": 505
+      },
+      {
+        "figure_id": "fig_06",
+        "file_name": "figures/fig_06_p09.png",
+        "source_page": 9,
+        "figure_type": "mechanical_outline",
+        "title": "MSOP-8 Package Mechanical Outline and Dimensions",
+        "mode": "crop",
+        "bbox": [
+          125.0,
+          155.0,
+          910.0,
+          475.0
+        ],
+        "rotate": 0,
+        "dpi": 300,
+        "effective_dpi": 300.0,
+        "dpi_clamped": false,
+        "sha256": "7837bcd30f33380156a9c74ff677e70d261aa8bc34d9887b3531a376dadf327a",
+        "width_px": 1999,
+        "height_px": 1218
+      },
+      {
+        "figure_id": "fig_05",
+        "file_name": "figures/fig_05_p08.png",
+        "source_page": 8,
+        "figure_type": "typical_application",
+        "title": "Optional Ferrite Bead and Capacitor Output EMI Filter",
+        "mode": "crop",
+        "bbox": [
+          300.0,
+          432.0,
+          760.0,
+          602.0
+        ],
+        "rotate": 0,
+        "dpi": 300,
+        "effective_dpi": 300.0,
+        "dpi_clamped": false,
+        "sha256": "b50c26d1985ec7a6b19be305812f293f4342f12b18631f8d3f87305722be1534",
+        "width_px": 1129,
+        "height_px": 703
+      },
+      {
+        "figure_id": "fig_02",
+        "file_name": "figures/fig_02_p01.png",
+        "source_page": 1,
+        "figure_type": "typical_application",
+        "title": "Typical Application Circuit",
+        "mode": "crop",
+        "bbox": [
+          200.0,
+          536.0,
+          805.0,
+          850.0
+        ],
+        "rotate": 0,
+        "dpi": 300,
+        "effective_dpi": 300.0,
+        "dpi_clamped": false,
+        "sha256": "6fc2ccdfd0d90c9bc698ce2254ef81c303e52338d4e2c89f8a533082cfd74e40",
+        "width_px": 1511,
+        "height_px": 1148
+      },
+      {
+        "figure_id": "fig_01",
+        "file_name": "figures/fig_01_p02.png",
+        "source_page": 2,
+        "figure_type": "pinout_diagram",
+        "title": "MSOP-8 Pinout Diagram",
+        "mode": "crop",
+        "bbox": [
+          300.0,
+          145.0,
+          690.0,
+          287.0
+        ],
+        "rotate": 0,
+        "dpi": 300,
+        "effective_dpi": 300.0,
+        "dpi_clamped": false,
+        "sha256": "f0c383f942c536b50a0654402c58dae1a6313881cb7dcdcf4df641d744ae47a9",
+        "width_px": 1043,
+        "height_px": 568
+      }
+    ]
+  },
+  "critical_warnings": [
+    {
+      "code": "W10_DEVICE_CLASS_OVERRIDE",
+      "severity": "WARNING",
+      "message": "device_class 'ic' differs from expected 'module'",
+      "fix_hint": ""
+    },
+    {
+      "code": "W02_MISSING_LAND_PATTERN",
+      "severity": "WARNING",
+      "message": "源手册未附推荐 PCB 焊盘图，在立创EDA Pro 放置系统库后请按 IPC-7351 与实物尺寸复核",
+      "fix_hint": ""
+    },
+    {
+      "code": "W03_SOURCE_CONFLICTS",
+      "severity": "WARNING",
+      "message": "[datasheet_internal] Power supply pin naming (VCC vs VDD): p.2 §5 Pinout Diagram and Pin Table (Pin 6 named 'VCC') vs p.1 §4 Typical Application Circuit, p.2 §6 Abs Max, p.3 §7 Electrical Characteristics, p.6 §9.1 Block Diagram, and p.7 §9.8 Decoupling (supply pin/rail named 'VDD') -> Retain canonical Pin 6 name 'VCC' from p.2 §5 Pinout Table and cross-reference 'VDD' as an alias; both refer to the single Pin 6 power supply.",
+      "fix_hint": ""
+    },
+    {
+      "code": "W03_SOURCE_CONFLICTS",
+      "severity": "WARNING",
+      "message": "[datasheet_internal] Minimum recommended operating voltage (2.2 V vs 3.0 V): p.2 §6 极限工作参数 ('推荐工作电压' listed as 2.2 to 5.0) vs p.1 §1 特性 ('工作电压范围：3.0V～5.0V') and p.3 §7 电气特性 (VDD = 3.0 V min to 5.0 V max) -> Follow the stricter, fully characterized 3.0 V to 5.0 V operating range from §1 and §7 for circuit design.",
+      "fix_hint": ""
+    },
+    {
+      "code": "W03_SOURCE_CONFLICTS",
+      "severity": "WARNING",
+      "message": "[datasheet_internal] Quiescent supply current IDD at 3.6 V No Load (4 mA vs 3.0 mA): p.1 §1 特性 ('低静态电流：4mA（3.6V 电源、No load）') vs p.3 §7 电气特性 (IDD = 3.0 mA typ at VIN=0V, VDD=3.6V, No Load) -> Use §7 Electrical Characteristics (3.0 mA typ) as primary spec and note 4 mA from §1 as a conservative budget value.",
+      "fix_hint": ""
+    },
+    {
+      "code": "W03_SOURCE_CONFLICTS",
+      "severity": "WARNING",
+      "message": "[datasheet_internal] Maximum efficiency claim (88% vs 90%): p.1 §1 特性 and p.7 §9.6 效率 ('高达 88%' / '最高可达 88%') vs p.1 §3 说明, p.3 §7 电气特性 (90% typ at Po=0.6W, VDD=3.6V, RL=8Ω), and p.6 §9.1 ('高达 90%') -> Typical efficiency reaches ~90% with an 8 Ω load (3.6 V, 0.6 W per §7) and ~88% with a 4 Ω load (consistent with p.4 characteristic curves).",
+      "fix_hint": ""
+    },
+    {
+      "code": "W08_VIEW_ORIENTATION_MISSING",
+      "severity": "WARNING",
+      "message": "pinout_view='top_view' / land_pattern_view='unspecified' unspecified; verify Top/Bottom view to prevent footprint mirroring",
+      "fix_hint": ""
+    }
+  ],
+  "source_conflicts": [
+    {
+      "conflict_type": "datasheet_internal",
+      "topic": "Power supply pin naming (VCC vs VDD)",
+      "location_a": "p.2 §5 Pinout Diagram and Pin Table (Pin 6 named 'VCC')",
+      "location_b": "p.1 §4 Typical Application Circuit, p.2 §6 Abs Max, p.3 §7 Electrical Characteristics, p.6 §9.1 Block Diagram, and p.7 §9.8 Decoupling (supply pin/rail named 'VDD')",
+      "resolution": "Retain canonical Pin 6 name 'VCC' from p.2 §5 Pinout Table and cross-reference 'VDD' as an alias; both refer to the single Pin 6 power supply."
+    },
+    {
+      "conflict_type": "datasheet_internal",
+      "topic": "Minimum recommended operating voltage (2.2 V vs 3.0 V)",
+      "location_a": "p.2 §6 极限工作参数 ('推荐工作电压' listed as 2.2 to 5.0)",
+      "location_b": "p.1 §1 特性 ('工作电压范围：3.0V～5.0V') and p.3 §7 电气特性 (VDD = 3.0 V min to 5.0 V max)",
+      "resolution": "Follow the stricter, fully characterized 3.0 V to 5.0 V operating range from §1 and §7 for circuit design."
+    },
+    {
+      "conflict_type": "datasheet_internal",
+      "topic": "Quiescent supply current IDD at 3.6 V No Load (4 mA vs 3.0 mA)",
+      "location_a": "p.1 §1 特性 ('低静态电流：4mA（3.6V 电源、No load）')",
+      "location_b": "p.3 §7 电气特性 (IDD = 3.0 mA typ at VIN=0V, VDD=3.6V, No Load)",
+      "resolution": "Use §7 Electrical Characteristics (3.0 mA typ) as primary spec and note 4 mA from §1 as a conservative budget value."
+    },
+    {
+      "conflict_type": "datasheet_internal",
+      "topic": "Maximum efficiency claim (88% vs 90%)",
+      "location_a": "p.1 §1 特性 and p.7 §9.6 效率 ('高达 88%' / '最高可达 88%')",
+      "location_b": "p.1 §3 说明, p.3 §7 电气特性 (90% typ at Po=0.6W, VDD=3.6V, RL=8Ω), and p.6 §9.1 ('高达 90%')",
+      "resolution": "Typical efficiency reaches ~90% with an 8 Ω load (3.6 V, 0.6 W per §7) and ~88% with a 4 Ω load (consistent with p.4 characteristic curves)."
+    }
+  ],
+  "jlc_dfm_alerts": [],
+  "validation_history": [
+    {
+      "attempt": 1,
+      "error_codes": [
+        "E11_VALUE_GROUNDING"
+      ],
+      "error_count": 33
+    },
+    {
+      "attempt": 2,
+      "error_codes": [
+        "E11_VALUE_GROUNDING"
+      ],
+      "error_count": 33
+    },
+    {
+      "attempt": 3,
+      "error_codes": [
+        "E11_VALUE_GROUNDING"
+      ],
+      "error_count": 33
+    },
+    {
+      "attempt": 1,
+      "error_codes": [
+        "E11_VALUE_GROUNDING"
+      ],
+      "error_count": 33
+    },
+    {
+      "attempt": 2,
+      "error_codes": [
+        "E11_VALUE_GROUNDING"
+      ],
+      "error_count": 33
+    },
+    {
+      "attempt": 3,
+      "error_codes": [
+        "E11_VALUE_GROUNDING"
+      ],
+      "error_count": 33
+    }
+  ],
+  "last_errors": [],
+  "sync_history": [
+    {
+      "timestamp": "2026-12-08T07:23:42.007259+00:00",
+      "reason": "manual_sync",
+      "source_filename": "U8_NS4150B_C189961.pdf",
+      "source_sha256": "8f26ce641fd0ead96cc949a23e7ebc8d3d51d066ed7de7f958ac6327a9fbb7c5",
+      "warning_count": 7
+    },
+    {
+      "timestamp": "2026-12-08T08:15:37.184617+00:00",
+      "reason": "manual_sync",
+      "source_filename": "U8_NS4150B_C189961.pdf",
+      "source_sha256": "8f26ce641fd0ead96cc949a23e7ebc8d3d51d066ed7de7f958ac6327a9fbb7c5",
+      "warning_count": 7
+    }
+  ]
+}

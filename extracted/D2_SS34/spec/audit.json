@@ -1,0 +1,98 @@
+{
+  "schema_version": "3.0",
+  "part_number": "SS34",
+  "source_filename": "D2_SS34_C8678.pdf",
+  "source_sha256": "fb4970875779696914d235bcf954240569302fb325399838f2861d474cbf9760",
+  "expected_device_class": "discrete",
+  "jlc_capability_version": "2026-Q4",
+  "audit_trail": {
+    "total_pages": 3,
+    "repaired": false,
+    "was_encrypted": false,
+    "rendered_pages": [
+      1,
+      2,
+      3
+    ],
+    "visually_inspected_pages": [
+      1,
+      2,
+      3
+    ],
+    "vector_cad_pages": [
+      2,
+      3
+    ],
+    "pua_stats": {
+      "total_pua_chars": 8,
+      "total_symbol_ascii_remapped": 0,
+      "unmapped_pages": [],
+      "untrusted_font_pages": []
+    },
+    "cropped_figures": [
+      {
+        "figure_id": "fig_01",
+        "file_name": "figures/fig_01_p01.png",
+        "source_page": 1,
+        "figure_type": "mechanical_outline",
+        "title": "DO-214AC/SMA Package Outline & Cathode Polarity Diagram",
+        "mode": "crop",
+        "bbox": [
+          600.0,
+          155.0,
+          950.0,
+          485.0
+        ],
+        "rotate": 0,
+        "dpi": 300,
+        "effective_dpi": 300.0,
+        "dpi_clamped": false,
+        "sha256": "f92ee64cdfbcff8e99a88c24e00f1714861c1dc2732af69d7962f00ff5954344",
+        "width_px": 815,
+        "height_px": 1154
+      },
+      {
+        "figure_id": "fig_02",
+        "file_name": "figures/fig_02_p03.png",
+        "source_page": 3,
+        "figure_type": "land_pattern",
+        "title": "DO-214AC/SMA Suggested PCB Pad Layout",
+        "mode": "crop",
+        "bbox": [
+          50.0,
+          536.0,
+          765.0,
+          695.0
+        ],
+        "rotate": 0,
+        "dpi": 300,
+        "effective_dpi": 300.0,
+        "dpi_clamped": false,
+        "sha256": "9222cf7cd6582b0948cfe5125f991243848383f0814e4d8ec8f299db78e83163",
+        "width_px": 1835,
+        "height_px": 574
+      }
+    ]
+  },
+  "critical_warnings": [],
+  "source_conflicts": [],
+  "jlc_dfm_alerts": [],
+  "validation_history": [],
+  "last_errors": [],
+  "sync_history": [
+    {
+      "timestamp": "2026-12-08T07:22:35.513568+00:00",
+      "reason": "manual_sync",
+      "source_filename": "D2_SS34_C8678.pdf",
+      "source_sha256": "fb4970875779696914d235bcf954240569302fb325399838f2861d474cbf9760",
+      "warning_count": 0
+    },
+    {
+      "timestamp": "2026-12-08T08:14:31.929458+00:00",
+      "reason": "manual_sync",
+      "source_filename": "D2_SS34_C8678.pdf",
+      "source_sha256": "fb4970875779696914d235bcf954240569302fb325399838f2861d474cbf9760",
+      "warning_count": 0
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "schema_version": "3.0",
+  "parts": {
+    "U9_ES7210": {
+      "part_slug": "U9_ES7210",
+      "part_dir": "U9_ES7210",
+      "guides_dir": "U9_ES7210/guides",
+      "part_number": "ES7210",
+      "manufacturer": "Everest Semiconductor (顺芯)",
+      "designator_hint": "U9",
+      "designators": [
+        "U9"
+      ],
+      "lcsc_id": "C365743",
+      "selected_variant": "ES7210 (QFN-32)",
+      "device_class": "ic",
+      "package_or_connector": "QFN-32 (4.0 × 4.0 mm, 0.4 mm pitch, 2.8 × 2.8 mm EP)",
+      "pin_count": 33,
+      "has_exposed_pad": true,
+      "has_critical_dfm": true,
+      "status": "verified",
+      "warning_count": 5,
+      "conflict_count": 2,
+      "jlc_dfm_alert_count": 1,
+      "figures_count": 4
+    }
+  },
+  "by_designator": {
+    "U9": {
+      "part_slug": "U9_ES7210",
+      "part_dir": "U9_ES7210",
+      "guides_dir": "U9_ES7210/guides",
+      "part_number": "ES7210",
+      "lcsc_id": "C365743",
+      "package_or_connector": "QFN-32 (4.0 × 4.0 mm, 0.4 mm pitch, 2.8 × 2.8 mm EP)",
+      "device_class": "ic",
+      "status": "verified"
+    }
+  },
+  "by_lcsc_id": {
+    "C365743": {
+      "part_slug": "U9_ES7210",
+      "part_dir": "U9_ES7210",
+      "guides_dir": "U9_ES7210/guides",
+      "part_number": "ES7210",
+      "designators": [
+        "U9"
+      ],
+      "package_or_connector": "QFN-32 (4.0 × 4.0 mm, 0.4 mm pitch, 2.8 × 2.8 mm EP)",
+      "device_class": "ic",
+      "status": "verified"
+    }
+  }
+}

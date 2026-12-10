@@ -1,0 +1,72 @@
+{
+  "task_id": "mcu",
+  "pdf_sha256": "sha256:d053da7fbeb6896bff4bd973239d1512924867d58e6ef6317fd678f7bf881ebe",
+  "schema_version": "1.0",
+  "status": "complete",
+  "extracted_at": "2026-12-08T09:40:22.712545+00:00",
+  "model_tier": "B",
+  "model_id": "gpt-6-codex",
+  "data": {
+    "core_family": "xtensa_lx7",
+    "core_speed_max": 240000000,
+    "flash_size": 16777216,
+    "ram_size": 524288,
+    "pin_count": 41,
+    "vdd_range": [
+      {
+        "unit": "V",
+        "evidence": {
+          "page": 16,
+          "section": "§4.2 Table 10 Recommended Operating Conditions",
+          "confidence": "high",
+          "method": "table"
+        },
+        "min": 3.0,
+        "typ": 3.3,
+        "max": 3.6,
+        "condition": null,
+        "notes": null
+      }
+    ],
+    "boot_pins": [
+      {
+        "pin_number": "27",
+        "function": "GPIO0: primary boot mode selection"
+      },
+      {
+        "pin_number": "16",
+        "function": "GPIO46: boot mode and ROM log configuration"
+      },
+      {
+        "pin_number": "26",
+        "function": "GPIO45: VDD_SPI voltage selection"
+      },
+      {
+        "pin_number": "15",
+        "function": "GPIO3: JTAG source selection"
+      }
+    ],
+    "debug_interface": "jtag",
+    "reset_pin": "3",
+    "temperature_grades": [
+      "N16R8: -40 to +65 °C normally; up to +85 °C with PSRAM ECC and 1/16 usable PSRAM reduction"
+    ],
+    "package": {
+      "code": "ESP32-S3-WROOM-1",
+      "pin_count": 41,
+      "pitch_mm": 1.27,
+      "body_mm": {
+        "length": 25.5,
+        "width": 18.0,
+        "height": 3.1
+      },
+      "thermal_pad": true,
+      "evidence": {
+        "page": 29,
+        "section": "§7.1 Fig. 8 ESP32-S3-WROOM-1 Module Dimensions",
+        "confidence": "high",
+        "method": "curve"
+      }
+    }
+  }
+}

@@ -1,0 +1,990 @@
+{
+  "base": {
+    "absolute_max": {
+      "EN": [
+        {
+          "condition": null,
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 2,
+            "section": "ABSOLUTE MAXIMUM RATINGS"
+          },
+          "max": 7,
+          "min": -0.3,
+          "notes": "Voltage with respect to network ground.",
+          "typ": null,
+          "unit": "V"
+        }
+      ],
+      "FB": [
+        {
+          "condition": null,
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 2,
+            "section": "ABSOLUTE MAXIMUM RATINGS"
+          },
+          "max": 7,
+          "min": -0.3,
+          "notes": "Voltage with respect to network ground.",
+          "typ": null,
+          "unit": "V"
+        }
+      ],
+      "L1": [
+        {
+          "condition": null,
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 2,
+            "section": "ABSOLUTE MAXIMUM RATINGS"
+          },
+          "max": 7,
+          "min": -0.3,
+          "notes": "Voltage with respect to network ground.",
+          "typ": null,
+          "unit": "V"
+        }
+      ],
+      "L2": [
+        {
+          "condition": null,
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 2,
+            "section": "ABSOLUTE MAXIMUM RATINGS"
+          },
+          "max": 7,
+          "min": -0.3,
+          "notes": "Voltage with respect to network ground.",
+          "typ": null,
+          "unit": "V"
+        }
+      ],
+      "PG": [
+        {
+          "condition": null,
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 2,
+            "section": "ABSOLUTE MAXIMUM RATINGS"
+          },
+          "max": 7,
+          "min": -0.3,
+          "notes": "Voltage with respect to network ground.",
+          "typ": null,
+          "unit": "V"
+        }
+      ],
+      "PS/SYNC": [
+        {
+          "condition": null,
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 2,
+            "section": "ABSOLUTE MAXIMUM RATINGS"
+          },
+          "max": 7,
+          "min": -0.3,
+          "notes": "Voltage with respect to network ground.",
+          "typ": null,
+          "unit": "V"
+        }
+      ],
+      "TJ": [
+        {
+          "condition": null,
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 2,
+            "section": "ABSOLUTE MAXIMUM RATINGS"
+          },
+          "max": 150,
+          "min": -40,
+          "notes": null,
+          "typ": null,
+          "unit": "\u00b0C"
+        }
+      ],
+      "Tstg": [
+        {
+          "condition": null,
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 2,
+            "section": "ABSOLUTE MAXIMUM RATINGS"
+          },
+          "max": 150,
+          "min": -65,
+          "notes": null,
+          "typ": null,
+          "unit": "\u00b0C"
+        }
+      ],
+      "VIN": [
+        {
+          "condition": null,
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 2,
+            "section": "ABSOLUTE MAXIMUM RATINGS"
+          },
+          "max": 7,
+          "min": -0.3,
+          "notes": "Voltage with respect to network ground.",
+          "typ": null,
+          "unit": "V"
+        }
+      ],
+      "VINA": [
+        {
+          "condition": null,
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 2,
+            "section": "ABSOLUTE MAXIMUM RATINGS"
+          },
+          "max": 7,
+          "min": -0.3,
+          "notes": "Voltage with respect to network ground.",
+          "typ": null,
+          "unit": "V"
+        }
+      ],
+      "VOUT": [
+        {
+          "condition": null,
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 2,
+            "section": "ABSOLUTE MAXIMUM RATINGS"
+          },
+          "max": 7,
+          "min": -0.3,
+          "notes": "Voltage with respect to network ground.",
+          "typ": null,
+          "unit": "V"
+        }
+      ]
+    },
+    "compliance": [
+      {
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 22,
+          "section": "PACKAGE OPTION ADDENDUM \u2014 TPS63020DSJR / Eco Plan"
+        },
+        "mark": "RoHS",
+        "rating": "Green (RoHS & no Sb/Br) in the orderable-device table"
+      }
+    ],
+    "description": "TPS63020 adjustable-output device. DSJR is the DSJ VSON-14 tape-and-reel orderable option (p.22 packaging information).",
+    "esd": {
+      "CDM": [
+        {
+          "condition": null,
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 2,
+            "section": "ABSOLUTE MAXIMUM RATINGS"
+          },
+          "max": null,
+          "min": null,
+          "notes": null,
+          "typ": 1500,
+          "unit": "V"
+        }
+      ],
+      "HBM": [
+        {
+          "condition": null,
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 2,
+            "section": "ABSOLUTE MAXIMUM RATINGS"
+          },
+          "max": null,
+          "min": null,
+          "notes": null,
+          "typ": 3000,
+          "unit": "V"
+        }
+      ],
+      "MM": [
+        {
+          "condition": null,
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 2,
+            "section": "ABSOLUTE MAXIMUM RATINGS"
+          },
+          "max": null,
+          "min": null,
+          "notes": null,
+          "typ": 200,
+          "unit": "V"
+        }
+      ]
+    },
+    "family": "four-switch synchronous single-inductor buck-boost DC/DC regulator",
+    "moisture_sensitivity": {
+      "evidence": {
+        "confidence": "high",
+        "method": "table",
+        "page": 22,
+        "section": "PACKAGE OPTION ADDENDUM \u2014 TPS63020DSJR / MSL Peak Temp"
+      },
+      "msl": 1,
+      "peak_reflow_c": 260
+    },
+    "package": {
+      "body_mm": {
+        "length": 4.0,
+        "width": 3.0
+      },
+      "code": "DSJ (R-PVSON-N14)",
+      "evidence": {
+        "confidence": "high",
+        "method": "derived",
+        "page": 26,
+        "section": "MECHANICAL DATA: DSJ outline and 0.50 mm pitch; body nominal 4 \u00d7 3 mm also p.1 Features/Description"
+      },
+      "pin_count": 14,
+      "pitch_mm": 0.5,
+      "thermal_pad": true
+    },
+    "pin_relationships": [],
+    "pinout": [
+      {
+        "alt_functions": [],
+        "description": "Supply voltage for control stage",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 4,
+          "section": "PIN ASSIGNMENTS \u2014 Pin Functions"
+        },
+        "is_5v_tolerant": null,
+        "name": "VINA",
+        "notes": "p.18 Bypass Capacitor recommends 0.1 \u00b5F ceramic between VINA and GND, not higher than 0.22 \u00b5F.",
+        "numbers": [
+          "1"
+        ],
+        "power_domain": "VINA",
+        "recommended": null,
+        "subtype": null,
+        "type": "power_in"
+      },
+      {
+        "alt_functions": [],
+        "description": "Control or logic ground",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 4,
+          "section": "PIN ASSIGNMENTS \u2014 Pin Functions"
+        },
+        "is_5v_tolerant": null,
+        "name": "GND",
+        "notes": "p.13 Detailed Description and p.19 Layout Considerations call for separate control/power ground paths joined at one point close to the IC, ideally near GND; place feedback divider close to control GND.",
+        "numbers": [
+          "2"
+        ],
+        "power_domain": null,
+        "recommended": null,
+        "subtype": null,
+        "type": "power_in"
+      },
+      {
+        "alt_functions": [],
+        "description": "Feedback input for adjustable TPS63020",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 4,
+          "section": "PIN ASSIGNMENTS \u2014 Pin Functions"
+        },
+        "is_5v_tolerant": null,
+        "name": "FB",
+        "notes": "TPS63020 uses a divider between VOUT, FB and GND. p.18 Setting the Output Voltage: R1 = R2 \u00d7 (VOUT/VFB \u2212 1), VFB typically 0.5 V; lower resistor about 200 k\u03a9 is recommended. Do not apply the fixed-output TPS63021 direct-to-VOUT instruction to TPS63020.",
+        "numbers": [
+          "3"
+        ],
+        "power_domain": null,
+        "recommended": null,
+        "subtype": "analog",
+        "type": "input"
+      },
+      {
+        "alt_functions": [],
+        "description": "Buck\u2013boost converter output voltage",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 4,
+          "section": "PIN ASSIGNMENTS \u2014 Pin Functions"
+        },
+        "is_5v_tolerant": null,
+        "name": "VOUT",
+        "notes": "p.18 Output Capacitor recommends a ceramic capacitor close to VOUT and PGND, 30 \u00b5F typical (no upper limit stated). p.20 Figures 24/25 use 4\u00d722 \u00b5F for the 2 A example and 3\u00d722 \u00b5F for the 1.5 A example.",
+        "numbers": [
+          "4",
+          "5"
+        ],
+        "power_domain": "VOUT",
+        "recommended": null,
+        "subtype": null,
+        "type": "power_out"
+      },
+      {
+        "alt_functions": [],
+        "description": "Second switching node for the external inductor; I per Pin Functions table",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 4,
+          "section": "PIN ASSIGNMENTS \u2014 Pin Functions"
+        },
+        "is_5v_tolerant": null,
+        "name": "L2",
+        "notes": "Connect inductor between L1 and L2; p.17 Design Procedure states 1 \u00b5H minimum, 1 or 1.5 \u00b5H at 1.5\u20132 A, and 2.2 \u00b5H possible at lower load.",
+        "numbers": [
+          "6",
+          "7"
+        ],
+        "power_domain": null,
+        "recommended": null,
+        "subtype": "switching",
+        "type": "input"
+      },
+      {
+        "alt_functions": [],
+        "description": "First switching node for the external inductor; I per Pin Functions table",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 4,
+          "section": "PIN ASSIGNMENTS \u2014 Pin Functions"
+        },
+        "is_5v_tolerant": null,
+        "name": "L1",
+        "notes": "Connect inductor between L1 and L2 (p.20 Typical Application).",
+        "numbers": [
+          "8",
+          "9"
+        ],
+        "power_domain": null,
+        "recommended": null,
+        "subtype": "switching",
+        "type": "input"
+      },
+      {
+        "alt_functions": [],
+        "description": "Supply voltage for power stage",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 4,
+          "section": "PIN ASSIGNMENTS \u2014 Pin Functions"
+        },
+        "is_5v_tolerant": null,
+        "name": "VIN",
+        "notes": "p.18 Input Capacitor recommends at least 10 \u00b5F, ceramic close to VIN and PGND; p.20 Figures 24/25 show 2\u00d710 \u00b5F.",
+        "numbers": [
+          "10",
+          "11"
+        ],
+        "power_domain": "VIN",
+        "recommended": null,
+        "subtype": null,
+        "type": "power_in"
+      },
+      {
+        "alt_functions": [],
+        "description": "Enable input",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 4,
+          "section": "PIN ASSIGNMENTS \u2014 Pin Functions"
+        },
+        "is_5v_tolerant": null,
+        "name": "EN",
+        "notes": "High enables, low disables. Do not leave floating.",
+        "numbers": [
+          "12"
+        ],
+        "power_domain": null,
+        "recommended": [
+          {
+            "condition": null,
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 3,
+              "section": "ELECTRICAL CHARACTERISTICS \u2014 CONTROL STAGE"
+            },
+            "max": 0.4,
+            "min": null,
+            "notes": "Maximum guaranteed input low voltage (VIL).",
+            "typ": null,
+            "unit": "V"
+          },
+          {
+            "condition": null,
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 3,
+              "section": "ELECTRICAL CHARACTERISTICS \u2014 CONTROL STAGE"
+            },
+            "max": null,
+            "min": 1.2,
+            "notes": "Minimum guaranteed input high voltage (VIH).",
+            "typ": null,
+            "unit": "V"
+          }
+        ],
+        "subtype": "enable",
+        "type": "input"
+      },
+      {
+        "alt_functions": [],
+        "description": "Power-save mode control and synchronization",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 4,
+          "section": "PIN ASSIGNMENTS \u2014 Pin Functions"
+        },
+        "is_5v_tolerant": null,
+        "name": "PS/SYNC",
+        "notes": "High disables power save (forced fixed frequency); low enables it; external clock provides synchronization (p.4 Pin Functions). Do not leave floating. The p.3 Electrical Characteristics synchronization range is 2.2\u20132.6 MHz.",
+        "numbers": [
+          "13"
+        ],
+        "power_domain": null,
+        "recommended": [
+          {
+            "condition": null,
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 3,
+              "section": "ELECTRICAL CHARACTERISTICS \u2014 CONTROL STAGE"
+            },
+            "max": 0.4,
+            "min": null,
+            "notes": "Maximum guaranteed input low voltage (VIL).",
+            "typ": null,
+            "unit": "V"
+          },
+          {
+            "condition": null,
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 3,
+              "section": "ELECTRICAL CHARACTERISTICS \u2014 CONTROL STAGE"
+            },
+            "max": null,
+            "min": 1.2,
+            "notes": "Minimum guaranteed input high voltage (VIH).",
+            "typ": null,
+            "unit": "V"
+          }
+        ],
+        "subtype": "clock",
+        "type": "input"
+      },
+      {
+        "alt_functions": [],
+        "description": "Power good; 1 good, 0 failure",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 4,
+          "section": "PIN ASSIGNMENTS \u2014 Pin Functions"
+        },
+        "is_5v_tolerant": null,
+        "name": "PG",
+        "notes": "Open drain. p.16 Power Good says pull up to the connected logic supply; p.20 Typical Application uses a 1 M\u03a9 pull-up to VOUT.",
+        "numbers": [
+          "14"
+        ],
+        "power_domain": null,
+        "recommended": [
+          {
+            "condition": "VOUT=3.3 V, IPGL=10 \u00b5A",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 3,
+              "section": "ELECTRICAL CHARACTERISTICS \u2014 CONTROL STAGE"
+            },
+            "max": 0.4,
+            "min": null,
+            "notes": "Low output level",
+            "typ": 0.04,
+            "unit": "V"
+          }
+        ],
+        "subtype": "open_drain",
+        "type": "open_collector"
+      },
+      {
+        "alt_functions": [],
+        "description": "Power ground through solderable PowerPAD exposed thermal pad",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 4,
+          "section": "PIN ASSIGNMENTS \u2014 Pin Functions"
+        },
+        "is_5v_tolerant": null,
+        "name": "PGND",
+        "notes": "PowerPAD is the name printed in the pin-number column; there is no additional numeric pin. Connect pad to PGND and solder it to the PCB (p.4 Pin Functions, p.27 Exposed Thermal Pad Dimensions).",
+        "numbers": [
+          "PowerPAD"
+        ],
+        "power_domain": null,
+        "recommended": null,
+        "subtype": "thermal_pad",
+        "type": "passive"
+      }
+    ],
+    "recommended_operating": {
+      "TA": [
+        {
+          "condition": null,
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 3,
+            "section": "RECOMMENDED OPERATING CONDITIONS"
+          },
+          "max": 85,
+          "min": -40,
+          "notes": null,
+          "typ": null,
+          "unit": "\u00b0C"
+        }
+      ],
+      "TJ": [
+        {
+          "condition": null,
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 3,
+            "section": "RECOMMENDED OPERATING CONDITIONS"
+          },
+          "max": 125,
+          "min": -40,
+          "notes": null,
+          "typ": null,
+          "unit": "\u00b0C"
+        }
+      ],
+      "VIN": [
+        {
+          "condition": null,
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 3,
+            "section": "RECOMMENDED OPERATING CONDITIONS"
+          },
+          "max": 5.5,
+          "min": 1.8,
+          "notes": null,
+          "typ": null,
+          "unit": "V"
+        }
+      ],
+      "VINA": [
+        {
+          "condition": null,
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 3,
+            "section": "RECOMMENDED OPERATING CONDITIONS"
+          },
+          "max": 5.5,
+          "min": 1.8,
+          "notes": null,
+          "typ": null,
+          "unit": "V"
+        }
+      ],
+      "VOUT": [
+        {
+          "condition": "TPS63020 adjustable output",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 3,
+            "section": "ELECTRICAL CHARACTERISTICS \u2014 DC/DC STAGE"
+          },
+          "max": 5.5,
+          "min": 1.2,
+          "notes": null,
+          "typ": null,
+          "unit": "V"
+        }
+      ]
+    },
+    "thermal": {
+      "psi_jb": [
+        {
+          "condition": null,
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 2,
+            "section": "THERMAL INFORMATION \u2014 DSJ 14 pins"
+          },
+          "max": null,
+          "min": null,
+          "notes": null,
+          "typ": 16.8,
+          "unit": "\u00b0C/W"
+        }
+      ],
+      "psi_jt": [
+        {
+          "condition": null,
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 2,
+            "section": "THERMAL INFORMATION \u2014 DSJ 14 pins"
+          },
+          "max": null,
+          "min": null,
+          "notes": null,
+          "typ": 0.9,
+          "unit": "\u00b0C/W"
+        }
+      ],
+      "theta_ja": [
+        {
+          "condition": null,
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 2,
+            "section": "THERMAL INFORMATION \u2014 DSJ 14 pins"
+          },
+          "max": null,
+          "min": null,
+          "notes": null,
+          "typ": 41.8,
+          "unit": "\u00b0C/W"
+        }
+      ],
+      "theta_jb": [
+        {
+          "condition": null,
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 2,
+            "section": "THERMAL INFORMATION \u2014 DSJ 14 pins"
+          },
+          "max": null,
+          "min": null,
+          "notes": null,
+          "typ": 17,
+          "unit": "\u00b0C/W"
+        }
+      ],
+      "theta_jc_bottom": [
+        {
+          "condition": null,
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 2,
+            "section": "THERMAL INFORMATION \u2014 DSJ 14 pins"
+          },
+          "max": null,
+          "min": null,
+          "notes": null,
+          "typ": 3.6,
+          "unit": "\u00b0C/W"
+        }
+      ],
+      "theta_jc_top": [
+        {
+          "condition": null,
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 2,
+            "section": "THERMAL INFORMATION \u2014 DSJ 14 pins"
+          },
+          "max": null,
+          "min": null,
+          "notes": null,
+          "typ": 47,
+          "unit": "\u00b0C/W"
+        }
+      ]
+    }
+  },
+  "categories": [
+    "regulator"
+  ],
+  "extraction": {
+    "extracted_at": "2026-12-08T09:40:20Z",
+    "extractor_schema_version": "1.0",
+    "extractor_scout": null,
+    "plan_ref": "TPS63020DSJR.plan.json",
+    "quality_score": 90
+  },
+  "regulator": {
+    "cin_min": [
+      {
+        "condition": "Ceramic capacitor close to VIN and PGND",
+        "evidence": {
+          "confidence": "high",
+          "method": "prose",
+          "page": 18,
+          "section": "APPLICATION INFORMATION \u2014 Capacitor selection"
+        },
+        "max": null,
+        "min": 1e-05,
+        "notes": null,
+        "typ": null,
+        "unit": "F"
+      }
+    ],
+    "compensation_pin": null,
+    "cout_min": [
+      {
+        "condition": "Ceramic capacitor close to VOUT and PGND",
+        "evidence": {
+          "confidence": "high",
+          "method": "prose",
+          "page": 18,
+          "section": "APPLICATION INFORMATION \u2014 Capacitor selection"
+        },
+        "max": null,
+        "min": null,
+        "notes": "30 \u00b5F typical recommendation; minimum not stated. No upper limit stated.",
+        "typ": 3e-05,
+        "unit": "F"
+      }
+    ],
+    "dropout": null,
+    "enable_pin": "12",
+    "feedback_pin": "3",
+    "inductor_range": [
+      {
+        "condition": "At 1.5\u20132 A load; either 1 or 1.5 \u00b5H recommended",
+        "evidence": {
+          "confidence": "high",
+          "method": "prose",
+          "page": 17,
+          "section": "APPLICATION INFORMATION \u2014 DESIGN PROCEDURE"
+        },
+        "max": 1.5e-06,
+        "min": 1e-06,
+        "notes": null,
+        "typ": null,
+        "unit": "H"
+      },
+      {
+        "condition": "Lower load current",
+        "evidence": {
+          "confidence": "high",
+          "method": "prose",
+          "page": 17,
+          "section": "APPLICATION INFORMATION \u2014 DESIGN PROCEDURE"
+        },
+        "max": null,
+        "min": null,
+        "notes": "2.2 \u00b5H is a permitted example, not a typical value guarantee.",
+        "typ": 2.2e-06,
+        "unit": "H"
+      }
+    ],
+    "iout_max": [
+      {
+        "condition": "Step-down: VOUT=3.3 V, VIN=3.6\u20135.5 V",
+        "evidence": {
+          "confidence": "high",
+          "method": "prose",
+          "page": 1,
+          "section": "FEATURES"
+        },
+        "max": 3,
+        "min": null,
+        "notes": null,
+        "typ": null,
+        "unit": "A"
+      },
+      {
+        "condition": "Boost: VOUT=3.3 V, VIN>2.5 V",
+        "evidence": {
+          "confidence": "high",
+          "method": "prose",
+          "page": 1,
+          "section": "FEATURES"
+        },
+        "max": null,
+        "min": 2,
+        "notes": "Original says more than 2 A; this is not a high limit.",
+        "typ": null,
+        "unit": "A"
+      }
+    ],
+    "line_regulation": [
+      {
+        "condition": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 3,
+          "section": "ELECTRICAL CHARACTERISTICS \u2014 DC/DC STAGE"
+        },
+        "max": 0.5,
+        "min": null,
+        "notes": null,
+        "typ": null,
+        "unit": "%"
+      }
+    ],
+    "load_regulation": [
+      {
+        "condition": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 3,
+          "section": "ELECTRICAL CHARACTERISTICS \u2014 DC/DC STAGE"
+        },
+        "max": 0.5,
+        "min": null,
+        "notes": null,
+        "typ": null,
+        "unit": "%"
+      }
+    ],
+    "power_good_pin": "14",
+    "psrr": null,
+    "reference_voltage": [
+      {
+        "condition": "TPS63020, PS/SYNC = VIN",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 3,
+          "section": "ELECTRICAL CHARACTERISTICS \u2014 DC/DC STAGE"
+        },
+        "max": 0.505,
+        "min": 0.495,
+        "notes": null,
+        "typ": 0.5,
+        "unit": "V"
+      }
+    ],
+    "sequencing": null,
+    "stability_conditions": {
+      "cap_types_allowed": [
+        "ceramic"
+      ],
+      "esr_range": null,
+      "evidence": {
+        "confidence": "high",
+        "method": "prose",
+        "page": 17,
+        "section": "APPLICATION INFORMATION \u2014 DESIGN PROCEDURE"
+      },
+      "notes": "p.17 design procedure says select external L\u00d7C to suit the internal compensation; avoid moving it over a wide range. p.18 recommends local ceramic decoupling and checking effective capacitance under DC bias and temperature."
+    },
+    "switching_freq": [
+      {
+        "condition": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 3,
+          "section": "ELECTRICAL CHARACTERISTICS \u2014 DC/DC STAGE"
+        },
+        "max": 2600000.0,
+        "min": 2200000.0,
+        "notes": "Oscillator frequency; external synchronization has the same stated range.",
+        "typ": 2400000.0,
+        "unit": "Hz"
+      }
+    ],
+    "topology": "buck_boost",
+    "vin_range": [
+      {
+        "condition": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 3,
+          "section": "ELECTRICAL CHARACTERISTICS \u2014 DC/DC STAGE"
+        },
+        "max": 5.5,
+        "min": 1.8,
+        "notes": null,
+        "typ": null,
+        "unit": "V"
+      }
+    ],
+    "vout_range": [
+      {
+        "condition": "TPS63020 adjustable output",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 3,
+          "section": "ELECTRICAL CHARACTERISTICS \u2014 DC/DC STAGE"
+        },
+        "max": 5.5,
+        "min": 1.2,
+        "notes": "p.18 Setting the Output Voltage says 8 V, conflicting with the p.3 electrical range and p.2 VOUT absolute max 7 V; prefer p.3 electrical range.",
+        "typ": null,
+        "unit": "V"
+      }
+    ]
+  },
+  "schema_version": {
+    "base": "1.0",
+    "categories": {
+      "regulator": "0.4"
+    }
+  },
+  "source": {
+    "datasheet_date": "2013-03",
+    "datasheet_revision": "SLVS916C",
+    "family_ref": null,
+    "local_path": "U3_TPS63020DSJR_C15483.pdf",
+    "manufacturer": "Texas Instruments",
+    "mpn": "TPS63020DSJR",
+    "page_count": 29,
+    "sha256": "sha256:dc0810f5fedbc7ab996cc00be2d09e7cb8ac9bd23bc57043f60d30c6d2abc2bf",
+    "source_url": "https://www.ti.com/"
+  }
+}

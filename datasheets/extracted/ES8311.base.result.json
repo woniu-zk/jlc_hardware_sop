@@ -1,0 +1,198 @@
+{
+  "task_id": "base",
+  "pdf_sha256": "sha256:69cc689b6afbd586ecfa97ff8a84566116814beb0f3027f547c2a079714156e4",
+  "schema_version": "1.0",
+  "status": "complete",
+  "extracted_at": "2026-12-08T09:19:12Z",
+  "model_tier": "B",
+  "model_id": "codex-gpt-6",
+  "data": {
+    "family": "low-power monaural audio codec",
+    "description": "24-bit mono ADC and DAC, 8–96 kHz sample rate, I²S/PCM serial audio and I²C configuration, 20 perimeter leads plus exposed pad 21.",
+    "package": {
+      "code": "QFN-20",
+      "pin_count": 21,
+      "pitch_mm": 0.4,
+      "body_mm": {
+        "length": 3.0,
+        "width": 3.0,
+        "height": 0.55
+      },
+      "thermal_pad": true,
+      "evidence": {
+        "page": 11,
+        "section": "8. Package",
+        "confidence": "high",
+        "method": "table"
+      }
+    },
+    "absolute_max": {
+      "AVDD_max": [
+        {
+          "min": -0.3,
+          "typ": null,
+          "max": 3.6,
+          "unit": "V",
+          "condition": null,
+          "notes": "Analog Supply Voltage Level.",
+          "evidence": {
+            "page": 8,
+            "section": "7. Electrical Characteristics / Absolute Maximum Ratings",
+            "confidence": "high",
+            "method": "table"
+          }
+        }
+      ],
+      "DVDD_max": [
+        {
+          "min": -0.3,
+          "typ": null,
+          "max": 3.6,
+          "unit": "V",
+          "condition": null,
+          "notes": "Digital Supply Voltage Level. The datasheet does not split the limit by digital rail.",
+          "evidence": {
+            "page": 8,
+            "section": "7. Electrical Characteristics / Absolute Maximum Ratings",
+            "confidence": "high",
+            "method": "table"
+          }
+        }
+      ],
+      "PVDD_max": [
+        {
+          "min": -0.3,
+          "typ": null,
+          "max": 3.6,
+          "unit": "V",
+          "condition": null,
+          "notes": "Digital Supply Voltage Level. The datasheet does not split the limit by digital rail.",
+          "evidence": {
+            "page": 8,
+            "section": "7. Electrical Characteristics / Absolute Maximum Ratings",
+            "confidence": "high",
+            "method": "table"
+          }
+        }
+      ],
+      "analog_input_voltage": [
+        {
+          "min": null,
+          "typ": null,
+          "max": null,
+          "unit": "V",
+          "condition": null,
+          "notes": "Symbolic limits: min AGND − 0.3 V; max AVDD + 0.3 V.",
+          "evidence": {
+            "page": 8,
+            "section": "7. Electrical Characteristics / Absolute Maximum Ratings",
+            "confidence": "high",
+            "method": "table"
+          }
+        }
+      ],
+      "digital_input_voltage": [
+        {
+          "min": null,
+          "typ": null,
+          "max": null,
+          "unit": "V",
+          "condition": null,
+          "notes": "Symbolic limits: min DGND − 0.3 V; max PVDD + 0.3 V.",
+          "evidence": {
+            "page": 8,
+            "section": "7. Electrical Characteristics / Absolute Maximum Ratings",
+            "confidence": "high",
+            "method": "table"
+          }
+        }
+      ],
+      "TA": [
+        {
+          "min": -40,
+          "typ": null,
+          "max": 105,
+          "unit": "°C",
+          "condition": null,
+          "notes": "Operating Temperature Range.",
+          "evidence": {
+            "page": 8,
+            "section": "7. Electrical Characteristics / Absolute Maximum Ratings",
+            "confidence": "high",
+            "method": "table"
+          }
+        }
+      ],
+      "Tstg": [
+        {
+          "min": -65,
+          "typ": null,
+          "max": 150,
+          "unit": "°C",
+          "condition": null,
+          "notes": "Storage Temperature.",
+          "evidence": {
+            "page": 8,
+            "section": "7. Electrical Characteristics / Absolute Maximum Ratings",
+            "confidence": "high",
+            "method": "table"
+          }
+        }
+      ]
+    },
+    "recommended_operating": {
+      "AVDD": [
+        {
+          "min": 1.7,
+          "typ": 3.3,
+          "max": 3.6,
+          "unit": "V",
+          "condition": null,
+          "notes": null,
+          "evidence": {
+            "page": 8,
+            "section": "7. Electrical Characteristics / Recommended Operating Conditions",
+            "confidence": "high",
+            "method": "table"
+          }
+        }
+      ],
+      "DVDD": [
+        {
+          "min": 1.6,
+          "typ": 3.3,
+          "max": 3.6,
+          "unit": "V",
+          "condition": null,
+          "notes": null,
+          "evidence": {
+            "page": 8,
+            "section": "7. Electrical Characteristics / Recommended Operating Conditions",
+            "confidence": "high",
+            "method": "table"
+          }
+        }
+      ],
+      "PVDD": [
+        {
+          "min": 1.6,
+          "typ": 3.3,
+          "max": 3.6,
+          "unit": "V",
+          "condition": null,
+          "notes": null,
+          "evidence": {
+            "page": 8,
+            "section": "7. Electrical Characteristics / Recommended Operating Conditions",
+            "confidence": "high",
+            "method": "table"
+          }
+        }
+      ]
+    },
+    "moisture_sensitivity": null,
+    "compliance": [],
+    "pinout": [],
+    "pin_relationships": []
+  }
+}

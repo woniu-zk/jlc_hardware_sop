@@ -1,0 +1,62 @@
+{
+  "cache_dir": "datasheets\\extracted",
+  "created_at": "2026-12-08T09:20:22Z",
+  "execution": {
+    "completed_at": "2026-12-08T09:20:30Z",
+    "outcomes": [
+      {
+        "attempts": 1,
+        "final_status": "complete",
+        "last_error": null,
+        "task_id": "base"
+      },
+      {
+        "attempts": 1,
+        "final_status": "complete",
+        "last_error": null,
+        "task_id": "pinout"
+      }
+    ],
+    "started_at": "2026-12-08T09:20:30Z"
+  },
+  "mpn": "ES8311",
+  "pdf_path": "datasheets\\U7_ES8311_C962342.pdf",
+  "pdf_sha256": "sha256:69cc689b6afbd586ecfa97ff8a84566116814beb0f3027f547c2a079714156e4",
+  "plan_version": "1.0",
+  "scout_ref": "ES8311.scout.json",
+  "tasks": [
+    {
+      "depends_on": [],
+      "pages": [
+        1,
+        2,
+        3,
+        4,
+        8,
+        11
+      ],
+      "prompt_template": "skills/datasheets/prompts/base.md",
+      "result_ref": "ES8311.base.result.json",
+      "schema": "skills/datasheets/schemas/base.schema.json",
+      "status": "complete",
+      "subagent_role": "base",
+      "task_id": "base",
+      "tier": "B"
+    },
+    {
+      "depends_on": [],
+      "pages": [
+        3,
+        4,
+        11
+      ],
+      "prompt_template": "skills/datasheets/prompts/pinout.md",
+      "result_ref": "ES8311.pinout.result.json",
+      "schema": "skills/datasheets/schemas/pinout.schema.json",
+      "status": "complete",
+      "subagent_role": "pinout",
+      "task_id": "pinout",
+      "tier": "A"
+    }
+  ]
+}
