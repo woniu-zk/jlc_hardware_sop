@@ -13,3 +13,7 @@ dist/
 
 # Local checkouts and migration backups
 /.local/
+
+# 本地运行时日志与沙箱权限排查产物
+*.log
+/.acl-recovery/
