@@ -1,3 +1,6 @@
 [submodule "archify"]
 	path = archify
 	url = git@github.com:tt-a1i/archify.git
+[submodule "hw-intake"]
+	path = packages/hw-intake
+	url = git@github.com:tt-a1i/hw-intake.git
