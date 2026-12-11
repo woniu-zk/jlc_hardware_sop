@@ -3,6 +3,21 @@
 本文是“安装一次、之后一句话启动”的使用契约。安装脚本会把工具仓库的绝对路径
 写进项目配置，技能启动时只读配置，不依赖当前目录，也不要求把整个工具仓库复制进项目。
 
+## 0. 通过 GitHub 获取并安装
+
+为其他用户配置本项目时，可让 agent 从 GitHub 获取仓库并运行安装脚本。可以直接向 agent 提出以下要求：
+
+> 请从 `https://github.com/woniu-zk/jlc_hardware_sop.git` 获取 `docs/one-sentence-usage.md`，在本机尚未克隆仓库时先克隆，然后按下方 PowerShell 说明运行安装脚本。将实际硬件项目目录传给 `-Project`，并报告执行的命令和安装结果。
+
+在 Windows PowerShell 中（需先安装 Git），将 `$toolRoot` 设置为适合本机的存放路径：
+
+```powershell
+$toolRoot = Join-Path $HOME 'tools\jlc_hardware_sop'
+git clone https://github.com/woniu-zk/jlc_hardware_sop.git $toolRoot
+& (Join-Path $toolRoot 'scripts\install.ps1') -Project 'E:\fw\my-board' -Reviewer 'Your Name'
+```
+
+如果 `$toolRoot` 已存在，使用 `git -C $toolRoot pull` 更新，不必重复克隆。请将示例项目路径和审核人替换为用户实际值。需要为当前用户全局安装时，可酌情将 `-Project` 改为 `-Global`。
 ## 1. 一次性安装
 
 在工具仓库根目录执行：
