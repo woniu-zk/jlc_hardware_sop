@@ -18,6 +18,7 @@
 ```powershell
 # 仓库根目录
 uv run --project packages/hw-intake hw-intake doctor
+uv run --project packages/hw-intake hw-intake import-bom <src_dir> --bom <design_dir>/design_intake.bom.json
 uv run --project packages/hw-intake hw-intake fetch <src_dir> [--designator U9] [--accept exact]
 uv run --project packages/hw-intake hw-intake add <src_dir> --designator U9 --model ES7210 --url <url>
 uv run --project packages/hw-intake hw-intake add <src_dir> --designator U9 --model ES7210 --file <pdf>
@@ -27,10 +28,10 @@ uv run --project packages/hw-intake hw-intake schema manifest
 
 | 退出码 | 含义 |
 | --- | --- |
-| `0` | 全部 `resolved` / `cached` / `planned` |
+| `0` | 全部 `resolved` / `cached` / `planned`，或 `import-bom` 正常写盘 |
 | `1` | 环境、IO 或参数错误（未写坏清单） |
-| `2` | 清单无法解析（契约错误） |
-| `3` | 仍有 `needs_human` 或 `conflict`，报告已写出 |
+| `2` | BOM 或清单无法解析（契约错误） |
+| `3` | 仍有 `needs_human` / `conflict`，或 `import-bom` 发现 BOM 中已消失的旧条目，报告已写出 |
 
 `--dry-run` 只产出与真实运行同构的报告，不下载、不写盘。`--offline` 只用本地已有文件（`lcsc`/`vendor`/`search` 记为 unavailable）。
 
@@ -111,6 +112,32 @@ JSON Schema：`packages/hw-intake/schema/datasheets_manifest.v2.schema.json`。
 - 未知字段与手写备注在往返中保留；条目按 `(designator, model)` 更新。
 - 写入为 UTF-8 无 BOM + LF，先写临时文件再原子替换。
 
+### 4.1 从 BOM 生成清单（`import-bom`）
+
+`design_intake.md` 保持散文；机器输入是 BOM v1，JSON Schema 为 `packages/hw-intake/schema/bom.v1.schema.json`，可用 `hw-intake schema bom` 打印。字段：
+
+| 字段 | 必填 | 说明 |
+| --- | --- | --- |
+| `designators` | 是 | 位号数组，如 `["U5"]`；元素可写 `"D3-D5"`，工具展开为显式 token |
+| `model` | 是 | 制造商完整订购型号（含后缀），禁止换行与路径分隔符 |
+| `manufacturer` | 否 | 制造商 |
+| `lcsc_id` | 否 | 立创 C 号，形如 `C365743`；社区伪编号 `C99xxxxxxx` 被拒绝 |
+| `package` | 否 | 封装，作为身份核验的比对靶 |
+| `role` / `category` | 否 | 用途与类别；同型号组内去重后以 `; ` 连接 |
+| `assembly` | 否 | `jlc_smt`（默认）/`lcsc_purchase`/`self_supplied`/`dnp`；与 Phase 1 的 `Assembly` 一致 |
+| `needs_datasheet` | 否 | 默认 `true`；通用无源件等不需要手册时显式写 `false` |
+| `notes` | 否 | 给人看的备注，不进入清单 |
+
+CSV 版本使用相同列名（`designators` 单元格用逗号/分号分隔），未知列报错。规则：
+
+- `import-bom` 只写定位字段；新条目与换料条目一律 `ok:false` + `error:"pending acquisition"`，`filename`/`source`/`identity`/`attempts` 仍只由 `fetch` 写。
+- 按 `model` 对账：同型号保留已核验字段，只更新位号组与非空元数据；型号变化视为换料，旧条目的手册移到 `_superseded/` 后重建条目。
+- 位号在清单里写成显式逗号列表（`D3,D4,D5`），因为 `fetch --designator` 只按 token 匹配范围两端。
+- 位号从 BOM 消失的条目默认保留并告警（退出码 3）；`--prune` 才删除并归档。无位号的历史条目不参与 prune。
+- `dnp` 与 `needs_datasheet:false` 的行不进入清单，只在运行摘要里计数。
+- `--dry-run` 只输出对账计划，不写清单、不移动文件；写盘前先归档，归档失败则清单保持不变，重跑幂等。
+- `import-bom` 不写 `acquisition_report.json`，避免覆盖 `fetch` 的获取证据；对账摘要只打印到 stdout。
+
 ## 5. 目录、命名与隔离
 
 - **目录**：`<src_dir>`，默认即设计目录的 `datasheet/`；已存在 `datasheets/` 时沿用。必须显式传入，不猜。
@@ -152,3 +179,5 @@ JSON Schema：`packages/hw-intake/schema/datasheets_manifest.v2.schema.json`。
 3. `adopt` 依赖文件名可解析出料号；无法解析时记 `identity_unknown`，应改用 `add --file --model`。
 4. 扫描件无法做文本身份核验，只能显式 `--accept unknown` 后交由 `hw-ds` 视觉流程。
 5. 只有型号、没有 C 号时，先尝试 §3.1 的系统库解析（需编辑器在线）；解析失败或候选被拒时仍不做免凭据关键词检索，由 agent 检索后 `add --url`。
+6. `import-bom` 只认 BOM v1 JSON 与规范 CSV；不解析 `design_intake.md`，不支持 XLSX，也没有立创 EDA / 嘉立创导出格式的适配器（列名不同时先转换成规范 BOM）。
+7. 程序不判断料号、封装、C 号是否选对；同型号/同 C 号冲突会以退出码 2 拦下，但语义是否正确仍以选型和后续身份核验为准。通用无源件没有可整词匹配的 MPN，身份探针给不出 `exact`，应在 BOM 中显式 `needs_datasheet: false` 或接受 `needs_human`。

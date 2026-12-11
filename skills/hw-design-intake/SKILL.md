@@ -1,6 +1,6 @@
 ---
 name: hw-design-intake
-description: 将整板硬件需求整理为需求清单、架构草案和可按料号查找原厂手册的初选 BOM，生成 datasheets_manifest.json 供 hw-ds 批量提取，并在提取后核对 project_index.json、把交接包交给 hw-arch-planner 规格冻结。用于只有需求、关键器件尚未选定或已有 BOM 存在选型缺口的设计，在 hw-ds 手册提取前生成批量清单，并在提取后核对索引、交接 hw-arch-planner 规格冻结。
+description: 将整板硬件需求整理为需求清单、架构草案和可按料号查找原厂手册的初选 BOM，写出机器可读的 design_intake.bom.json 并由 hw-intake import-bom 生成 datasheets_manifest.json 供 hw-ds 批量提取，并在提取后核对 project_index.json、把交接包交给 hw-arch-planner 规格冻结。用于只有需求、关键器件尚未选定或已有 BOM 存在选型缺口的设计，在 hw-ds 手册提取前生成批量清单，并在提取后核对索引、交接 hw-arch-planner 规格冻结。
 ---
 
 # 硬件需求与初步选型
@@ -28,35 +28,40 @@ description: 将整板硬件需求整理为需求清单、架构草案和可按�
 
 ## 生成 datasheets_manifest.json
 
-资料获取由 `hw-intake` 按固定 provider 顺序执行（立创商城 → 目标仓库已有手册 → 互联网 → 用户补充），契约见[器件资料获取契约](../../docs/design-intake/datasheet-acquisition.md)。本 Skill 只决定要哪颗料号、封装和用途，不手工重复查找顺序。优先沿用目标项目已有的手册目录；没有时在目标项目创建 `datasheet/`。
+资料获取由 `hw-intake` 按固定 provider 顺序执行（立创商城 → 目标仓库已有手册 → 互联网 → 用户补充），契约见[器件资料获取契约](../../docs/design-intake/datasheet-acquisition.md)。本 Skill 只决定要哪颗料号、封装和用途，不手工重复查找顺序，也**不手写 `datasheets_manifest.json`**。优先沿用目标项目已有的手册目录；没有时在目标项目创建 `datasheet/`。
+
+先把初选 BOM 写成机器可读的 `design_intake.bom.json`（与 `design_intake.md` 同目录，BOM v1；schema 见 `packages/hw-intake/schema/bom.v1.schema.json` 或 `hw-intake schema bom`）。每颗已选器件一条或若干条：
+
+| 字段 | 内容 |
+| --- | --- |
+| `designators` | 位号数组，如 `["U5"]`、`["D3","D4","D5"]`；元素也可写 `"D3-D5"`，工具会展开 |
+| `model` | 制造商完整订购型号（含后缀） |
+| `manufacturer` | 制造商；未知时省略 |
+| `lcsc_id` | 已知立创 C 号，如 `C2913202`；未知时省略 |
+| `package` | 封装（如 `QFN-32`），作为身份核验的比对靶；未知时省略 |
+| `role` | 模块与用途（适用时） |
+| `category` | 器件类别（可选，用于分组） |
+| `assembly` | `jlc_smt`（默认）/`lcsc_purchase`/`self_supplied`/`dnp`；`dnp` 不进清单 |
+| `needs_datasheet` | 默认 `true`；通用无源件等不需要手册时显式写 `false` |
+
+规则：
+- 同一型号可以写成多条位号行，工具按型号合并；同型号的 `manufacturer`/`package`/`lcsc_id` 必须一致，同一 C 号不能对应两个型号，否则 `import-bom` 退出码 2。
+- BOM 只提供定位事实：不要写 `filename`、`ok`、`source`、`identity`、`attempts`，这些由 `hw-intake` 生成（`filename` 由 `fetch` 按 `<src_dir>` 相对路径写入）。
+- 尚无完整料号的项目保留在 `design_intake.md` 的待处理项，不要塞进 BOM 让工具猜。
+- 备选器件仅在确定采用后进入当前板的位号清单。
+- 清单只是定位和交接提示，不是规格来源。清单与适用原厂手册冲突时以手册为准，并记录差异。
 
 ```powershell
+uv run --project packages/hw-intake hw-intake import-bom <src_dir> --bom <design_dir>/design_intake.bom.json
 uv run --project packages/hw-intake hw-intake fetch <src_dir> --accept exact
 uv run --project packages/hw-intake hw-intake add <src_dir> --designator U5 --model <完整料号> --url <已确认链接>
 uv run --project packages/hw-intake hw-intake adopt <src_dir>
 ```
 
-在手册目录 `<src_dir>` 生成或更新 `datasheets_manifest.json`（v2）供 [`hw-ds`](../hw-ds/SKILL.md) 批量提取读取。`source`、`identity`、`attempts` 由 `hw-intake` 写入，不要手工编造；每个已选器件一条，人工需要填写的字段如下：
-
-| 字段 | 内容 |
-| --- | --- |
-| `designator` | 位号；多器件共用时可写 `D3-D5`，`batch-plan` 会拆分为单个位号 |
-| `model` | 制造商完整订购型号（含后缀） |
-| `manufacturer` | 制造商 |
-| `lcsc_id` | 已知立创 C 号，如 `C2913202`；未知时留空 |
-| `package` | 封装（如 `QFN-32`），作为身份核验的比对靶；未知时留空 |
-| `role` | 模块与用途（适用时） |
-| `filename` | 手册文件名；未找到文件时留空或写预期文件名 |
-| `category` | 器件类别（可选，用于分组） |
-| `ok` | `false` 表示该条缺资料或未确认可用 |
-| `error` | `ok: false` 时写明原因，例如未找到原厂手册、封装待确认 |
-
-- `filename` 相对 `<src_dir>`。不要写历史绝对 `path`；`batch-plan` 不读取该字段，只按 `<src_dir>/<filename>` 解析。
+- `import-bom` 写出 `ok:false` 骨架（`error:"pending acquisition"`），再由 `fetch` 填 `filename`/`source`/`identity`/`ok`。
+- `import-bom` 退出码 3 表示 BOM 中已消失的旧条目（默认保留并告警）；确认是设计变更后加 `--prune` 重跑，旧手册会归档到 `_superseded/`。
 - 清单以 UTF-8（无 BOM）保存；带 BOM 时 `batch-plan` 会报 JSON 解码错误。
-- 未找到文件的已选器件保留条目，用 `ok: false` 和 `error` 写明原因，`batch-plan` 会保留在 `missing_datasheets` 中。
-- 尚无完整料号的项目保留在 `design_intake.md` 的待处理项，不进入当前位号清单。
-- 备选器件仅在确定采用后进入当前板的位号清单。
-- 清单只是定位和交接提示，不是规格来源。清单与适用原厂手册冲突时以手册为准，并记录差异。
+- 未找到文件的已选器件保留条目，`fetch` 的失败原因会被透传到 `missing_datasheets`。
 
 ## 请求 hw-ds 提取并重建索引
 
