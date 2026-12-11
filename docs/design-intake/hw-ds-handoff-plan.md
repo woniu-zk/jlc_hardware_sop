@@ -9,7 +9,7 @@
 
 ## 2. 准备 `hw-ds` 批量输入
 
-- 资料获取由 Phase 0 的 `hw-intake` 按固定 provider 顺序执行（立创商城 → 目标仓库 → 互联网 → 用户补充），契约见[器件资料获取契约](datasheet-acquisition.md)。`lceda-design` 只在 `needs_human` 时补检索，并把确认过的链接或文件交回 `hw-intake add --url` / `add --file` / `adopt`。
+- 资料获取由 Phase 0 的 `hw-intake` 按固定 provider 顺序执行（立创商城 → 目标仓库 → 互联网 → 用户补充），契约见[器件资料获取契约](datasheet-acquisition.md)。缺 C 号的条目先由 `hw-intake` 从立创 EDA 系统库补号（需编辑器在线，`--no-lceda` 可关闭）。`lceda-design` 只在 `needs_human` 时补检索，并把确认过的链接或文件交回 `hw-intake add --url` / `add --file` / `adopt`。
 - 由 `hw-intake` 生成或更新 `datasheets_manifest.json`（v2）供 `hw-ds batch-plan` 读取。人工需要保证 `designator`、`model`、`manufacturer`、`lcsc_id`（已知时）、`package`、`role`（适用时）、`filename` 正确；`source`、`identity`、`attempts` 由工具写入，不要手改。`filename` 相对传入的 `<src_dir>`；未找到文件的已选器件保留条目，使用 `ok: false` 和 `error` 写明原因。尚无完整料号的项目保留在初选文档的待处理项中。备选器件仅在确定采用后进入当前板的位号清单。
 - 在工具仓库使用 `uv run --project packages/hw-ds hw-ds batch-plan <src_dir> -o <extracted>`。按提取 Skill 处理待提取、需重新同步及可复用的条目，最后执行 `hw-ds build-project-index <extracted>`。沿用现有验证及子 Agent 调度契约。
 

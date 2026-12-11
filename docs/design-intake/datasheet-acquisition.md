@@ -37,13 +37,23 @@ uv run --project packages/hw-intake hw-intake schema manifest
 ## 3. 查找顺序（代码内唯一顺序源：`providers.LOOKUP_ORDER`）
 
 0. **已满足预检**：`<src_dir>/<filename>` 存在且记录 sha256 一致 → `cached`，不联网。
-1. **`lcsc`（立创商城，免凭据）**：用 C 号读取公开商品页 `https://www.lcsc.com/product-detail/<C号>.html`，从页面内嵌的 Next.js 数据中取 `pdfUrl`（`datasheet.lcsc.com` 直链）以及 `productCode` / `productModel` / `brandNameEn` / `encapStandard` / `stockNumber` 作为目录证据；页面没有 `pdfUrl` 时退回解析页面链接。商品页报告的 `productCode` 与请求不一致会直接报错，避免拿错料。只有型号没有 C 号时该 provider 返回 `miss`：v1 不做免凭据关键词检索，改用 `add --url`。实测 `C2913202` → `ESP32-S3-WROOM-1-N16R8`，PDF 为 Espressif 原版规格书（37 页，版本 1.3）。
+1. **`lcsc`（立创商城，免凭据）**：用 C 号读取公开商品页 `https://www.lcsc.com/product-detail/<C号>.html`，从页面内嵌的 Next.js 数据中取 `pdfUrl`（`datasheet.lcsc.com` 直链）以及 `productCode` / `productModel` / `brandNameEn` / `encapStandard` / `stockNumber` 作为目录证据；页面没有 `pdfUrl` 时退回解析页面链接。商品页报告的 `productCode` 与请求不一致会直接报错，避免拿错料。只有型号没有 C 号时该 provider 返回 `miss`：先由 §3.1 的可选前置尝试从系统库补 C 号，仍没有则改用 `add --url`（v1 不做免凭据关键词检索）。实测 `C2913202` → `ESP32-S3-WROOM-1-N16R8`，PDF 为 Espressif 原版规格书（37 页，版本 1.3）。
 2. **`repo`（目标仓库）**：在 `<src_dir>` 与 `--extra-dir` 中按料号找已有文件；命中且直接位于 `<src_dir>` 时**原地采纳**，不改名、不复制。
 3. **`vendor`（互联网）**：厂商直链规则表（默认 TI / ST，`--rules` 可扩展），不猜任意链接。
 4. **`search`（web 检索）**：v1 标记 `deferred`。需要检索时由 agent 自行搜索，再用 `add --url` 走同一套校验与落盘。
 5. **用户补充**：`add --file` / `adopt`。
 
-`lceda-pro` EDA 系统库检索依赖已打开的编辑器，无法 hermetic 测试，v1 不在 provider 链内；`doctor` 不会把它报成可用。
+### 3.1 C 号解析（可选前置，不改变上述顺序）
+
+`lceda` 是 **Resolver 之前的元数据前置**，不是 datasheet provider，因此不出现在 `LOOKUP_ORDER` 里：
+
+- **触发**：条目缺 `lcsc_id`、有 `model`，且尚未 `ok: true`（`--refresh` 时包括已解析条目）；`--offline` 或 `--no-lceda` 时不触发。没有候选条目时连 CLI 都不探测。
+- **数据来源**：`lceda-pro invoke` 调用编辑器系统库 API `eda.lib_Device.search(<model>)`，C 号读自 `otherProperty['Supplier Part']`（顶层 `supplierId` 已废弃）。
+- **接受规则**：`Manufacturer Part` 必须与型号精确相等（大小写不敏感）；C 号必须形如 `C` + 3–8 位数字；社区伪编号（`C99xxxxxxx`，10 位）一律拒绝；多个不同 C 号记为 `ambiguous`，不猜。
+- **依赖**：`lceda-pro` 已安装、编辑器在运行（`doctor.connected: true`）、至少一个 alive 会话、运行模式不是全离线（`HALF_OFFLINE` 可用）。任一不满足即 `unavailable` 并跳过，`fetch` 走原有的 `lcsc` miss → `needs_human`。
+- **只读**：只做检索，不打开或修改文档、不创建会话。系统库里的 C 号仍要经 `lcsc` 商品页 `productCode` 校验，资料本身仍以厂商手册为准。
+- **落盘**：结果写入条目 `lcsc_id`（用于文件名）与 `lcsc_id_source`（见 §4）；本次运行汇总写进 `acquisition_report.json` 的 `lcsc_id_resolution`，`doctor` 的 `lcsc_id_source` 段报告可用性。
+- **失败处理**：`provider_unavailable` / `not_found` / `ambiguous` / `error` 只影响是否补 C 号，不写坏清单；真值仍由后续下载与身份核验决定。
 
 ## 4. `datasheets_manifest.json` v2
 
@@ -58,6 +68,19 @@ JSON Schema：`packages/hw-intake/schema/datasheets_manifest.v2.schema.json`。
       "model": "ES7210",
       "manufacturer": "Everest Semiconductor",
       "lcsc_id": "C365743",
+      "lcsc_id_source": {
+        "provider": "lceda",
+        "status": "resolved",
+        "lcsc_id": "C365743",
+        "model": "ES7210",
+        "manufacturer_part": "ES7210",
+        "supplier_footprint": "QFN-32-EP(4x4)",
+        "jlcpcb_part_class": "Extended Part",
+        "library": "system",
+        "retrieved_at": "2026-12-10T10:00:00Z",
+        "detail": "resolved: exact Manufacturer Part match in the LCEDA Pro system library",
+        "candidates": []
+      },
       "role": "audio codec",
       "package": "QFN-32",
       "category": "ic",
@@ -84,6 +107,7 @@ JSON Schema：`packages/hw-intake/schema/datasheets_manifest.v2.schema.json`。
 
 - 向后兼容：仍可读裸数组和 `datasheets|items|parts|entries` 包装；写入统一升级为 v2。`hw-ds batch-plan` 只读固定键，新增字段被忽略。
 - 新增 `package` 作为身份核验的比对靶。
+- 新增可选 `lcsc_id_source`：记录 C 号从哪里来（`provider`/`status`/`lcsc_id`/`manufacturer_part`/`supplier_footprint`/`jlcpcb_part_class`/`retrieved_at`），`not_found` 与 `ambiguous` 时也写入并保留候选，`lcsc_id` 留空。`hw-ds batch-plan` 不读该字段。
 - 未知字段与手写备注在往返中保留；条目按 `(designator, model)` 更新。
 - 写入为 UTF-8 无 BOM + LF，先写临时文件再原子替换。
 
@@ -127,4 +151,4 @@ JSON Schema：`packages/hw-intake/schema/datasheets_manifest.v2.schema.json`。
 2. 不实现 headless 浏览器，JS 渲染或登录墙后的页面必须人工提供 URL/文件。
 3. `adopt` 依赖文件名可解析出料号；无法解析时记 `identity_unknown`，应改用 `add --file --model`。
 4. 扫描件无法做文本身份核验，只能显式 `--accept unknown` 后交由 `hw-ds` 视觉流程。
-5. 只有型号、没有 C 号时不做免凭据关键词检索（v1 边界），需要时由 agent 检索后 `add --url`。
+5. 只有型号、没有 C 号时，先尝试 §3.1 的系统库解析（需编辑器在线）；解析失败或候选被拒时仍不做免凭据关键词检索，由 agent 检索后 `add --url`。

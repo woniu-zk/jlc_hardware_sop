@@ -25,8 +25,8 @@ description: Use for hands-on EasyEDA Pro or 嘉立创 EDA 专业版 design task
 
 按料号补齐资料由 `hw-intake` 执行；顺序、命名、来源记录与失败处理以[器件资料获取契约](../../../docs/design-intake/datasheet-acquisition.md)为准，不在本 Skill 重复：
 
-1. 先运行 `uv run --project packages/hw-intake hw-intake doctor`，确认当前环境哪些 provider 可用（`lcsc` 免凭据，按 C 号读公开商品页；`search` 在 v1 为 `deferred`）。
-2. 用已选料号运行 `uv run --project packages/hw-intake hw-intake fetch <src_dir> --accept exact`。工具按「立创商城 → 目标仓库 → 互联网 → 用户补充」发现候选，核对制造商、完整料号、后缀、封装和已知版本后原子落盘，并把来源、sha256、检索时间和文档版本写入 `datasheets_manifest.json`。
+1. 先运行 `uv run --project packages/hw-intake hw-intake doctor`，确认当前环境哪些 provider 可用（`lcsc` 免凭据，按 C 号读公开商品页；`search` 在 v1 为 `deferred`）；`lcsc_id_source` 段报告系统库 C 号解析是否可用（依赖编辑器在线，`--no-lceda` 可关闭）。
+2. 用已选料号运行 `uv run --project packages/hw-intake hw-intake fetch <src_dir> --accept exact`。缺 C 号的条目会先尝试从立创 EDA 系统库补号（需编辑器在线），解析不到就按原路径进入 `needs_human`。工具按「立创商城 → 目标仓库 → 互联网 → 用户补充」发现候选，核对制造商、完整料号、后缀、封装和已知版本后原子落盘，并把来源、sha256、检索时间和文档版本写入 `datasheets_manifest.json`。
 3. 读 `<src_dir>/.intake/acquisition_report.json`：`resolved`/`cached` 直接进入提取；`needs_human` 时由当前 Agent 自行检索，把确认过的链接交给 `hw-intake add --url`，用户提供的文件交给 `hw-intake add --file` 或 `hw-intake adopt`，仍走同一套校验与记账。
 4. 仍拿不到适用手册时，告知用户缺失的位号、完整料号、已查来源（报告中的 `attempts`）和缺失的规格；受影响的设计项标为待确认，暂停依赖这些规格的绘制或校验，继续处理可独立完成的部分。不得用相似型号的手册顶替。
 
