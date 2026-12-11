@@ -58,6 +58,7 @@ pcb_constraints.json
 spec_lint_report.json
 bom_audit_report.json
 human_review.md
+g1_review.html         # G1 审核内容与本轮架构图
 ```
 
 `requirements.md` 不存在时，先生成模板并把用户描述原样写入、标注可逆假设；只有阻塞选型的
@@ -70,7 +71,7 @@ human_review.md
 3. `import-bom` → `fetch`；`fetch` 退出 3 时按报告 `attempts` 处理 `needs_human`。
 4. 读 `__TOOL_ROOT__/skills/hw-ds/SKILL.md`，按它派发提取并 `build-project-index`。
 5. 读 `__TOOL_ROOT__/packages/hw-spec-core/skills/hw-arch-planner/SKILL.md`，完成 Phase 1 与两份审计。
-6. 写 `human_review.md`，结束本轮，等人工批准。
+6. 写 `human_review.md`，按 Phase 1 技能生成并检查 `g1_review.html`。给用户发 HTML 文件链接，提醒用户打开页面查看审核事项和电路框图，再等待本轮回复。
 
 ## 4. 失败处理
 

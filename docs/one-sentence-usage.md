@@ -73,7 +73,7 @@ git clone https://github.com/woniu-zk/jlc_hardware_sop.git $toolRoot
 1. 读配置，定位 `hw` 与 `design_root`；
 2. 建 `<项目>/hardware/<board-slug>/`，从 `requirements.md` 读取需求；
 3. 依次执行 Phase 0（BOM → `import-bom` → `fetch` → 提取）与 Phase 1（网表、PCB 约束、两份审计）；
-4. 写 `human_review.md` 并结束本轮，等人工批准。
+4. 写 `human_review.md` 并交付可直接打开的 `g1_review.html`。页面包含本轮审核内容和已验证的架构图，随后等待用户回复。
 
 如果需求还没落成文件，技能会先生成 `requirements.md` 模板，把你的描述和可逆假设写进去，
 再继续推进；只有阻塞选型的决策会合并到 G1 一次问，不会反复打断。
@@ -94,7 +94,8 @@ git clone https://github.com/woniu-zk/jlc_hardware_sop.git $toolRoot
    ├─ pcb_constraints.json
    ├─ spec_lint_report.json
    ├─ bom_audit_report.json
-   └─ human_review.md
+   ├─ human_review.md
+   └─ g1_review.html
 ```
 
 ## 5. 执行链与命令
@@ -108,13 +109,14 @@ git clone https://github.com/woniu-zk/jlc_hardware_sop.git $toolRoot
 & "<hw>" ds batch-plan <src_dir> -o <extracted>
 & "<hw>" lint check --project <design_dir> --extracted <extracted>
 & "<hw>" bom audit --project <design_dir> --extracted <extracted>
+& "<hw>" review-html --project <design_dir>
 ```
 
 ## 6. 停止点与失败码
 
 | 情况 | 行为 |
 | --- | --- |
-| Phase 0 完成、Phase 1 待评审 | 写 `human_review.md`，停在 G1 等“继续 + 评审编号” |
+| Phase 0 完成、Phase 1 待评审 | 打开 `g1_review.html` 阅读审核内容与架构图。待补齐时按题号回复，待批准时回复“继续 + 评审编号” |
 | `hw-intake` 退出 3（`needs_human` / `conflict`） | 按报告 `attempts` 列出缺哪颗、缺什么，等 URL/文件 |
 | 没有 `lceda-pro` | C 号解析不可用，退回 BOM 中已有 C 号或 `add --url` |
 | 没有网络 | 只用 `--offline` 复用本地文件；禁止编造 |

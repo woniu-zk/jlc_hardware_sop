@@ -38,6 +38,7 @@ Groups:
   ds       hw-ds           Phase 0 extraction (batch-plan/render/sync/build-project-index/...)
   lint     hw-spec-lint    Phase 1 intent lint and G1 gate
   bom      lcsc-bom-audit  Phase 1 BOM, inventory and fee audit
+  review-html            export G1 review and architecture to HTML
   doctor   shortcut for "intake doctor"
 
 Examples:
@@ -57,6 +58,24 @@ if ($Command -eq 'doctor') {
     $Rest = @('doctor') + $Rest
 }
 
+$toolRoot = Split-Path -Parent $PSScriptRoot
+$uv = if ($env:JLC_HW_UV) { $env:JLC_HW_UV } else { 'uv' }
+
+if ($Command -eq 'review-html') {
+    $renderer = Join-Path $toolRoot 'packages/hw-spec-core/skills/hw-arch-planner/render-g1-review.py'
+    $python = Get-Command python -CommandType Application -ErrorAction SilentlyContinue |
+        Select-Object -First 1
+    if ($python) {
+        & $python.Source -c 'import sys; from importlib.metadata import version; sys.exit(sys.version_info < (3, 11) or version("markdown-it-py").split(".")[0] != "4")' 2>$null
+        if ($LASTEXITCODE -eq 0) {
+            & $python.Source $renderer @Rest
+            exit $LASTEXITCODE
+        }
+    }
+    & $uv run --script $renderer @Rest
+    exit $LASTEXITCODE
+}
+
 $groups = @{
     'intake' = @('packages/hw-intake', 'hw-intake')
     'ds'     = @('packages/hw-ds', 'hw-ds')
@@ -69,11 +88,9 @@ if (-not $groups.ContainsKey($Command)) {
     exit 2
 }
 
-$toolRoot = Split-Path -Parent $PSScriptRoot
 $group = $groups[$Command]
 $projectDir = $group[0]
 $entryPoint = $group[1]
-$uv = if ($env:JLC_HW_UV) { $env:JLC_HW_UV } else { 'uv' }
 
 Push-Location $toolRoot
 try {

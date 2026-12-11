@@ -9,7 +9,7 @@ description: 使用已验证的 hw-ds 提取产物完成硬件 Phase 1 架构规
 
 - **主 agent 必须为整个 Phase 1 启动一个专用子 agent。** 将已拆解的任务需求、架构草案、初选 BOM（`design_intake.md`，由 [`hw-design-intake`](../../../../skills/hw-design-intake/SKILL.md) 产出）、设计工作目录、上游生成的 `extracted` 实际路径、未决项和本技能路径交给子 agent。启动失败时向用户说明阻塞并暂停 Phase 1。
 - 子 agent 依据交接的任务需求和已验证的提取产物工作。只读使用 `extracted`，在设计工作目录内完成架构设计、规格文件、两项审计、G1 操作和审核单。需要补做数据手册提取时，将具体资料、型号或版本及缺少的证据交回主 agent，由主 agent 衔接上游流程。已有任务拆解和手册提取结果直接沿用。架构草案与初选 BOM 是工作起点，不是器件证据：引脚、封装和电气参数以已验证的提取产物为准；初选待核实项与缺失资料按现有流程写入 `gaps` 和审核单。
-- 主 agent 等待子 agent 返回，核对审核单路径、状态和当前评审编号（若有），将审核单交给用户并结束当前轮，等待回复。收到回复或上游更新后，优先恢复同一子 agent。无法恢复时启动替代子 agent，传入原交接信息、最新产物和本轮回复，让它从当前状态继续。
+- 主 agent 等待子 agent 返回，核对评审 HTML 能打开、审核单状态和当前评审编号（若有），将 `g1_review.html` 的链接交给用户并结束当前轮，等待回复。收到回复或上游更新后，优先恢复同一子 agent。无法恢复时启动替代子 agent，传入原交接信息、最新产物和本轮回复，让它从当前状态继续。
 
 ## 子 agent 执行流程
 
@@ -17,9 +17,11 @@ description: 使用已验证的 hw-ds 提取产物完成硬件 Phase 1 架构规
 2. 根据已拆解的需求、装配渠道和批次数量，规划功能模块、原理图分页、电源轨及并发工况、逻辑电平与转换、Pinmux、I²C 地址与可同时导通的段、启动采样状态和去耦。记录选型取舍和来源页码。在 `arch_plan.md` 写给评审者看的决策，在 `netlist_spec.json` 写机器可校验的事实，在 `pcb_constraints.json` 写布板阶段要继承的约束。用同一套位号、物理引脚号和网络名。以供电工作条件、输出保证值、输入阈值和复位状态为依据。额定极限、典型值和运行模式各有不同用途。
 3. 从实际拓扑填写意图。每个物理引脚都接入一个 net 或显式记为 NC。有条件接法的引脚通过 `pin_usage` 声明启用或未用，并注明来源。查看 lint 报告的 `source_requirements`，按单条要求补齐引脚、去耦和 PCB 约束。可选要求确实不适用时，在 `reviewed_not_applicable` 中填写对应的 `requirement_id`、理由和来源。天线净空使用 `antenna_keepout`，机械开孔使用 `cutout`。同一工况的电流可累加，复用器可同时打开的链路要列在同一个工况。启动冲突检查复位采样时刻，去耦检查实际装配并把距离要求传给 PCB。
    - 每次生成或更新 `arch_plan.md` 时，同步检查设计目录内的 `arch_plan.architecture.json`。依据架构方案绘制功能模块和连接，用 `netlist_spec.json` 核对位号、网络名和信号方向。明确标注待确认的外部器件、接口或连接。拓扑或接口有变化时同步改图源。图源使用 Archify 的 `architecture` 类型、`showcase` 质量和 `meta.output: "arch_plan.html"`。
-   - 在仓库根目录运行 `& ./packages/hw-spec-core/skills/hw-arch-planner/render-architecture.ps1 -Project <设计目录>`。脚本默认调用仓库根目录的 `archify/`，必要时通过 `-ArchifyRoot <仓库路径>` 指定本机路径。验证通过后，在 `arch_plan.md` 中添加指向 `arch_plan.html` 的相对链接。依赖缺失或渲染失败时，在审核单记录原因及图未完成更新的状态，避免将旧图交为本轮产物，并继续两项审计与 G1。HTML 随方案提供给评审者参考，G1 仍以现有设计制品和审计报告为准。
+   - 在仓库根目录运行 `& ./packages/hw-spec-core/skills/hw-arch-planner/render-architecture.ps1 -Project <设计目录>`。脚本默认调用仓库根目录的 `archify/`，必要时通过 `-ArchifyRoot <仓库路径>` 指定本机路径。验证通过后，在 `arch_plan.md` 中添加指向 `arch_plan.html` 的相对链接。依赖缺失或渲染失败时，在审核单记录原因及图未完成更新的状态，避免将旧图交为本轮产物，并继续两项审计与 G1。本轮已验证的图将嵌入 G1 评审 HTML。
 4. 从项目的已安装命令运行 `hw-spec-lint schema netlist`、`hw-spec-lint schema pcb` 和 `lcsc-bom-audit schema <snapshot|procurement|fees>` 获取契约，详细字段及安装方式见 [项目说明](../../README.md)。运行两项审计，均传入同一个 `--project` 和 `--extracted`。BOM 按所选供应渠道使用带来源、采集时间和正式环境标记的库存记录。用户有 LCSC 官方授权且要刷新时才运行 `refresh-lcsc`。换料后按新变体验证引脚、启动脚、逻辑电平和封装，并复跑两个命令。
 5. **生成审核单并交回主 agent。** 两项审计运行后，在设计工作目录写入 `human_review.md`。两份报告均为 `ready` 时运行 `hw-spec-lint gate prepare`。成功后标为「待批准」，列出本次评审编号，并明确说明「回复‘继续’即批准评审编号 `<本次评审编号>`，也可以直接指出要改的地方」。检查有缺项、错误或送审受阻时标为「待补齐」，列出下一步可采取的操作。所有 G1 命令使用与本轮审计相同的输入路径。
+   - 写完本轮 `human_review.md` 后，通过 `& "<hw>" review-html --project "<设计目录>"` 生成同目录的 `g1_review.html`。页面包含完整审核单和本轮电路架构图。HTML 生成器核对架构图源及成品与发布凭证的摘要。若本轮架构图生成或校验失败，用同一命令加 `--diagram-unavailable "<实际原因>"`，在页面明确标出架构图暂不可用。
+   - 交回前打开 `g1_review.html`，确认本轮的状态、审核问题、答复方式和评审编号（若有）可读，并核对架构图已显示或页面写明原因。主 agent 给出可点击的 HTML 文件链接，并提醒用户打开页面查看审核事项和电路框图。若框图暂不可用，交付时说明原因。如 HTML 本身未生成，回报具体原因并提供审核单链接。每轮重审重复生成并检查 HTML。
 6. **处理答复和变更。** 读取最新 `human_review.md` 和对应的评审请求（若有），将填写内容或聊天回复按题号对应到本轮问题。接受部分回答，保留未答或仍需澄清的事项，沿用内容未变的题号。更新受影响的设计或采购配置，复跑受影响的审计。审核内容、制品、报告或证据变动，或库存过期时，按第 5 步重新送审，简述本轮变化并等待对新版的批准。
 7. **登记明确批准。** 逐题回答用于补齐资料。若用户在「待补齐」时只回复「继续」，由主 agent 告知还需回答或补充哪些事项。仅当主 agent 收到对当前「待批准」版本的明确批准，并传入评审编号和实际批准人后，子 agent 才运行 `hw-spec-lint gate record --project <目录> --extracted <目录> --review-id <评审编号> --reviewer <批准人>`，再运行 `hw-spec-lint gate verify`。单独回复「继续」仅在上一轮已将其明确绑定到当前待批准编号时视为批准。缺少实际批准人姓名时由主 agent 询问。验证通过后，主 agent 告知用户 G1 已通过并停在预留的下一阶段入口。
 
