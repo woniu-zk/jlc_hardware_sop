@@ -18,6 +18,30 @@
 
 从需求开始时，可先使用 `hw-design-intake`。整板主入口（`lceda-design`）已按[交接实施计划](docs/design-intake/hw-ds-handoff-plan.md)接续手册查找、提取和规格冻结。
 
+## 让 Agent 自动下载安装
+
+在 Windows 上，用支持终端和联网的 Agent 打开**目标硬件项目**，复制下面整段提示词发给它。默认安装到当前项目，也可以在提示词中指定其他项目的绝对路径。
+
+```text
+请实际执行以下步骤，在当前打开的硬件项目中下载安装立创 EDA 硬件设计工作流（lceda-design）：
+
+1. 将当前项目根目录作为安装目标，在 Windows PowerShell 中检查 Git、uv 和 Python 3.11+。缺少依赖时，先安装到可用状态，再继续。
+2. 将 https://github.com/woniu-zk/jlc_hardware_sop.git 克隆到目标项目下的 tools/jlc_hardware_sop。若该目录已经是此仓库的检出，直接复用。将工具仓库的绝对路径记为 $toolRoot。
+3. 执行 `git -C $toolRoot -c submodule.hw-intake.url=https://github.com/tt-a1i/hw-intake.git submodule update --init -- packages/hw-intake`，检出仓库指定版本的必需子模块。如果本机通过 SSH 访问该子模块，去掉 `-c` 及其后的 URL 配置项，使用仓库自带的 SSH 地址重试。
+4. 将目标项目的绝对路径记为 $projectRoot，执行 `& (Join-Path $toolRoot 'scripts/install.ps1') -Project $projectRoot`。如果项目已有配置或技能文件，先核对已有安装，保留用户的设置。
+5. 确认目标项目中有 `.lceda-design.json` 和 `.agents/skills/lceda-design/SKILL.md`，并用工具仓库内的 `bin/hw.ps1` 运行 `doctor`、`intake schema bom`、`lint schema netlist`。报告安装位置和每项检查的结果。遇到必须由我完成的 GitHub 授权或系统授权时，指出具体卡在哪一步。
+```
+
+安装完成后，在目标项目中可以对 Agent 说“使用 `lceda-design` 从零设计一块 ESP32-S3 最小系统板，做到 G1 待批准”。更多安装选项见[项目级使用说明](docs/one-sentence-usage.md)。
+
+## 样例项目
+
+可以将 `jlc_hs_test` 作为目标硬件项目，试用上面的 Agent 安装流程。[访问 GitHub 样例仓库](https://github.com/woniu-zk/jlc_hs_test)
+
+```powershell
+git clone git@github.com:woniu-zk/jlc_hs_test.git
+```
+
 ## 从仓库根目录运行
 
 需要 Python 3.11 或更新版本及 uv。
