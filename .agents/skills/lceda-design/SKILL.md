@@ -1,17 +1,31 @@
 ---
 name: lceda-design
-description: Use for hands-on EasyEDA Pro or 嘉立创 EDA 专业版 design tasks, including 绘制或修改原理图、原理图同步到 PCB、PCB 布局布线、ERC、网表核对和 DRC as part of design review or delivery. Also use when explicitly invoked as $lceda-design. General EDA terminology questions and standalone datasheet lookups are outside its scope.
+description: Use for hands-on EasyEDA Pro or 嘉立创 EDA 专业版 design tasks, including 绘制或修改原理图、原理图同步到 PCB、PCB 布局布线、ERC、网表核对和 DRC as part of design review or delivery. Also use for 从零做板的 Phase 0/1 前置工作（需求→初选 BOM→手册获取→提取→规格冻结），默认停在 G1 待批准. Also use when explicitly invoked as $lceda-design. General EDA terminology questions and standalone datasheet lookups are outside its scope.
 ---
 
 # 嘉立创 EDA 原理图与 PCB 设计
 
 由当前 Agent 负责用户请求的阶段。整板任务从设计规格推进到原理图和同一工程的 PCB。单阶段任务从指定工程和现有制品接续。先核对目标工程、板或原理图页及输出位置，写入范围由当前任务授权确定。
 
+## 0. 路径与范围（启动时先判断）
+
+本 Skill 有两处运行位置，启动时先判断，再动手：
+
+1. **被安装到其他项目**（存在 `<项目根>/.lceda-design.json` 或 `$HOME/.dsh/lceda-design.json`）：
+   - `tool_root`、`hw`、`design_root`、`defaults` 以配置为准；
+   - 所有命令用 `& "<hw>" <group> ...`，不依赖当前目录，也不再用 `uv run --project`；
+   - 设计目录 = `<项目根>/<design_root>/<board-slug>/`，产物只写这里；
+   - 默认 `scope=phase0-1`、`stop_at=g1`，不启动或修改立创 EDA 工程；
+   - 没有 `requirements.md` 时先生成模板，把用户描述与可逆假设写入；阻塞选型的问题合并到 G1 一次问。
+2. **直接在工具仓库内使用**（没有配置文件）：沿用下方相对路径和 `uv run --project`，也可改用仓库根的 `bin/hw.ps1` 入口以避免依赖当前目录；设计目录必须由用户给出，不得写入工具仓库；此时 `tool_root` 就是本仓库根。
+
+`ask_policy=batch` 时把待确认项攒到 G1 的 `human_review.md`，不要反复打断；`reviewer` 为空时在 G1 前问一次批准人姓名。安装与配置约定见[一句话使用说明](../../../docs/one-sentence-usage.md)。
+
 ## 取得设计规格
 
 先判断当前输入，只补齐缺项，不重复要求用户提供已有资料：
 
-- **只有需求或关键料号缺失**：调用 [`hw-design-intake`](../../../skills/hw-design-intake/SKILL.md)，由它整理需求、架构草案和初选 BOM，并生成 `datasheets_manifest.json`。
+- **只有需求或关键料号缺失**：调用 [`hw-design-intake`](../../../skills/hw-design-intake/SKILL.md)，由它整理需求、架构草案和初选 BOM，产出 `design_intake.bom.json`，再由 `hw-intake` 生成 `datasheets_manifest.json`。
 - **已有可定位料号的 BOM**：保留该 BOM，只处理缺少资料的项，不重做初选。
 - **已有 `extracted`**：按本板当前位号与所选器件核对 `project_index.json` 后接续。
 - **已有阶段规格的单阶段任务**：沿用当前接续流程。
