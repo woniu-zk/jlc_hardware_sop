@@ -1,6 +1,25 @@
 # 立创 EDA 硬件设计工作流
 
-项目把器件手册提取、硬件规格冻结、原理图和 PCB 流程组织在同一个仓库。阶段职责和交付契约见 [架构规划](docs/Architecture.md)，Phase 1 工具设计见 [实现规格](docs/phase1-hardware-tools-implementation-spec.md)。
+> **#嘉立创EDA AI生态热身赛**
+
+这个项目为立创 EDA 专业版的整板设计提供一套可复用的工作流。它把硬件需求、器件选型和数据手册整理成可追溯、可校验、可交接的设计规格，让工程师和 Agent 在画原理图、布板前就能评审关键决策。安装后，在目标硬件项目中使用 `lceda-design` 即可从需求推进到 G1 人工评审。
+
+## 项目能做什么
+
+1. **Phase 0 · 需求与器件资料**。将整板需求整理成初选物料清单（BOM），按料号获取并核验数据手册，提取引脚定义、封装和设计约束，保留原始资料的出处。
+2. **Phase 1 · 架构与规格冻结**。规划功能模块、电源和接口，产出架构方案 `arch_plan.md`、网表规格 `netlist_spec.json` 和 PCB 约束 `pcb_constraints.json`。随后运行规格校验和 BOM 审计，将检查结果交给评审者。
+3. **G1 · 人工评审**。默认流程提交 `g1_review.html`，汇总待确认的问题、审计结果和可用的架构图。必要信息缺失时等待补齐，检查通过后等待对本轮评审编号的明确批准。
+
+## 为什么要在绘图前做这些检查
+
+- **把问题留在容易修改的阶段**。在规格阶段就可以检查引脚分配、同一 I²C 总线上的地址冲突，以及 BOM 料号与设计封装是否匹配，降低问题拖到布板或打样才暴露的风险。
+- **让团队能复核和交接**。评审者可以沿着设计规格和审计记录回查手册依据，并按评审编号确认对应的设计与报告版本。关键规格或审计证据变化时，重新送审。
+
+## 当前进度与使用入口
+
+当前默认流程覆盖 Phase 0 和 Phase 1。立创 EDA 原理图、PCB 布局布线及生产包校验属于后续路线图。[完整工作流与路线图](docs/Architecture.md) · [Phase 1 工具实现规格](docs/phase1-hardware-tools-implementation-spec.md)
+
+例如，从零做一块 **ESP32-S3 最小系统板**时，可以先告诉 Agent 板子的用途、供电方式和所需接口，并提供已选定的器件料号（如有）。评审时会拿到架构方案、网表与 PCB 约束、两份审计报告，以及汇总本轮评审内容的 `g1_review.html`。[项目级安装与使用](docs/one-sentence-usage.md) · [样例项目](#样例项目)
 
 | 目录 | 内容 |
 | --- | --- |
@@ -41,6 +60,25 @@
 ```powershell
 git clone git@github.com:woniu-zk/jlc_hs_test.git
 ```
+
+### 同一需求下的 PCB 对比
+
+两个 AI 设计使用相同的硬件需求，均为 **56.5 × 29.5 mm 四层 ESP32-PICO-V3 最小系统板**，搭配 1.47 英寸 ST7789 显示屏、MPU-6050 和 USB-C / CP2102 烧录接口。[需求与测试工程](https://github.com/woniu-zk/jlc_test/tree/69c7cba7daa5ac0ae2c20d4a7217784994e72149)
+
+| 使用 SOP · `jlc_hs_test` | 未使用 SOP · `jlc_not_hs_test` |
+| --- | --- |
+| ![使用 SOP 的 ESP32-PICO-V3 PCB 顶面](docs/assets/esp32-pico-v3-with-sop.png) | ![未使用 SOP 的 ESP32-PICO-V3 PCB 顶面](docs/assets/esp32-pico-v3-without-sop.png) |
+
+两图由各自的 Gerber 以同一比例渲染，显示顶层铜、焊盘、顶层丝印和钻孔。SOP 版的主控位于左侧，USB-C 位于右下区域。未使用 SOP 的版本将主控放在右上，USB-C 靠左边缘。
+
+| 对比项 | 使用 SOP | 未使用 SOP |
+| --- | --- | --- |
+| EDA 工程规模 | 6 页原理图，113 个器件 | 3 页原理图，64 个器件 |
+| EDA 检查记录 | ERC 0 错误、DRC 0 项、0 条飞线 | ERC 0 电气错误、DRC 0 项、0 条飞线 |
+| 评审与制造资料 | 有手册依据、网表规格、PCB 约束和 G1 审核记录。已导出验证用 Gerber，并用嘉立创 DFM 记录焊盘间距、孔环和阻焊等问题，制造放行待完成。 | 已导出并校验 Gerber、BOM、贴片坐标和装配图。制造说明记录了数字设计检查结果和待做的实板测试。 |
+| 复核入口 | [EDA 工程](https://github.com/woniu-zk/jlc_test/blob/69c7cba7daa5ac0ae2c20d4a7217784994e72149/jlc_hs_test/hardware/esp32-pico-v3-mini/eda/ESP32-PICO-V3%20Mini%20SOP.eprj3) · [G1 审核记录](https://github.com/woniu-zk/jlc_test/blob/69c7cba7daa5ac0ae2c20d4a7217784994e72149/jlc_hs_test/hardware/esp32-pico-v3-mini/human_review.md) · [PCB 与 DFM 检查记录](https://github.com/woniu-zk/jlc_test/blob/69c7cba7daa5ac0ae2c20d4a7217784994e72149/jlc_hs_test/hardware/esp32-pico-v3-mini/eda/%E5%B7%A5%E7%A8%8B%E6%A3%80%E6%9F%A5%E8%AE%B0%E5%BD%95.md) | [EDA 工程](https://github.com/woniu-zk/jlc_test/blob/69c7cba7daa5ac0ae2c20d4a7217784994e72149/jlc_not_hs_test/ESP32-PICO-V3-Mini/esp32-pico-v3-mini.eprj3) · [制造说明](https://github.com/woniu-zk/jlc_test/blob/69c7cba7daa5ac0ae2c20d4a7217784994e72149/jlc_not_hs_test/ESP32-PICO-V3-Mini/fabrication/%E5%88%B6%E9%80%A0%E8%AF%B4%E6%98%8E.md) |
+
+这个案例展示了 SOP 如何把设计取舍和待验证事项保留到工程交接。例如，USB-C 电流档位、掉电隔离和液晶批次验证都能从评审记录回查。两版的器件方案和制造检查范围不同，实板表现仍待验证。[设计取舍与首件验收记录](https://github.com/woniu-zk/jlc_test/blob/69c7cba7daa5ac0ae2c20d4a7217784994e72149/jlc_hs_test/hardware/esp32-pico-v3-mini/g1_gap_closure.md)
 
 ## 从仓库根目录运行
 
